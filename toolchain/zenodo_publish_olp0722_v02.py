@@ -5,7 +5,9 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -21,7 +23,7 @@ ARTIFACTS = HERE / "artifacts"
 RECEIPTS = HERE / "publication_receipts"
 INTENT = RECEIPTS / "ZENODO_INTENT.json"
 FINAL = RECEIPTS / "ZENODO_PUBLICATION_RECEIPT.json"
-TOKEN_FILE = Path.home() / "Documents" / "Obsidian notes" / "New zenodo token.md"
+TOKEN_FILE: Path | None = None
 API = "https://zenodo.org/api"
 PREDECESSOR = 22104593
 CONCEPT = 22104592
@@ -86,9 +88,15 @@ def pretty(value: Any) -> bytes:
 def token() -> str:
     global _TOKEN
     if _TOKEN is None:
-        text = TOKEN_FILE.read_text(encoding="utf-8")
-        candidates = sorted(set(match.group(0) for match in re.finditer(r"[A-Za-z0-9_-]{40,}", text)))
-        if len(candidates) != 1:
+        environment_value = os.environ.get("ZENODO_TOKEN", "").strip()
+        if environment_value:
+            candidates = [environment_value]
+        elif TOKEN_FILE is not None:
+            text = TOKEN_FILE.read_text(encoding="utf-8")
+            candidates = sorted(set(match.group(0) for match in re.finditer(r"[A-Za-z0-9_-]{40,}", text)))
+        else:
+            raise RuntimeError("Zenodo credential is absent; use ZENODO_TOKEN or --token-file")
+        if len(candidates) != 1 or re.fullmatch(r"[A-Za-z0-9_-]{40,}", candidates[0]) is None:
             raise RuntimeError("Zenodo credential selection is not unique")
         _TOKEN = candidates[0]
     return _TOKEN
@@ -381,10 +389,25 @@ def status() -> dict[str, Any]:
 
 
 def main() -> int:
+    global TOKEN_FILE
     parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--token-file", type=Path,
+        help="read the Zenodo credential from this runtime-only file (never persisted or printed)",
+    )
     parser.add_argument("mode", choices=("reserve", "prepare", "publish", "status"))
     args = parser.parse_args()
-    value = reserve() if args.mode == "reserve" else prepare() if args.mode == "prepare" else publish() if args.mode == "publish" else status()
+    TOKEN_FILE = args.token_file
+    try:
+        value = reserve() if args.mode == "reserve" else prepare() if args.mode == "prepare" else publish() if args.mode == "publish" else status()
+    except Exception as error:
+        message = str(error)
+        if TOKEN_FILE is not None:
+            message = message.replace(str(TOKEN_FILE), "<token-file>")
+        if _TOKEN:
+            message = message.replace(_TOKEN, "<redacted>")
+        print(json.dumps({"stage": "failed", "error": message[:2000]}), file=sys.stderr)
+        return 1
     print(json.dumps(value, ensure_ascii=False, indent=2))
     return 0
 

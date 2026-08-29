@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:turkic-interlanguage:canon-dependency-subject:v1",
+  "title": "Complete authoritative downstream dependency subject",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "subject_id",
+    "scope_id",
+    "input_id",
+    "kind",
+    "identifier",
+    "path",
+    "file_sha256",
+    "binding_mode",
+    "record_locator",
+    "dependent_payload_sha256",
+    "current",
+    "in_scope"
+  ],
+  "properties": {
+    "schema_version": {"const": "turkic-canon-dependency-subject-v1"},
+    "subject_id": {"type": "string", "pattern": "^FTI-SUBJECT-[0-9a-f]{64}$"},
+    "scope_id": {"type": "string", "pattern": "^FTI-SCOPE-[A-Za-z0-9._-]+$"},
+    "input_id": {"type": "string", "pattern": "^FTI-SCOPE-IN-[A-Za-z0-9._-]+$"},
+    "kind": {"$ref": "#/$defs/kind"},
+    "identifier": {"type": "string", "minLength": 1},
+    "path": {"$ref": "#/$defs/project_relative_path"},
+    "file_sha256": {"$ref": "#/$defs/sha256"},
+    "binding_mode": {
+      "enum": ["whole_file", "jsonl_row", "tsv_row", "json_object"]
+    },
+    "record_locator": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/record_locator"}
+      ]
+    },
+    "dependent_payload_sha256": {"$ref": "#/$defs/sha256"},
+    "current": {"const": true},
+    "in_scope": {"const": true}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "project_relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?![/////])(?!.*(?:^|[/////])//.//.(?:[/////]|$)).+$"
+    },
+    "kind": {
+      "enum": [
+        "decision",
+        "register_entry",
+        "morpheme",
+        "canonical_unit",
+        "script_profile",
+        "contrast",
+        "qa_receipt",
+        "admission_receipt",
+        "artifact"
+      ]
+    },
+    "record_locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identifier_field", "status_field", "status", "line_number"],
+      "properties": {
+        "identifier_field": {"type": "string", "minLength": 1},
+        "status_field": {"type": "string", "minLength": 1},
+        "status": {"type": "string", "minLength": 1},
+        "line_number": {
+          "oneOf": [
+            {"type": "integer", "minimum": 1},
+            {"type": "null"}
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"binding_mode": {"const": "whole_file"}}},
+      "then": {"properties": {"record_locator": {"type": "null"}}},
+      "else": {"properties": {"record_locator": {"$ref": "#/$defs/record_locator"}}}
+    },
+    {
+      "if": {
+        "properties": {
+          "binding_mode": {"enum": ["jsonl_row", "tsv_row"]}
+        }
+      },
+      "then": {
+        "properties": {
+          "record_locator": {
+            "allOf": [
+              {"$ref": "#/$defs/record_locator"},
+              {"properties": {"line_number": {"type": "integer", "minimum": 1}}}
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties": {"binding_mode": {"const": "json_object"}}},
+      "then": {
+        "properties": {
+          "record_locator": {
+            "allOf": [
+              {"$ref": "#/$defs/record_locator"},
+              {"properties": {"line_number": {"type": "null"}}}
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

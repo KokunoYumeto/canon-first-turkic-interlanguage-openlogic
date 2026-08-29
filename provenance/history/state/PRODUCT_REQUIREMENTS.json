@@ -1,0 +1,449 @@
+{
+  "$schema": "PRODUCT_REQUIREMENTS.schema.json",
+  "schema_version": "turkic-interlanguage-product-requirements-v1",
+  "status": "draft_unsealed",
+  "requirements_id": "FTI-PRODUCT-REQUIREMENTS-0722-v1",
+  "canonicalization": "json-sort-keys-utf8-no-ascii-escapes-v1",
+  "path_contract": "project-local-products-and-explicit-project-parent-authority-v1",
+  "authority_bindings": {
+    "active_goal": {
+      "path": "00_control/ACTIVE_GOAL_4000.md",
+      "path_base": "project_root",
+      "bytes": 3987,
+      "sha256": "c19d91b032e75aa4d4afbc863e44365e0dd797cbec42715f7c0816c9c8fa5ade"
+    },
+    "canon_normative_contract": {
+      "path": "00_control/canon_normative_contract.py",
+      "path_base": "project_root",
+      "bytes": 6711,
+      "sha256": "b3b1c770ed6539432286d6a0b223eaeb3985a847ad5b8f1295d2420539564e5d"
+    },
+    "corpus_authority": {
+      "path": "01_authority/CORPUS_AUTHORITY.json",
+      "path_base": "project_root",
+      "bytes": 2282,
+      "sha256": "bb2c70e46244570f1995c73c229e17293e9a2be7a93385db846fdd0f6ffb106d"
+    },
+    "corpus_manifest": {
+      "path": "02_manifest/CORPUS_MANIFEST.tsv",
+      "path_base": "project_root",
+      "bytes": 295907,
+      "sha256": "2c1abdecb5cb068886953d11d465f1b9aae530f2e37b3a46b1ec665e6c711439",
+      "rows": 722
+    },
+    "frozen_closure": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "path_base": "project_parent",
+      "bytes": 1058824,
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "rows": 722,
+      "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
+    },
+    "language_canon_requirements": {
+      "path": "01_authority/language_canons/LANGUAGE_CANON_REQUIREMENTS.json",
+      "path_base": "project_root",
+      "bytes": 10994,
+      "sha256": "a234cb32fae084253f5514551791064d5c6142a79c540944416cf2fb34e1a83c"
+    },
+    "decisions": {
+      "path": "00_control/DECISIONS.jsonl",
+      "path_base": "project_root",
+      "bytes": 14723,
+      "sha256": "bec6d7898a02956b691e4bd46d4997b435c4700db082cfc7a81a5a3f52fcee89",
+      "rows": 19
+    },
+    "lexicon": {
+      "path": "03_register/LEXICON.tsv",
+      "path_base": "project_root",
+      "bytes": 123376,
+      "sha256": "c4ba1ff69dcf45eb729e4a9833fb51f02e1461763fe774c53c82e9529d4071ca",
+      "rows": 607
+    },
+    "morphemes": {
+      "path": "03_register/MORPHEMES.tsv",
+      "path_base": "project_root",
+      "bytes": 1574,
+      "sha256": "b42ec1f169c0c1869ea980af96ede1fa9faff9b30bef8f99ecd152f49c15ae41",
+      "rows": 15
+    },
+    "script_profiles": {
+      "path": "03_register/SCRIPT_PROFILES.tsv",
+      "path_base": "project_root",
+      "bytes": 474,
+      "sha256": "3901e66d1f751bd14679d7a382828ac111ba3f113584b363760f1054d2d5d81a",
+      "rows": 3
+    }
+  },
+  "unit_contract": {
+    "id_prefix": "OLP-",
+    "first": 1,
+    "last": 722,
+    "count": 722,
+    "identity_set_sha256": "4a351619fc5452e4fe9685f1b0e5b8769e0659268dc806c0d5e6ead805f80093",
+    "manifest_identity_fields": [
+      "olp_id",
+      "stable_order",
+      "source_path",
+      "source_sha256",
+      "source_bytes",
+      "source_role",
+      "reader_reachable"
+    ],
+    "manifest_closure_match_fields": ["olp_id", "stable_order", "source_path", "source_sha256", "source_bytes"]
+  },
+  "service_canon_ids": ["CANON-UZ", "CANON-KK", "CANON-KY", "CANON-AZ", "CANON-TK", "CANON-UG"],
+  "community_baseline_ids": [
+    "BASELINE-CRH",
+    "BASELINE-AHISKA",
+    "BASELINE-GAG",
+    "BASELINE-IRQ-TKM",
+    "BASELINE-SYR-TKM",
+    "BASELINE-SOUTH-AZ"
+  ],
+  "dynamic_sources": [
+    {
+      "source_id": "DYNAMIC-DECISIONS",
+      "binding_name": "decisions",
+      "family": "active_decision",
+      "subject_kind": "decision",
+      "format": "jsonl",
+      "binding_mode": "jsonl_row",
+      "identifier_field": "decision_id",
+      "status_field": "status",
+      "live_status_policy_id": "CANON-NORMATIVE-LIVE-STATUS-v1",
+      "expected_total_rows": 19,
+      "expected_current_rows": 17,
+      "purpose": "Preserve every current governing decision that constrains authority, derivation, access, non-dominance, QA, admission, or release.",
+      "dimensions": ["governance", "authority", "workflow", "nondominance"],
+      "evidence_policy_id": "EVIDENCE-ACTIVE-DECISION-CURRENT-v1",
+      "upstream_policy_id": "UPSTREAM-DECISION-CANON-AUTHORITY-v1",
+      "binding_rule_id": "BIND-DYNAMIC-DECISION-ROW-v1",
+      "required_profile_contract": null
+    },
+    {
+      "source_id": "DYNAMIC-LEXICON",
+      "binding_name": "lexicon",
+      "family": "selected_register_entry",
+      "subject_kind": "register_entry",
+      "format": "tsv",
+      "binding_mode": "tsv_row",
+      "identifier_field": "lexeme_id",
+      "status_field": "selection_status",
+      "live_status_policy_id": "CANON-NORMATIVE-LIVE-STATUS-v1",
+      "expected_total_rows": 607,
+      "expected_current_rows": 607,
+      "purpose": "Require every currently selected controlled-register lexeme as an exact canon-dependent definition rather than an optional scope declaration.",
+      "dimensions": ["register", "concept", "semantics", "service_language", "target_script"],
+      "evidence_policy_id": "EVIDENCE-REGISTER-ALL-SERVICE-CANONS-v1",
+      "upstream_policy_id": "UPSTREAM-REGISTER-CANON-DECISIONS-v1",
+      "binding_rule_id": "BIND-DYNAMIC-REGISTER-ROW-v1",
+      "required_profile_contract": null
+    },
+    {
+      "source_id": "DYNAMIC-MORPHEMES",
+      "binding_name": "morphemes",
+      "family": "selected_morpheme",
+      "subject_kind": "morpheme",
+      "format": "tsv",
+      "binding_mode": "tsv_row",
+      "identifier_field": "morpheme_id",
+      "status_field": "selection_status",
+      "live_status_policy_id": "CANON-NORMATIVE-LIVE-STATUS-v1",
+      "expected_total_rows": 15,
+      "expected_current_rows": 15,
+      "purpose": "Require every currently selected morphosyntactic marker as an exact canon-dependent definition across all synchronized script surfaces.",
+      "dimensions": ["morphology", "feature", "attachment", "service_language", "target_script"],
+      "evidence_policy_id": "EVIDENCE-MORPHEME-ALL-SERVICE-CANONS-v1",
+      "upstream_policy_id": "UPSTREAM-MORPHEME-CANON-DECISIONS-v1",
+      "binding_rule_id": "BIND-DYNAMIC-MORPHEME-ROW-v1",
+      "required_profile_contract": null
+    },
+    {
+      "source_id": "DYNAMIC-SCRIPT-PROFILES",
+      "binding_name": "script_profiles",
+      "family": "global_script_profile",
+      "subject_kind": "script_profile",
+      "format": "tsv",
+      "binding_mode": "tsv_row",
+      "identifier_field": "profile_id",
+      "status_field": "status",
+      "live_status_policy_id": "CANON-NORMATIVE-LIVE-STATUS-v1",
+      "expected_total_rows": 3,
+      "expected_current_rows": 3,
+      "purpose": "Require the exact three current global script profiles, including direction, language-tag claim boundary, and formula-direction behavior.",
+      "dimensions": ["target_script", "bidi", "formula_provenance", "service_language", "identity_claims"],
+      "evidence_policy_id": "EVIDENCE-GLOBAL-SCRIPT-PROFILE-v1",
+      "upstream_policy_id": "UPSTREAM-GLOBAL-SCRIPT-CANON-v1",
+      "binding_rule_id": "BIND-DYNAMIC-SCRIPT-PROFILE-ROW-v1",
+      "required_profile_contract": [
+        {
+          "profile_id": "IL-Latn-v0.2",
+          "script": "Latn",
+          "direction": "ltr",
+          "language_tag": "und-Latn-x-turkic-olp",
+          "formula_direction": "ltr"
+        },
+        {
+          "profile_id": "IL-Cyrl-v0.2",
+          "script": "Cyrl",
+          "direction": "ltr",
+          "language_tag": "und-Cyrl-x-turkic-olp",
+          "formula_direction": "ltr"
+        },
+        {
+          "profile_id": "IL-Arab-v0.2",
+          "script": "Arab",
+          "direction": "rtl",
+          "language_tag": "und-Arab-x-turkic-olp",
+          "formula_direction": "ltr_isolate"
+        }
+      ]
+    }
+  ],
+  "unit_families": [
+    {
+      "family": "canonical_realization",
+      "subject_kind": "canonical_unit",
+      "script": null,
+      "artifact_path_template": "05_interlanguage/units/{olp_id}/canonical.json",
+      "purpose": "Represent the exact English semantic, mathematical, logical, structural, and uncertainty content in the controlled interlanguage.",
+      "dimensions": ["unit", "semantics", "mathematics", "logical_force", "structure", "service_language"],
+      "evidence_policy_id": "EVIDENCE-CANONICAL-ALL-SERVICE-CANONS-v1",
+      "upstream_policy_id": "UPSTREAM-CANONICAL-AUTHORITY-v1",
+      "binding_rule_id": "BIND-UNIT-SOURCE-CANON-HEADS-v1"
+    },
+    {
+      "family": "script_surface_latn",
+      "subject_kind": "script_profile",
+      "script": "Latn",
+      "artifact_path_template": "05_interlanguage/units/{olp_id}/scripts/latn.tex",
+      "purpose": "Materialize the synchronized Latin-script surface without treating script resemblance as intelligibility evidence.",
+      "dimensions": ["unit", "target_script", "formula_provenance", "service_language"],
+      "evidence_policy_id": "EVIDENCE-SCRIPT-CANONICAL-ATTESTATION-v1",
+      "upstream_policy_id": "UPSTREAM-SCRIPT-CANONICAL-v1",
+      "binding_rule_id": "BIND-UNIT-SCRIPT-SURFACE-v1"
+    },
+    {
+      "family": "script_surface_cyrl",
+      "subject_kind": "script_profile",
+      "script": "Cyrl",
+      "artifact_path_template": "05_interlanguage/units/{olp_id}/scripts/cyrl.tex",
+      "purpose": "Materialize the synchronized Cyrillic-script surface from attested rules and the same canonical realization.",
+      "dimensions": ["unit", "target_script", "formula_provenance", "service_language"],
+      "evidence_policy_id": "EVIDENCE-SCRIPT-CANONICAL-ATTESTATION-v1",
+      "upstream_policy_id": "UPSTREAM-SCRIPT-CANONICAL-v1",
+      "binding_rule_id": "BIND-UNIT-SCRIPT-SURFACE-v1"
+    },
+    {
+      "family": "script_surface_arab",
+      "subject_kind": "script_profile",
+      "script": "Arab",
+      "artifact_path_template": "05_interlanguage/units/{olp_id}/scripts/arab.tex",
+      "purpose": "Materialize the synchronized Arabic-script surface with deterministic replay and explicit bidirectional isolation.",
+      "dimensions": ["unit", "target_script", "formula_provenance", "service_language", "bidi"],
+      "evidence_policy_id": "EVIDENCE-SCRIPT-CANONICAL-ATTESTATION-v1",
+      "upstream_policy_id": "UPSTREAM-SCRIPT-CANONICAL-v1",
+      "binding_rule_id": "BIND-UNIT-SCRIPT-SURFACE-v1"
+    },
+    {
+      "family": "contrast_access",
+      "subject_kind": "contrast",
+      "script": null,
+      "artifact_path_template": "07_sidecars/units/{olp_id}/contrast_access.json",
+      "purpose": "Measure marginal intelligibility by named service language, community, script, and dominant-language baseline without silent imputation.",
+      "dimensions": ["unit", "service_language", "named_community", "target_script", "dominant_language_baseline", "marginal_access"],
+      "evidence_policy_id": "EVIDENCE-MARGINAL-ACCESS-COMMUNITY-BASELINES-v1",
+      "upstream_policy_id": "UPSTREAM-CONTRAST-CANONICAL-SCRIPTS-v1",
+      "binding_rule_id": "BIND-UNIT-CONTRAST-ALL-LANES-v1"
+    },
+    {
+      "family": "semantic_structure_qa",
+      "subject_kind": "qa_receipt",
+      "script": null,
+      "artifact_path_template": "06_tests/unit_receipts/{olp_id}/semantic_structure_qa.json",
+      "purpose": "Replay semantics, formulas, proof status, logical force, imports, and document structure against the frozen English authority.",
+      "dimensions": ["unit", "semantics", "mathematics", "logical_force", "proof_status", "structure", "formula_provenance"],
+      "evidence_policy_id": "EVIDENCE-SEMANTIC-STRUCTURE-CLOSURE-v1",
+      "upstream_policy_id": "UPSTREAM-QA-CANONICAL-v1",
+      "binding_rule_id": "BIND-UNIT-QA-EXACT-PAYLOADS-v1"
+    },
+    {
+      "family": "access_qa",
+      "subject_kind": "qa_receipt",
+      "script": null,
+      "artifact_path_template": "06_tests/unit_receipts/{olp_id}/access_qa.json",
+      "purpose": "Adversely replay named-community marginal access claims across all three scripts and required baseline lanes.",
+      "dimensions": ["unit", "service_language", "named_community", "target_script", "dominant_language_baseline", "marginal_access"],
+      "evidence_policy_id": "EVIDENCE-ACCESS-NAMED-COMMUNITIES-v1",
+      "upstream_policy_id": "UPSTREAM-ACCESS-QA-CONTRAST-SCRIPTS-v1",
+      "binding_rule_id": "BIND-UNIT-QA-EXACT-PAYLOADS-v1"
+    },
+    {
+      "family": "pre_admission_nondominance",
+      "subject_kind": "qa_receipt",
+      "script": null,
+      "artifact_path_template": "06_tests/unit_receipts/{olp_id}/pre_admission_nondominance.json",
+      "purpose": "Prove before admission that state power, prestige, Turkish similarity, source abundance, and model familiarity did not decide the unit.",
+      "dimensions": ["unit", "state_power", "prestige", "turkish_pivot", "source_abundance", "model_familiarity", "named_community"],
+      "evidence_policy_id": "EVIDENCE-NONDOMINANCE-PREADMISSION-v1",
+      "upstream_policy_id": "UPSTREAM-NONDOMINANCE-CONTRAST-ACCESS-v1",
+      "binding_rule_id": "BIND-UNIT-QA-EXACT-PAYLOADS-v1"
+    },
+    {
+      "family": "admission",
+      "subject_kind": "admission_receipt",
+      "script": null,
+      "artifact_path_template": "07_sidecars/admissions/{olp_id}.json",
+      "purpose": "Admit one current unit only after exact canonical, three-script, contrast, semantic-structure, access, and non-dominance prerequisites pass.",
+      "dimensions": ["unit", "semantics", "mathematics", "target_script", "marginal_access", "nondominance", "reproducibility"],
+      "evidence_policy_id": "EVIDENCE-ADMISSION-COMPOSITE-v1",
+      "upstream_policy_id": "UPSTREAM-ADMISSION-EIGHT-UNIT-PRODUCTS-v1",
+      "binding_rule_id": "BIND-UNIT-ADMISSION-COMPLETE-v1"
+    }
+  ],
+  "final_artifacts": [
+    {
+      "family": "final_cumulative_qa",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-CUMULATIVE-QA",
+      "artifact_path": "06_tests/final/CUMULATIVE_QA.json",
+      "purpose": "Aggregate exact current unit admissions and replay corpus-wide semantic, mathematical, structural, script, and access invariants.",
+      "dimensions": ["corpus", "semantics", "mathematics", "structure", "target_script", "marginal_access", "reproducibility"],
+      "evidence_policy_id": "EVIDENCE-CORPUS-CUMULATIVE-QA-v1",
+      "upstream_policy_id": "UPSTREAM-FINAL-QA-ALL-ADMISSIONS-v1",
+      "binding_rule_id": "BIND-FINAL-CORPUS-HEAD-v1"
+    },
+    {
+      "family": "final_nondominance",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-NONDOMINANCE",
+      "artifact_path": "06_tests/final/FINAL_NONDOMINANCE_AUDIT.json",
+      "purpose": "Audit the completed corpus for hidden pivoting and unequal control by power, prestige, script convenience, abundance, or model familiarity.",
+      "dimensions": ["corpus", "state_power", "prestige", "turkish_pivot", "source_abundance", "model_familiarity", "named_community"],
+      "evidence_policy_id": "EVIDENCE-FINAL-NONDOMINANCE-v1",
+      "upstream_policy_id": "UPSTREAM-FINAL-NONDOMINANCE-ALL-UNITS-QA-v1",
+      "binding_rule_id": "BIND-FINAL-CORPUS-HEAD-v1"
+    },
+    {
+      "family": "final_reader",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-READER",
+      "artifact_path": "05_interlanguage/final/TURKIC_INTERLANGUAGE_OPENLOGIC_READER.pdf",
+      "purpose": "Provide the complete reader-reachable controlled interlanguage in a visually verified, extractable, synchronized publication PDF.",
+      "dimensions": ["corpus", "reader", "target_script", "mathematics", "human_readability", "reproducibility"],
+      "evidence_policy_id": "EVIDENCE-READER-BUILD-v1",
+      "upstream_policy_id": "UPSTREAM-FINAL-READER-CLOSED-CORPUS-v1",
+      "binding_rule_id": "BIND-FINAL-CORPUS-HEAD-v1"
+    },
+    {
+      "family": "final_edition",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-EDITION",
+      "artifact_path": "05_interlanguage/final/TURKIC_INTERLANGUAGE_OPENLOGIC_EDITION.zip",
+      "purpose": "Package the complete machine-readable edition, synchronized scripts, provenance, receipts, and deterministic rebuild controls.",
+      "dimensions": ["corpus", "edition", "target_script", "provenance", "reproducibility", "rights"],
+      "evidence_policy_id": "EVIDENCE-EDITION-CLOSURE-v1",
+      "upstream_policy_id": "UPSTREAM-FINAL-EDITION-READER-QA-v1",
+      "binding_rule_id": "BIND-FINAL-CORPUS-HEAD-v1"
+    },
+    {
+      "family": "final_linguistics_note_pdf",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-LINGUISTICS-NOTE-PDF",
+      "artifact_path": "05_interlanguage/final/TURKIC_INTERLINGUISTIC_REGISTER_CONSTRUCTION_NOTE.pdf",
+      "purpose": "Publish a concise human scholarly account of construction, evidence, scripts, limits, marginal access, and non-dominance findings.",
+      "dimensions": ["corpus", "human_readability", "citations", "service_language", "named_community", "target_script", "nondominance"],
+      "evidence_policy_id": "EVIDENCE-LINGUISTICS-NOTE-v1",
+      "upstream_policy_id": "UPSTREAM-FINAL-NOTE-FROZEN-EVIDENCE-v1",
+      "binding_rule_id": "BIND-FINAL-CORPUS-HEAD-v1"
+    },
+    {
+      "family": "final_release",
+      "subject_kind": "artifact",
+      "subject_identifier": "FTI-FINAL-RELEASE",
+      "artifact_path": "05_interlanguage/final/RELEASE_RECEIPT.json",
+      "purpose": "Seal the exact reader, edition, note, cumulative QA, and final non-dominance artifacts into one reproducible release head.",
+      "dimensions": ["corpus", "release", "provenance", "reproducibility", "rights"],
+      "evidence_policy_id": "EVIDENCE-RELEASE-v1",
+      "upstream_policy_id": "UPSTREAM-RELEASE-EXACT-FINAL-FIVE-v1",
+      "binding_rule_id": "BIND-RELEASE-EXACT-FINALS-v1"
+    }
+  ],
+  "policy_catalog": {
+    "evidence": [
+      {"policy_id": "EVIDENCE-ACTIVE-DECISION-CURRENT-v1", "statement": "Require the exact canonical payload of every active governing decision and exclude superseded or non-live rows."},
+      {"policy_id": "EVIDENCE-REGISTER-ALL-SERVICE-CANONS-v1", "statement": "Require every selected register entry to be authorized by positive current evidence from all six service canon heads."},
+      {"policy_id": "EVIDENCE-MORPHEME-ALL-SERVICE-CANONS-v1", "statement": "Require every selected morpheme to be authorized by positive current evidence from all six service canon heads."},
+      {"policy_id": "EVIDENCE-GLOBAL-SCRIPT-PROFILE-v1", "statement": "Require exact attested profile semantics for Latin, Cyrillic, and Arabic surfaces, including bidi and formula behavior."},
+      {"policy_id": "EVIDENCE-CANONICAL-ALL-SERVICE-CANONS-v1", "statement": "Require positive role-appropriate evidence from all six current service canon heads; Turkish is witness-only."},
+      {"policy_id": "EVIDENCE-SCRIPT-CANONICAL-ATTESTATION-v1", "statement": "Require attested script evidence and deterministic formulas for the named script, without access inference from resemblance."},
+      {"policy_id": "EVIDENCE-MARGINAL-ACCESS-COMMUNITY-BASELINES-v1", "statement": "Require explicit marginal-access evidence by service canon, mandatory community baseline, script, and dominant-language baseline."},
+      {"policy_id": "EVIDENCE-SEMANTIC-STRUCTURE-CLOSURE-v1", "statement": "Require exact replay against the frozen English closure for semantics, mathematics, force, proof status, formulas, and structure."},
+      {"policy_id": "EVIDENCE-ACCESS-NAMED-COMMUNITIES-v1", "statement": "Require named-community access results for every mandatory lane, preserving unknown rather than silently imputing coverage."},
+      {"policy_id": "EVIDENCE-NONDOMINANCE-PREADMISSION-v1", "statement": "Require unit-level adverse evidence that power, prestige, Turkish, abundance, and model familiarity did not control selection."},
+      {"policy_id": "EVIDENCE-ADMISSION-COMPOSITE-v1", "statement": "Require exact current hashes for the canonical unit, three scripts, contrast, two QA classes, and pre-admission non-dominance."},
+      {"policy_id": "EVIDENCE-CORPUS-CUMULATIVE-QA-v1", "statement": "Require corpus-wide replay over all 722 current admissions and every source, structure, script, and access invariant."},
+      {"policy_id": "EVIDENCE-FINAL-NONDOMINANCE-v1", "statement": "Require aggregate and stratified tests showing that no dominant language, state, script, or evidence-abundance lane controlled the result."},
+      {"policy_id": "EVIDENCE-READER-BUILD-v1", "statement": "Require deterministic build, page rendering, formula and bidi inspection, text extraction, and reader reachability replay."},
+      {"policy_id": "EVIDENCE-EDITION-CLOSURE-v1", "statement": "Require exact complete machine-readable sources, synchronized surfaces, provenance, rights boundaries, and rebuild receipts."},
+      {"policy_id": "EVIDENCE-LINGUISTICS-NOTE-v1", "statement": "Require frozen citations and accurate human scholarly prose covering construction, evidence, examples, limits, access, and non-dominance."},
+      {"policy_id": "EVIDENCE-RELEASE-v1", "statement": "Require exact hashes and successful readback for all five final prerequisites, with no unresolved source, scope, provenance, or access defect."}
+    ],
+    "upstream": [
+      {"policy_id": "UPSTREAM-DECISION-CANON-AUTHORITY-v1", "statement": "Bind each active decision to the exact goal, corpus authority, closure, manifest, and current canon requirements."},
+      {"policy_id": "UPSTREAM-REGISTER-CANON-DECISIONS-v1", "statement": "Bind each selected register entry to all six service canons and every current governing decision it implements."},
+      {"policy_id": "UPSTREAM-MORPHEME-CANON-DECISIONS-v1", "statement": "Bind each selected morpheme to all six service canons and every current governing decision it implements."},
+      {"policy_id": "UPSTREAM-GLOBAL-SCRIPT-CANON-v1", "statement": "Bind each global script profile to the exact current script definitions, governing decisions, and attested canon evidence."},
+      {"policy_id": "UPSTREAM-CANONICAL-AUTHORITY-v1", "statement": "Bind the same unit in the exact manifest and closure plus the current goal and all required service canon heads."},
+      {"policy_id": "UPSTREAM-SCRIPT-CANONICAL-v1", "statement": "Require the same unit canonical realization and the current attested profile for the explicitly named target script."},
+      {"policy_id": "UPSTREAM-CONTRAST-CANONICAL-SCRIPTS-v1", "statement": "Require the same unit canonical realization and all three synchronized script-surface products."},
+      {"policy_id": "UPSTREAM-QA-CANONICAL-v1", "statement": "Require the same unit canonical realization and exact frozen source binding before semantic and structural replay."},
+      {"policy_id": "UPSTREAM-ACCESS-QA-CONTRAST-SCRIPTS-v1", "statement": "Require the same unit contrast-access record and all three synchronized script-surface products."},
+      {"policy_id": "UPSTREAM-NONDOMINANCE-CONTRAST-ACCESS-v1", "statement": "Require the same unit contrast-access and access-QA products before the pre-admission adverse decision."},
+      {"policy_id": "UPSTREAM-ADMISSION-EIGHT-UNIT-PRODUCTS-v1", "statement": "Require the other eight same-unit products: canonical, three scripts, contrast, semantic-structure QA, access QA, and non-dominance."},
+      {"policy_id": "UPSTREAM-FINAL-QA-ALL-ADMISSIONS-v1", "statement": "Require exactly all 722 current unit admissions and their complete transitive evidence graphs."},
+      {"policy_id": "UPSTREAM-FINAL-NONDOMINANCE-ALL-UNITS-QA-v1", "statement": "Require all 722 pre-admission non-dominance receipts, all admissions, and the current cumulative QA artifact."},
+      {"policy_id": "UPSTREAM-FINAL-READER-CLOSED-CORPUS-v1", "statement": "Require all admissions, cumulative QA, final non-dominance, and a deterministic complete-reader build."},
+      {"policy_id": "UPSTREAM-FINAL-EDITION-READER-QA-v1", "statement": "Require the exact final reader, all current admissions, cumulative QA, and final non-dominance audit."},
+      {"policy_id": "UPSTREAM-FINAL-NOTE-FROZEN-EVIDENCE-v1", "statement": "Require the exact frozen edition plus cumulative QA and final non-dominance findings cited by the note."},
+      {"policy_id": "UPSTREAM-RELEASE-EXACT-FINAL-FIVE-v1", "statement": "Require the exact final reader, edition, linguistics-note PDF, cumulative QA, and non-dominance audit."}
+    ],
+    "binding": [
+      {"policy_id": "BIND-DYNAMIC-DECISION-ROW-v1", "statement": "Bind one active decision by source-file bytes, line, identifier, status, and canonical JSON row-payload hash."},
+      {"policy_id": "BIND-DYNAMIC-REGISTER-ROW-v1", "statement": "Bind one selected lexicon row by source-file bytes, TSV line, identifier, status, and canonical row-payload hash."},
+      {"policy_id": "BIND-DYNAMIC-MORPHEME-ROW-v1", "statement": "Bind one selected morpheme row by source-file bytes, TSV line, identifier, status, and canonical row-payload hash."},
+      {"policy_id": "BIND-DYNAMIC-SCRIPT-PROFILE-ROW-v1", "statement": "Bind one selected global script profile by source-file bytes, TSV line, identifier, status, and canonical row-payload hash."},
+      {"policy_id": "BIND-UNIT-SOURCE-CANON-HEADS-v1", "statement": "Hash-bind the unit manifest and closure identity plus every cited current service-canon record-head payload."},
+      {"policy_id": "BIND-UNIT-SCRIPT-SURFACE-v1", "statement": "Hash-bind one named script surface to the same current canonical unit and deterministic profile implementation."},
+      {"policy_id": "BIND-UNIT-CONTRAST-ALL-LANES-v1", "statement": "Hash-bind every named service and mandatory community lane result, including explicit unknown states."},
+      {"policy_id": "BIND-UNIT-QA-EXACT-PAYLOADS-v1", "statement": "Hash-bind the exact tested unit payloads, validators, policies, results, and all required upstream identities."},
+      {"policy_id": "BIND-UNIT-ADMISSION-COMPLETE-v1", "statement": "Hash-bind the admission to exactly the eight current same-unit prerequisite product identities."},
+      {"policy_id": "BIND-FINAL-CORPUS-HEAD-v1", "statement": "Hash-bind a final artifact to the exact 722-unit admission set and required corpus-wide predecessor artifacts."},
+      {"policy_id": "BIND-RELEASE-EXACT-FINALS-v1", "statement": "Hash-bind the release receipt to exactly the five independently verified final deliverables."}
+    ]
+  },
+  "expected_counts": {
+    "per_unit_family": 722,
+    "unit_rows": 6498,
+    "dynamic_rows": 642,
+    "final_rows": 6,
+    "total_rows": 7146
+  },
+  "seal_contract": {
+    "prebuild_state": "UNSEALED_UNTIL_CURRENT_BUILDER_PROOF",
+    "sealed_state": "SEALED",
+    "required_subject_kinds": [
+      "decision",
+      "register_entry",
+      "morpheme",
+      "canonical_unit",
+      "script_profile",
+      "contrast",
+      "qa_receipt",
+      "admission_receipt",
+      "artifact"
+    ],
+    "seal_rule": "Only a current PASS receipt that independently replays all authority pins, live-status selection, exact dynamic rows, fixed products, and equality of all nine subject kinds seals these requirements."
+  },
+  "claim_boundary": "Draft checkpoint only: this file defines the fixed 6,504 unit and final release requirements, but does not yet enumerate the dynamic current decision, register-entry, or morpheme subjects. It is non-authoritative until the independent universe builder, hostile tests, scope integration, and exact nine-kind completeness gate pass. It does not claim that any downstream product exists, passes, is community-approved, or is released."
+}

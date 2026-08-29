@@ -1,0 +1,324 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:turkic-interlanguage:canon-dependency:v3",
+  "title": "Complete exact canon-to-decision-or-artifact dependency row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dependency_id",
+    "subject_ref",
+    "dependent",
+    "product_ref",
+    "dependency_head",
+    "canon_refs",
+    "upstream_dependency_ids",
+    "state",
+    "downstream_ready",
+    "invalidation"
+  ],
+  "properties": {
+    "schema_version": {"const": "turkic-canon-dependency-v3"},
+    "dependency_id": {"type": "string", "pattern": "^FTI-DEP-[A-Za-z0-9._-]+$"},
+    "subject_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject_id", "subject_payload_sha256"],
+      "properties": {
+        "subject_id": {"type": "string", "pattern": "^FTI-SUBJECT-[A-Za-z0-9._-]+$"},
+        "subject_payload_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "dependent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "identifier",
+        "path",
+        "file_sha256",
+        "binding_mode",
+        "record_locator",
+        "dependent_payload_sha256"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "decision",
+            "register_entry",
+            "morpheme",
+            "canonical_unit",
+            "script_profile",
+            "contrast",
+            "qa_receipt",
+            "admission_receipt",
+            "artifact"
+          ]
+        },
+        "identifier": {"type": "string", "minLength": 1},
+        "path": {"type": "string", "minLength": 1},
+        "file_sha256": {"$ref": "#/$defs/sha256"},
+        "binding_mode": {
+          "enum": ["whole_file", "jsonl_row", "tsv_row", "json_object"]
+        },
+        "record_locator": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["identifier_field", "status_field", "status", "line_number"],
+              "properties": {
+                "identifier_field": {"type": "string", "minLength": 1},
+                "status_field": {"type": "string", "minLength": 1},
+                "status": {"type": "string", "minLength": 1},
+                "line_number": {
+                  "oneOf": [
+                    {"type": "integer", "minimum": 1},
+                    {"type": "null"}
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "dependent_payload_sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"binding_mode": {"const": "whole_file"}}},
+          "then": {"properties": {"record_locator": {"type": "null"}}},
+          "else": {"properties": {"record_locator": {"type": "object"}}}
+        },
+        {
+          "if": {"properties": {"binding_mode": {"enum": ["jsonl_row", "tsv_row"]}}},
+          "then": {
+            "properties": {
+              "record_locator": {
+                "type": "object",
+                "properties": {"line_number": {"type": "integer", "minimum": 1}}
+              }
+            }
+          }
+        },
+        {
+          "if": {"properties": {"binding_mode": {"const": "json_object"}}},
+          "then": {
+            "properties": {
+              "record_locator": {
+                "type": "object",
+                "properties": {"line_number": {"type": "null"}}
+              }
+            }
+          }
+        }
+      ]
+    },
+    "product_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_id",
+        "row_payload_sha256",
+        "product_scope",
+        "binding_class",
+        "expected_binding_mode",
+        "family",
+        "olp_id",
+        "script",
+        "purpose",
+        "dimensions",
+        "evidence_policy_id",
+        "upstream_policy_id",
+        "binding_rule_id",
+        "requirements_sha256",
+        "universe",
+        "build_receipt"
+      ],
+      "properties": {
+        "product_id": {"type": "string", "pattern": "^FTI-REQUIRED-[0-9a-f]{64}$"},
+        "row_payload_sha256": {"$ref": "#/$defs/sha256"},
+        "product_scope": {"enum": ["unit", "global_definition", "final"]},
+        "binding_class": {"enum": ["future_artifact", "existing_source_row"]},
+        "expected_binding_mode": {"enum": ["whole_file", "jsonl_row", "tsv_row"]},
+        "family": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+        "olp_id": {
+          "oneOf": [
+            {"type": "null"},
+            {"type": "string", "pattern": "^OLP-[0-9]{4}$"}
+          ]
+        },
+        "script": {
+          "oneOf": [
+            {"type": "null"},
+            {"enum": ["Latn", "Cyrl", "Arab"]}
+          ]
+        },
+        "purpose": {"type": "string", "minLength": 20},
+        "dimensions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"}
+        },
+        "evidence_policy_id": {"type": "string", "pattern": "^EVIDENCE-[A-Z0-9-]+-v1$"},
+        "upstream_policy_id": {"type": "string", "pattern": "^UPSTREAM-[A-Z0-9-]+-v1$"},
+        "binding_rule_id": {"type": "string", "pattern": "^BIND-[A-Z0-9-]+-v1$"},
+        "requirements_sha256": {"$ref": "#/$defs/sha256"},
+        "universe": {"$ref": "#/$defs/file_binding"},
+        "build_receipt": {"$ref": "#/$defs/file_binding"}
+      }
+    },
+    "dependency_head": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "canon_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/canon_ref"}
+    },
+    "upstream_dependency_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^FTI-DEP-[A-Za-z0-9._-]+$"}
+    },
+    "state": {"enum": ["current", "stale"]},
+    "downstream_ready": {"type": "boolean"},
+    "invalidation": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reason", "invalidated_at", "changed_record_ids"],
+          "properties": {
+            "reason": {"type": "string", "minLength": 1},
+            "invalidated_at": {"type": "string", "format": "date-time"},
+            "changed_record_ids": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "file_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "canon_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canon_id",
+        "canon_record_id",
+        "record_payload_sha256",
+        "source_sha256",
+        "lane_manifest_sha256",
+        "archive_inventory_sha256",
+        "lane_reviews_sha256",
+        "record_head_payload_sha256",
+        "evidence_mode",
+        "claim_polarity",
+        "claim",
+        "required_source_role",
+        "required_language_tags"
+      ],
+      "properties": {
+        "canon_id": {"type": "string", "minLength": 1},
+        "canon_record_id": {"type": "string", "minLength": 1},
+        "record_payload_sha256": {"$ref": "#/$defs/sha256"},
+        "source_sha256": {
+          "oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]
+        },
+        "lane_manifest_sha256": {"$ref": "#/$defs/sha256"},
+        "archive_inventory_sha256": {"$ref": "#/$defs/sha256"},
+        "lane_reviews_sha256": {"$ref": "#/$defs/sha256"},
+        "record_head_payload_sha256": {"$ref": "#/$defs/sha256"},
+        "evidence_mode": {
+          "enum": [
+            "service_role",
+            "community_access",
+            "script_evidence",
+            "supporting_context",
+            "negative_gap"
+          ]
+        },
+        "claim_polarity": {"enum": ["positive", "negative", "accounting"]},
+        "claim": {"type": "string", "minLength": 1},
+        "required_source_role": {"type": "string", "minLength": 1},
+        "required_language_tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"evidence_mode": {"const": "negative_gap"}}},
+          "then": {
+            "properties": {
+              "source_sha256": {"type": "null"},
+              "claim_polarity": {"enum": ["negative", "accounting"]}
+            }
+          },
+          "else": {
+            "properties": {
+              "source_sha256": {"$ref": "#/$defs/sha256"},
+              "claim_polarity": {"const": "positive"}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"state": {"const": "current"}}},
+      "then": {
+        "properties": {
+          "downstream_ready": {"const": true},
+          "invalidation": {"type": "null"},
+          "canon_refs": {
+            "contains": {
+              "type": "object",
+              "required": ["evidence_mode", "claim_polarity", "source_sha256"],
+              "properties": {
+                "evidence_mode": {
+                  "enum": ["service_role", "community_access", "script_evidence"]
+                },
+                "claim_polarity": {"const": "positive"},
+                "source_sha256": {"$ref": "#/$defs/sha256"}
+              }
+            },
+            "minContains": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "downstream_ready": {"const": false},
+          "invalidation": {"type": "object"}
+        }
+      }
+    }
+  ]
+}

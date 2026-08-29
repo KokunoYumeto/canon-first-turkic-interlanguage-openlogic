@@ -1,0 +1,797 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "SURFACE_DECISION_LEDGER.schema.json",
+  "title": "OLP-0114..0642 recoverable surface-decision ledger",
+  "description": "Schema for exact per-unit surface bindings and for the aggregate validation receipt. Partial historical recovery is represented explicitly and must not be interpreted as per-choice canon closure.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/row"
+    },
+    {
+      "$ref": "#/$defs/shardManifest"
+    },
+    {
+      "$ref": "#/$defs/receipt"
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+    },
+    "fileBinding": {
+      "type": "object",
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "role": {
+          "type": "string"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "surface": {
+      "type": "object",
+      "required": [
+        "profile",
+        "profile_is_not_a_separate_language_or_semantic_choice",
+        "record_binding",
+        "prior_structured_record_binding",
+        "text",
+        "utf8_bytes",
+        "sha256",
+        "record_line_number"
+      ],
+      "properties": {
+        "profile": {
+          "enum": [
+            "Latn",
+            "Cyrl",
+            "Arab"
+          ]
+        },
+        "profile_is_not_a_separate_language_or_semantic_choice": {
+          "const": true
+        },
+        "record_binding": {
+          "$ref": "#/$defs/fileBinding"
+        },
+        "prior_structured_record_binding": {
+          "type": "object",
+          "required": [
+            "bytes",
+            "sha256",
+            "matches_current_file"
+          ],
+          "properties": {
+            "bytes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            },
+            "matches_current_file": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "text": {
+          "type": "string"
+        },
+        "utf8_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "record_line_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "differs_from_base_surface": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "formula": {
+      "type": "object",
+      "required": [
+        "token_id",
+        "role",
+        "literal",
+        "utf8_bytes",
+        "sha256",
+        "semantic_json_pointer"
+      ],
+      "properties": {
+        "token_id": {
+          "type": "string",
+          "pattern": "^SRC\\.MATH\\.OLP[0-9]{4}\\.[0-9]+$"
+        },
+        "role": {
+          "const": "ordered_source_math_segment"
+        },
+        "literal": {
+          "type": "string"
+        },
+        "utf8_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "semantic_json_pointer": {
+          "type": "string",
+          "pattern": "^/segments/[0-9]+/tokens/[0-9]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "row": {
+      "type": "object",
+      "required": [
+        "$schema",
+        "schema_version",
+        "olp_id",
+        "unit_id",
+        "decision_scope",
+        "semantic_binding",
+        "surface_decision",
+        "register_trace",
+        "catalog_binding",
+        "prior_receipt_boundary",
+        "authority_architecture_and_precedent",
+        "uncertainty_and_recoverability",
+        "regeneration_and_rollback",
+        "row_payload_sha256"
+      ],
+      "properties": {
+        "$schema": {
+          "const": "SURFACE_DECISION_LEDGER.schema.json"
+        },
+        "schema_version": {
+          "const": "olp0114-0642-surface-decision-ledger-row-v1"
+        },
+        "olp_id": {
+          "type": "string",
+          "pattern": "^OLP-(?:0(?:11[4-9]|1[2-9][0-9]|[2-5][0-9]{2}|6(?:[0-3][0-9]|4[0-2])))$"
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^OLP[0-9]{4}-U[0-9]{2,3}$"
+        },
+        "decision_scope": {
+          "const": "recoverable_reader_visible_surface_and_derivation_facts"
+        },
+        "semantic_binding": {
+          "type": "object",
+          "required": [
+            "record",
+            "json_pointer",
+            "unit_canonical_sha256",
+            "source_locator",
+            "discourse_role",
+            "concepts",
+            "semantic_core",
+            "semantic_core_sha256",
+            "reader_bearing_source_blocks",
+            "frozen_english_is_sole_semantic_authority"
+          ],
+          "properties": {
+            "record": {
+              "$ref": "#/$defs/fileBinding"
+            },
+            "json_pointer": {
+              "type": "string",
+              "pattern": "^/units/[0-9]+$"
+            },
+            "unit_canonical_sha256": {
+              "$ref": "#/$defs/sha256"
+            },
+            "source_locator": {
+              "type": "string",
+              "minLength": 1
+            },
+            "discourse_role": {
+              "type": "string"
+            },
+            "concepts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "semantic_core": {
+              "type": "string",
+              "minLength": 1
+            },
+            "semantic_core_sha256": {
+              "$ref": "#/$defs/sha256"
+            },
+            "reader_bearing_source_blocks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "token_id",
+                  "utf8_bytes",
+                  "sha256",
+                  "semantic_json_pointer",
+                  "literal_is_recoverable_from_bound_semantic_record"
+                ]
+              }
+            },
+            "frozen_english_is_sole_semantic_authority": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "surface_decision": {
+          "type": "object",
+          "required": [
+            "motivation",
+            "status",
+            "surfaces",
+            "sparse_mathematics_variant",
+            "formula_inventory",
+            "formula_inventory_sha256",
+            "formulas_are_source_replay_not_translated_lexical_choices"
+          ],
+          "properties": {
+            "motivation": {
+              "type": "string",
+              "minLength": 80
+            },
+            "status": {
+              "const": "AUDITED_EXACT_SURFACE_WITH_PARTIAL_ITEM_LEVEL_HISTORY"
+            },
+            "surfaces": {
+              "type": "object",
+              "required": [
+                "Latn",
+                "Cyrl",
+                "Arab"
+              ],
+              "properties": {
+                "Latn": {
+                  "$ref": "#/$defs/surface"
+                },
+                "Cyrl": {
+                  "$ref": "#/$defs/surface"
+                },
+                "Arab": {
+                  "$ref": "#/$defs/surface"
+                }
+              },
+              "additionalProperties": false
+            },
+            "sparse_mathematics_variant": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "formula_inventory": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/formula"
+              }
+            },
+            "formula_inventory_sha256": {
+              "$ref": "#/$defs/sha256"
+            },
+            "formulas_are_source_replay_not_translated_lexical_choices": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "register_trace": {
+          "type": "object",
+          "required": [
+            "analysis_script",
+            "other_scripts_are_deterministic_profiles_not_new_linguistic_decisions",
+            "exact_lexeme_occurrences",
+            "exact_morpheme_occurrences",
+            "residual_lexical_occurrences",
+            "coverage",
+            "record_level_dependency_context"
+          ],
+          "properties": {
+            "analysis_script": {
+              "const": "Latn"
+            },
+            "other_scripts_are_deterministic_profiles_not_new_linguistic_decisions": {
+              "const": true
+            },
+            "exact_lexeme_occurrences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "lexeme_id",
+                  "concept_id",
+                  "matched_surface",
+                  "selection_rationale",
+                  "evidence_binding",
+                  "alternatives"
+                ]
+              }
+            },
+            "exact_morpheme_occurrences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "morpheme_id",
+                  "feature",
+                  "matched_surface",
+                  "selection_rationale",
+                  "evidence_binding",
+                  "alternatives"
+                ]
+              }
+            },
+            "residual_lexical_occurrences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "surface",
+                  "count",
+                  "occurrences",
+                  "status",
+                  "rationale",
+                  "alternatives",
+                  "uncertainty_is_explicit_and_versioned"
+                ],
+                "properties": {
+                  "surface": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "occurrences": {
+                    "type": "array",
+                    "minItems": 1
+                  },
+                  "status": {
+                    "const": "EXACT_RELEASED_SURFACE_ITEM_LEVEL_SELECTION_HISTORY_NOT_RECOVERABLE"
+                  },
+                  "rationale": {
+                    "type": "string",
+                    "minLength": 80
+                  },
+                  "alternatives": {
+                    "const": "not_documented_do_not_infer"
+                  },
+                  "uncertainty_is_explicit_and_versioned": {
+                    "const": true
+                  },
+                  "unicode_casefold": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "coverage": {
+              "type": "object",
+              "required": [
+                "latin_lexical_occurrences",
+                "lexical_occurrences_fully_covered_by_exact_register_matches",
+                "residual_lexical_occurrences",
+                "all_residuals_have_explicit_uncertainty"
+              ]
+            },
+            "record_level_dependency_context": {
+              "type": "object",
+              "required": [
+                "scope_warning",
+                "lexeme_rows",
+                "morpheme_rows"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "catalog_binding": {
+          "type": "object"
+        },
+        "prior_receipt_boundary": {
+          "type": "object",
+          "required": [
+            "global_ledger_scope_covered",
+            "source_body_overlay_bound",
+            "final_canon_closure_claimed",
+            "this_ledger_is_additive_and_does_not_rewrite_prior_bytes"
+          ],
+          "properties": {
+            "global_ledger_scope_covered": {
+              "const": false
+            },
+            "source_body_overlay_bound": {
+              "const": false
+            },
+            "final_canon_closure_claimed": {
+              "const": false
+            },
+            "this_ledger_is_additive_and_does_not_rewrite_prior_bytes": {
+              "const": true
+            }
+          },
+          "additionalProperties": true
+        },
+        "authority_architecture_and_precedent": {
+          "type": "object",
+          "required": [
+            "service_canons",
+            "service_canon_weights",
+            "turkish_role",
+            "selected_architecture",
+            "precedent_unit_binding",
+            "per_choice_six_canon_attestation_or_alternative_dossier_claimed",
+            "human_evidence_used_or_required"
+          ],
+          "properties": {
+            "service_canons": {
+              "const": [
+                "CANON-UZ",
+                "CANON-KK",
+                "CANON-KY",
+                "CANON-AZ",
+                "CANON-TK",
+                "CANON-UG"
+              ]
+            },
+            "service_canon_weights": {
+              "const": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            "turkish_role": {
+              "const": "witness_only_never_pivot_default_weight_or_tie_break"
+            },
+            "selected_architecture": {
+              "type": "object"
+            },
+            "precedent_unit_binding": {
+              "type": "object"
+            },
+            "per_choice_six_canon_attestation_or_alternative_dossier_claimed": {
+              "const": false
+            },
+            "human_evidence_used_or_required": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "uncertainty_and_recoverability": {
+          "type": "object",
+          "required": [
+            "exactly_recoverable",
+            "not_recoverable_from_durable_inputs",
+            "final_per_choice_canon_closure_claimed",
+            "unknown_evidence_is_nonblocking",
+            "revision_rule"
+          ],
+          "properties": {
+            "final_per_choice_canon_closure_claimed": {
+              "const": false
+            },
+            "unknown_evidence_is_nonblocking": {
+              "const": true
+            }
+          },
+          "additionalProperties": true
+        },
+        "regeneration_and_rollback": {
+          "type": "object",
+          "required": [
+            "builder",
+            "rebuild_command",
+            "validator",
+            "rollback_scope",
+            "preserve_on_rollback",
+            "reversible"
+          ],
+          "properties": {
+            "builder": {
+              "$ref": "#/$defs/relativePath"
+            },
+            "validator": {
+              "$ref": "#/$defs/relativePath"
+            },
+            "reversible": {
+              "const": true
+            }
+          },
+          "additionalProperties": true
+        },
+        "row_payload_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "aggregateIdentity": {
+      "type": "object",
+      "required": [
+        "records",
+        "bytes",
+        "sha256",
+        "first_olp_id",
+        "last_olp_id",
+        "first_unit_id",
+        "last_unit_id"
+      ],
+      "properties": {
+        "records": {
+          "const": 4343
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "first_olp_id": {
+          "const": "OLP-0114"
+        },
+        "last_olp_id": {
+          "const": "OLP-0642"
+        },
+        "first_unit_id": {
+          "type": "string",
+          "pattern": "^OLP0114-U[0-9]{2,3}$"
+        },
+        "last_unit_id": {
+          "type": "string",
+          "pattern": "^OLP0642-U[0-9]{2,3}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "shardManifest": {
+      "type": "object",
+      "required": [
+        "$schema",
+        "schema_version",
+        "canonical_stream_definition",
+        "shard_limit_bytes",
+        "aggregate_identity",
+        "ordered_shards",
+        "document_payload_sha256"
+      ],
+      "properties": {
+        "$schema": {
+          "const": "SURFACE_DECISION_LEDGER.schema.json#/$defs/shardManifest"
+        },
+        "schema_version": {
+          "const": "olp0114-0642-surface-decision-ledger-shard-manifest-v1"
+        },
+        "canonical_stream_definition": {
+          "const": "ordered byte concatenation of every listed shard, with each row encoded as canonical JSON plus LF"
+        },
+        "shard_limit_bytes": {
+          "const": 30000000
+        },
+        "aggregate_identity": {
+          "$ref": "#/$defs/aggregateIdentity"
+        },
+        "ordered_shards": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "index",
+              "path",
+              "row_start_1_based",
+              "row_end_1_based",
+              "records",
+              "olp_record_count",
+              "first_olp_id",
+              "last_olp_id",
+              "first_unit_id",
+              "last_unit_id",
+              "bytes",
+              "sha256"
+            ],
+            "properties": {
+              "index": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "path": {
+                "type": "string",
+                "pattern": "^provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER\\.part-[0-9]{4}\\.jsonl$"
+              },
+              "row_start_1_based": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "row_end_1_based": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "records": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "olp_record_count": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 529
+              },
+              "first_olp_id": {
+                "type": "string",
+                "pattern": "^OLP-[0-9]{4}$"
+              },
+              "last_olp_id": {
+                "type": "string",
+                "pattern": "^OLP-[0-9]{4}$"
+              },
+              "first_unit_id": {
+                "type": "string",
+                "pattern": "^OLP[0-9]{4}-U[0-9]{2,3}$"
+              },
+              "last_unit_id": {
+                "type": "string",
+                "pattern": "^OLP[0-9]{4}-U[0-9]{2,3}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 30000000
+              },
+              "sha256": {
+                "$ref": "#/$defs/sha256"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "document_payload_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "receipt": {
+      "type": "object",
+      "required": [
+        "$schema",
+        "schema_version",
+        "scope",
+        "claim_boundary",
+        "authority_policy",
+        "counts",
+        "inputs",
+        "output",
+        "validation_contract",
+        "document_payload_sha256"
+      ],
+      "properties": {
+        "$schema": {
+          "const": "SURFACE_DECISION_LEDGER.schema.json#/$defs/receipt"
+        },
+        "schema_version": {
+          "const": "olp0114-0642-surface-decision-ledger-receipt-v1"
+        },
+        "scope": {
+          "type": "object",
+          "required": [
+            "first_record",
+            "last_record",
+            "olp_records",
+            "semantic_units",
+            "expected_semantic_units"
+          ],
+          "properties": {
+            "first_record": {
+              "const": "OLP-0114"
+            },
+            "last_record": {
+              "const": "OLP-0642"
+            },
+            "olp_records": {
+              "const": 529
+            },
+            "semantic_units": {
+              "const": 4343
+            },
+            "expected_semantic_units": {
+              "const": 4343
+            }
+          },
+          "additionalProperties": false
+        },
+        "claim_boundary": {
+          "type": "string",
+          "minLength": 100
+        },
+        "authority_policy": {
+          "type": "object"
+        },
+        "counts": {
+          "type": "object"
+        },
+        "inputs": {
+          "type": "object"
+        },
+        "output": {
+          "type": "object",
+          "required": [
+            "ledger_manifest",
+            "aggregate_identity",
+            "shard_count",
+            "largest_shard_bytes",
+            "shard_limit_bytes"
+          ],
+          "properties": {
+            "ledger_manifest": {
+              "$ref": "#/$defs/fileBinding"
+            },
+            "aggregate_identity": {
+              "$ref": "#/$defs/aggregateIdentity"
+            },
+            "shard_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "largest_shard_bytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 30000000
+            },
+            "shard_limit_bytes": {
+              "const": 30000000
+            }
+          },
+          "additionalProperties": false
+        },
+        "validation_contract": {
+          "type": "object"
+        },
+        "document_payload_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:turkic-interlanguage:canon-dependency-head:v2",
+  "title": "Fail-closed freeze head for all canon-dependency trust inputs",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "canonicalization",
+    "path_contract",
+    "global_publication",
+    "artifacts",
+    "artifact_set_sha256",
+    "verification"
+  ],
+  "properties": {
+    "schema_version": {"const": "turkic-canon-dependency-head-v2"},
+    "canonicalization": {"const": "json-sort-keys-utf8-no-ascii-escapes-v1"},
+    "path_contract": {"const": "project-relative-posix-contained-v1"},
+    "global_publication": {"$ref": "#/$defs/global_publication"},
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "active_goal",
+        "canon_normative_contract",
+        "language_canon_requirements",
+        "language_canon_schema",
+        "archive_member_schema",
+        "canon_review_schema",
+        "canon_record_head_schema",
+        "canon_record_head_builder",
+        "global_index_builder",
+        "full_language_canon_validator",
+        "canon_dependency_schema",
+        "canon_dependency_validator",
+        "dependency_subject_scope",
+        "dependency_subject_scope_schema",
+        "dependency_subject_schema",
+        "dependency_subject_builder",
+        "dependency_subjects",
+        "dependency_subjects_build_receipt",
+        "dependency_head_schema",
+        "dependency_head_builder"
+      ],
+      "properties": {
+        "active_goal": {"$ref": "#/$defs/file_binding"},
+        "canon_normative_contract": {"$ref": "#/$defs/file_binding"},
+        "language_canon_requirements": {"$ref": "#/$defs/file_binding"},
+        "language_canon_schema": {"$ref": "#/$defs/file_binding"},
+        "archive_member_schema": {"$ref": "#/$defs/file_binding"},
+        "canon_review_schema": {"$ref": "#/$defs/file_binding"},
+        "canon_record_head_schema": {"$ref": "#/$defs/file_binding"},
+        "canon_record_head_builder": {"$ref": "#/$defs/file_binding"},
+        "global_record_heads": {"$ref": "#/$defs/file_binding"},
+        "global_record_heads_receipt": {"$ref": "#/$defs/file_binding"},
+        "global_index": {"$ref": "#/$defs/file_binding"},
+        "global_index_builder": {"$ref": "#/$defs/file_binding"},
+        "global_index_build_receipt": {"$ref": "#/$defs/file_binding"},
+        "full_validation_receipt": {"$ref": "#/$defs/file_binding"},
+        "global_validation_receipt": {"$ref": "#/$defs/file_binding"},
+        "global_publication_resolver": {"$ref": "#/$defs/file_binding"},
+        "global_publication_transaction": {"$ref": "#/$defs/file_binding"},
+        "global_publication_pointer_schema": {"$ref": "#/$defs/file_binding"},
+        "global_publication_bundle_schema": {"$ref": "#/$defs/file_binding"},
+        "global_publication_quarantine_schema": {"$ref": "#/$defs/file_binding"},
+        "global_publication_pointer": {"$ref": "#/$defs/file_binding"},
+        "global_publication_bundle_manifest": {"$ref": "#/$defs/file_binding"},
+        "full_language_canon_validator": {"$ref": "#/$defs/file_binding"},
+        "canon_dependency_schema": {"$ref": "#/$defs/file_binding"},
+        "canon_dependency_validator": {"$ref": "#/$defs/file_binding"},
+        "dependency_subject_scope": {"$ref": "#/$defs/file_binding"},
+        "dependency_subject_scope_schema": {"$ref": "#/$defs/file_binding"},
+        "dependency_subject_schema": {"$ref": "#/$defs/file_binding"},
+        "dependency_subject_builder": {"$ref": "#/$defs/file_binding"},
+        "dependency_subjects": {"$ref": "#/$defs/file_binding"},
+        "dependency_subjects_build_receipt": {"$ref": "#/$defs/file_binding"},
+        "dependency_head_schema": {"$ref": "#/$defs/file_binding"},
+        "dependency_head_builder": {"$ref": "#/$defs/file_binding"}
+      }
+    },
+    "artifact_set_sha256": {"$ref": "#/$defs/sha256"},
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirements",
+        "record_heads",
+        "global_index",
+        "subject_registry",
+        "artifact_snapshot_stability"
+      ],
+      "properties": {
+        "requirements": {"$ref": "#/$defs/requirements_verification"},
+        "record_heads": {"$ref": "#/$defs/record_heads_verification"},
+        "global_index": {"$ref": "#/$defs/global_index_verification"},
+        "subject_registry": {"$ref": "#/$defs/subject_registry_verification"},
+        "artifact_snapshot_stability": {"const": true}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "global_publication": {
+            "properties": {"mode": {"const": "authoritative_pointer_bundle"}},
+            "required": ["mode"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "artifacts": {
+            "required": [
+              "global_record_heads",
+              "global_record_heads_receipt",
+              "global_index",
+              "global_index_build_receipt",
+              "full_validation_receipt",
+              "global_validation_receipt",
+              "global_publication_resolver",
+              "global_publication_transaction",
+              "global_publication_pointer_schema",
+              "global_publication_bundle_schema",
+              "global_publication_quarantine_schema",
+              "global_publication_pointer",
+              "global_publication_bundle_manifest"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "artifacts": {
+            "required": [
+              "global_record_heads",
+              "global_record_heads_receipt",
+              "global_index",
+              "global_index_build_receipt",
+              "full_validation_receipt"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safe_path": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*////)(?!.*(?:^|/)//.//.?(?:/|$)).+$"
+    },
+    "file_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {"$ref": "#/$defs/safe_path"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "global_publication": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode",
+            "publication_id",
+            "pointer_sha256",
+            "pointer_bytes",
+            "bundle_directory",
+            "bundle_manifest_sha256",
+            "bundle_manifest_bytes",
+            "content_set_sha256",
+            "artifact_names",
+            "counts"
+          ],
+          "properties": {
+            "mode": {"const": "authoritative_pointer_bundle"},
+            "publication_id": {"type": "string", "pattern": "^[A-Za-z0-9._-]+$"},
+            "pointer_sha256": {"$ref": "#/$defs/sha256"},
+            "pointer_bytes": {"type": "integer", "minimum": 1},
+            "bundle_directory": {"$ref": "#/$defs/safe_path"},
+            "bundle_manifest_sha256": {"$ref": "#/$defs/sha256"},
+            "bundle_manifest_bytes": {"type": "integer", "minimum": 1},
+            "content_set_sha256": {"$ref": "#/$defs/sha256"},
+            "artifact_names": {
+              "const": [
+                "GLOBAL_RECORD_HEADS.jsonl",
+                "GLOBAL_RECORD_HEADS_RECEIPT.json",
+                "GLOBAL_INDEX.jsonl",
+                "BUILD_RECEIPT.json",
+                "FULL_VALIDATION_RECEIPT.json",
+                "VALIDATION_RECEIPT.json"
+              ]
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["records", "sources", "gaps"],
+              "properties": {
+                "records": {"type": "integer", "minimum": 1},
+                "sources": {"type": "integer", "minimum": 1},
+                "gaps": {"type": "integer", "minimum": 0}
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode", "test_only", "fixture_global_artifact_set_sha256"],
+          "properties": {
+            "mode": {"const": "isolated_explicit_test_fixture"},
+            "test_only": {"const": true},
+            "fixture_global_artifact_set_sha256": {"$ref": "#/$defs/sha256"}
+          }
+        }
+      ]
+    },
+    "requirements_verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "goal_hash_bound",
+        "service_canon_count",
+        "community_baseline_count",
+        "required_role_count",
+        "lane_spec_sha256"
+      ],
+      "properties": {
+        "schema_version": {"const": "turkic-language-canon-requirements-v3"},
+        "goal_hash_bound": {"const": true},
+        "service_canon_count": {"type": "integer", "minimum": 1},
+        "community_baseline_count": {"type": "integer", "minimum": 1},
+        "required_role_count": {"type": "integer", "minimum": 1},
+        "lane_spec_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "record_heads_verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "builder_check_only_passed",
+        "receipt_schema_version",
+        "record_count",
+        "source_count",
+        "gap_count",
+        "lane_count",
+        "record_identity_set_sha256",
+        "record_payload_set_sha256",
+        "record_heads_sha256",
+        "two_review_gate_replayed",
+        "manifest_inventory_review_bindings_replayed",
+        "local_source_bytes_rehashed",
+        "final_local_source_rehash_passed",
+        "final_lane_control_rehash_passed"
+      ],
+      "properties": {
+        "builder_check_only_passed": {"const": true},
+        "receipt_schema_version": {"const": "turkic-language-canon-record-heads-receipt-v3"},
+        "record_count": {"type": "integer", "minimum": 1},
+        "source_count": {"type": "integer", "minimum": 1},
+        "gap_count": {"type": "integer", "minimum": 0},
+        "lane_count": {"type": "integer", "minimum": 1},
+        "record_identity_set_sha256": {"$ref": "#/$defs/sha256"},
+        "record_payload_set_sha256": {"$ref": "#/$defs/sha256"},
+        "record_heads_sha256": {"$ref": "#/$defs/sha256"},
+        "two_review_gate_replayed": {"const": true},
+        "manifest_inventory_review_bindings_replayed": {"const": true},
+        "local_source_bytes_rehashed": {"const": true},
+        "final_local_source_rehash_passed": {"const": true},
+        "final_lane_control_rehash_passed": {"const": true}
+      }
+    },
+    "global_index_verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full_validator_passed",
+        "full_validation_receipt_matched",
+        "build_receipt_matched",
+        "record_count",
+        "source_count",
+        "gap_count",
+        "global_index_sha256",
+        "record_identity_set_sha256",
+        "record_payload_set_sha256",
+        "exact_manifest_payload_match",
+        "strict_record_id_order"
+      ],
+      "properties": {
+        "full_validator_passed": {"const": true},
+        "full_validation_receipt_matched": {"const": true},
+        "build_receipt_matched": {"const": true},
+        "record_count": {"type": "integer", "minimum": 1},
+        "source_count": {"type": "integer", "minimum": 1},
+        "gap_count": {"type": "integer", "minimum": 0},
+        "global_index_sha256": {"$ref": "#/$defs/sha256"},
+        "record_identity_set_sha256": {"$ref": "#/$defs/sha256"},
+        "record_payload_set_sha256": {"$ref": "#/$defs/sha256"},
+        "exact_manifest_payload_match": {"const": true},
+        "strict_record_id_order": {"const": true}
+      }
+    },
+    "subject_registry_verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope_id",
+        "subject_count",
+        "unique_identity_count",
+        "identity_set_sha256",
+        "subjects_sha256",
+        "exact_scope_match",
+        "receipt_replayed"
+      ],
+      "properties": {
+        "scope_id": {"type": "string", "pattern": "^FTI-SCOPE-[A-Za-z0-9._-]+$"},
+        "subject_count": {"type": "integer", "minimum": 1},
+        "unique_identity_count": {"type": "integer", "minimum": 1},
+        "identity_set_sha256": {"$ref": "#/$defs/sha256"},
+        "subjects_sha256": {"$ref": "#/$defs/sha256"},
+        "exact_scope_match": {"const": true},
+        "receipt_replayed": {"const": true}
+      }
+    }
+  }
+}

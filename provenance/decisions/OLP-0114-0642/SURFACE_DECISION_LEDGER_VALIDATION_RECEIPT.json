@@ -1,0 +1,131 @@
+{
+  "schema_version": "olp0114-0642-surface-decision-ledger-validation-receipt-v1",
+  "validation": {
+    "result": "PASS",
+    "executed_date": "2026-08-29",
+    "mode": "full_strict_stream_validation_plus_fresh_deterministic_rebuild",
+    "command": "python toolchain/validate_surface_decision_ledger_olp0114_0642.py",
+    "checks": [
+      "all 4,343 rows validated against the published JSON Schema",
+      "canonical JSONL bytes and duplicate-key rejection",
+      "exact 529-record and 4,343-unit topology with unique ordered unit identifiers",
+      "semantic-core, three-script surface, formula, character-span, shard, and aggregate SHA-256 replay",
+      "exact residual partition with explicit uncertainty on every unmatched lexical occurrence",
+      "six equal service-canons, Turkish-witness-only, precedent-evidence-only, and no invented per-choice closure assertions",
+      "relative-path, private-path, and credential-pattern scan",
+      "fresh deterministic rebuild matched every shard, the shard manifest, and the construction receipt",
+      "oversized legacy monolith absent"
+    ]
+  },
+  "claim_boundary": "PASS proves byte identity, topology, exact source/surface/formula bindings, registered-row matches, explicit residual uncertainty, policy fields, privacy rules, and deterministic reproducibility. It does not convert missing historical per-token deliberations into canon attestations, rejected-alternative dossiers, or final canon closure.",
+  "scope": {
+    "first_record": "OLP-0114",
+    "last_record": "OLP-0642",
+    "olp_records": 529,
+    "semantic_units": 4343,
+    "base_script_surfaces": 13029,
+    "formula_tokens": 27182,
+    "formula_utf8_bytes": 543367,
+    "latin_lexical_occurrences": 112115,
+    "latin_lexical_occurrences_fully_covered_by_exact_register_matches": 34545,
+    "exact_lexeme_match_spans": 16037,
+    "exact_morpheme_match_spans": 18789,
+    "residual_lexical_occurrences_with_explicit_uncertainty": 77570,
+    "sparse_variant_records": 18,
+    "sparse_variant_changed_units": 24,
+    "prior_structured_base_profile_record_binding_mismatches_exposed": 1033,
+    "prior_structured_variant_profile_record_binding_mismatches_exposed": 36
+  },
+  "aggregate_identity": {
+    "canonical_stream_definition": "ordered byte concatenation of every listed shard, with each row encoded as canonical JSON plus LF",
+    "records": 4343,
+    "bytes": 147970344,
+    "sha256": "760ddda0bdc9e1ab3b69d1fecf12b94d772adcbfd0ef6289770062e0fa926358",
+    "first_unit_id": "OLP0114-U01",
+    "last_unit_id": "OLP0642-U16"
+  },
+  "ordered_shards": [
+    {
+      "index": 1,
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.part-0001.jsonl",
+      "records": 758,
+      "bytes": 29981827,
+      "sha256": "43ebdeb3ed959989815a43c899b80e3cd05b846f144308936b05fcba203630c7",
+      "first_unit_id": "OLP0114-U01",
+      "last_unit_id": "OLP0216-U07"
+    },
+    {
+      "index": 2,
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.part-0002.jsonl",
+      "records": 768,
+      "bytes": 29992598,
+      "sha256": "0c487ecef72c8f05479781e788286a01cdc16dfb80b23bf8a83fd8132a2872c3",
+      "first_unit_id": "OLP0216-U08",
+      "last_unit_id": "OLP0305-U04"
+    },
+    {
+      "index": 3,
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.part-0003.jsonl",
+      "records": 846,
+      "bytes": 29984816,
+      "sha256": "6a7e640a94f1e9455d568c9f5007ee6935bd81a77d7405ff7dcc63a046e54f89",
+      "first_unit_id": "OLP0305-U05",
+      "last_unit_id": "OLP0409-U07"
+    },
+    {
+      "index": 4,
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.part-0004.jsonl",
+      "records": 939,
+      "bytes": 29992936,
+      "sha256": "f18d761fdc607d89bfcab0ebc370b71d1019a27ad85973072923f3355a4c9f8a",
+      "first_unit_id": "OLP0409-U08",
+      "last_unit_id": "OLP0518-U05"
+    },
+    {
+      "index": 5,
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.part-0005.jsonl",
+      "records": 1032,
+      "bytes": 28018167,
+      "sha256": "1145d0104fbed0086b7616ea844c3e3a316c5c7f5ba6ce4a5753881784d5317e",
+      "first_unit_id": "OLP0518-U06",
+      "last_unit_id": "OLP0642-U16"
+    }
+  ],
+  "artifact_identities": {
+    "builder": {
+      "path": "toolchain/build_surface_decision_ledger_olp0114_0642.py",
+      "bytes": 44446,
+      "sha256": "d04e6cbbce3da2a97c0529f314e1e7468768cea8c666b7750a5fa914ec83a126"
+    },
+    "validator": {
+      "path": "toolchain/validate_surface_decision_ledger_olp0114_0642.py",
+      "bytes": 14794,
+      "sha256": "aa007d1c4f04adcd21287c7f0642eb31263fd00b48a8b4b061426a65406a67d0"
+    },
+    "schema": {
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.schema.json",
+      "bytes": 22224,
+      "sha256": "4780a3d36621d9d4fbd1556844ad886f4a46b2265166284bb7e581df512e8d59"
+    },
+    "shard_manifest": {
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.manifest.json",
+      "bytes": 3180,
+      "sha256": "9928ed6a452fb30293260ee63fa5df1d11b2cf945b4f1fc889da0aa9a51715ea",
+      "document_payload_sha256": "555b4ee0e9173aa937978721b659d21daa95d8b28ea773e9f786721434c51c88"
+    },
+    "construction_receipt": {
+      "path": "provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER_RECEIPT.json",
+      "bytes": 5791,
+      "sha256": "d41b91568e88566efa9b925f685c6c4d6faa98a4919f28bea091e9f88ef04eb5",
+      "document_payload_sha256": "4b878e39e2dd35d77c6f5310faecbdc6e0f7d28e9c40937b593ce97ac096aa6a"
+    }
+  },
+  "privacy_and_repository_safety": {
+    "private_or_absolute_user_paths_present": false,
+    "credential_patterns_present": false,
+    "largest_shard_bytes": 29992936,
+    "github_100mb_file_limit_exceeded": false,
+    "legacy_monolith_present": false
+  },
+  "document_payload_sha256": "fd05f8c83f33e54b02a4d79f91dac8e10553cbb049b6975f597371e0d42be369"
+}

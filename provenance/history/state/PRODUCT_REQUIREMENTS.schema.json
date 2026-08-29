@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:turkic-interlanguage:product-requirements:v1",
+  "title": "Independent complete-product requirements for the 722-unit edition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "status",
+    "requirements_id",
+    "canonicalization",
+    "path_contract",
+    "authority_bindings",
+    "unit_contract",
+    "service_canon_ids",
+    "community_baseline_ids",
+    "dynamic_sources",
+    "unit_families",
+    "final_artifacts",
+    "policy_catalog",
+    "expected_counts",
+    "seal_contract",
+    "claim_boundary"
+  ],
+  "properties": {
+    "$schema": {"const": "PRODUCT_REQUIREMENTS.schema.json"},
+    "schema_version": {"const": "turkic-interlanguage-product-requirements-v1"},
+    "status": {"enum": ["draft_unsealed", "sealed"]},
+    "requirements_id": {"const": "FTI-PRODUCT-REQUIREMENTS-0722-v1"},
+    "canonicalization": {"const": "json-sort-keys-utf8-no-ascii-escapes-v1"},
+    "path_contract": {"const": "project-local-products-and-explicit-project-parent-authority-v1"},
+    "authority_bindings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "active_goal",
+        "canon_normative_contract",
+        "corpus_authority",
+        "corpus_manifest",
+        "frozen_closure",
+        "language_canon_requirements",
+        "decisions",
+        "lexicon",
+        "morphemes",
+        "script_profiles"
+      ],
+      "properties": {
+        "active_goal": {"$ref": "#/$defs/file_binding"},
+        "canon_normative_contract": {"$ref": "#/$defs/file_binding"},
+        "corpus_authority": {"$ref": "#/$defs/file_binding"},
+        "corpus_manifest": {
+          "allOf": [
+            {"$ref": "#/$defs/file_binding"},
+            {
+              "type": "object",
+              "required": ["rows"],
+              "properties": {"rows": {"const": 722}}
+            }
+          ]
+        },
+        "frozen_closure": {
+          "allOf": [
+            {"$ref": "#/$defs/parent_file_binding"},
+            {
+              "type": "object",
+              "required": ["rows", "source_commit"],
+              "properties": {
+                "rows": {"const": 722},
+                "source_commit": {"const": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"}
+              }
+            }
+          ]
+        },
+        "language_canon_requirements": {"$ref": "#/$defs/file_binding"},
+        "decisions": {"$ref": "#/$defs/file_binding"},
+        "lexicon": {"$ref": "#/$defs/file_binding"},
+        "morphemes": {"$ref": "#/$defs/file_binding"},
+        "script_profiles": {"$ref": "#/$defs/file_binding"}
+      }
+    },
+    "unit_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id_prefix",
+        "first",
+        "last",
+        "count",
+        "identity_set_sha256",
+        "manifest_identity_fields",
+        "manifest_closure_match_fields"
+      ],
+      "properties": {
+        "id_prefix": {"const": "OLP-"},
+        "first": {"const": 1},
+        "last": {"const": 722},
+        "count": {"const": 722},
+        "identity_set_sha256": {"$ref": "#/$defs/sha256"},
+        "manifest_identity_fields": {
+          "const": [
+            "olp_id",
+            "stable_order",
+            "source_path",
+            "source_sha256",
+            "source_bytes",
+            "source_role",
+            "reader_reachable"
+          ]
+        },
+        "manifest_closure_match_fields": {
+          "const": ["olp_id", "stable_order", "source_path", "source_sha256", "source_bytes"]
+        }
+      }
+    },
+    "service_canon_ids": {
+      "const": ["CANON-UZ", "CANON-KK", "CANON-KY", "CANON-AZ", "CANON-TK", "CANON-UG"]
+    },
+    "community_baseline_ids": {
+      "const": [
+        "BASELINE-CRH",
+        "BASELINE-AHISKA",
+        "BASELINE-GAG",
+        "BASELINE-IRQ-TKM",
+        "BASELINE-SYR-TKM",
+        "BASELINE-SOUTH-AZ"
+      ]
+    },
+    "dynamic_sources": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {"$ref": "#/$defs/dynamic_source"}
+    },
+    "unit_families": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {"$ref": "#/$defs/unit_family"}
+    },
+    "final_artifacts": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {"$ref": "#/$defs/final_artifact"}
+    },
+    "policy_catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evidence", "upstream", "binding"],
+      "properties": {
+        "evidence": {"$ref": "#/$defs/policy_array"},
+        "upstream": {"$ref": "#/$defs/policy_array"},
+        "binding": {"$ref": "#/$defs/policy_array"}
+      }
+    },
+    "expected_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["per_unit_family", "unit_rows", "dynamic_rows", "final_rows", "total_rows"],
+      "properties": {
+        "per_unit_family": {"const": 722},
+        "unit_rows": {"const": 6498},
+        "dynamic_rows": {"const": 642},
+        "final_rows": {"const": 6},
+        "total_rows": {"const": 7146}
+      }
+    },
+    "seal_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prebuild_state", "sealed_state", "required_subject_kinds", "seal_rule"],
+      "properties": {
+        "prebuild_state": {"const": "UNSEALED_UNTIL_CURRENT_BUILDER_PROOF"},
+        "sealed_state": {"const": "SEALED"},
+        "required_subject_kinds": {
+          "const": [
+            "decision",
+            "register_entry",
+            "morpheme",
+            "canonical_unit",
+            "script_profile",
+            "contrast",
+            "qa_receipt",
+            "admission_receipt",
+            "artifact"
+          ]
+        },
+        "seal_rule": {"type": "string", "minLength": 60}
+      }
+    },
+    "claim_boundary": {"type": "string", "minLength": 40}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "project_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?![/////])(?!.*(?:^|[/////])//.//.(?:[/////]|$)).+$"
+    },
+    "parent_path": {
+      "type": "string",
+      "minLength": 4,
+      "pattern": "^//.//./(?!.*(?:^|/)//.//.(?:/|$)).+$"
+    },
+    "file_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "path_base", "bytes", "sha256"],
+      "properties": {
+        "path": {"$ref": "#/$defs/project_path"},
+        "path_base": {"const": "project_root"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "rows": {"type": "integer", "minimum": 1}
+      }
+    },
+    "parent_file_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "path_base", "bytes", "sha256", "rows", "source_commit"],
+      "properties": {
+        "path": {"$ref": "#/$defs/parent_path"},
+        "path_base": {"const": "project_parent"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "rows": {"type": "integer", "minimum": 1},
+        "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"}
+      }
+    },
+    "dimension_array": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"}
+    },
+    "dynamic_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "binding_name",
+        "family",
+        "subject_kind",
+        "format",
+        "binding_mode",
+        "identifier_field",
+        "status_field",
+        "live_status_policy_id",
+        "expected_total_rows",
+        "expected_current_rows",
+        "purpose",
+        "dimensions",
+        "evidence_policy_id",
+        "upstream_policy_id",
+        "binding_rule_id",
+        "required_profile_contract"
+      ],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^DYNAMIC-[A-Z-]+$"},
+        "binding_name": {"enum": ["decisions", "lexicon", "morphemes", "script_profiles"]},
+        "family": {"enum": ["active_decision", "selected_register_entry", "selected_morpheme", "global_script_profile"]},
+        "subject_kind": {"enum": ["decision", "register_entry", "morpheme", "script_profile"]},
+        "format": {"enum": ["jsonl", "tsv"]},
+        "binding_mode": {"enum": ["jsonl_row", "tsv_row"]},
+        "identifier_field": {"type": "string", "minLength": 1},
+        "status_field": {"type": "string", "minLength": 1},
+        "live_status_policy_id": {"const": "CANON-NORMATIVE-LIVE-STATUS-v1"},
+        "expected_total_rows": {"type": "integer", "minimum": 1},
+        "expected_current_rows": {"type": "integer", "minimum": 1},
+        "purpose": {"type": "string", "minLength": 20},
+        "dimensions": {"$ref": "#/$defs/dimension_array"},
+        "evidence_policy_id": {"type": "string", "pattern": "^EVIDENCE-[A-Z0-9-]+-v1$"},
+        "upstream_policy_id": {"type": "string", "pattern": "^UPSTREAM-[A-Z0-9-]+-v1$"},
+        "binding_rule_id": {"type": "string", "pattern": "^BIND-[A-Z0-9-]+-v1$"},
+        "required_profile_contract": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["profile_id", "script", "direction", "language_tag", "formula_direction"],
+                "properties": {
+                  "profile_id": {"type": "string", "minLength": 1},
+                  "script": {"enum": ["Latn", "Cyrl", "Arab"]},
+                  "direction": {"enum": ["ltr", "rtl"]},
+                  "language_tag": {"type": "string", "minLength": 1},
+                  "formula_direction": {"enum": ["ltr", "ltr_isolate"]}
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "unit_family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family",
+        "subject_kind",
+        "script",
+        "artifact_path_template",
+        "purpose",
+        "dimensions",
+        "evidence_policy_id",
+        "upstream_policy_id",
+        "binding_rule_id"
+      ],
+      "properties": {
+        "family": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+        "subject_kind": {
+          "enum": ["canonical_unit", "script_profile", "contrast", "qa_receipt", "admission_receipt"]
+        },
+        "script": {
+          "oneOf": [
+            {"type": "null"},
+            {"enum": ["Latn", "Cyrl", "Arab"]}
+          ]
+        },
+        "artifact_path_template": {"$ref": "#/$defs/project_path"},
+        "purpose": {"type": "string", "minLength": 20},
+        "dimensions": {"$ref": "#/$defs/dimension_array"},
+        "evidence_policy_id": {"type": "string", "pattern": "^EVIDENCE-[A-Z0-9-]+-v1$"},
+        "upstream_policy_id": {"type": "string", "pattern": "^UPSTREAM-[A-Z0-9-]+-v1$"},
+        "binding_rule_id": {"type": "string", "pattern": "^BIND-[A-Z0-9-]+-v1$"}
+      }
+    },
+    "final_artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family",
+        "subject_kind",
+        "subject_identifier",
+        "artifact_path",
+        "purpose",
+        "dimensions",
+        "evidence_policy_id",
+        "upstream_policy_id",
+        "binding_rule_id"
+      ],
+      "properties": {
+        "family": {"type": "string", "pattern": "^final_[a-z0-9_]+$"},
+        "subject_kind": {"const": "artifact"},
+        "subject_identifier": {"type": "string", "pattern": "^FTI-FINAL-[A-Z0-9-]+$"},
+        "artifact_path": {"$ref": "#/$defs/project_path"},
+        "purpose": {"type": "string", "minLength": 20},
+        "dimensions": {"$ref": "#/$defs/dimension_array"},
+        "evidence_policy_id": {"type": "string", "pattern": "^EVIDENCE-[A-Z0-9-]+-v1$"},
+        "upstream_policy_id": {"type": "string", "pattern": "^UPSTREAM-[A-Z0-9-]+-v1$"},
+        "binding_rule_id": {"type": "string", "pattern": "^BIND-[A-Z0-9-]+-v1$"}
+      }
+    },
+    "policy_array": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["policy_id", "statement"],
+        "properties": {
+          "policy_id": {"type": "string", "minLength": 8},
+          "statement": {"type": "string", "minLength": 30}
+        }
+      }
+    }
+  }
+}
