@@ -1,0 +1,665 @@
+OLP-0675
+
+1. sıra-awıstırıw konversiya-lar-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. sıra-awıstırıw konversiya-lar-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. sıra-awıstırıw konversiya-lar-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. sıra-awıstırıw konversiya-lar-i manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. sıra-awıstırıw konversiya-lar-i bölim-i aç-il-ir.
+
+6. N1i-da kesim-lar bir joq-etüw-ereje·çıqarma-qaydası-nın ana-öncül-i-de bit-etin segment-lar bol-ir. Normalizatsiya-nın bir hal-i maksimum kesim-lar-nın segment uzunluq-i-ni, bunun men ispat·delil toplam kesim-uzunluq-i-ni azayt-ir. Son uçraş ayırıw ya varlıqsallıq joq-etüw netije-si bolsa, onun ardınnan hansı joq-etüw kel-gen-i konversiya biçim-i-ni belgile-ir.
+
+6.F1 ⁦$>1$⁩
+
+6.F2 ⁦$!A$⁩
+
+7. Temsil ülgi-de ayırıw-joq-etüw qadam-i-dan kel-gen alt bağlam formula-sı bağlam-joq-etüw qadam-i-na ana-öncül bol-ir. Kesim-nin son formula uçraş-i ayırıw-joq-etüw netije-si, ondan önceki uçraş ise usı qayda-nın yan-öncül-i bol-ir; böylece joq-etüw-lar arası segment açık körün-ir.
+
+7.F1 ⁦$!A \ident !B \lor !C$⁩
+
+7.F2 ⁦$\delta_1$⁩
+
+7.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+7.F4 ⁦$\delta_2$⁩
+
+7.F5 ⁦$!D \lor !E$⁩
+
+7.F6 ⁦$\Discharge{!D}{x}$⁩
+
+7.F7 ⁦$\delta_3$⁩
+
+7.F8 ⁦$!B \land !C$⁩
+
+7.F9 ⁦$\Discharge{!E}{y}$⁩
+
+7.F10 ⁦$\delta_4$⁩
+
+7.F11 ⁦$!B \land !C$⁩
+
+7.F12 ⁦$!B \land !C$⁩
+
+7.F13 ⁦$!B$⁩
+
+7.F14 ⁦$!A_n$⁩
+
+7.F15 ⁦$!B \land !C$⁩
+
+7.F16 ⁦$!A_{n-1}$⁩
+
+8. Kesim uzunluq-i-ni azaytıw iç-in bağlam-joq-etüw qadam-i ayırıw-joq-etüw qadam-i-nın üstüne köçür-il-ir ve her yan-alt-ispat-ta ayrı qollan-ir. Eski aşağı bağlam-öncül-de bitken kesim-lar yeni iki üst qadam-nın öncül-lar-i-de bit-ir; her bir segment uzunluq-i bir azay-ir, netije ve açıq faraz-lar saqla-il-ir.
+
+8.F1 ⁦$\delta_1$⁩
+
+8.F2 ⁦$\delta$⁩
+
+8.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+8.F4 ⁦$\delta_2$⁩
+
+8.F5 ⁦$!D \lor !E$⁩
+
+8.F6 ⁦$\Discharge{!D}{x}$⁩
+
+8.F7 ⁦$\delta_3$⁩
+
+8.F8 ⁦$!B \land !C$⁩
+
+8.F9 ⁦$!B$⁩
+
+8.F10 ⁦$\Discharge{!E}{y}$⁩
+
+8.F11 ⁦$\delta_4$⁩
+
+8.F12 ⁦$!B \land !C$⁩
+
+8.F13 ⁦$!B$⁩
+
+8.F14 ⁦$!B$⁩
+
+8.F15 ⁦$1$⁩
+
+9. Değiştir-il-gen alt-ispat dışı-da ya onun bileşen alt-ispat-lar-i-nın bütünü içinde qal-ğan kesim-lar aynı formula uçraş-lar-i ve aynı qayda-lar-dan keç-ir; onların dereje ve uzunluq-i değiş-me-ir. Bu sebepli yeni ispat-nın kesim-dereje-si art-ma-ir, maksimum kesim-lar toplam uzunluq-i ise eski ispat-tan az bol-ir.
+
+9.F1 ⁦$\delta_2$⁩
+
+9.F2 ⁦$\delta_3$⁩
+
+9.F3 ⁦$\delta_4$⁩
+
+9.F4 ⁦$\delta_1$⁩
+
+9.F5 ⁦$\delta$⁩
+
+9.F6 ⁦$\delta$⁩
+
+10. Her sıra-awıstırıw konversiya-sı en az bir kesim segment-i-ni bir qadam qısqart-ir. Ayırıw-joq-etüw üstünden köçürgende eki segment qısqar-gan iç-in toplam kesim-uzunluq-i en az eki azay-ir. Alıştırma bir konversiya daha böyük azaytıw ber-e-al-a-ma-sı-nı ve kesim-dereje-si de tömenle-e-al-a-ma-sı-nı tekser-ir.
+
+10.F1 ⁦$1$⁩
+
+10.F2 ⁦$2$⁩
+
+10.F3 ⁦$2$⁩
+
+11. Bir joq-etüw-ereje·çıqarma-qaydası-nı ayırıw ya varlıqsallıq joq-etüw qadam-i-nın üstüne köçüriw sıra-awıstırıw konversiya-sı dep at-il-ir. Temsil qayda jübü-lar-i keste-de ber-il-ir; qalan uyğun jübü-lar aynı netije, faraz kapsam-i ve tazelik-şartı·öz-koşul-ni saqla-ğan biçim-de qurıl-ir.
+
+12. Sıra-awıstırıw keste-si bir joq-etüw qadam-i-ni ayırıw ya varlıqsallıq joq-etüw qadam-i üstüne köçür-gen eski ve yeni alt-ispat şema-lar-i-ni yanaşı ber-ir; her şema-da end-formula ve açıq faraz-lar birdey qal-ir, yalnız qadam sıra-sı değiş-ir.
+
+13. N1i sıra-awıstırıw keste-si ayırıw-joq-etüw ardınnan bağlam, şartlı ya barçalıq joq-etüw kel-gen temsil hal-lar-ni göster-ir. Aşağı joq-etüw her yan-öncül alt-ispat-i-na köçür-il-ir; ayırıw qadam-i yeniden aşağı-da birleştir-ir, netije ve faraz-jap·boljam-bosat kapsam-i saqla-il-ir.
+
+13.F1 ⁦$!D \lor !E$⁩
+
+13.F2 ⁦$\Discharge{!D}{x}$⁩
+
+13.F3 ⁦$!B \land !C$⁩
+
+13.F4 ⁦$\Discharge{!E}{y}$⁩
+
+13.F5 ⁦$!B \land !C$⁩
+
+13.F6 ⁦$!B \land !C$⁩
+
+13.F7 ⁦$!B$⁩
+
+13.F8 ⁦$\longrightarrow$⁩
+
+13.F9 ⁦$!D \lor !E$⁩
+
+13.F10 ⁦$\Discharge{!D}{x}$⁩
+
+13.F11 ⁦$!B \land !C$⁩
+
+13.F12 ⁦$!B$⁩
+
+13.F13 ⁦$\Discharge{!E}{y}$⁩
+
+13.F14 ⁦$!B \land !C$⁩
+
+13.F15 ⁦$!B$⁩
+
+13.F16 ⁦$!B$⁩
+
+13.F17 ⁦$!D \lor !E$⁩
+
+13.F18 ⁦$\Discharge{!D}{x}$⁩
+
+13.F19 ⁦$!B \lif !C$⁩
+
+13.F20 ⁦$\Discharge{!E}{y}$⁩
+
+13.F21 ⁦$!B \lif !C$⁩
+
+13.F22 ⁦$!B \lif !C$⁩
+
+13.F23 ⁦$!B$⁩
+
+13.F24 ⁦$!C$⁩
+
+13.F25 ⁦$\longrightarrow$⁩
+
+13.F26 ⁦$!D \lor !E$⁩
+
+13.F27 ⁦$\Discharge{!D}{x}$⁩
+
+13.F28 ⁦$!B \lif !C$⁩
+
+13.F29 ⁦$!B$⁩
+
+13.F30 ⁦$!C$⁩
+
+13.F31 ⁦$\Discharge{!E}{y}$⁩
+
+13.F32 ⁦$!B \lif !C$⁩
+
+13.F33 ⁦$!B$⁩
+
+13.F34 ⁦$!C$⁩
+
+13.F35 ⁦$!C$⁩
+
+13.F36 ⁦$!D \lor !E$⁩
+
+13.F37 ⁦$\Discharge{!D}{x}$⁩
+
+13.F38 ⁦$!B \lif !C$⁩
+
+13.F39 ⁦$\Discharge{!E}{y}$⁩
+
+13.F40 ⁦$!B \lif !C$⁩
+
+13.F41 ⁦$!B \lif !C$⁩
+
+13.F42 ⁦$!B$⁩
+
+13.F43 ⁦$!C$⁩
+
+13.F44 ⁦$\longrightarrow$⁩
+
+13.F45 ⁦$!D \lor !E$⁩
+
+13.F46 ⁦$\Discharge{!D}{x}$⁩
+
+13.F47 ⁦$!B \lif !C$⁩
+
+13.F48 ⁦$!B$⁩
+
+13.F49 ⁦$!C$⁩
+
+13.F50 ⁦$\Discharge{!E}{y}$⁩
+
+13.F51 ⁦$!B \lif !C$⁩
+
+13.F52 ⁦$!B$⁩
+
+13.F53 ⁦$!C$⁩
+
+13.F54 ⁦$!C$⁩
+
+13.F55 ⁦$!D \lor !E$⁩
+
+13.F56 ⁦$\Discharge{!D}{x}$⁩
+
+13.F57 ⁦$\lforall[x][!B(x)]$⁩
+
+13.F58 ⁦$\Discharge{!E}{y}$⁩
+
+13.F59 ⁦$\lforall[x][!B(x)]$⁩
+
+13.F60 ⁦$\lforall[x][!B(x)]$⁩
+
+13.F61 ⁦$!B(t)$⁩
+
+13.F62 ⁦$\longrightarrow$⁩
+
+13.F63 ⁦$!D \lor !E$⁩
+
+13.F64 ⁦$\Discharge{!D}{x}$⁩
+
+13.F65 ⁦$\lforall[x][!B(x)]$⁩
+
+13.F66 ⁦$!B(t)$⁩
+
+13.F67 ⁦$\Discharge{!E}{y}$⁩
+
+13.F68 ⁦$\lforall[x][!B(x)]$⁩
+
+13.F69 ⁦$!B(t)$⁩
+
+13.F70 ⁦$!B(t)$⁩
+
+14. Alıştırma ayırıw-joq-etüw ardınnan ayırıw-joq-etüw ya terslew-joq-etüw kel-gen iki konversiya-nı qur-maq-ni talap-et-ir. Aşağı qadam her yan-alt-ispat-ga dağıtıl-mak, sonra ayırıw qadam-i men aynı netije yeniden birleştir-il-mek kerek.
+
+15. Alıştırma varlıqsallıq-joq-etüw ardınnan başqa bir varlıqsallıq-joq-etüw kel-gen konversiya-nı qur-maq-ni ve yeni sıra-da tazelik-şartı·öz-koşul buzıl-ma-ğan-i-ni açıqlama-q-ni talap-et-ir. Her öz-sabit tek öz yan-alt-ispat kapsam-i-de qal-mak kerek.
+
+16. Varlıqsallıq-joq-etüw qadam-i ayırıw-joq-etüw üstüne köçür-il-gende öz-sabit açıq faraz-da uçraş-a-bil-gen kimi körün-ir. Ama düzenli ispat·delil şart-i her öz-sabit-ni tek bir qadam-ga bağla-ir ve onu yalnız usı qadam-nın yan-öncül-i üstünde qollan-ir; buna göre başqa yan-alt-ispat-lar-da uçra-ma-ir ve yeni qadam-lar tazelik-şartı·öz-koşul-ni saqla-ir.
+
+16.F1 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+
+16.F2 ⁦$\delta_2$⁩
+
+16.F3 ⁦$!D \lor !E$⁩
+
+16.F4 ⁦$\Discharge{!D}{x}$⁩
+
+16.F5 ⁦$\delta_3$⁩
+
+16.F6 ⁦$\lexists[x][!B(x)]$⁩
+
+16.F7 ⁦$\Discharge{!E}{y}$⁩
+
+16.F8 ⁦$\delta_4$⁩
+
+16.F9 ⁦$\lexists[x][!B(x)]$⁩
+
+16.F10 ⁦$\lexists[x][!B(x)]$⁩
+
+16.F11 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.F12 ⁦$\delta_5$⁩
+
+16.F13 ⁦$!C$⁩
+
+16.F14 ⁦$!C$⁩
+
+16.F15 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+
+16.F16 ⁦$\delta_2$⁩
+
+16.F17 ⁦$!D \lor !E$⁩
+
+16.F18 ⁦$\Discharge{!D}{x}$⁩
+
+16.F19 ⁦$\delta_3$⁩
+
+16.F20 ⁦$\lexists[x][!B(x)]$⁩
+
+16.F21 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.F22 ⁦$\delta_5$⁩
+
+16.F23 ⁦$!C$⁩
+
+16.F24 ⁦$!C$⁩
+
+16.F25 ⁦$\Discharge{!E}{y}$⁩
+
+16.F26 ⁦$\delta_4$⁩
+
+16.F27 ⁦$\lexists[x][!B(x)]$⁩
+
+16.F28 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.F29 ⁦$\delta_5$⁩
+
+16.F30 ⁦$!C$⁩
+
+16.F31 ⁦$!C$⁩
+
+16.F32 ⁦$!C$⁩
+
+16.F33 ⁦$c$⁩
+
+16.F34 ⁦$!D$⁩
+
+16.F35 ⁦$!D$⁩
+
+16.F36 ⁦$\Elim{\lexists}$⁩
+
+16.F37 ⁦$!D$⁩
+
+16.F38 ⁦$c$⁩
+
+16.F39 ⁦$\delta_3$⁩
+
+16.F40 ⁦$\delta_4$⁩
+
+17. Konversiya bir yan-alt-ispat-ni eki kez kopyala-e-bil-ir; onun içinde maksimum kesim bolsa toplam kesim-uzunluq-i azay-ma-y-a-bil-ir. Bu qater-ni joq-etüw iç-in en üst maksimum kesim seç-il-ir: seçil-gen qadam üstünde, ya onun yan-alt-ispat-lar-i içinde, başqa maksimum kesim bulun-ma-ir. Böylece kopyalan-ğan qısım maksimum kesim taşımay-ir ve ölçew gerçekten azay-ir.
+
+17.F1 ⁦$\delta_5$⁩
+
+17.F2 ⁦$\delta_5$⁩
+
+17.F3 ⁦$\delta_5$⁩
+
+17.F4 ⁦$\delta_1$⁩
+
+17.F5 ⁦$\delta_5$⁩
+
+17.F6 ⁦$\delta_2$⁩
+
+17.F7 ⁦$\delta_3$⁩
+
+17.F8 ⁦$\delta_4$⁩
+
+18. sıra-awıstırıw konversiya-lar-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$>1$⁩
+⁦$!A$⁩
+⁦$!A \ident !B \lor !C$⁩
+⁦$\delta_1$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$!B \land !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$!B \land !C$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!A_n$⁩
+⁦$!B \land !C$⁩
+⁦$!A_{n-1}$⁩
+⁦$\delta_1$⁩
+⁦$\delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$1$⁩
+⁦$\delta_2$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩
+⁦$\delta_1$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \land !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \land !C$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$!B(t)$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$c$⁩
+⁦$!D$⁩
+⁦$!D$⁩
+⁦$\Elim{\lexists}$⁩
+⁦$!D$⁩
+⁦$c$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩
+⁦$\delta_5$⁩
+⁦$\delta_5$⁩
+⁦$\delta_5$⁩
+⁦$\delta_1$⁩
+⁦$\delta_5$⁩
+⁦$\delta_2$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩

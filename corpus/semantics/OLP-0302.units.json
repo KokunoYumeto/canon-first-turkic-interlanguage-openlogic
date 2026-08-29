@@ -1,0 +1,615 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0302",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/theories-computability/introduction.tex",
+    "source_sha256": "0e1c97bb1022504a5f9c1c59f71e71561fb452b6f7477359c24b34875d480818",
+    "source_bytes": 1619,
+    "manifest_source_lines": 43,
+    "numbered_source_span": "1-42; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/theories-computability/introduction.tex",
+    "turkish_sha256": "259ff1d6e4854c5581da326f53800c682258ece591fd85d37afea6176aa4b86c",
+    "turkish_bytes": 1728,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0302-U01",
+      "source_locator": "content/incompleteness/theories-computability/introduction.tex:1-16",
+      "discourse_role": "section metadata and editorial warning",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "DOCUMENT.EDITORIAL"
+      ],
+      "semantic_core": "Open the introduction and preserve the editorial warning that the section requires rewriting.",
+      "segments": [
+        {
+          "segment_id": "OLP0302-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0302.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-16",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: theories-computability\r\n% Section: introduction\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{tcp}{int}\r\n\r\n\\olsection{Introduction}\r\n\r\n\\begin{editorial}\r\nThis section should be rewritten.  \r\n\\end{editorial}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{inc}{tcp}{int}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Introduction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{editorial}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0302-U02",
+      "source_locator": "content/incompleteness/theories-computability/introduction.tex:17-29",
+      "discourse_role": "representability prerequisites",
+      "concepts": [
+        "FUNCTION.REPRESENTATION",
+        "RELATION.REPRESENTATION",
+        "THEORY.ROBINSON_Q",
+        "FUNCTION.COMPUTABLE"
+      ],
+      "semantic_core": "Inventory the definitions and equivalence theorems connecting representable functions and relations in Q with computability.",
+      "segments": [
+        {
+          "segment_id": "OLP0302-U02-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0302.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "17-29",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "We have the following:\r\n\\begin{enumerate}\r\n\\item A definition of what it means for a function to be representable\r\n  in $\\Th{Q}$ (\\olref[req][int]{defn:representable-fn})\r\n\\item a definition of what it means for a relation to be representable\r\n  in $\\Th{Q}$ (\\olref[req][rel]{defn:representing-relations})\r\n\\item a theorem asserting that the representable functions of $\\Th{Q}$\r\n  are exactly the computable ones\r\n  (\\olref[req][int]{thm:representable-iff-comp})\r\n\\item a theorem asserting that the representable relations of $\\Th{Q}$\r\n  are exactly the computable ones\r\n  \\olref[req][rel]{thm:representing-rels})\r\n\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item A definition of what it means for a function to be representable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Th",
+                  "olref"
+                ]
+              },
+              "literal": "  in $\\Th{Q}$ (\\olref[req][int]{defn:representable-fn})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item a definition of what it means for a relation to be representable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Th",
+                  "olref"
+                ]
+              },
+              "literal": "  in $\\Th{Q}$ (\\olref[req][rel]{defn:representing-relations})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "item",
+                  "Th"
+                ]
+              },
+              "literal": "\\item a theorem asserting that the representable functions of $\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  (\\olref[req][int]{thm:representable-iff-comp})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "item",
+                  "Th"
+                ]
+              },
+              "literal": "\\item a theorem asserting that the representable relations of $\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[req][rel]{thm:representing-rels})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0302-U03",
+      "source_locator": "content/incompleteness/theories-computability/introduction.tex:30-40",
+      "discourse_role": "theories and formula coding",
+      "concepts": [
+        "THEORY.DEDUCTIVELY_CLOSED",
+        "THEORY.ROBINSON_Q",
+        "ENCODING.GODEL",
+        "SET.COMPUTABLE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Define a theory as a deductively closed set of sentences, identify Q with the closure of its eight axioms, and use Goedel numbers to ask computability questions about formula sets.",
+      "segments": [
+        {
+          "segment_id": "OLP0302-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0302.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-40",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nA {\\em theory} is a set of sentences that is deductively closed, that\r\nis, with the property that whenever $T$ proves $!A$ then $!A$ is in\r\n$T$. It is probably best to think of a theory as being a collection of\r\nsentences, together with all the things that these sentences imply.\r\nFrom now on, we will use $\\Th{Q}$ to refer to the {\\em theory}\r\nconsisting of the set of sentences derivable from the eight axioms in\r\n\\olref[req][int]{sec}.  Remember that we can code formula of $\\Th{Q}$\r\nas numbers; if $!A$ is such a formula, let $\\Gn{!A}$ denote the number\r\ncoding $!A$. Modulo this coding, we can now ask whether various sets\r\nof formulas are computable or not."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "em"
+                ]
+              },
+              "literal": "A {\\em theory} is a set of sentences that is deductively closed, that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "Th",
+                  "em"
+                ]
+              },
+              "literal": "From now on, we will use $\\Th{Q}$ to refer to the {\\em theory}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "olref",
+                  "Th"
+                ]
+              },
+              "literal": "\\olref[req][int]{sec}.  Remember that we can code formula of $\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "Gn"
+                ]
+              },
+              "literal": "as numbers; if $!A$ is such a formula, let $\\Gn{!A}$ denote the number"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gn{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0302.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0302-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0302-U04",
+      "source_locator": "content/incompleteness/theories-computability/introduction.tex:41-42",
+      "discourse_role": "section close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0302-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0302.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-42",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0302.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-42",
+    "formula_replay": "13 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "21 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0302-SRC-01",
+      "status": "singular_formula_after_plural_coding_claim",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/incompleteness/theories-computability/introduction.tex",
+        "lines": "35-40"
+      },
+      "original": "we can code formula of Q as numbers",
+      "rationale": "The generic count noun must be plural here because the clause concerns the various formulas and their codes.",
+      "independent_replay": "Turkish line 37 independently uses the plural Q formulas.",
+      "smallest_correction": "replace formula with formulas",
+      "semantic_effect": "Reader-facing number agreement only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/incompleteness/theories-computability/introduction.tex",
+        "lines": "35-40",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

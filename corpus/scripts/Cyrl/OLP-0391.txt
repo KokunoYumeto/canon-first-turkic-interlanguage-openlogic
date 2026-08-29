@@ -1,0 +1,109 @@
+ОЛП-0391
+
+1. Көп-қиймат-лы мантық-лар-ны классик мантық менен қаршылаштыр-ган бөлим-ни ач.
+
+2. Көп-қиймат-лы инкар, бирлешим, айрылым ве кошул функция-лары доғру ве йалған кир-ив-лер-де классик функция-лар менен уйуш-малы деп талап ет.
+
+3. Боолеан қиймат-лы атама астында көп-қиймат-лы ве классик қийматлама-лар ҳер формула-га айны қиймат бер-ер деп иддиа ет. Донмуш шарт бир дейишкен-ни бағла-май-ар ве формула капсам-ы-н артық кең бырақ-ар.
+
+4. Дейишкен, инкар ве бирлешим хал-лары-н структурал индуксия менен исбатла; айрылым ве кошул-ны охшаш-лық-қа бырақ. Донмуш исбат сыфыр-орынлы атом-лар ве артық бағлавыч-лар хал-лары-н түшир-ер.
+
+5. Доғру белгилен-ген, йалған белгилен-ме-ген бол-ган-да көп-қиймат-лы семантик нетиже классик семантик нетиже ичине кир-ер деп билдир. Донмуш короллар Гамма ве Б-ни алдындаки өнерме-ге керек бол-ган ортақ дөрт-бағлавыч фрагмент-и менен сынырла-май-ар.
+
+6. Классик Боолеан қаршы-қийматлама-ны көп-қиймат-лы қаршы-қийматлама кими қулланып кир-ив-ни қаршыт йөн-ден исбатла. Донмуш сон сатыр қийматлама қанаатландырма-сы орны-на семантик нетиже йазым-ы-н хата-лы қуллан-ар.
+
+7. Алт-мантық-лар бөлим-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\LogCL$⁩
+⁦$\{\True, \False\}$⁩
+⁦$x \in \{\True, \False\}$⁩
+⁦$\tf{\lnot}[\Log L](x) =
+\tf{\lnot}[\LogCL](x)$⁩
+⁦$\star$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$x, y \in \{\True, \False\}$⁩
+⁦$\tf{\star}[\Log L](x,y) =
+\tf{\star}[\LogCL](x,y)$⁩
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\{\True,\False\}$⁩
+⁦$\Log L$⁩
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\True, \False \in
+  V$⁩
+⁦$\tf{\lnot}[\Log L](x) = \tf{\lnot}[\LogCL](x)$⁩
+⁦$x =
+    \True$⁩
+⁦$x = \False$⁩
+⁦$\tf{\land}[\Log L](x,y) = \tf{\land}[\LogCL](x,y)$⁩
+⁦$\tf{\lor}[\Log L](x,y) = \tf{\lor}[\LogCL](x,y)$⁩
+⁦$\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$⁩
+⁦$x, y \in \{\True, \False\}$⁩
+⁦$\pAssign v$⁩
+⁦$V$⁩
+⁦$\pAssign
+  v(p) \in \{\True,\False\}$⁩
+⁦$\pValue v[\Log L](!A) = \pValue
+  v[\LogCL](!A)$⁩
+⁦$!A$⁩
+⁦$!A \ident p$⁩
+⁦$\pValue v[\Log L](!A) =
+  \pAssign v(p) = \pValue
+  v[\LogCL](!A)$⁩
+⁦$!A \ident \lnot B$⁩
+⁦\begin{align*}
+    \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{by \olref[val]{defn:pValue}}\\
+    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{by inductive hypothesis}\\
+    & = \tf{\lnot}[\LogCL](\pValue v[\LogCL](!B)) 
+&&\text{by assumption \olref{prop:not},}\\
+&&&\text{since $\pValue v[\LogCL](!B) \in \{\True, \False\}$,}\\
+& = \pValue v[\LogCL](!A) &&\text{by \olref[val]{defn:pValue}}.
+\end{align*}⁩
+⁦$\pValue v[\LogCL](!B) \in \{\True, \False\}$⁩
+⁦$!A \ident (!B \land !C)$⁩
+⁦\begin{align*}
+  \pValue v[\Log L](!A) & = \tf{\land}[\Log L](\pValue v[\Log L](!B), \pValue v[\Log L](!C)) & &\text{by \olref[val]{defn:pValue}}\\
+  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{by inductive hypothesis}\\
+  & = \tf{\land}[\LogCL](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) 
+&&\text{by assumption \olref{prop:land},}\\
+&&&\text{since $\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$,}\\
+& = \pValue v[\LogCL](!A) &&\text{by \olref[val]{defn:pValue}}.
+\end{align*}⁩
+⁦$\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$⁩
+⁦$!A \ident (!B \lor !C)$⁩
+⁦$!A \ident (!B \lif !C)$⁩
+⁦$\True \in V^+$⁩
+⁦$\False \notin V^+$⁩
+⁦${\Entails[\Log L]} \subseteq {\Entails[\LogCL]}$⁩
+⁦$\Gamma
+  \Entails[\Log L] !B$⁩
+⁦$\Gamma \Entails[\LogCL] !B$⁩
+⁦$\Log L$⁩
+⁦$\Gamma \Entails/[\LogCL] !B$⁩
+⁦$\pAssign v\colon \PVar \to
+  \{\True, \False\}$⁩
+⁦$\pValue v[\LogCL](!A) = \True$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\pValue v[\LogCL](!B) = \False$⁩
+⁦$\True,
+  \False \in V$⁩
+⁦$\pAssign v$⁩
+⁦$\Log L$⁩
+⁦$\pValue v[\Log L](!A) =
+  \True$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\pValue v[\Log L](!B) = \False$⁩
+⁦$\True \in V^+$⁩
+⁦$\False \notin V^+$⁩
+⁦$\pAssign v
+  \Entails[\Log L] \Gamma$⁩
+⁦$\pAssign v \Entails/[\Log L] !B$⁩
+⁦$\Gamma \Entails/[\Log L] !B$⁩

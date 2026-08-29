@@ -1,0 +1,3109 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0177",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/beyond/second-order-logic.tex",
+    "source_sha256": "c5a38313f00a864f10c9f7005a8f8ad4ef9ca2289690f0222f66cae6fa2af8cf",
+    "source_bytes": 12655,
+    "manifest_source_lines": 246,
+    "numbered_source_span": "1-245; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/beyond/second-order-logic.tex",
+    "turkish_sha256": "f8e6ef82e3c4bbf47c59a7ddc11fc6d53f2294af039cc65b8aed3ab7b501321f",
+    "turkish_bytes": 13388,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0177-U01",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LOGIC.SECOND_ORDER"
+      ],
+      "semantic_core": "Open second-order logic.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: beyond\r\n% Section: second-order-logic\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{byd}{sol}\r\n\r\n\\olsection{Second-Order logic}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{byd}{sol}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Second-Order logic}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U02",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:12-28",
+      "discourse_role": "second-order syntax and relation identity",
+      "concepts": [
+        "LOGIC.SECOND_ORDER",
+        "VARIABLE.RELATION",
+        "RELATION.ARITY",
+        "FORMULA.ATOMIC",
+        "RELATION.EXTENSIONAL_EQUALITY"
+      ],
+      "semantic_core": "Extend a first-order language with k-ary relation variables, atomic applications, and quantification over relations; retain first-order identity and define coextensional equality of same-arity relation variables.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-28",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe language of second-order logic allows one to quantify not just\r\nover !!a{domain} of individuals, but over relations on that\r\n!!{domain} as well. Given a first-order language $\\Lang{L}$, for each\r\n$k$ one adds !!{variable}s $R$ which range over $k$-ary relations, and\r\nallows quantification over those variables. If $R$ is !!a{variable} for a\r\n$k$-ary relation, and $t_1$, \\dots,~$t_k$ are ordinary (first-order) terms,\r\n$\\Atom{R}{t_1,\\dots,t_k}$ is an atomic !!{formula}. Otherwise, the set of\r\n!!{formula}s is defined just as in the case of first-order logic, with\r\nadditional clauses for second-order quantification. Note that we only\r\nhave the !!{identity} for first-order terms: if $R$ and $S$ are relation\r\n!!{variable}s of the same arity~$k$, we can define $\\eq[R][S]$ to be an\r\nabbreviation for\r\n\\[\r\n\\lforall[x_1 \\dots][\\lforall[x_k][(\\Atom{R}{x_1, \\dots, x_k} \\liff\r\n  \\Atom{S}{x_1, \\dots, x_k})]].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "!!{domain} as well. Given a first-order language $\\Lang{L}$, for each"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "$k$-ary relation, and $t_1$, \\dots,~$t_k$ are ordinary (first-order) terms,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Atom",
+                  "dots"
+                ]
+              },
+              "literal": "$\\Atom{R}{t_1,\\dots,t_k}$ is an atomic !!{formula}. Otherwise, the set of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "eq"
+                ]
+              },
+              "literal": "!!{variable}s of the same arity~$k$, we can define $\\eq[R][S]$ to be an"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "lforall",
+                  "dots",
+                  "Atom",
+                  "liff"
+                ]
+              },
+              "literal": "\\lforall[x_1 \\dots][\\lforall[x_k][(\\Atom{R}{x_1, \\dots, x_k} \\liff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Atom",
+                  "dots"
+                ]
+              },
+              "literal": "  \\Atom{S}{x_1, \\dots, x_k})]]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$t_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$t_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{R}{t_1,\\dots,t_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$S$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq[R][S]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "25-28",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lforall[x_1 \\dots][\\lforall[x_k][(\\Atom{R}{x_1, \\dots, x_k} \\liff\r\n  \\Atom{S}{x_1, \\dots, x_k})]].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U03",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:29-65",
+      "discourse_role": "quantifier rules and comprehension",
+      "concepts": [
+        "QUANTIFIER.SECOND_ORDER",
+        "RULE.EXISTENTIAL_INTRODUCTION",
+        "FORMULA.ABSTRACTION",
+        "SCHEMA.COMPREHENSION",
+        "CONSISTENCY.RESTRICTION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Extend quantifier rules to relation variables and motivate formula abstraction; the general substitution inference is equivalent to a comprehension schema for formulas in which the quantified relation variable is not free, while an exercise asks for a proof that allowing that free occurrence makes the schema inconsistent. The frozen source uses an object-symbol macro where an atomic relation application is required.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "29-65",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe rules for second-order logic simply extend the quantifier rules to\r\nthe new second order variables. Here, however, one has to be a little\r\nbit careful to explain how these variables interact with the !!{predicate}s\r\nof~$\\Lang{L}$, and with !!{formula}s of~$\\Lang{L}$ more generally. At the bare\r\nminimum, relation variables count as terms, so one has inferences of\r\nthe form\r\n\\[\r\n!A(R) \\Proves \\lexists[R][!A(R)]\r\n\\]\r\nBut if $\\Lang{L}$ is the language of arithmetic with a constant\r\nrelation symbol~$<$, one would also expect the following inference to\r\nbe valid:\r\n\\[\r\nx < y \\Proves \\lexists[R][\\Atom{R}{x,y}]\r\n\\]\r\nor for a given !!{formula}~$!A$,\r\n\\[\r\n!A(x_1, \\dots, x_k) \\Proves \\lexists[R][\\Atom{R}{x_1,\\dots,x_k}]\r\n\\]\r\nMore generally, we might want to allow inferences of the form\r\n\\[\r\n\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R} \\Proves\r\n\\lexists[R][!A]\r\n\\]\r\nwhere $\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R}$ denotes the result\r\nof replacing every atomic !!{formula} of the form\r\n$\\Obj{R}{t_1,\\dots,t_k}$ in~$!A$ by $!B(t_1, \\dots, t_k)$. This last\r\nrule is equivalent to having a {\\em comprehension schema}, i.e., an\r\naxiom of the form\r\n\\[\r\n\\lexists[R][\\lforall[x_1, \\dots, x_k][(!A(x_1, \\dots, x_k) \\liff\r\n\\Atom{R}{x_1, \\dots, x_k})]],\r\n\\]\r\none for each !!{formula}~$!A$ in the second-order language, in which\r\n$R$ is not a free variable. (Exercise: show that if $R$ is allowed to\r\noccur in~$!A$, this schema is inconsistent!)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "of~$\\Lang{L}$, and with !!{formula}s of~$\\Lang{L}$ more generally. At the bare"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Proves",
+                  "lexists"
+                ]
+              },
+              "literal": "!A(R) \\Proves \\lexists[R][!A(R)]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "But if $\\Lang{L}$ is the language of arithmetic with a constant"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Proves",
+                  "lexists",
+                  "Atom"
+                ]
+              },
+              "literal": "x < y \\Proves \\lexists[R][\\Atom{R}{x,y}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "dots",
+                  "Proves",
+                  "lexists",
+                  "Atom"
+                ]
+              },
+              "literal": "!A(x_1, \\dots, x_k) \\Proves \\lexists[R][\\Atom{R}{x_1,\\dots,x_k}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Subst",
+                  "lambd",
+                  "vec",
+                  "Proves"
+                ]
+              },
+              "literal": "\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R} \\Proves"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "\\lexists[R][!A]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Subst",
+                  "lambd",
+                  "vec"
+                ]
+              },
+              "literal": "where $\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R}$ denotes the result"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "Obj",
+                  "dots"
+                ]
+              },
+              "literal": "$\\Obj{R}{t_1,\\dots,t_k}$ in~$!A$ by $!B(t_1, \\dots, t_k)$. This last"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "em"
+                ]
+              },
+              "literal": "rule is equivalent to having a {\\em comprehension schema}, i.e., an"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "lexists",
+                  "lforall",
+                  "dots",
+                  "liff"
+                ]
+              },
+              "literal": "\\lexists[R][\\lforall[x_1, \\dots, x_k][(!A(x_1, \\dots, x_k) \\liff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "Atom",
+                  "dots"
+                ]
+              },
+              "literal": "\\Atom{R}{x_1, \\dots, x_k})]],"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "36-38",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n!A(R) \\Proves \\lexists[R][!A(R)]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "42-44",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nx < y \\Proves \\lexists[R][\\Atom{R}{x,y}]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "46-48",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n!A(x_1, \\dots, x_k) \\Proves \\lexists[R][\\Atom{R}{x_1,\\dots,x_k}]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "50-53",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R} \\Proves\r\n\\lexists[R][!A]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{!A}{\\lambd[\\vec x][!B(\\vec x)]}{R}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj{R}{t_1,\\dots,t_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$!B(t_1, \\dots, t_k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "59-62",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lexists[R][\\lforall[x_1, \\dots, x_k][(!A(x_1, \\dots, x_k) \\liff\r\n\\Atom{R}{x_1, \\dots, x_k})]],\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0177-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0177-U04",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:66-81",
+      "discourse_role": "impredicative and predicative comprehension",
+      "concepts": [
+        "COMPREHENSION.IMPREDICATIVE",
+        "COMPREHENSION.PREDICATIVE",
+        "FOUNDATIONS.RUSSELL_PARADOX",
+        "LOGIC.SUBSYSTEM"
+      ],
+      "semantic_core": "Distinguish full impredicative comprehension, whose defining formulas may quantify over a totality containing the relation defined, from weaker predicative comprehension that forbids second-order quantifiers in the defining formula.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "66-81",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWhen logicians refer to the ``axioms of second-order logic'' they\r\nusually mean the minimal extension of first-order logic by\r\nsecond-order quantifier rules together with the comprehension\r\nschema. But it is often interesting to study weaker subsystems of\r\nthese axioms and rules. For example, note that in its full generality\r\nthe axiom schema of comprehension is \\emph{impredicative}: it allows\r\none to assert the existence of a relation $\\Atom{R}{x_1, \\dots, x_k}$\r\nthat is ``defined'' by !!a{formula} with second-order quantifiers; and\r\nthese quantifiers range over the set of all such relations---a set\r\nwhich includes $R$ itself!{} Around the turn of the twentieth century, a\r\ncommon reaction to Russell's paradox was to lay the blame on such\r\ndefinitions, and to avoid them in developing the foundations of\r\nmathematics. If one prohibits the use of second-order quantifiers in\r\nthe !!{formula}~$!A$, one has a {\\em predicative} form of\r\ncomprehension, which is somewhat weaker."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "the axiom schema of comprehension is \\emph{impredicative}: it allows"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Atom",
+                  "dots"
+                ]
+              },
+              "literal": "one to assert the existence of a relation $\\Atom{R}{x_1, \\dots, x_k}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "em"
+                ]
+              },
+              "literal": "the !!{formula}~$!A$, one has a {\\em predicative} form of"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{R}{x_1, \\dots, x_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U05",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:82-98",
+      "discourse_role": "weak structures and full semantics",
+      "concepts": [
+        "SEMANTICS.SECOND_ORDER",
+        "MODEL.WEAK",
+        "MODEL.FULL",
+        "RELATION.ALL",
+        "PROOF.SOUNDNESS"
+      ],
+      "semantic_core": "Model second-order quantifiers with designated sets of k-ary relations over a first-order structure; comprehension requires enough relations for soundness, while full structures take all relations and thereby determine the second-order part from the first-order part.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "82-98",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nFrom the semantic point of view, one can think of a second-order\r\n!!{structure} as consisting of a first-order !!{structure} for the\r\nlanguage, coupled with a set of relations on the !!{domain} over which\r\nthe second-order quantifiers range (more precisely, for each $k$ there\r\nis a set of relations of arity~$k$). Of course, if comprehension is\r\nincluded in the !!{derivation} system, then we have the added requirement that\r\nthere are enough relations in the ``second-order part'' to satisfy the\r\ncomprehension axioms---otherwise the !!{derivation} system is not sound!{} One\r\neasy way to ensure that there are enough relations around is to take\r\nthe second-order part to consist of \\emph{all} the relations on the\r\nfirst-order part. Such !!a{structure} is called \\emph{full}, and, in a\r\nsense, is really the ``intended !!{structure}'' for the language. If\r\nwe restrict our attention to full !!{structure}s we have what is known\r\nas the \\emph{full} second-order semantics. In that case, specifying a\r\n!!{structure} boils down to specifying the first-order part, since the\r\ncontents of the second-order part follow from that implicitly."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "the second-order part to consist of \\emph{all} the relations on the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "first-order part. Such !!a{structure} is called \\emph{full}, and, in a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "as the \\emph{full} second-order semantics. In that case, specifying a"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U06",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:99-127",
+      "discourse_role": "deductive-semantic variants and metatheory",
+      "concepts": [
+        "PROOF.SYSTEM.MINIMAL",
+        "SCHEMA.COMPREHENSION",
+        "SEMANTICS.FULL",
+        "SEMANTICS.WEAK",
+        "THEOREM.INCOMPLETENESS_FULL_SECOND_ORDER",
+        "THEOREM.COMPLETENESS_WEAK_SECOND_ORDER",
+        "MODEL.COUNTERMODEL"
+      ],
+      "semantic_core": "Separate minimal versus full-comprehension proof systems from weak versus full semantics; full semantics supports categorical descriptions but no effective proof system is complete for it, whereas a chosen derivation system is complete for the corresponding weak semantics whose relation domains satisfy its comprehension axioms.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "99-127",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nTo summarize, there is some ambiguity when talking about second-order\r\nlogic. In terms of the !!{derivation} system, one might have in mind either\r\n\\begin{enumerate}\r\n\\item A ``minimal'' second-order !!{derivation} system, together with some\r\n  comprehension axioms.\r\n\\item The ``standard'' second-order !!{derivation} system, with full\r\n  comprehension.\r\n\\end{enumerate}\r\nIn terms of the semantics, one might be interested in either\r\n\\begin{enumerate}\r\n\\item The ``weak'' semantics, where !!a{structure} consists of a first-order\r\n  part, together with a second-order part big enough to satisfy the\r\n  comprehension axioms.\r\n\\item The ``standard'' second-order semantics, in which one considers\r\n  full !!{structure}s only.\r\n\\end{enumerate}\r\nWhen logicians do not specify the !!{derivation} system or the semantics they\r\nhave in mind, they are usually referring to the second item on each\r\nlist. The advantage to using this semantics is that, as we will see,\r\nit gives us categorical descriptions of many natural mathematical\r\nstructures; at the same time, the !!{derivation} system is quite strong, and\r\nsound for this semantics. The drawback is that the !!{derivation} system is\r\n\\emph{not} complete for the semantics; in fact, \\emph{no} effectively\r\ngiven !!{derivation} system is complete for the full second-order semantics. On\r\nthe other hand, we will see that the !!{derivation} system \\emph{is} complete\r\nfor the weakened semantics; this implies that if a sentence is not\r\nprovable, then there is \\emph{some} !!{structure}, not necessarily the\r\nfull one, in which it is false."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item A ``minimal'' second-order !!{derivation} system, together with some"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item The ``standard'' second-order !!{derivation} system, with full"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item The ``weak'' semantics, where !!a{structure} consists of a first-order"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item The ``standard'' second-order semantics, in which one considers"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{not} complete for the semantics; in fact, \\emph{no} effectively"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "the other hand, we will see that the !!{derivation} system \\emph{is} complete"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "provable, then there is \\emph{some} !!{structure}, not necessarily the"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U07",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:128-148",
+      "discourse_role": "second-order induction and arithmetic axioms",
+      "concepts": [
+        "ARITHMETIC.SECOND_ORDER",
+        "SCHEMA.INDUCTION_SINGLE_AXIOM",
+        "NATURAL.SUCCESSOR",
+        "ARITHMETIC.AXIOMS",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Use unary-relation quantification to express induction in one sentence and list successor, addition, multiplication, and order axioms for arithmetic. The frozen second axiom switches to an undeclared s notation despite declaring prime as the successor symbol.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U07-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "128-148",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe language of second-order logic is quite rich. One can identify\r\nunary relations with subsets of the !!{domain}, and so in particular you\r\ncan quantify over these sets; for example, one can express induction\r\nfor the natural numbers with a single axiom\r\n\\[\r\n\\lforall[R][((\\Atom{R}{\\Obj{0}} \\land \\lforall[x][(\\Atom{R}{x} \\lif\r\n    \\Atom{R}{x'})]) \\lif \\lforall[x][\\Atom{R}{x}])].\r\n\\]\r\nIf one takes the language of arithmetic to have symbols $\\Obj 0, \\Obj \\prime, +,\r\n\\times$ and $<$, one can add the following axioms to describe their\r\nbehavior:\r\n\\begin{enumerate}\r\n\\item $\\lforall[x][\\lnot x' = \\Obj 0]$\r\n\\item $\\lforall[x][\\lforall[y][(s(x) = s(y) \\lif x = y)]]$\r\n\\item $\\lforall[x][(x + \\Obj 0) = x]$\r\n\\item $\\lforall[x][\\lforall[y][(x + y') = (x + y)']]$\r\n\\item $\\lforall[x][(x \\times \\Obj 0) = \\Obj 0]$\r\n\\item $\\lforall[x][\\lforall[y][(x \\times y') = ((x \\times y) + x)]]$\r\n\\item $\\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][y = (x + z')])]]$\r\n\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 133,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "lforall",
+                  "Atom",
+                  "Obj",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "\\lforall[R][((\\Atom{R}{\\Obj{0}} \\land \\lforall[x][(\\Atom{R}{x} \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "Atom",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "    \\Atom{R}{x'})]) \\lif \\lforall[x][\\Atom{R}{x}])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "Obj",
+                  "prime"
+                ]
+              },
+              "literal": "If one takes the language of arithmetic to have symbols $\\Obj 0, \\Obj \\prime, +,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "times"
+                ]
+              },
+              "literal": "\\times$ and $<$, one can add the following axioms to describe their"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][\\lnot x' = \\Obj 0]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 142,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][\\lforall[y][(s(x) = s(y) \\lif x = y)]]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][(x + \\Obj 0) = x]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "item",
+                  "lforall"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][\\lforall[y][(x + y') = (x + y)']]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 145,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "times",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][(x \\times \\Obj 0) = \\Obj 0]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 146,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "times"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][\\lforall[y][(x \\times y') = ((x \\times y) + x)]]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 147,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "liff",
+                  "lexists"
+                ]
+              },
+              "literal": "\\item $\\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][y = (x + z')])]]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": "133-136",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lforall[R][((\\Atom{R}{\\Obj{0}} \\land \\lforall[x][(\\Atom{R}{x} \\lif\r\n    \\Atom{R}{x'})]) \\lif \\lforall[x][\\Atom{R}{x}])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "137-138",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj 0, \\Obj \\prime, +,\r\n\\times$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 138,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 141,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lnot x' = \\Obj 0]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 142,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(s(x) = s(y) \\lif x = y)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(x + \\Obj 0) = x]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 144,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(x + y') = (x + y)']]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 145,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(x \\times \\Obj 0) = \\Obj 0]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 146,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(x \\times y') = ((x \\times y) + x)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][y = (x + z')])]]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0177-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0177-U08",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:149-167",
+      "discourse_role": "categoricity proof for natural arithmetic",
+      "concepts": [
+        "ARITHMETIC.CATEGORICITY",
+        "FUNCTION.RECURSIVE",
+        "FUNCTION.INJECTIVE",
+        "FUNCTION.SURJECTIVE",
+        "FUNCTION.BIJECTION",
+        "HOMOMORPHISM",
+        "MODEL.ISOMORPHISM"
+      ],
+      "semantic_core": "For any full model satisfying the arithmetic axioms, recursively map natural numbers into its domain; injectivity follows from the first two axioms, surjectivity from applying full second-order induction to the range, and preservation of operations by ordinary induction, yielding an isomorphism.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "149-167",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "It is not difficult to show that these axioms, together with the axiom\r\nof induction above, provide a categorical description of the\r\n!!{structure}~$\\Struct{N}$, the standard model of arithmetic, provided\r\nwe are using the full second-order semantics. Given any\r\n!!{structure}~$\\Struct{M}$ in which these axioms are true, define a\r\nfunction~$f$ from $\\Nat$ to the !!{domain} of $\\Struct{M}$ using\r\nordinary recursion on $\\Nat$, so that $f(0) = \\Assign{\\Obj 0}{M}$ and\r\n$f(x+1) = \\Assign{\\prime}{M}(f(x))$. Using ordinary induction\r\non~$\\Nat$ and the fact that axioms (1) and~(2) hold in~$\\Struct M$, we\r\nsee that $f$ is !!{injective}. To see that $f$ is !!{surjective},\r\nlet~$P$ be the set of elements of~$\\Domain{M}$ that are in the range\r\nof~$f$. Since $\\Struct M$ is full, $P$ is in the second-order\r\n!!{domain}. By the construction of~$f$, we know that $\\Assign{\\Obj\r\n  0}{M}$ is in~$P$, and that $P$~is closed under\r\n$\\Assign{\\prime}{M}$. The fact that the induction axiom holds in\r\n$\\Struct M$ (in particular, for~$P$) guarantees that $P$~is equal to\r\nthe entire first-order !!{domain} of~$\\Struct M$. This shows that $f$\r\nis !!a{bijection}. Showing that $f$ is a homomorphism is no more\r\ndifficult, using ordinary induction on $\\Nat$ repeatedly."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{structure}~$\\Struct{N}$, the standard model of arithmetic, provided"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{structure}~$\\Struct{M}$ in which these axioms are true, define a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "Nat",
+                  "Struct"
+                ]
+              },
+              "literal": "function~$f$ from $\\Nat$ to the !!{domain} of $\\Struct{M}$ using"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "Nat",
+                  "Assign",
+                  "Obj"
+                ]
+              },
+              "literal": "ordinary recursion on $\\Nat$, so that $f(0) = \\Assign{\\Obj 0}{M}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "$f(x+1) = \\Assign{\\prime}{M}(f(x))$. Using ordinary induction"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "Nat",
+                  "Struct"
+                ]
+              },
+              "literal": "on~$\\Nat$ and the fact that axioms (1) and~(2) hold in~$\\Struct M$, we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 159,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "let~$P$ be the set of elements of~$\\Domain{M}$ that are in the range"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "of~$f$. Since $\\Struct M$ is full, $P$ is in the second-order"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "Assign",
+                  "Obj"
+                ]
+              },
+              "literal": "!!{domain}. By the construction of~$f$, we know that $\\Assign{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "$\\Assign{\\prime}{M}$. The fact that the induction axiom holds in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "$\\Struct M$ (in particular, for~$P$) guarantees that $P$~is equal to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "the entire first-order !!{domain} of~$\\Struct M$. This shows that $f$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 167,
+                "commands": [
+                  "Nat"
+                ]
+              },
+              "literal": "difficult, using ordinary induction on $\\Nat$ repeatedly."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 151,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 153,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$f(0) = \\Assign{\\Obj 0}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 156,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x+1) = \\Assign{\\prime}{M}(f(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 158,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 158,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 159,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 159,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 160,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 160,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 160,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 161,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": "161-162",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\Obj\r\n  0}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 163,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 167,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U09",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:168-181",
+      "discourse_role": "second-order definitions of infinity and finiteness",
+      "concepts": [
+        "FUNCTION.RELATION_ENCODING",
+        "CARDINALITY.INFINITE",
+        "CARDINALITY.FINITE",
+        "FUNCTION.INJECTIVE",
+        "SUBSET.PROPER"
+      ],
+      "semantic_core": "Encode functions as relations, then define infinite structures by an injective self-map omitting at least one domain element; negate that sentence to define finite structures.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U09-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "168-181",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIn set-theoretic terms, a function is just a special kind of relation;\r\nfor example, a unary function~$f$ can be identified with a binary\r\nrelation~$R$ satisfying $\\lforall[x][\\lexists![y][R(x,y)]]$. As a result, one\r\ncan quantify over functions too. Using the full semantics, one can\r\nthen define the class of infinite !!{structure}s to be the class of\r\n!!{structure}s $\\Struct M$ for which there is an injective function from the\r\n!!{domain} of $\\Struct M$ to a proper subset of itself:\r\n\\[\r\n\\lexists[f][(\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\lif \\eq[x][y])]]\r\n  \\land \\lexists[y][\\lforall[x][\\eq/[f(x)][y]]])].\r\n\\]\r\nThe negation of this sentence then defines the class of finite\r\n!!{structure}s."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 171,
+                "commands": [
+                  "lforall",
+                  "lexists"
+                ]
+              },
+              "literal": "relation~$R$ satisfying $\\lforall[x][\\lexists![y][R(x,y)]]$. As a result, one"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 174,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{structure}s $\\Struct M$ for which there is an injective function from the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{domain} of $\\Struct M$ to a proper subset of itself:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "lexists",
+                  "lforall",
+                  "eq",
+                  "lif"
+                ]
+              },
+              "literal": "\\lexists[f][(\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\lif \\eq[x][y])]]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "land",
+                  "lexists",
+                  "lforall",
+                  "eq"
+                ]
+              },
+              "literal": "  \\land \\lexists[y][\\lforall[x][\\eq/[f(x)][y]]])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 170,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lexists![y][R(x,y)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 174,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 175,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": "176-179",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lexists[f][(\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\lif \\eq[x][y])]]\r\n  \\land \\lexists[y][\\lforall[x][\\eq/[f(x)][y]]])].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U10",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:182-203",
+      "discourse_role": "well-ordering connectedness and further expressive examples",
+      "concepts": [
+        "ORDER.WELL",
+        "SET.LEAST_ELEMENT",
+        "GRAPH.CONNECTED",
+        "CARDINALITY.EVEN",
+        "REAL.CATEGORICITY",
+        "LOGIC.EXPRESSIVITY"
+      ],
+      "semantic_core": "Quantify over unary relations to require every nonempty subset to have a least element, prohibit a nontrivial disconnected vertex separation, pose even finite cardinality as an exercise, and note categorical second-order descriptions of the reals.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U10-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "182-203",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIn addition, one can define the class of well-orderings, by adding the\r\nfollowing to the definition of a linear ordering:\r\n\\[\r\n\\lforall[P][(\\lexists[x][\\Atom{P}{x}] \\lif \\lexists[x][(\\Atom{P}{x}\r\n    \\land \\lforall[y][(y < x \\lif \\lnot \\Atom{P}{y})])])].\r\n\\]\r\nThis asserts that every non-empty set has a least element, modulo the\r\nidentification of ``set'' with ``one-place relation''. For another\r\nexample, one can express the notion of connectedness for graphs, by\r\nsaying that there is no nontrivial separation of the vertices into\r\ndisconnected parts:\r\n\\[\r\n\\lnot \\lexists[A][(\\lexists[x][A(x)] \\land \\lexists[y][\\lnot A(y)]\r\n  \\land \\lforall[w][\\lforall[z][((\\Atom{A}{w} \\land \\lnot \\Atom{A}{z})\r\n      \\lif \\lnot \\Atom{R}{w,z})]])].\r\n\\]\r\nFor yet another example, you might try as an exercise to define the\r\nclass of finite !!{structure}s whose !!{domain} has even size. More\r\nstrikingly, one can provide a categorical description of the real\r\nnumbers as a complete ordered field containing the rationals.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 186,
+                "commands": [
+                  "lforall",
+                  "lexists",
+                  "Atom",
+                  "lif"
+                ]
+              },
+              "literal": "\\lforall[P][(\\lexists[x][\\Atom{P}{x}] \\lif \\lexists[x][(\\Atom{P}{x}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "land",
+                  "lforall",
+                  "lif",
+                  "lnot",
+                  "Atom"
+                ]
+              },
+              "literal": "    \\land \\lforall[y][(y < x \\lif \\lnot \\Atom{P}{y})])])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 195,
+                "commands": [
+                  "lnot",
+                  "lexists",
+                  "land"
+                ]
+              },
+              "literal": "\\lnot \\lexists[A][(\\lexists[x][A(x)] \\land \\lexists[y][\\lnot A(y)]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "land",
+                  "lforall",
+                  "Atom",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\land \\lforall[w][\\lforall[z][((\\Atom{A}{w} \\land \\lnot \\Atom{A}{z})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 197,
+                "commands": [
+                  "lif",
+                  "lnot",
+                  "Atom"
+                ]
+              },
+              "literal": "      \\lif \\lnot \\Atom{R}{w,z})]])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 198,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": "185-188",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lforall[P][(\\lexists[x][\\Atom{P}{x}] \\lif \\lexists[x][(\\Atom{P}{x}\r\n    \\land \\lforall[y][(y < x \\lif \\lnot \\Atom{P}{y})])])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": "194-198",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lnot \\lexists[A][(\\lexists[x][A(x)] \\land \\lexists[y][\\lnot A(y)]\r\n  \\land \\lforall[w][\\lforall[z][((\\Atom{A}{w} \\land \\lnot \\Atom{A}{z})\r\n      \\lif \\lnot \\Atom{R}{w,z})]])].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U11",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:204-209",
+      "discourse_role": "expressive gain and first-order metatheory loss",
+      "concepts": [
+        "LOGIC.EXPRESSIVITY",
+        "THEOREM.COMPACTNESS.FAILURE",
+        "THEOREM.LOWENHEIM_SKOLEM.FAILURE",
+        "THEOREM.EFFECTIVE_COMPLETENESS.FAILURE"
+      ],
+      "semantic_core": "Record that full second-order logic is more expressive but lacks an effective complete proof system, compactness, and the Lowenheim-Skolem properties.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U11-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "204-209",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "In short, second-order logic is much more expressive than first-order\r\nlogic. That's the good news; now for the bad. We have already\r\nmentioned that there is no effective !!{derivation} system that is complete for\r\nthe full second-order semantics. For better or for worse, many of the\r\nproperties of first-order logic are absent, including compactness and\r\nthe L\\\"owenheim--Skolem theorems."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 209,
+                "commands": [
+                  "\""
+                ]
+              },
+              "literal": "the L\\\"owenheim--Skolem theorems."
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U12",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:210-224",
+      "discourse_role": "weak-semantic completeness with comprehension theories",
+      "concepts": [
+        "THEOREM.COMPLETENESS_WEAK_SECOND_ORDER",
+        "THEORY.COMPREHENSION",
+        "MODEL.RESTRICTION",
+        "MODEL.COUNTERMODEL",
+        "PROOF.NONPROVABILITY"
+      ],
+      "semantic_core": "Recover completeness for weak semantics and the minimal proof system; when a comprehension theory Delta is included, restrict models to Delta and derive Gamma union Delta proves A from its weak-semantic consequence, with nonprovability yielding a Delta-model of not A.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U12-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "210-224",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOn the other hand, if one is willing to give up the full second-order\r\nsemantics in terms of the weaker one, then the minimal second-order\r\n!!{derivation} system is complete for this semantics. In other words, if we\r\nread $\\Proves$ as ``proves in the minimal system'' and $\\Entails$ as\r\n``logically implies in the weaker semantics'', we can show that\r\nwhenever $\\Gamma \\Entails !A$ then $\\Gamma \\Proves !A$. If one wants\r\nto include specific comprehension axioms in the !!{derivation} system, one has\r\nto restrict the semantics to second-order structures that satisfy\r\nthese axioms: for example, if $\\Delta$ consists of a set of\r\ncomprehension axioms (possibly all of them), we have that if $\\Gamma\r\n\\cup \\Delta \\Entails !A$, then $\\Gamma \\cup \\Delta \\Proves !A$. In\r\nparticular, if $!A$ is not provable using the comprehension axioms we\r\nare considering, then there is a model of $\\lnot !A$ in which these\r\ncomprehension axioms nonetheless hold."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 214,
+                "commands": [
+                  "Proves",
+                  "Entails"
+                ]
+              },
+              "literal": "read $\\Proves$ as ``proves in the minimal system'' and $\\Entails$ as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 216,
+                "commands": [
+                  "Gamma",
+                  "Entails",
+                  "Proves"
+                ]
+              },
+              "literal": "whenever $\\Gamma \\Entails !A$ then $\\Gamma \\Proves !A$. If one wants"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 219,
+                "commands": [
+                  "Delta"
+                ]
+              },
+              "literal": "these axioms: for example, if $\\Delta$ consists of a set of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 220,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "comprehension axioms (possibly all of them), we have that if $\\Gamma"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 221,
+                "commands": [
+                  "cup",
+                  "Delta",
+                  "Entails",
+                  "Gamma",
+                  "Proves"
+                ]
+              },
+              "literal": "\\cup \\Delta \\Entails !A$, then $\\Gamma \\cup \\Delta \\Proves !A$. In"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 223,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "are considering, then there is a model of $\\lnot !A$ in which these"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 214,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Proves$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 214,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 216,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 216,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Proves !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": "220-221",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma\r\n\\cup \\Delta \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 221,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\cup \\Delta \\Proves !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 222,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 223,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U13",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:225-242",
+      "discourse_role": "many-sorted reduction of weak second-order logic",
+      "concepts": [
+        "TRANSLATION.MANY_SORTED",
+        "SORT.INDIVIDUAL",
+        "SORT.RELATION_ARITY",
+        "RELATION.HOLDS",
+        "LOGIC.EMBEDDING",
+        "SEMANTICS.WEAK"
+      ],
+      "semantic_core": "View weak second-order logic as many-sorted logic with one individual sort, one relation sort per arity, and built-in holding relations; combine this with the first-order embedding of many-sorted logic to expose weak second-order logic as first-order logic in typed disguise.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U13-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "225-242",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe easiest way to see that the completeness theorem holds for the\r\nweaker semantics is to think of second-order logic as a many-sorted\r\nlogic, as follows. One sort is interpreted as the ordinary\r\n``first-order'' !!{domain}, and then for each $k$ we have !!a{domain}\r\nof ``relations of arity $k$.'' We take the language to have built-in\r\nrelation symbols ``$\\Atom{\\Obj{true}_k}{R,x_1,\\dots,x_k}$'' which is\r\nmeant to assert that $R$ holds of $x_1$, \\dots,~$x_k$, where $R$ is a\r\nvariable of the sort ``$k$-ary relation'' and $x_1$, \\dots,~$x_k$ are\r\nobjects of the first-order sort.\r\n\r\nWith this identification, the weak second-order semantics is essentially\r\nthe usual semantics for many-sorted logic; and we have already\r\nobserved that many-sorted logic can be embedded in first-order logic.\r\nModulo the translations back and forth, then, the weaker conception of\r\nsecond-order logic is really a form of first-order logic in disguise,\r\nwhere the !!{domain} contains both ``objects'' and ``relations''\r\ngoverned by the appropriate axioms."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 231,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "dots"
+                ]
+              },
+              "literal": "relation symbols ``$\\Atom{\\Obj{true}_k}{R,x_1,\\dots,x_k}$'' which is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 232,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "meant to assert that $R$ holds of $x_1$, \\dots,~$x_k$, where $R$ is a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 233,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "variable of the sort ``$k$-ary relation'' and $x_1$, \\dots,~$x_k$ are"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 229,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 230,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 231,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj{true}_k}{R,x_1,\\dots,x_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$x_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$x_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 233,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 233,
+                "delimiter": "inline"
+              },
+              "literal": "$x_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0177.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 233,
+                "delimiter": "inline"
+              },
+              "literal": "$x_k$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0177-U14",
+      "source_locator": "content/first-order-logic/beyond/second-order-logic.tex:243-245",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the second-order logic section.",
+      "segments": [
+        {
+          "segment_id": "OLP0177-U14-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0177.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "243-245",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0177.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 244,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1|enumerate:3",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 103
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 102,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 107,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 109,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 115,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 140,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 148,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 244,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 106,
+      "ordered_math_segment_count": 103
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 14 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-245",
+    "formula_replay": "103 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "106 ordered structural lines retain all source command-bearing lines; 8 environment boundary events and 0 imports replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 tag-control source lines retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0177-SRC-01",
+      "status": "relation_application_uses_object_macro",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/beyond/second-order-logic.tex",
+        "lines": "54-56"
+      },
+      "original": "\\Obj{R}{t_1,\\dots,t_k}",
+      "rationale": "The passage names an atomic formula, but Obj typesets an object-language symbol and does not construct its argument application; the surrounding formulas use Atom for relation application.",
+      "independent_replay": "The Turkish witness independently uses \\Atom{R}{t_1,\\dots,t_k} at lines 53-55.",
+      "smallest_correction": "replace \\Obj{R}{t_1,\\dots,t_k} with \\Atom{R}{t_1,\\dots,t_k}",
+      "semantic_effect": "The frozen prose literal example has the wrong constructor/type even though the intended substitution operation is recoverable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/beyond/second-order-logic.tex",
+        "lines": "53-55",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0177-SRC-02",
+      "status": "undeclared_successor_notation_in_second_arithmetic_axiom",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/beyond/second-order-logic.tex",
+        "lines": "137-148"
+      },
+      "original": "\\lforall[x][\\lforall[y][(s(x) = s(y) \\lif x = y)]]",
+      "rationale": "The language immediately declares prime as its successor symbol, but the second axiom switches to an undeclared s; all later recursion also interprets prime.",
+      "independent_replay": "The Turkish witness independently writes $x' = y'$ at line 136.",
+      "smallest_correction": "replace s(x) and s(y) by x' and y', respectively",
+      "semantic_effect": "As frozen, the displayed axiom is not a sentence of the just-declared arithmetic signature unless an extra successor symbol is silently introduced.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/beyond/second-order-logic.tex",
+        "lines": "132-142",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

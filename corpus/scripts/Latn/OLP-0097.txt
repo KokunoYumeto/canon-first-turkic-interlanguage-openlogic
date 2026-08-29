@@ -1,0 +1,59 @@
+Bölim: Özdeşlik qa'de-lär-i men sağlamlıq
+
+1. ⁦FOL⁩ bölim kimlig-i ve sağlamlıq önerme-si
+Bu yalnız ⁦FOL⁩ üçün olan okuyucu bölim-i-dir; dəqiq fayl kimlig-i ⁦\olfileid{fol}{ntd}{sid}⁩-dir. Başlıq ⁦\usetoken{S}{identity}⁩ men sağlamlıq haqqındadır.
+Önerme belə-dir: ⁦$\eq$⁩ üçün özdeşlik qa'de-lär-i əlavə edil-en təbii türetim sistem-i sağlam-dır. Yəni bu qa'de-lär, boşaltıl-mağan fərz-lär-dən semantik olaraq çıx-mağan bir netice-ni türet-me-yə izin ver-mes.
+Qaynaq-da ⁦PL⁩ qol-u, məşq, məsələ, içə-alım, etiket, sitat, cədvəl yaki yardımçı nesne yoxdur; taslaq bunlar-nı icad et-mes.
+
+2. Özdeşlik kirgizme-si-niñ sağlamlığı
+İsbat özdeşlik kirgizme-si men başla-yar. ⁦$\eq[t][t]$⁩ biçim-i-ndə-ki hər formula keçerli-dir, çünkü hər ⁦$\Struct M$⁩ struktur-ı üçün ⁦$\Sat{M}{\eq[t][t]}$⁩ doğru-dur. Bu ağac-ıñ öncül-i yoxdur; özdeşlik kirgizme-si hər yapı-da yansıma doğru-su-nu qoruy-ar.
+⁦$t$⁩ qapalı terim olaraq qəbul edil-er: onda heç bir deyişken yoxdur. Bu səbəb men deyişken män-beriw-lär-i ⁦$\eq[t][t]$⁩ doğru-luq-ı-na təsir et-mes.
+Bu hal ⁦OLP0097-P01⁩ altında ⁦partially_proved⁩ qal-ar. Kirgizme hal-ı tam isbatlan-mış-dır; «qismən» sərhəd-i bütün önerme-də-ki ikinci çıxarma yön-ü-nüñ sonraki qaynaq qüsur-u-na aiddir.
+
+3. Basıl-an özdeşlik çıxarma ağac-ı ve buraxıl-an ters yön
+Son çıxarım ⁦\Elim{\eq}⁩ olsun. Birinci alt-türetim ⁦$\Gamma_1$⁩ fərz-lär-i-nden ⁦$\delta_1$⁩ yolu men ⁦$\eq[t_1][t_2]$⁩-ye var-ar. İkinci alt-türetim ⁦$\Gamma_2$⁩ fərz-lär-i-nden ⁦$\delta_2$⁩ yolu men ⁦$!A(t_1)$⁩-ye var-ar. ⁦\Elim{\eq}⁩ ikili çıxarım-ı bu iki öncül-den ⁦$!A(t_2)$⁩ netice-si-ni ver-er.
+Basıl-an ağac səkkiz isbat-komanda hadisə-si saxla-yar: iki ⁦\AxiomC⁩, üç ⁦\RightLabel⁩, iki ⁦\DeduceC⁩ ve bir ⁦\BinaryInfC⁩. Öncül qol-lar-ı ayrı qal-ar; ⁦$\Gamma_1$⁩ ile ⁦$\Gamma_2$⁩, yaxud ⁦$\delta_1$⁩ ile ⁦$\delta_2$⁩, yer dəyişdiril-mes.
+Qaynaq qüsur-u gizlen-mes. Önceki ⁦OLP-0096⁩ iki ilkin çıxarma yön-ü göster-er, amma burada yalnız ⁦$!A(t_1)$⁩-den ⁦$!A(t_2)$⁩-ye yön basıl-ar ve isbatlan-ar. Buna görə ⁦OLP0097-P01⁩ ⁦partially_proved⁩, ⁦OLP0097-P02⁩ isə ⁦implicit_symmetric_case_omitted⁩ qal-ar.
+Qeyd dəftər-i-nde-ki en kiçi düzetiş yalnız «ters qa'de eyni gerekçe men ⁦$t_1$⁩ ve ⁦$t_2$⁩ yer dəyişdiril-ip işlen-er» cümle-si-dir. Ona bağlı ⁦NORM.FORMULA.OLP0097.CORR01⁩ yazım-ı ⁦$\eq[t_1][t_2], !A(t_2) \Proves !A(t_1)$⁩-dir. Bu ⁦omitted_case_unproved⁩ yazım yetki-siz-dir, dondurulmuş qaynaq formula-sı deyil ve yeni basıl-an ağac yaki tamam isbat sayıl-mas.
+
+4. Özdeşlik çıxarma-sı-nıñ semantik sağlamlıq isbat-ı
+Basıl-an yön-də ⁦$\eq[t_1][t_2]$⁩ öncül-i boşaltıl-mağan ⁦$\Gamma_1$⁩ fərz-lär-i-nden, ⁦$!A(t_1)$⁩ öncül-i isə boşaltıl-mağan ⁦$\Gamma_2$⁩ fərz-lär-i-nden türetil-er. Göstəril-məli netice budur: ⁦$!A(t_2)$⁩, ⁦$\Gamma_1 \cup \Gamma_2$⁩ birləşim-i-nden semantik olaraq çıx-ar.
+⁦$\Sat{M}{\Gamma_1 \cup \Gamma_2}$⁩ olan hər ⁦$\Struct{M}$⁩ struktur-ı-nı al-alım. İnduksiya fərziyyə-si ⁦$\Sat{M}{!A(t_1)}$⁩ ve ⁦$\Sat{M}{\eq[t_1][t_2]}$⁩ ver-er. Özdeşlik semantika-sı-na görə bundan ⁦$\Value{t_1}{M} = \Value{t_2}{M}$⁩ çıx-ar.
+⁦$s$⁩ hər hansı deyişken män-beriw-i olsun ve ⁦$m = \Value{t_1}{M} = \Value{t_2}{M}$⁩ qoyul-sun. Tək qaynaq başvuru-su ⁦\olref[fol][syn][ext]{prop:ext-formulas}⁩ formula-lar-ıñ uzanım qa'de-si-ni ver-er. Ona görə ⁦$\Sat{M}{!A(t_1)}[s]$⁩, ⁦$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$⁩ ve ⁦$\Sat{M}{!A(t_2)}[s]$⁩ eyni doğru-luq değer-i-ni al-ar. ⁦$\Sat{M}{!A(t_1)}$⁩ doğru olduğu üçün ⁦$\Sat{M}{!A(t_2)}$⁩ də doğru-dur.
+Beləce basıl-an çıxarma yön-ü ⁦OLP0097-P01⁩ altında sağlam olaraq isbatlan-ar. ⁦OLP0097-P02⁩ üçün ters ağac qaynaq-da yoxdur; yalnız əvvəlki bir-cümle simmetri düzetiş-i açıq saxlan-ar. ⁦OLP0097-M01⁩ denetim-i ⁦verified_after_one_symmetric_coverage_repair⁩-dir: önerme doğru-dur, amma dondurulmuş İngiliz ve Türkçe mətn-lär yalnız bir çıxarma yön-ü-nü açıq isbatla-yar. Türkçe yalnız özet-bağlı şahid-dir ve düzetiş yetki-si yoxdur.
+
+5. Sənəd qapanış-ı
+Özdeşlik men sağlamlıq bölim-i burada bit-er. Qaynaq əvvəl isbat mühit-i-ni, sonra dəqiq ⁦\end{document}⁩ hadisə-si men sənəd-i bağla-yar. Bu beşinci birim yeni formula, qa'de, isbat, məşq, içə-alım, qol, başvuru yaki yardımçı nesne əlavə et-mes; yalnız 1-47 nömrəli qaynaq sıra-sı-nı tamamla-yar.
+
+Tam formula qayta-yazım:
+⁦$\eq$⁩
+⁦$\eq[t][t]$⁩
+⁦$\Struct M$⁩
+⁦$\Sat{M}{\eq[t][t]}$⁩
+⁦$t$⁩
+⁦$\Gamma_1$⁩
+⁦$\delta_1$⁩
+⁦$\eq[t_1][t_2]$⁩
+⁦$\Gamma_2$⁩
+⁦$\delta_2$⁩
+⁦$!A(t_1)$⁩
+⁦$!A(t_2)$⁩
+⁦$\eq[t_1][t_2]$⁩
+⁦$!A(t_1)$⁩
+⁦$\Gamma_1$⁩
+⁦$\Gamma_2$⁩
+⁦$!A(t_2)$⁩
+⁦$\Gamma_1 \cup \Gamma_2$⁩
+⁦$\Struct{M}$⁩
+⁦$\Sat{M}{\Gamma_1 \cup
+  \Gamma_2}$⁩
+⁦$\Sat{M}{!A(t_1)}$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Value{t_1}{M} = \Value{t_2}{M}$⁩
+⁦$s$⁩
+⁦$m = \Value{t_1}{M} = \Value{t_2}{M}$⁩
+⁦$\Sat{M}{!A(t_1)}[s]$⁩
+⁦$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$⁩
+⁦$\Sat{M}{!A(t_2)}[s]$⁩
+⁦$\Sat{M}{!A(t_1)}$⁩
+⁦$\Sat{M}{!A(t_2)}$⁩

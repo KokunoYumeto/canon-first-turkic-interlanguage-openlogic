@@ -1,0 +1,100 @@
+Bölim: Aksiomatik türetim
+
+1. Ortaq bölim kimligi ve başlıq
+Bu ortaq bölim iki file kimlik-i-ni saqla-yar. Exact branch şöyledir:
+⁦\iftag{FOL}
+      {\olfileid{fol}{prf}{axd}}
+      {\olfileid{pl}{prf}{axd}}⁩
+⁦FOL⁩ aktiv bolsa kimlik ⁦fol/prf/axd⁩, başqa halda ⁦pl/prf/axd⁩ bol-ar. Eki lane-da da başlıq ‘Aksiomatik türetim’-dir. Branch ve eki kimlik exact source-role audit-te ayrı saqlan-ar.
+
+2. Aksiomatik türetim-niñ ta'rif-i
+Frozen qaynaq exact ⁦Axiomatic derivations are the oldest and simplest logical derivation systems. Its derivations are simply sequences of sentences.⁩ dep sistem men türetim obyekt-i-ni qarıştır-ar ve çoğul başlıq-dan sonra tekil iyelik qullan-ar. En kiçi reader düzetişi exact ⁦Axiomatic derivation systems are the oldest and simplest logical derivation systems. Their derivations are simply sequences of sentences.⁩ oqılışı-dır. Demek, aksiomatik türetim sistem-lär-i en eski ve en sade mantıqsəl türetim sistem-lär-i-dir; onların türetim-lär-i cümle dizim-lär-i-dir.
+Bir cümle dizim-i doğru türetim sayıl-ar eger onda-kı her ⁦$!A$⁩ şu üç şart-dan birini öde-se: (1) ⁦$!A$⁩ bir aksiom-dır; (2) ⁦$!A$⁩, beril-gen ⁦$\Gamma$⁩ cümle toplam-ı-nıñ bir element-i-dir; yaki (3) ⁦$!A$⁩ bir çıqarım qa'desi bilen haqlılaşdırıl-ğan-dır. Üç şert-niñ sıra-sı ve ayrılığı source enumerate quruluş-u-da exact qal-ar.
+
+3. Aksiom sxema-lar-ı
+Bir ⁦$!A$⁩-nıñ aksiom bol-uw-u üçün o, sabit cümle sxema-lar-ı-dan biriniñ forması-na uyğun kel-meli. Sağlam ve tam türetim sistem-i ber-en köp aksiom sxema toplam-ı bar. Frozen ortaq PL/FOL qaynaq bunu yalnız exact ⁦for first-order logic⁩ dep yaza-dı. Bounded reader oqılışı branch-e bağlı-dır: ⁦FOL → first-order logic; PL → propositional logic⁩. Türkçe bu ayrım üçün yalnız witness-only kontrast-dır.
+Bağlağıç-lar-a görä qurul-ğan ortaq sxema-lar-dan üç-ü exact şöyledir:
+⁦\[
+!A \lif (!B \lif !A) \qquad !B \lif (!B \lor !C) \qquad (!B \land !C) \lif !B
+\]⁩
+Bunlar sırası bilen şartlı, ayrım ve konjunksiya üçün yayğın aksiom-lar-dır. Bəzi sistem-lär aksiom say-ı-nı en aza endir-mek ister; başlanğıç bağlağıç-lar uyğun seçil-se, tek aksiom-lı sistem de mümkün-dür.
+
+4. Çıqarım qa'desi ve modus ponens
+Çıqarım qa'desi, türetim-de bir cümle-niñ haqlı bol-uw-u üçün yetərli şart ber-en şertli bildirim-dir. Modus ponens en yayğın qa'de-lär-den biri-dir: eger ⁦$!A$⁩ ve ⁦$!A \lif !B$⁩ artıq haqlılaşdırıl-ğan bolsa, ⁦$!B$⁩ de haqlılaşdırıl-ar. Başqa söz bilen, türetim-de ⁦$!B$⁩ yazıl-ğan satır doğru-dır eger bə'zi ⁦$!A$⁩ üçün hem ⁦$!A$⁩, hem ⁦$!A \lif !B$⁩ on-dan əvvəlki satır-lar-da körün-se. Bu draft qa'de-ge əlavə hal yaki yeni ispat addım-ı qos-may-dı.
+
+5. Aksiomatik türetile-bil-üw ve teorem-lik
+⁦$\Gamma \Proves !A$⁩-nıñ niyet edil-gen oqılışı şöyledir: son satır-ı ⁦$!A$⁩ bol-ğan bir türetim bar ve şart (2) men qullanıl-ğan her premisa ⁦$\Gamma$⁩-dan alın-ar; eşdeger olaraq qullanıl-ğan premisa toplam-ı ⁦$\Gamma$⁩-nıñ sonlu alt-toplam-ı-dır. Frozen qaynaq bunun ornı-na exact ⁦and $\Gamma$ is taken as the set of sentences in that derivation which are justified by (2) above⁩ dep ⁦$\Gamma$⁩-nı tam olaraq qullanıl-ğan toplam-ga eşit qıl-ar. Bu exact oqılış audit-te qal-ar; alt-toplam düzetiş-i yalnız bounded reader disposition-dır.
+Qaynaq həm exact ⁦the sentence $!A$ as its last formula⁩ dey-ip cümle dizim-i tip-i-ni formula adı-na sürüşdür-er. En kiçi reader oqılışı ‘son cümle’ yaki ‘son satır’-dır. ⁦$!A$⁩, ⁦$\Gamma$⁩ boş bol-ğan bir türetim-ge iye bolsa teorem-dir; onda her cümle (1) aksiom şert-i yaki (3) qa'de şert-i bilen haqlılaşdırıl-ar. Qaynaq bundan sonra yalnız şu teorem üçün nümunə türetim elan et-er: ⁦$\Proves !A  \lif (!B \lif (!B \lor !A))$⁩.
+
+6. Exact üç-satır-lı aksiomatik türetim
+Qaynaq türetim-i exact üç satır ve bu sıra-da ber-er; draft satır yaki formula qos-may-dı:
+⁦\begin{derivation}
+  1. & $!B \lif (!B \lor !A)$ \\
+  2. & $(!B \lif (!B \lor !A)) \lif (!A  \lif (!B \lif (!B \lor !A)))$\\
+  3. & $!A  \lif (!B \lif (!B \lor !A))$
+\end{derivation}⁩
+Environment sınır-lar-ı, üç ordinal satır, spacing ve formula literal-lär-i exact source-role audit-te ayrıca byte-bağlı-dır.
+
+7. Üç satır-nıñ beril-gen haqlılaşdırıw-ı
+Satır 1, ⁦$!A \lif (!A \lor !B)$⁩ aksiom forması-nıñ ⁦$!A$⁩ ve ⁦$!B$⁩ rollar-ı ters çevril-gen nümunä-si-dir. Satır 2, ⁦$!A \lif (!B \lif !A)$⁩ aksiom forması-na uyğun-dır; ona görä ilk eki satır aksiom men haqlı-dır. Satır 3-ni ⁦$!D$⁩, satır 1-ni ⁦$!C$⁩ dep qısqart-saq, satır 2 ⁦$!C \lif !D$⁩ forması-na kel-er; modus ponens satır 3-ni ber-er. Burada ⁦$!C$⁩ exact ⁦$!B \lif (!B \lor !A)$⁩-dır. Bu, qaynaq-da beril-gen haqlılaşdırıw-dır; draft başqa lemma yaki addım icad et-mes.
+
+8. Tutarsızlıq ve partlaw
+Bir ⁦$\Gamma$⁩ toplam-ı tam ve tek ⁦$\Gamma \Proves \lfalse$⁩ bolsa tutarsız-dır. Tam aksiom sistem-i her ⁦$!A$⁩ üçün ⁦$\lfalse \lif !A$⁩-nı da isbatlay-ar. Ona görä ⁦$\Gamma$⁩ tutarsız bolsa, her ⁦$!A$⁩ üçün ⁦$\Gamma \Proves !A$⁩; bu, tutarsız premisa toplam-ı-dan her cümle-niñ çıqa-bil-üw netice-si-dir.
+
+9. Tarih ve metod baxım-ı
+Mantıq üçün aksiomatik türetim sistem-lär-i-ni ilk olaraq Gottlob Frege 1879-da ⁦Begriffsschrift⁩ eser-i-də ber-di; buna görä o eser çox vaxt modern mantıq-nıñ ilk eser-i sayıl-ar. Alfred North Whitehead men Bertrand Russell onları ⁦Principia Mathematica⁩-da, David Hilbert men talaba-lar-ı ise 1920-lär-də inkişaf etdir-di. Buna görä bu sistem-lär ‘Frege sistem-lär-i’ yaki ‘Hilbert sistem-lär-i’ dep atal-ar.
+Onlar ayrı mantıq-lar üçün aksiomatik sistem tap-uw-da çevik-dir. Türetim-lär-iñ quruluş-u sade ve çıqarım qa'de-lär-i yalnız bir yaki eki bol-ğanı üçün sistem-lär haqqında metateorik ispat-lar nisbətən asan-dır. Amma praktikada ispat tap-uw ve yaz-uw çox qıyın-dır.
+
+10. Bölim-niñ tamamı
+Qaynaq bu yerde exact ⁦\end{document}⁩ bilen document mühit-i-ni yap-ar. Bu son unit yeni mantıq iddia-sı, aksiom, qa'de, misal yaki ispat qos-may-dı; yalnız bölim terminatsiyası-nı exact source replay-ge bağla-yar.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦\[
+!A \lif (!B \lif !A) \qquad !B \lif (!B \lor !C) \qquad (!B \land !C) \lif !B
+\]⁩
+⁦$\lif$⁩
+⁦$\lor$⁩
+⁦$\land$⁩
+⁦$!A$⁩
+⁦$!A \lif
+!B$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\Proves$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Proves
+!A  \lif (!B \lif (!B \lor !A))$⁩
+⁦$!B \lif (!B \lor !A)$⁩
+⁦$(!B \lif (!B \lor !A)) \lif (!A  \lif (!B \lif (!B \lor !A)))$⁩
+⁦$!A  \lif (!B \lif (!B \lor !A))$⁩
+⁦$!A \lif (!A
+\lor !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif (!B \lif !A)$⁩
+⁦$!D$⁩
+⁦$!C \lif !D$⁩
+⁦$!C$⁩
+⁦$!B \lif (!B \lor !A)$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves \lfalse$⁩
+⁦$\lfalse \lif !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A$⁩

@@ -1,0 +1,2561 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0329",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/second-order-logic/syntax-and-semantics/inf-count.tex",
+    "source_sha256": "05941ff3223be4d1e2085b995ead321b0ac32c4e70ea95a76a5cb2f48c5a526c",
+    "source_bytes": 5628,
+    "manifest_source_lines": 134,
+    "numbered_source_span": "1-133; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/second-order-logic/syntax-and-semantics/inf-count.tex",
+    "turkish_sha256": "f7ac7ad2c10dbdcad55953652b89373adbd4961b86d45d3e9ea6de5eca8f2c8a",
+    "turkish_bytes": 6196,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0329-U01",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:1-13",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "CARDINALITY.INFINITE",
+        "SET.ENUMERABLE"
+      ],
+      "semantic_core": "Open second-order descriptions of infinite and enumerable domains.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-13",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: second-order-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: size-of-domain\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sol}{syn}{siz}\r\n\r\n\\olsection{Describing Infinite and \\usetoken{S}{enumerable}\r\n  \\usetoken{P}{domain}}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{sol}{syn}{siz}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{Describing Infinite and \\usetoken{S}{enumerable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "usetoken"
+                ]
+              },
+              "literal": "  \\usetoken{P}{domain}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U02",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:14-42",
+      "discourse_role": "expressing infinity and finiteness",
+      "concepts": [
+        "CARDINALITY.DEDEKIND_INFINITE",
+        "FUNCTION.INJECTIVE",
+        "FUNCTION.SURJECTIVE",
+        "LOGIC.SECOND_ORDER",
+        "LOGIC.FIRST_ORDER"
+      ],
+      "semantic_core": "Use a non-surjective self-injection to characterize Dedekind infinity, existentially quantify the function in pure second-order logic, define Fin as its negation, and contrast first-order expressibility.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "14-42",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "A set~$M$ is (Dedekind) infinite iff there is !!a{injective} function~$f\\colon M\r\n\\to M$ which is not !!{surjective}, i.e., with $\\ran{f} \\neq M$. In\r\nfirst-order logic, we can consider a one-place !!{function}~$f$ and\r\nsay that the function~$\\Assign{f}{M}$ assigned to it in\r\n!!a{structure}~$\\Struct{M}$ is !!{injective} and $\\ran{f} \\neq\r\n\\Domain{M}$:\r\n\\[\r\n\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\to \\eq[x][y])]] \\land\r\n\\lexists[y][\\lforall[x][\\eq/[y][f(x)]]].\r\n\\]\r\nIf $\\Struct{M}$ satisfies this !!{sentence}, $\\Assign{f}{M}:\r\n\\Domain{M} \\to \\Domain{M}$ is !!{injective}, and so $\\Domain{M}$ must\r\nbe infinite. If $\\Domain{M}$ is infinite, and hence such a function\r\nexists, we can let $\\Assign{f}{M}$ be that function and $\\Struct{M}$\r\nwill satisfy the !!{sentence}.  However, this requires that our language\r\ncontains the non-logical symbol~$f$ which we use for this purpose. In\r\nsecond-order logic, we can simply say that such a function\r\n\\emph{exists}. This no-longer requires~$f$, and we obtain the\r\n!!{sentence} in pure second-order logic\r\n\\[\r\n\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]\r\n      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])].\r\n\\]\r\n$\\Sat{M}{\\fn{Inf}}$ iff $\\Domain{M}$ is infinite.  We can then define\r\n$\\fn{Fin} \\ident \\lnot \\fn{Inf}$; $\\Sat{M}{\\fn{Fin}}$ iff $\\Domain{M}$\r\nis finite. No single !!{sentence} of pure first-order logic can\r\nexpress that the !!{domain} is infinite although an infinite set of\r\nthem can. There is no set of !!{sentence}s of pure first-order logic\r\nthat is satisfied in !!a{structure} iff its domain is finite."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "colon"
+                ]
+              },
+              "literal": "A set~$M$ is (Dedekind) infinite iff there is !!a{injective} function~$f\\colon M"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "to",
+                  "ran",
+                  "neq"
+                ]
+              },
+              "literal": "\\to M$ which is not !!{surjective}, i.e., with $\\ran{f} \\neq M$. In"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Assign"
+                ]
+              },
+              "literal": "say that the function~$\\Assign{f}{M}$ assigned to it in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Struct",
+                  "ran",
+                  "neq"
+                ]
+              },
+              "literal": "!!a{structure}~$\\Struct{M}$ is !!{injective} and $\\ran{f} \\neq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "\\Domain{M}$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "to",
+                  "land"
+                ]
+              },
+              "literal": "\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\to \\eq[x][y])]] \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "lexists",
+                  "lforall",
+                  "eq"
+                ]
+              },
+              "literal": "\\lexists[y][\\lforall[x][\\eq/[y][f(x)]]]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Struct",
+                  "Assign"
+                ]
+              },
+              "literal": "If $\\Struct{M}$ satisfies this !!{sentence}, $\\Assign{f}{M}:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "Domain",
+                  "to"
+                ]
+              },
+              "literal": "\\Domain{M} \\to \\Domain{M}$ is !!{injective}, and so $\\Domain{M}$ must"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "be infinite. If $\\Domain{M}$ is infinite, and hence such a function"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Assign",
+                  "Struct"
+                ]
+              },
+              "literal": "exists, we can let $\\Assign{f}{M}$ be that function and $\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{exists}. This no-longer requires~$f$, and we obtain the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lexists",
+                  "lforall",
+                  "eq"
+                ]
+              },
+              "literal": "\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "lif",
+                  "eq",
+                  "land",
+                  "lexists",
+                  "lforall"
+                ]
+              },
+              "literal": "      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Sat",
+                  "fn",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$ iff $\\Domain{M}$ is infinite.  We can then define"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lnot",
+                  "Sat",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\fn{Fin} \\ident \\lnot \\fn{Inf}$; $\\Sat{M}{\\fn{Fin}}$ iff $\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "14-15",
+                "delimiter": "inline"
+              },
+              "literal": "$f\\colon M\r\n\\to M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ran{f} \\neq M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{f}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "18-19",
+                "delimiter": "inline"
+              },
+              "literal": "$\\ran{f} \\neq\r\n\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "20-23",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lforall[x][\\lforall[y][(\\eq[f(x)][f(y)] \\to \\eq[x][y])]] \\land\r\n\\lexists[y][\\lforall[x][\\eq/[y][f(x)]]].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "24-25",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{f}{M}:\r\n\\Domain{M} \\to \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{f}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "33-36",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]\r\n      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fin} \\ident \\lnot \\fn{Inf}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Fin}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U03",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:43-57",
+      "discourse_role": "infinity characterization proof",
+      "concepts": [
+        "CARDINALITY.INFINITE",
+        "SEMANTICS.SATISFACTION",
+        "ASSIGNMENT.FUNCTION"
+      ],
+      "semantic_core": "Show that satisfaction of Inf supplies a non-surjective injected assignment and conversely that any such self-map yields a satisfying function-variable assignment.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "43-57",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n$\\Sat{M}{\\fn{Inf}}$ iff $\\Domain{M}$ is infinite.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n$\\Sat{M}{\\fn{Inf}}$ iff\r\n  $\\Sat{M}{\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)] \\lif \\eq[x][y])]]\r\n    \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]]}[s]$ for\r\n  some~$s$. If it does, $s(u)$ is !!a{injective} function, and some $y\r\n  \\in \\Domain{M}$ is not in the range of~$s(u)$. Conversely, if there\r\n  is !!a{injective} $f\\colon \\Domain{M} \\to \\Domain{M}$ with $\\ran{f}\r\n  \\neq \\Domain{M}$, then $s(u) = f$ is such a variable\r\n  assignment.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "Sat",
+                  "fn",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$ iff $\\Domain{M}$ is infinite."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Sat",
+                  "fn"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "eq",
+                  "lif"
+                ]
+              },
+              "literal": "  $\\Sat{M}{\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)] \\lif \\eq[x][y])]]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "land",
+                  "lexists",
+                  "lforall",
+                  "eq"
+                ]
+              },
+              "literal": "    \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]]}[s]$ for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\in \\Domain{M}$ is not in the range of~$s(u)$. Conversely, if there"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "colon",
+                  "Domain",
+                  "to",
+                  "ran"
+                ]
+              },
+              "literal": "  is !!a{injective} $f\\colon \\Domain{M} \\to \\Domain{M}$ with $\\ran{f}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "neq",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\neq \\Domain{M}$, then $s(u) = f$ is such a variable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Inf}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "50-51",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)] \\lif \\eq[x][y])]]\r\n    \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]]}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$s(u)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "52-53",
+                "delimiter": "inline"
+              },
+              "literal": "$y\r\n  \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$s(u)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$f\\colon \\Domain{M} \\to \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "54-55",
+                "delimiter": "inline"
+              },
+              "literal": "$\\ran{f}\r\n  \\neq \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$s(u) = f$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U04",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:58-79",
+      "discourse_role": "orbit characterization of enumerability",
+      "concepts": [
+        "SET.ENUMERABLE",
+        "FUNCTION.ITERATION",
+        "SET.INDUCTIVE_CLOSURE",
+        "FORMULA.SECOND_ORDER"
+      ],
+      "semantic_core": "Characterize a nonempty enumerable set by an element z and a self-map whose iterated orbit covers the set, then express this by saying every subset containing z and closed under the map is universal.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "58-79",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nA set $M$ is !!{enumerable} if there is an enumeration\r\n\\[\r\nm_0, m_1, m_2, \\dots\r\n\\]\r\nof its !!{element}s (without repetitions but possibly finite).  Such an enumeration exists\r\niff there is !!a{element} $z \\in M$ and a function $f\\colon M \\to M$\r\nsuch that $z$, $f(z)$, $f(f(z))$, \\dots, are all the !!{element}s of~$M$. For\r\nif the enumeration exists, $z = m_0$ and $f(m_k) = m_{k+1}$ (or\r\n$f(m_k) = m_k$ if $m_k$ is the last !!{element} of the enumeration)\r\nare the requisite !!{element} and function. On the other hand, if such\r\na $z$ and $f$ exist, then $z$, $f(z)$, $f(f(z))$, \\dots, is an\r\nenumeration of~$M$, and $M$ is !!{enumerable}.  We can express the\r\nexistence of $z$ and~$f$ in second-order logic to produce a\r\n!!{sentence} true in !!a{structure} iff the !!{structure} is\r\n!!{enumerable}:\r\n\\[\r\n\\fn{Count} \\ident\r\n\\lexists[z][\\lexists[u][\\lforall[X][((X(z) \\land\r\n      \\lforall[x][(X(x) \\lif X(u(x)))]) \\lif \\lforall[x][X(x)])]]]\r\n\\]\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "m_0, m_1, m_2, \\dots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "in",
+                  "colon",
+                  "to"
+                ]
+              },
+              "literal": "iff there is !!a{element} $z \\in M$ and a function $f\\colon M \\to M$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "such that $z$, $f(z)$, $f(f(z))$, \\dots, are all the !!{element}s of~$M$. For"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "a $z$ and $f$ exist, then $z$, $f(z)$, $f(f(z))$, \\dots, is an"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "fn",
+                  "ident"
+                ]
+              },
+              "literal": "\\fn{Count} \\ident"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "lexists",
+                  "lforall",
+                  "land"
+                ]
+              },
+              "literal": "\\lexists[z][\\lexists[u][\\lforall[X][((X(z) \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "      \\lforall[x][(X(x) \\lif X(u(x)))]) \\lif \\lforall[x][X(x)])]]]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": "60-62",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nm_0, m_1, m_2, \\dots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$z \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$f\\colon M \\to M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$f(z)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$f(f(z))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$z = m_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$f(m_k) = m_{k+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$f(m_k) = m_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$m_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$f(z)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$f(f(z))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": "74-78",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Count} \\ident\r\n\\lexists[z][\\lexists[u][\\lforall[X][((X(z) \\land\r\n      \\lforall[x][(X(x) \\lif X(u(x)))]) \\lif \\lforall[x][X(x)])]]]\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U05",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:80-83",
+      "discourse_role": "enumerable-domain proposition",
+      "concepts": [
+        "SET.ENUMERABLE",
+        "SEMANTICS.SATISFACTION"
+      ],
+      "semantic_core": "State that Count holds exactly in structures with enumerable domains.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "80-83",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{prop}\r\n$\\Sat{M}{\\fn{Count}}$ iff $\\Domain{M}$ is !!{enumerable}.\r\n\\end{prop}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "Sat",
+                  "fn",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\fn{Count}}$ iff $\\Domain{M}$ is !!{enumerable}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Count}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U06",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:84-103",
+      "discourse_role": "forward enumerable-domain proof",
+      "concepts": [
+        "PROOF.CONSTRUCTION",
+        "SET.ENUMERABLE",
+        "FUNCTION.ITERATION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Build the orbit function from a repetition-free enumeration and prove every subset containing its first element and closed under the function is the full domain, while retaining the omitted final-element self-map and M name collision.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-103",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{proof}\r\nSuppose $\\Domain{M}$ is !!{enumerable}, and let $m_0$, $m_1$, \\dots, be an\r\nenumeration. By removing repetitions we can guarantee that no $m_k$\r\nappears twice. Define $f(m_k) = m_{k+1}$ and let $s(z) = m_0$ and\r\n$s(u) = f$. We show that\r\n\\[\r\n\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)])]}[s]\r\n\\]\r\nSuppose $M \\subseteq \\Domain{M}$ is arbitrary. Suppose further that\r\n$\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif\r\nX(u(x)))])}[\\Subst{s}{M}{X}]$. Then $\\Subst{s}{M}{X}(z) \\in M$ and\r\nwhenever $x \\in M$, also $(\\Subst{s}{M}{X}(u))(x) \\in M$. In other\r\nwords, since $\\varAssign{\\Subst{s}{M}{X}}{s}{X}$, $m_0 \\in M$ and if\r\n$x \\in M$ then $f(x) \\in M$, so $m_0 \\in M$, $m_1 = f(m_0) \\in M$,\r\n$m_2 = f(f(m_0)) \\in M$, etc. Thus, $M = \\Domain{M}$, and so\r\n$\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$. Since $M \\subseteq\r\n\\Domain{M}$ was arbitrary, we are done:\r\n$\\Sat{M}{\\fn{Count}}$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "Domain",
+                  "dots"
+                ]
+              },
+              "literal": "Suppose $\\Domain{M}$ is !!{enumerable}, and let $m_0$, $m_1$, \\dots, be an"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "    \\lif \\lforall[x][X(x)])]}[s]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "subseteq",
+                  "Domain"
+                ]
+              },
+              "literal": "Suppose $M \\subseteq \\Domain{M}$ is arbitrary. Suppose further that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "Sat",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "$\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "Subst",
+                  "in"
+                ]
+              },
+              "literal": "X(u(x)))])}[\\Subst{s}{M}{X}]$. Then $\\Subst{s}{M}{X}(z) \\in M$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "in",
+                  "Subst"
+                ]
+              },
+              "literal": "whenever $x \\in M$, also $(\\Subst{s}{M}{X}(u))(x) \\in M$. In other"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "varAssign",
+                  "Subst",
+                  "in"
+                ]
+              },
+              "literal": "words, since $\\varAssign{\\Subst{s}{M}{X}}{s}{X}$, $m_0 \\in M$ and if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "in"
+                ]
+              },
+              "literal": "$x \\in M$ then $f(x) \\in M$, so $m_0 \\in M$, $m_1 = f(m_0) \\in M$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "$m_2 = f(f(m_0)) \\in M$, etc. Thus, $M = \\Domain{M}$, and so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "Subst",
+                  "subseteq"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$. Since $M \\subseteq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "\\Domain{M}$ was arbitrary, we are done:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "Sat",
+                  "fn"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\fn{Count}}$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$m_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$m_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$m_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$f(m_k) = m_{k+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$s(z) = m_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$s(u) = f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": "89-92",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)])]}[s]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\subseteq \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": "94-95",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif\r\nX(u(x)))])}[\\Subst{s}{M}{X}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{s}{M}{X}(z) \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\Subst{s}{M}{X}(u))(x) \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\varAssign{\\Subst{s}{M}{X}}{s}{X}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$m_0 \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$m_0 \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$m_1 = f(m_0) \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$m_2 = f(f(m_0)) \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$M = \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": "100-101",
+                "delimiter": "inline"
+              },
+              "literal": "$M \\subseteq\r\n\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Count}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0329-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0329-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0329-U07",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:104-123",
+      "discourse_role": "reverse enumerable-domain proof",
+      "concepts": [
+        "PROOF.CONVERSE",
+        "SET.ENUMERABLE",
+        "SET.ORBIT",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "From a satisfying z and u assignment form their orbit, use the universal second-order condition to identify it with the domain, and infer enumerability, retaining the structure/subset M collision.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "104-123",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "Now assume that $\\Sat{M}{\\fn{Count}}$, i.e., \r\n\\[\r\n\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)])]}[s]\r\n\\]\r\nfor some~$s$. Let $m = s(z)$ and $f = s(u)$ and consider $M = \\{m,\r\nf(m), f(f(m)), \\dots\\}$. $M$ so defined is clearly !!{enumerable}.\r\nThen\r\n\\[\r\n\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)]}[\\Subst{s}{M}{X}]\r\n\\]\r\nby assumption. Also, $\\Sat{M}{X(z)}[\\Subst{s}{M}{X}]$ since $M \\ni m =\r\n\\Subst{s}{M}{X}(z)$, and also $\\Sat{M}{\\lforall[x][(X(x) \\lif\r\nX(u(x)))]}[\\Subst{s}{M}{X}]$ since whenever $x \\in M$ also $f(x) \\in\r\nM$. So, since both antecedent and conditional are satisfied, the\r\nconsequent must also be: $\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$. But that\r\nmeans that $M = \\Domain{M}$, and so $\\Domain{M}$ is !!{enumerable}\r\nsince $M$ is, by definition.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "Sat",
+                  "fn"
+                ]
+              },
+              "literal": "Now assume that $\\Sat{M}{\\fn{Count}}$, i.e., "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "    \\lif \\lforall[x][X(x)])]}[s]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "{"
+                ]
+              },
+              "literal": "for some~$s$. Let $m = s(z)$ and $f = s(u)$ and consider $M = \\{m,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "dots",
+                  "}"
+                ]
+              },
+              "literal": "f(m), f(f(m)), \\dots\\}$. $M$ so defined is clearly !!{enumerable}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "Sat",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "lif",
+                  "lforall",
+                  "Subst"
+                ]
+              },
+              "literal": "    \\lif \\lforall[x][X(x)]}[\\Subst{s}{M}{X}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "Sat",
+                  "Subst",
+                  "ni"
+                ]
+              },
+              "literal": "by assumption. Also, $\\Sat{M}{X(z)}[\\Subst{s}{M}{X}]$ since $M \\ni m ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "Subst",
+                  "Sat",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\Subst{s}{M}{X}(z)$, and also $\\Sat{M}{\\lforall[x][(X(x) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "Subst",
+                  "in"
+                ]
+              },
+              "literal": "X(u(x)))]}[\\Subst{s}{M}{X}]$ since whenever $x \\in M$ also $f(x) \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "Subst"
+                ]
+              },
+              "literal": "consequent must also be: $\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$. But that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "means that $M = \\Domain{M}$, and so $\\Domain{M}$ is !!{enumerable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\fn{Count}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": "105-108",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Sat{M}{\\lforall[X][((X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)])]}[s]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$m = s(z)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$f = s(u)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": "109-110",
+                "delimiter": "inline"
+              },
+              "literal": "$M = \\{m,\r\nf(m), f(f(m)), \\dots\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": "112-115",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Sat{M}{(X(z) \\land \\lforall[x][(X(x) \\lif X(u(x)))])\r\n    \\lif \\lforall[x][X(x)]}[\\Subst{s}{M}{X}]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{X(z)}[\\Subst{s}{M}{X}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": "116-117",
+                "delimiter": "inline"
+              },
+              "literal": "$M \\ni m =\r\n\\Subst{s}{M}{X}(z)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": "117-118",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][(X(x) \\lif\r\nX(u(x)))]}[\\Subst{s}{M}{X}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 118,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": "118-119",
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) \\in\r\nM$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 120,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][X(x)]}[\\Subst{s}{M}{X}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 121,
+                "delimiter": "inline"
+              },
+              "literal": "$M = \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 121,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 122,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0329-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0329-U08",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:124-130",
+      "discourse_role": "denumerability problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "SET.DENUMERABLE",
+        "CARDINALITY.INFINITE"
+      ],
+      "semantic_core": "Ask the reader to combine infinity with Count and then modify Count to express denumerability directly.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U08-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "124-130",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nThe !!{sentence} $\\fn{Inf} \\land \\fn{Count}$ is true in all and only\r\n!!{denumerable} domains.  Adjust the definition of $\\fn{Count}$ so\r\nthat it becomes a different !!{sentence} that directly expresses that\r\nthe domain is !!{denumerable}, and prove that it does.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "fn",
+                  "land"
+                ]
+              },
+              "literal": "The !!{sentence} $\\fn{Inf} \\land \\fn{Count}$ is true in all and only"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "!!{denumerable} domains.  Adjust the definition of $\\fn{Count}$ so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 126,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Inf} \\land \\fn{Count}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0329.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 127,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Count}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0329-U09",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/inf-count.tex:131-133",
+      "discourse_role": "section close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0329-U09-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0329.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "131-133",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0329.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 9 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-133",
+    "formula_replay": "100 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "88 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0329-SRC-01",
+      "status": "finite_enumeration_orbit_function_undefined_at_last_element",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/syntax-and-semantics/inf-count.tex",
+        "lines": "84-88"
+      },
+      "original": "Define f(m_k)=m_{k+1} after allowing the enumeration to be finite",
+      "rationale": "For a finite enumeration there is no m_{k+1} after the last element, although the preceding informal characterization explicitly maps the final element to itself.",
+      "independent_replay": "Turkish lines 87-92 independently adds that the last element maps to itself in the finite case.",
+      "smallest_correction": "add f(m_k)=m_k when m_k is the final enumerated element",
+      "semantic_effect": "The forward proof does not define a total self-map on finite nonempty domains as written.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/syntax-and-semantics/inf-count.tex",
+        "lines": "87-92",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0329-SRC-02",
+      "status": "subset_M_shadows_structure_M_through_enumerability_proof",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/syntax-and-semantics/inf-count.tex",
+        "lines": "93-121"
+      },
+      "original": "Suppose M subseteq Domain{M}; then evaluate Sat{M} and Subst{s}{M}{X}",
+      "rationale": "The same M denotes both the ambient structure and an arbitrary subset or orbit. This makes Domain{M}, Sat{M}, and the final equality M=Domain{M} type-ambiguous under literal variable binding.",
+      "independent_replay": "Turkish lines 96-124 retains the same M collision.",
+      "smallest_correction": "rename the arbitrary subset or orbit to N throughout both directions",
+      "semantic_effect": "The proof idea is recoverable, but the frozen assignment semantics is not type-stable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/syntax-and-semantics/inf-count.tex",
+        "lines": "96-124",
+        "status": "same_collision_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

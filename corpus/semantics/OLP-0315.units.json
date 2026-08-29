@@ -1,0 +1,3278 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0315",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex",
+    "source_sha256": "eeedd9cfee28ead98ba638711d797b37b8a1069af1c2a5ffb6c1427572651114",
+    "source_bytes": 5764,
+    "manifest_source_lines": 129,
+    "numbered_source_span": "1-128; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex",
+    "turkish_sha256": "ad268aa00e6e53b281f4359d65701c4299ea69d0c9c893b37a1bb3c5f8e67164",
+    "turkish_bytes": 6143,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent non-authoritative contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0315-U01",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.FIRST_INCOMPLETENESS"
+      ],
+      "semantic_core": "Open the first incompleteness theorem section.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: incompleteness-provability\r\n% Section: first-incompleteness-thm\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{inp}{1in}\r\n\r\n\\olsection{The First Incompleteness Theorem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olfileid{inc}{inp}{1in}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olsection{The First Incompleteness Theorem}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U02",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:12-29",
+      "discourse_role": "effective theories and proof-code relation",
+      "proof_disposition": "expository_setup",
+      "concepts": [
+        "THEORY.AXIOMATIZABLE",
+        "THEORY.Q",
+        "PROOF.PREDICATE",
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "HISTORY.GOEDEL"
+      ],
+      "semantic_core": "Fix a computably axiomatized extension T of Q, describe its decidable proof-code relation, and identify Gödel's forty-fifth relation x B y with the modern primitive-recursive proof predicate, including the historical use of 'recursive' for what is now called primitive recursive.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-29",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nWe can now describe G\\\"odel's original proof of the first\r\nincompleteness theorem. Let $\\Th{T}$ be any computably axiomatized theory\r\nin a language extending the language of arithmetic, such that $\\Th{T}$\r\nincludes the axioms of $\\Th{Q}$. This means that, in particular, $\\Th{T}$\r\nrepresents computable functions and relations.\r\n\r\nWe have argued that, given a reasonable coding of formulas and proofs\r\nas numbers, the relation $\\Prf[\\Th{T}](x,y)$ is computable, where\r\n$\\Prf[\\Th{T}](x,y)$ holds if and only if $x$ is the G\\\"odel number of\r\n!!a{derivation} of the !!{formula} with G\\\"odel number~$y$\r\nin~$\\Th{T}$. In fact, for the particular theory that G\\\"odel had in\r\nmind, G\\\"odel was able to show that this relation is primitive\r\nrecursive, using the list of 45 functions and relations in his\r\npaper. The 45th relation, $x B y$, is just $\\Prf[\\Th{T}](x,y)$ for his\r\nparticular choice of~$\\Th{T}$. Remember that where G\\\"odel uses the\r\nword ``recursive'' in his paper, we would now use the phrase\r\n``primitive recursive.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "We can now describe G\\\"odel's original proof of the first"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "incompleteness theorem. Let $\\Th{T}$ be any computably axiomatized theory"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in a language extending the language of arithmetic, such that $\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "includes the axioms of $\\Th{Q}$. This means that, in particular, $\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Prf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "as numbers, the relation $\\Prf[\\Th{T}](x,y)$ is computable, where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Prf",
+                  "Th",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Prf[\\Th{T}](x,y)$ holds if and only if $x$ is the G\\\"odel number of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!a{derivation} of the !!{formula} with G\\\"odel number~$y$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Th",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in~$\\Th{T}$. In fact, for the particular theory that G\\\"odel had in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "mind, G\\\"odel was able to show that this relation is primitive"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Prf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "paper. The 45th relation, $x B y$, is just $\\Prf[\\Th{T}](x,y)$ for his"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Th",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "particular choice of~$\\Th{T}$. Remember that where G\\\"odel uses the"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 16,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 20,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 21,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 21,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 22,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 23,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 26,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x B y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 26,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 27,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U03",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:30-38",
+      "discourse_role": "represented proof and provability formulas",
+      "proof_disposition": "definition",
+      "concepts": [
+        "PROOF.PREDICATE",
+        "PROVABILITY.PREDICATE",
+        "REPRESENTABILITY",
+        "COMPUTABILITY"
+      ],
+      "semantic_core": "Represent the proof relation by OPrf and define OProv existentially as Gödel's forty-sixth relation Bew; distinguish the decidable proof relation from the noncomputable provability set and preserve Gödel's observation that the latter could not be asserted recursive.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-38",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nSince $\\Prf[\\Th{T}](x,y)$ is computable, it is representable in $\\Th{T}$. We\r\nwill use $\\OPrf[\\Th{T}](x,y)$ to refer to the formula that represents\r\nit. Let $\\OProv[\\Th{T}](y)$ be the formula\r\n$\\lexists[x][\\OPrf[\\Th{T}](x,y)]$. This describes the 46th relation,\r\n$\\fn{Bew}(y)$, on G\\\"odel's list. As G\\\"odel notes, this is the only\r\nrelation that ``cannot be asserted to be recursive.''  What he\r\nprobably meant is this: from the definition, it is not clear that it\r\nis computable; and later developments, in fact, show that it isn't."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Prf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Since $\\Prf[\\Th{T}](x,y)$ is computable, it is representable in $\\Th{T}$. We"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "OPrf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "will use $\\OPrf[\\Th{T}](x,y)$ to refer to the formula that represents"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "OProv",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "it. Let $\\OProv[\\Th{T}](y)$ be the formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "lexists",
+                  "OPrf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,y)]$. This describes the 46th relation,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "fn",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\fn{Bew}(y)$, on G\\\"odel's list. As G\\\"odel notes, this is the only"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 31,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 31,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 32,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 33,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 34,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,y)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 35,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{Bew}(y)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U04",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:39-50",
+      "discourse_role": "Gödel sentence construction",
+      "proof_disposition": "construction",
+      "concepts": [
+        "SENTENCE.GOEDEL",
+        "LEMMA.FIXED_POINT",
+        "NONDERIVABILITY",
+        "THEORY.Q"
+      ],
+      "semantic_core": "For axiomatizable T extending Q, use the fixed-point lemma to construct G_T with Q deriving that G_T is equivalent to its own non-provability in T.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "39-50",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nLet $\\Th{T}$ be an !!{axiomatizable} theory containing~$\\Th{Q}$. Then\r\n$\\Prf[\\Th{T}](x, y)$ is decidable, hence representable in~$\\Th{Q}$ by\r\n!!a{formula}~$\\OPrf[\\Th{T}](x, y)$. Let $\\OProv[\\Th{T}](y)$ be the formula we\r\ndescribed above. By the fixed-point lemma, there is a formula\r\n$!G_\\Th{T}$ such that $\\Th{Q}$ (and hence $\\Th{T}$) !!{derive}s\r\n\\begin{equation}\r\n\\ollabel{eqn:qpf}\r\n!G_\\Th{T} \\liff \\lnot \\OProv[\\Th{T}](\\gn{!G_\\Th{T}}).\r\n\\end{equation}\r\nNote that $!G_\\Th{T}$ says, in essence, ``$!G_\\Th{T}$ is not\r\n!!{derivable} in~$\\Th{T}$.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Let $\\Th{T}$ be an !!{axiomatizable} theory containing~$\\Th{Q}$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "Prf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Prf[\\Th{T}](x, y)$ is decidable, hence representable in~$\\Th{Q}$ by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "OPrf",
+                  "Th",
+                  "OProv"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!a{formula}~$\\OPrf[\\Th{T}](x, y)$. Let $\\OProv[\\Th{T}](y)$ be the formula we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!G_\\Th{T}$ such that $\\Th{Q}$ (and hence $\\Th{T}$) !!{derive}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{equation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{eqn:qpf}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Th",
+                  "liff",
+                  "lnot",
+                  "OProv",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!G_\\Th{T} \\liff \\lnot \\OProv[\\Th{T}](\\gn{!G_\\Th{T}})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{equation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Note that $!G_\\Th{T}$ says, in essence, ``$!G_\\Th{T}$ is not"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!{derivable} in~$\\Th{T}$.''"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 40,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 40,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 41,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 41,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}](x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "45-48",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{equation}\r\n\\ollabel{eqn:qpf}\r\n!G_\\Th{T} \\liff \\lnot \\OProv[\\Th{T}](\\gn{!G_\\Th{T}}).\r\n\\end{equation}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 50,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U05",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:51-55",
+      "discourse_role": "consistent theories do not prove the Gödel sentence",
+      "proof_disposition": "lemma_statement",
+      "concepts": [
+        "LEMMA.GODEL_UNPROVABLE",
+        "THEORY.CONSISTENCY",
+        "NONDERIVABILITY"
+      ],
+      "semantic_core": "State that a consistent axiomatizable extension T of Q does not derive its Gödel sentence.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-55",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:cons-G-unprov}\r\nIf $\\Th{T}$ is a consistent, !!{axiomatizable} theory\r\nextending~$\\Th{Q}$, then $\\Th{T} \\Proves/ !G_\\Th{T}$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:cons-G-unprov}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "If $\\Th{T}$ is a consistent, !!{axiomatizable} theory"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "extending~$\\Th{Q}$, then $\\Th{T} \\Proves/ !G_\\Th{T}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 53,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 54,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 54,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ !G_\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U06",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:56-67",
+      "discourse_role": "proof of Gödel-sentence unprovability",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "LEMMA.GODEL_UNPROVABLE",
+        "PROOF.CONTRADICTION",
+        "PROOF.PREDICATE",
+        "THEORY.CONSISTENCY"
+      ],
+      "semantic_core": "Assume T derives its Gödel sentence; represent the resulting proof code inside Q, derive OProv, use the fixed-point biconditional to derive the negation, and contradict consistency.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "56-67",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nSuppose $\\Th{T}$ !!{derive}s $!G_\\Th{T}$. Then there \\emph{is}\r\n!!a{derivation}, and so, for some number $m$, the relation $\\Prf[\\Th{T}](m,\r\n\\Gn{!G_\\Th{T}})$ holds. But then $\\Th{Q}$ !!{derive}s the sentence\r\n$\\OPrf[\\Th{T}](\\num m, \\gn{!G_\\Th{T}})$. So $\\Th{Q}$ !!{derive}s\r\n$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$, which is, by definition,\r\n$\\OProv[\\Th{T}](\\gn{!G_\\Th{T}})$. By \\olref{eqn:qpf}, $\\Th{Q}$ !!{derive}s\r\n$\\lnot !G_\\Th{T}$, and since $\\Th{T}$ extends $\\Th{Q}$, so\r\ndoes~$\\Th{T}$. We have shown that if $\\Th{T}$ !!{derive}s $!G_\\Th{T}$, then\r\nit also !!{derive}s $\\lnot !G_\\Th{T}$, and hence it would be inconsistent.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Th",
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Suppose $\\Th{T}$ !!{derive}s $!G_\\Th{T}$. Then there \\emph{is}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Prf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!a{derivation}, and so, for some number $m$, the relation $\\Prf[\\Th{T}](m,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Gn",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Gn{!G_\\Th{T}})$ holds. But then $\\Th{Q}$ !!{derive}s the sentence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "OPrf",
+                  "Th",
+                  "num",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\OPrf[\\Th{T}](\\num m, \\gn{!G_\\Th{T}})$. So $\\Th{Q}$ !!{derive}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "lexists",
+                  "OPrf",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$, which is, by definition,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "OProv",
+                  "Th",
+                  "gn",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\OProv[\\Th{T}](\\gn{!G_\\Th{T}})$. By \\olref{eqn:qpf}, $\\Th{Q}$ !!{derive}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "lnot",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lnot !G_\\Th{T}$, and since $\\Th{T}$ extends $\\Th{Q}$, so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "does~$\\Th{T}$. We have shown that if $\\Th{T}$ !!{derive}s $!G_\\Th{T}$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "lnot",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "it also !!{derive}s $\\lnot !G_\\Th{T}$, and hence it would be inconsistent."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 58,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 58,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 59,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": "59-60",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](m,\r\n\\Gn{!G_\\Th{T}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 60,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 61,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}](\\num m, \\gn{!G_\\Th{T}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 61,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 62,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 63,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](\\gn{!G_\\Th{T}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 63,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 64,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 64,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 64,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 65,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 65,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 65,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 66,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !G_\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U07",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:68-75",
+      "discourse_role": "omega-consistency definition",
+      "proof_disposition": "definition",
+      "concepts": [
+        "OMEGA_CONSISTENCY",
+        "DEFINITION",
+        "EXISTENTIAL.QUANTIFICATION",
+        "NUMERAL"
+      ],
+      "semantic_core": "Define omega-consistency by forbidding a theory from proving an existential while proving every standard numeral instance of the matrix false.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U07-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "68-75",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{defn}\r\n\\ollabel{thm:oconsis-q}\r\nA theory $\\Th{T}$ is \\emph{$\\omega$-consistent} if the following holds: if\r\n$\\lexists[x][!A(x)]$ is any sentence and $\\Th{T}$ !!{derive}s $\\lnot\r\n!A(\\num 0)$, $\\lnot !A(\\num 1)$, $\\lnot !A(\\num 2)$, \\dots then $\\Th{T}$\r\ndoes not prove $\\lexists[x][!A(x)]$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{thm:oconsis-q}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Th",
+                  "emph",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "A theory $\\Th{T}$ is \\emph{$\\omega$-consistent} if the following holds: if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "lexists",
+                  "Th",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lexists[x][!A(x)]$ is any sentence and $\\Th{T}$ !!{derive}s $\\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "num",
+                  "lnot",
+                  "dots",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!A(\\num 0)$, $\\lnot !A(\\num 1)$, $\\lnot !A(\\num 2)$, \\dots then $\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "lexists"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "does not prove $\\lexists[x][!A(x)]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 71,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 71,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 72,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 72,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": "72-73",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot\r\n!A(\\num 0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 73,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !A(\\num 1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 73,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !A(\\num 2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 73,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 74,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U08",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:76-83",
+      "discourse_role": "omega-consistency implies consistency",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "OMEGA_CONSISTENCY",
+        "THEORY.CONSISTENCY",
+        "PROOF.CONTRAPOSITION",
+        "EXPLOSION"
+      ],
+      "semantic_core": "Show contrapositively that an inconsistent theory proves both every negated instance and the existential, hence is omega-inconsistent.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "76-83",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nNote that every $\\omega$-consistent theory is also consistent. This\r\nfollows simply from the fact that if $\\Th{T}$ is inconsistent, then\r\n$\\Th{T} \\Proves !A$ for every~$!A$. In particular, if $\\Th{T}$ is\r\ninconsistent, it !!{derive}s both $\\lnot !A(\\num n)$ for every~$n$ and\r\nalso !!{derive}s~$\\lexists[x][!A(x)]$. So, if $\\Th{T}$ is\r\ninconsistent, it is $\\omega$-inconsistent. By contraposition, if\r\n$\\Th{T}$ is $\\omega$-consistent, it must be consistent."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Note that every $\\omega$-consistent theory is also consistent. This"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "follows simply from the fact that if $\\Th{T}$ is inconsistent, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T} \\Proves !A$ for every~$!A$. In particular, if $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "lnot",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "inconsistent, it !!{derive}s both $\\lnot !A(\\num n)$ for every~$n$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "lexists",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "also !!{derive}s~$\\lexists[x][!A(x)]$. So, if $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "inconsistent, it is $\\omega$-inconsistent. By contraposition, if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "Th",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$ is $\\omega$-consistent, it must be consistent."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 77,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 78,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 80,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !A(\\num n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 80,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 81,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 81,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 82,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 83,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 83,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U09",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:84-88",
+      "discourse_role": "omega-consistent theories do not refute the Gödel sentence",
+      "proof_disposition": "lemma_statement",
+      "concepts": [
+        "LEMMA.GODEL_UNREFUTABLE",
+        "OMEGA_CONSISTENCY",
+        "NONDERIVABILITY"
+      ],
+      "semantic_core": "State that an omega-consistent axiomatizable extension T of Q does not derive the negation of its Gödel sentence.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U09-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-88",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:omega-cons-G-unref}\r\nIf $\\Th{T}$ is an $\\omega$-consistent, !!{axiomatizable} theory\r\nextending~$\\Th{Q}$, then $\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:omega-cons-G-unref}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "Th",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "If $\\Th{T}$ is an $\\omega$-consistent, !!{axiomatizable} theory"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "extending~$\\Th{Q}$, then $\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 86,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 86,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U10",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:89-105",
+      "discourse_role": "proof of Gödel-sentence unrefutability",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "LEMMA.GODEL_UNREFUTABLE",
+        "PROOF.CONTRAPOSITION",
+        "OMEGA_INCONSISTENCY",
+        "PROOF.PREDICATE"
+      ],
+      "semantic_core": "Assume T derives the Gödel sentence's negation; consistency rules out any proof of G, Q therefore proves every standard non-proof instance, while the fixed-point equivalence yields the corresponding existential, establishing omega-inconsistency.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U10-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "89-105",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nWe show that if $\\Th{T}$ !!{derive}s $\\lnot !G_\\Th{T}$, then it is\r\n$\\omega$-inconsistent. Suppose $\\Th{T}$ !!{derive}s $\\lnot !G_\\Th{T}$. If\r\n$\\Th{T}$ is inconsistent, it is $\\omega$-inconsistent, and we are\r\ndone. Otherwise, $\\Th{T}$ is consistent, so it does not !!{derive}\r\n$!G_\\Th{T}$ by \\olref{lem:cons-G-unprov}. Since there is no\r\n!!{derivation} of $!G_\\Th{T}$ in $\\Th{T}$, $\\Th{Q}$ !!{derive}s\r\n\\[\r\n\\lnot \\OPrf[\\Th{T}](\\num 0, \\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 1,\r\n\\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 2, \\gn{!G_\\Th{T}}), \\dots\r\n\\]\r\nand so does~$\\Th{T}$.  On the other hand, by \\olref{eqn:qpf}, $\\lnot\r\n!G_\\Th{T}$ is equivalent to\r\n$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$. So $\\Th{T}$ is\r\n$\\omega$-inconsistent.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "Th",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "We show that if $\\Th{T}$ !!{derive}s $\\lnot !G_\\Th{T}$, then it is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "omega",
+                  "Th",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\omega$-inconsistent. Suppose $\\Th{T}$ !!{derive}s $\\lnot !G_\\Th{T}$. If"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "Th",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$ is inconsistent, it is $\\omega$-inconsistent, and we are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "done. Otherwise, $\\Th{T}$ is consistent, so it does not !!{derive}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "Th",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!G_\\Th{T}$ by \\olref{lem:cons-G-unprov}. Since there is no"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!{derivation} of $!G_\\Th{T}$ in $\\Th{T}$, $\\Th{Q}$ !!{derive}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "lnot",
+                  "OPrf",
+                  "Th",
+                  "num",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\lnot \\OPrf[\\Th{T}](\\num 0, \\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 1,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "gn",
+                  "Th",
+                  "lnot",
+                  "OPrf",
+                  "num",
+                  "dots"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 2, \\gn{!G_\\Th{T}}), \\dots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "Th",
+                  "olref",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "and so does~$\\Th{T}$.  On the other hand, by \\olref{eqn:qpf}, $\\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!G_\\Th{T}$ is equivalent to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "lexists",
+                  "OPrf",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$. So $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\omega$-inconsistent."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 91,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 91,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 92,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 92,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 92,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 94,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 95,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 96,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 96,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 96,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": "97-100",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\lnot \\OPrf[\\Th{T}](\\num 0, \\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 1,\r\n\\gn{!G_\\Th{T}}), \\lnot \\OPrf[\\Th{T}](\\num 2, \\gn{!G_\\Th{T}}), \\dots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 101,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": "101-102",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot\r\n!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 103,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,\\gn{!G_\\Th{T}})]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 103,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 104,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U11",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:106-112",
+      "discourse_role": "consistent but omega-inconsistent extension problem",
+      "proof_disposition": "exercise_unproved",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "OMEGA_INCONSISTENCY",
+        "THEORY.Q",
+        "SENTENCE.GOEDEL"
+      ],
+      "semantic_core": "Ask for a proof that Q together with the negation of its Gödel sentence is consistent but omega-inconsistent.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U11-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "106-112",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Every $\\omega$-consistent theory is consistent. Show that the\r\n  converse does not hold, i.e., that there are consistent but\r\n  $\\omega$-inconsistent theories. Do this by showing that $\\Th{Q} \\cup\r\n  \\{\\lnot !G_\\Th{Q}\\}$ is consistent but $\\omega$-inconsistent.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  Every $\\omega$-consistent theory is consistent. Show that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "omega",
+                  "Th",
+                  "cup"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  $\\omega$-inconsistent theories. Do this by showing that $\\Th{Q} \\cup"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "{",
+                  "lnot",
+                  "Th",
+                  "}",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\{\\lnot !G_\\Th{Q}\\}$ is consistent but $\\omega$-inconsistent."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 110,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": "110-111",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\cup\r\n  \\{\\lnot !G_\\Th{Q}\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 111,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U12",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:113-118",
+      "discourse_role": "first incompleteness theorem statement",
+      "proof_disposition": "theorem_statement",
+      "concepts": [
+        "THEOREM.FIRST_INCOMPLETENESS",
+        "OMEGA_CONSISTENCY",
+        "THEORY.INCOMPLETENESS"
+      ],
+      "semantic_core": "State that every omega-consistent axiomatizable extension of Q is incomplete.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U12-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "113-118",
+                "ordinal": 12,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{thm}\r\n\\ollabel{thm:first-incompleteness} Let $\\Th{T}$ be any\r\n$\\omega$-consistent, !!{axiomatizable} theory extending~$\\Th{Q}$. Then\r\n$\\Th{T}$ is not complete.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "ollabel",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{thm:first-incompleteness} Let $\\Th{T}$ be any"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "omega",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\omega$-consistent, !!{axiomatizable} theory extending~$\\Th{Q}$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$ is not complete."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 115,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 116,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 116,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 117,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U13",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:119-126",
+      "discourse_role": "first incompleteness theorem proof",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "THEOREM.FIRST_INCOMPLETENESS",
+        "PROOF.BY_LEMMAS",
+        "THEORY.INCOMPLETENESS"
+      ],
+      "semantic_core": "Combine omega-consistency's implication of consistency with the two preceding lemmas to show that neither the Gödel sentence nor its negation is derivable.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U13-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "119-126",
+                "ordinal": 13,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  If $\\Th{T}$ is $\\omega$-consistent, it is consistent, so $\\Th{T}\r\n  \\Proves/ !G_\\Th{T}$ by \\olref{lem:cons-G-unprov}.  By\r\n  \\olref{lem:omega-cons-G-unref}, $\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$.\r\n  This means that $\\Th{T}$ is incomplete, since it !!{derive}s neither\r\n  $!G_\\Th{T}$ nor $\\lnot !G_\\Th{T}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "Th",
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  If $\\Th{T}$ is $\\omega$-consistent, it is consistent, so $\\Th{T}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "Proves",
+                  "Th",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\Proves/ !G_\\Th{T}$ by \\olref{lem:cons-G-unprov}.  By"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "olref",
+                  "Th",
+                  "Proves",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\olref{lem:omega-cons-G-unref}, $\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  This means that $\\Th{T}$ is incomplete, since it !!{derive}s neither"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "Th",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  $!G_\\Th{T}$ nor $\\lnot !G_\\Th{T}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 121,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 121,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": "121-122",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}\r\n  \\Proves/ !G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 123,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ \\lnot !G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 124,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 125,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!G_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0315.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 125,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !G_\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0315-U14",
+      "source_locator": "content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex:127-128",
+      "discourse_role": "document termination",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the first incompleteness theorem section.",
+      "segments": [
+        {
+          "segment_id": "OLP0315-U14-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0315.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "127-128",
+                "ordinal": 14,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0315.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 14 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-128; every unit carries an explicit proof disposition",
+    "formula_replay": "109 ordered active delimited source math segments retained one-for-one with exact bytes; math opening on comment-only lines is excluded from assertions but retained in reader blocks",
+    "structure_replay": "97 ordered command-bearing source lines retained with active/comment disposition; 97 are active; active topology is environments=10 imports=0 labels=5 references=5 citations=0",
+    "asset_replay": "0 frozen asset dependencies; the ordered dependency list remains bound by the frozen closure row",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

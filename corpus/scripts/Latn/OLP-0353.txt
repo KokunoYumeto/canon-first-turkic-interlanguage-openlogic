@@ -1,0 +1,150 @@
+OLP-0353
+
+1. Lambda-anıqlan-a bilir funksiya-lar-nıñ primitiv rekursiya astında kapalı-lıq bölim-i-ni aç.
+
+2. Primitiv rekursiya üçün sıfır ve varis hal-ları-n sabitle ve temsil-ni F term-i-ni qur-uğa indir. Donmuş yazım hedef term-i üçün yalış harf qullan-ar, veril-gen temel ve adım temsilçi-ler-i-ni G,H menen G',H' arasında izah-sız deyiştir-er ve rekursiya-da yalış indeks qullan-ar.
+
+3. Artıq parametr-ler-ni funksiya-qiymat-lı temel ve adım term-ler-i içine yığ; böylece ancaq rekursiya indeks-i açıq qal-ar. Donmuş adım yazım-ı aldındaki-aşama funksiya-sı-na xata-lı artıq argument ber-er.
+
+4. Church sıfır-ı ve Church bir-i qullanıl-gan-da sıra menen birinçi ve ekinçi komponent-ni seç-gen D lambda term-i bar dep bildir.
+
+5. Sabit-funksiya kombinator-u K-ni qur ve D-ni z-ni, K(y) ve x-ge sıra menen qullan-gan seçici dep anıqla; sıfır ve bir hal-ları-n beta-reduksiya menen tekser.
+
+6. D(M,N)-ni sıra-lı jüp dep qullan ve sol hem sağ proyeksiya yazım-ları-n tanıt.
+
+7. Lambda menen anıqlan-a bilir funksiya-lar primitiv rekursiya astında kapalı-dır dep bildir.
+
+8. Her aşama-nı öz indeks-i ve qiymat-ı-nıñ sıra-lı jüp-i menen kodla; n-aşama-dan n-artı-bir aşama-ga öt-gen term-ni izde.
+
+9. Varis term-i ve adım term-i H-den öt-iw term-i T-ni qur ve kodlan-gan aşama üstindegi amel-i-ni bildir. Varis belgisi S, aldın anıqlan-gan varis term-i menen yerli aynılaştırma bolma-dan qullanıl-gan.
+
+10. F-ni başlanğıç jüp-den T-ni iterasiya et-gen-den keyin ekinçi proyeksiya dep anıqla; sıfır-aşama jüp-i-ni ve qiymat-ı-n tekser.
+
+11. n üstinde induksiya menen kodlan-gan sonrakı aşama jüp-i-ni ve F-niñ varis hal-ı rekursiya teñlik-i-ni al; ekinçi proyeksiya-nı T arqalu aç.
+
+12. Induksiya farz-ı ve varis teñlik-i menen sonrakı kod jüp-i-ni isbatla; kerek temel ve rekursiya teñlik-ler-i-ni neticelendır.
+
+13. Primitiv-rekursiya isbat-ı-n, donmuş manba-daki son boş satır-nı saqlap, sonlandır.
+
+Tam formula qayta-yazım:
+⁦$G$⁩
+⁦$H$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$H$⁩
+⁦$f$⁩
+⁦\begin{align*}
+f(0, \vec z) & = g(\vec z) \\
+f(x+1, \vec z) & = h(z, f(x,\vec z), \vec z).
+\end{align*}⁩
+⁦$G'$⁩
+⁦$H'$⁩
+⁦$F$⁩
+⁦\begin{align*}
+F(\num{0}, \vec z) & \equiv G(\vec z) \\
+F(\overline{n+1}, \vec z) & \equiv H(\num{n}, F(\num{n}, \vec z), \vec z)
+\end{align*}⁩
+⁦$n$⁩
+⁦$G'$⁩
+⁦$H'$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$\num{\vec m}$⁩
+⁦$\vec z$⁩
+⁦$F(\num{n+1}, \num{\vec m})$⁩
+⁦$F$⁩
+⁦\begin{align*}
+F(\num 0) & \equiv G \\
+F(\overline {n+1}) & \equiv H(\num{n},F(\num{n}))
+\intertext{for every natural number $n$,  where}
+G & = \lambd[\vec z][G'(\vec z)] \text{ and}\\
+H(u,v) & = \lambd[\vec z][H'(u,v(u,\vec z),\vec z)].
+\end{align*}⁩
+⁦$n$⁩
+⁦$\vec z$⁩
+⁦$F$⁩
+⁦$D$⁩
+⁦$M$⁩
+⁦$N$⁩
+⁦$D(M,N)(\num{0}) \red M$⁩
+⁦$D(M,N)(\num{1}) \red N$⁩
+⁦$K$⁩
+⁦\[
+K(y) = \lambd[x][y].
+\]⁩
+⁦$K$⁩
+⁦$\lambd[y][\lambd[x][y]]$⁩
+⁦$M$⁩
+⁦$K(M)$⁩
+⁦$M$⁩
+⁦$D(x,y,z)$⁩
+⁦$D(x,y,z) = z (K(y))x$⁩
+⁦\begin{align*}
+D(M,N,\num 0) & \red \num 0 (K(N)) M \red M \text{ and}\\
+D(M,N,\num 1) & \red \num 1 (K(N)) M \red K(N) M \red N,
+\end{align*}⁩
+⁦$D(M,N)$⁩
+⁦$\tuple{M, N}$⁩
+⁦$P$⁩
+⁦$P(\num 0)$⁩
+⁦$P(\num 1)$⁩
+⁦$(P)_0$⁩
+⁦$(P)_1$⁩
+⁦$G$⁩
+⁦$H$⁩
+⁦$F$⁩
+⁦\begin{align*}
+F(\num{0}) & \equiv G \\
+F(\num{n+1}) & \equiv H(\num{n}, F(\num{n}))
+\end{align*}⁩
+⁦$n$⁩
+⁦\[
+\tuple{\num 0, F(\num 0)}, \tuple{\num 1, F(\num 1)}, \dots,
+\]⁩
+⁦$\tuple{\num 0, G}$⁩
+⁦$\tuple{\num{n}, F(\num{n})}$⁩
+⁦$\tuple{\num{n+1}, F(\num{n+1})}$⁩
+⁦$\tuple{\num{n+1}, H(\num{n}, F(\num{n}))}$⁩
+⁦$T$⁩
+⁦$T(u)$⁩
+⁦\[
+T(u) = \tuple{S((u)_0), H((u)_0,(u)_1)}.
+\]⁩
+⁦$n$⁩
+⁦\[
+T(\tuple{\num{n}, M}) \red \tuple{\num{n+1}, H(\num{n}, M)}.
+\]⁩
+⁦$G$⁩
+⁦$H$⁩
+⁦$F(u)$⁩
+⁦\[
+F(u) = (u(T,\tuple{\num 0, G}))_1.
+\]⁩
+⁦$\num{n}$⁩
+⁦$F$⁩
+⁦$T$⁩
+⁦$n$⁩
+⁦$\tuple{\num 0, G}$⁩
+⁦$\num{0} (T, \tuple{\num 0, G}) \equiv \tuple{\num{0}, G}$⁩
+⁦$F(\num{0}) \equiv G$⁩
+⁦$n$⁩
+⁦$\num{n+1}(T, \tuple{\num{0}, G}) \equiv \tuple{\num{n+1}, F(\num{n+1})}$⁩
+⁦$F(\num{n+1}) \equiv H(\num{n}, F(\num{n}))$⁩
+⁦\begin{align*}
+F(\num{n+1}) & \red (\num{n+1}(T, \tuple{\num 0, G}))_1 \\
+& \equiv (T(\num{n} (T, \tuple{\num 0, G})))_1 \\
+& \equiv (T(\tuple{\num{n}, F(\num{n})}))_1 \\
+& \equiv (\tuple{\num{n+1}, H(\num{n}, F(\num{n}))})_1 \\
+& \equiv H(\num{n}, F(\num{n})).
+\end{align*}⁩
+⁦\begin{align*}
+\num{n+1} (T, \tuple{\num 0, G}) &
+\equiv T(\num{n} (T, \tuple{\num 0, G})) \\
+& \equiv T( \tuple{\num{n}, F(\num{n})}) \\
+& \equiv \tuple{\num{n+1}, H(\num{n}, F(\num{n}))} \\
+& \equiv \tuple{\num{n+1}, F(\num{n+1})}.
+\end{align*}⁩
+⁦$F(\num 0) \equiv G$⁩
+⁦$n$⁩
+⁦$F(\num {n+1}) \equiv H(\num
+n, F(\num{n}))$⁩

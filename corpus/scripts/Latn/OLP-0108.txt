@@ -1,0 +1,47 @@
+Bölim: Türetile-bilirlik ve kvantor-lar
+
+1. FOL bölim kimlik-i ve tamamlıq üçün maqsad
+Bu bölim yalnız ⁦FOL⁩ oxucu yol-u-na aiddir ve ⁦\olfileid{fol}{tab}{qpr}⁩ kimlik-i-ni saqla-yar. Tableau sistem-i-niñ tamamlıq teorem-i, bu bölim-də ⁦$\Proves$⁩ haqqında göstəril-en kvantor-lu türetile-bilirlik fakt-lar-ı-na da dayan-ar. Burada yalnız həmin fakt-lar ve onlar üçün veril-en qapalı tableau quruluş-lar-ı təqdim edil-er.
+
+2. Güçlü tümelleme ve qapalı tableau dönüşüm-ü
+⁦thm:strong-generalization⁩ etiket-li teorem belə-dir. ⁦$c$⁩, nə ⁦$\Gamma$⁩-da, nə də ⁦$!A(x)$⁩-də keçme-yən təzə sabit olsun. Əgər ⁦$\Gamma \Proves !A(c)$⁩ ise, onda ⁦$\Gamma \Proves \lforall[x][!A(x)]$⁩. Fərz edək ⁦$!B_1, \dots, !B_n \in \Gamma$⁩ ve ⁦$\sFmla{\False}{!A(c)}$⁩ men bütün ⁦$\sFmla{\True}{!B_i}$⁩ fərz-lär-i üçün qapalı tableau bar-dır. Birinci fərz-i ⁦$\sFmla{\False}{\lforall[x][!A(x)]}$⁩ men əvəz et, sonra müsbət ⁦$\Gamma$⁩ fərz-lär-i-nin alt-ı-na ⁦$\sFmla{\False}{!A(c)}$⁩ qoş. Yeni sətir ⁦$\TRule{\False}{\lforall}$⁩ men doğrudur. Təzə ⁦$c$⁩, nə ⁦$!B_1, \dots, !B_n$⁩-də, nə də ⁦$\lforall[x][!A(x)]$⁩-də keçdigi üçün özgə-deyişken koşul-ı öden-er. Köhnə qapanış-lar saqlan-ar; beləce yeni tableau da qapalı-dır.
+
+3. Eki kvantor-lu türetile-bilirlik fakt-ı
+⁦prop:provability-quantifiers⁩ etiket-li önerme eki ayrı iddia saqla-yar. ⁦prvEx⁩ qol-u-da birincisi ⁦$!A(t) \Proves \lexists[x][!A(x)]$⁩: belirli ⁦$t$⁩ üçün ⁦$!A(t)$⁩, varlıq iddia-sı-nı ber-er. ⁦prvAll⁩ qol-u-da ikincisi ⁦$\lforall[x][!A(x)] \Proves !A(t)$⁩: bütün ⁦$x$⁩ üçün ⁦$!A(x)$⁩, belirli ⁦$t$⁩ örnek-i-ni ber-er. İki yön bir-biri-ne qarışdırıl-mas; biri varlıq kirgizme, o biri tümel örneklendirme-dir.
+
+4. Eki qapalı tableau
+Birinci iddia üçün başlanğıc fərz-lär ⁦$\sFmla{\False}{\lexists[x][!A(x)]}, \sFmla{\True}{!A(t)}$⁩-dır. ⁦$\TRule{\False}{\lexists}$⁩ birinci fərz-dən ⁦$\sFmla{\False}{!A(t)}$⁩ ber-er; bu, müsbət ⁦$!A(t)$⁩ men budaq-ı qapat-ar. İkinci iddia üçün fərz-lär ⁦$\sFmla{\False}{!A(t)}$⁩ ve ⁦$\sFmla{\True}{\lforall[x][!A(x)]}$⁩-dır. ⁦$\TRule{\True}{\lforall}$⁩ ikinci fərz-dən ⁦$\sFmla{\True}{!A(t)}$⁩ ber-er ve mənfi ⁦$!A(t)$⁩-yə qarşı budaq-ı qapat-ar. Dondurulmuş İngilizce ikinci fərz siyahı-sı-nıñ son-u-na artıq vergül qoy-ar. ⁦OLP0108-SRC-01⁩ bunu dəqiq saqla-yar; oxucu yalnız bu son vergül-i düstur sərhəd-i-dən çıxar-ar, məntiq-i dəyişdir-mes.
+
+5. Sənəd son-ı
+Kvantor-lu tableau türetile-bilirlik bölim-i dəqiq ⁦\end{document}⁩ işaret-i men qapan-ar. Bu son birim yeni teorem, tableau, fərz yaki qapanış addım-ı əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$\Proves$⁩
+⁦$c$⁩
+⁦$\Gamma$⁩
+⁦$!A(x)$⁩
+⁦$\Gamma \Proves !A(c)$⁩
+⁦$\Gamma
+\Proves \lforall[x][!A(x)]$⁩
+⁦$\Gamma \Proves !A(c)$⁩
+⁦$!B_1$⁩
+⁦$!B_n
+\in \Gamma$⁩
+⁦\begin{align*}
+\{ \sFmla{\False}{!A(c)}, &
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n} \}.
+\intertext{We have to show that there is also a closed !!{tableau} for}
+\{ \sFmla{\False}{\lforall[x][!A(x)]}, &
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n} \}.
+\end{align*}⁩
+⁦$\sFmla{\False}{\lforall[x][!A(x)]}$⁩
+⁦$\sFmla{\False}{!A(c)}$⁩
+⁦$\TRule{\False}{\lforall}$⁩
+⁦$c$⁩
+⁦$!B_1$⁩
+⁦$!B_n$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$!A(t) \Proves \lexists[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)] \Proves !A(t)$⁩
+⁦$\sFmla{\False}{\lexists[x][!A(x)]}, \sFmla{\True}{!A(t)}$⁩
+⁦$\sFmla{\False}{\formula{A}(t)}, \sFmla{\True}{\lforall[x][!A(x)]}, $⁩

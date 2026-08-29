@@ -1,0 +1,5446 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0189",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/model-theory/basics/partial-iso.tex",
+    "source_sha256": "9233c0428a52f321404fd272342e7e2ad90b16efcc7c6a0c5d766717eb739e97",
+    "source_bytes": 9702,
+    "manifest_source_lines": 224,
+    "numbered_source_span": "1-223; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+    "turkish_sha256": "4ec4bf0d22ab7afe0dc62f9c96b2f936b34fc0b40571a01957ec779125fd9961",
+    "turkish_bytes": 9655,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0189-U01",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "MODEL.PARTIAL_ISOMORPHISM",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Open Partial Isomorphisms. The frozen part and chapter comments are stale.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: model-theory\r\n% Section: partial-iso\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{mod}{bas}{pis}\r\n\\section{Partial Isomorphisms}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{mod}{bas}{pis}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "section"
+                ]
+              },
+              "literal": "\\section{Partial Isomorphisms}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U02",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:11-31",
+      "discourse_role": "partial isomorphism definition",
+      "concepts": [
+        "MODEL.PARTIAL_ISOMORPHISM",
+        "FUNCTION.PARTIAL",
+        "INTERPRETATION.PRESERVATION"
+      ],
+      "semantic_core": "A finite partial function from M to N is a partial isomorphism when it is injective, preserves each defined constant image and every predicate tuple on its domain, and maps every function value of a domain tuple to the corresponding value in N.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-31",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\n  Given two !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, a\r\n  \\emph{partial isomorphism} from $\\Struct{M}$ to $\\Struct{N}$ is a\r\n  finite partial function $p$ taking arguments in $\\Domain M$ and returning\r\n  values in $\\Domain N$, which satisfies the isomorphism conditions from\r\n  \\olref[iso]{defn:isomorphism} on its domain:\r\n  \\begin{enumerate}\r\n  \\item $p$ is !!{injective};\r\n  \\item for every !!{constant}~$c$: if $p(\\Assign{c}{M})$ is defined,\r\n    then $p(\\Assign{c}{M}) = \\Assign{c}{N}$;\r\n  \\item for every $n$-place !!{predicate} $P$: if $a_1$, \\dots, $a_n$\r\n    are in the domain of $p$, then $\\langle a_1, \\dots, a_n\\rangle \\in\r\n    \\Assign P M$ if and only if $\\langle p(a_1), \\dots, p(a_n) \\rangle\r\n    \\in \\Assign P N$;\r\n  \\item for every $n$-place !!{function} $f$: if $a_1$, \\dots, $a_n$\r\n    are in the domain of $p$, then $p(\\Assign f M (a_1, \\dots,a_n))\r\n    = \\Assign f N (p(a_1), \\dots, p(a_n))$.\r\n  \\end{enumerate}\r\n  That $p$ is finite means that $\\dom{p}$ is finite.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Given two !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "emph",
+                  "Struct"
+                ]
+              },
+              "literal": "  \\emph{partial isomorphism} from $\\Struct{M}$ to $\\Struct{N}$ is a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "  finite partial function $p$ taking arguments in $\\Domain M$ and returning"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "  values in $\\Domain N$, which satisfies the isomorphism conditions from"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[iso]{defn:isomorphism} on its domain:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item $p$ is !!{injective};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "item",
+                  "Assign"
+                ]
+              },
+              "literal": "  \\item for every !!{constant}~$c$: if $p(\\Assign{c}{M})$ is defined,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Assign"
+                ]
+              },
+              "literal": "    then $p(\\Assign{c}{M}) = \\Assign{c}{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "item",
+                  "dots"
+                ]
+              },
+              "literal": "  \\item for every $n$-place !!{predicate} $P$: if $a_1$, \\dots, $a_n$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "langle",
+                  "dots",
+                  "rangle",
+                  "in"
+                ]
+              },
+              "literal": "    are in the domain of $p$, then $\\langle a_1, \\dots, a_n\\rangle \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Assign",
+                  "langle",
+                  "dots",
+                  "rangle"
+                ]
+              },
+              "literal": "    \\Assign P M$ if and only if $\\langle p(a_1), \\dots, p(a_n) \\rangle"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "in",
+                  "Assign"
+                ]
+              },
+              "literal": "    \\in \\Assign P N$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "item",
+                  "dots"
+                ]
+              },
+              "literal": "  \\item for every $n$-place !!{function} $f$: if $a_1$, \\dots, $a_n$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Assign",
+                  "dots"
+                ]
+              },
+              "literal": "    are in the domain of $p$, then $p(\\Assign f M (a_1, \\dots,a_n))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "Assign",
+                  "dots"
+                ]
+              },
+              "literal": "    = \\Assign f N (p(a_1), \\dots, p(a_n))$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "dom"
+                ]
+              },
+              "literal": "  That $p$ is finite means that $\\dom{p}$ is finite."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$c$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$p(\\Assign{c}{M})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$p(\\Assign{c}{M}) = \\Assign{c}{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$a_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "23-24",
+                "delimiter": "inline"
+              },
+              "literal": "$\\langle a_1, \\dots, a_n\\rangle \\in\r\n    \\Assign P M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "24-25",
+                "delimiter": "inline"
+              },
+              "literal": "$\\langle p(a_1), \\dots, p(a_n) \\rangle\r\n    \\in \\Assign P N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$a_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": "27-28",
+                "delimiter": "inline"
+              },
+              "literal": "$p(\\Assign f M (a_1, \\dots,a_n))\r\n    = \\Assign f N (p(a_1), \\dots, p(a_n))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\dom{p}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U03",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:32-35",
+      "discourse_role": "empty partial isomorphism observation",
+      "concepts": [
+        "FUNCTION.EMPTY",
+        "MODEL.PARTIAL_ISOMORPHISM"
+      ],
+      "semantic_core": "The empty function is a partial isomorphism between any two structures under the stated positive-arity signature conventions.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "32-35",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nNotice that the empty function~$\\emptyset$ is always a partial\r\nisomorphism between any two !!{structure}s.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "emptyset"
+                ]
+              },
+              "literal": "Notice that the empty function~$\\emptyset$ is always a partial"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\emptyset$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U04",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:36-50",
+      "discourse_role": "back-and-forth definition",
+      "concepts": [
+        "MODEL.BACK_AND_FORTH",
+        "MODEL.PARTIAL_ISOMORPHISM"
+      ],
+      "semantic_core": "M and N are partially isomorphic when a nonempty family I of partial isomorphisms extends every member forth to cover each M-element and back to cover each N-element.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-50",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{defn}\\ollabel{defn:partialisom}\r\n  Two !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, are\r\n  \\emph{partially isomorphic}, written $\\Struct{M} \\iso[p]\r\n  \\Struct{N}$, if and only if there is a non-empty set $I$\r\n  of partial isomorphisms between $\\Struct{M}$ and $\\Struct{N}$\r\n  satisfying the \\emph{back-and-forth} property:\r\n  \\begin{enumerate}\r\n  \\item (\\emph{Forth}) For every $p \\in I$ and $a \\in \\Domain M$\r\n    there is $q \\in I$ such that $p \\subseteq q$ and $a$ is\r\n    in the domain of $q$;\r\n  \\item (\\emph{Back}) For every $p \\in I$ and $b \\in \\Domain N$\r\n    there is $q \\in I$ such that $p \\subseteq q$ and $b$ is\r\n    in the range of $q$.\r\n  \\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{defn}\\ollabel{defn:partialisom}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Two !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "emph",
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  \\emph{partially isomorphic}, written $\\Struct{M} \\iso[p]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  \\Struct{N}$, if and only if there is a non-empty set $I$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  of partial isomorphisms between $\\Struct{M}$ and $\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  satisfying the \\emph{back-and-forth} property:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "item",
+                  "emph",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\item (\\emph{Forth}) For every $p \\in I$ and $a \\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "in",
+                  "subseteq"
+                ]
+              },
+              "literal": "    there is $q \\in I$ such that $p \\subseteq q$ and $a$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "item",
+                  "emph",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\item (\\emph{Back}) For every $p \\in I$ and $b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "in",
+                  "subseteq"
+                ]
+              },
+              "literal": "    there is $q \\in I$ such that $p \\subseteq q$ and $b$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "38-39",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\iso[p]\r\n  \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$q \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\subseteq q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$q \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\subseteq q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$q$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U05",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:51-56",
+      "discourse_role": "countable back-and-forth theorem",
+      "concepts": [
+        "THEOREM.BACK_AND_FORTH",
+        "MODEL.COUNTABLE",
+        "MODEL.ISOMORPHISM"
+      ],
+      "semantic_core": "Countable partially isomorphic structures are isomorphic.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-56",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\\ollabel{thm:p-isom1}\r\n  If $\\Struct{M} \\iso[p] \\Struct{N}$ and $\\Struct{M}$ and\r\n  $\\Struct{N}$ are !!{enumerable}, then $\\Struct{M} \\iso\r\n  \\Struct{N}$.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{thm}\\ollabel{thm:p-isom1}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  If $\\Struct{M} \\iso[p] \\Struct{N}$ and $\\Struct{M}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  $\\Struct{N}$ are !!{enumerable}, then $\\Struct{M} \\iso"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  \\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\iso[p] \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": "54-55",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\iso\r\n  \\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U06",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:57-78",
+      "discourse_role": "alternating extension construction",
+      "concepts": [
+        "PROOF.BACK_AND_FORTH",
+        "SEQUENCE.INCREASING",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Enumerate both domains, alternately extend forth and back, and take the union. The frozen even-stage index starts with b-one rather than b-zero, so surjectivity is not established; a separate frozen article duplication is also ledgered.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "57-78",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  Since $\\Struct{M}$ and $\\Struct{N}$ are !!{enumerable}, let $\\Domain{M} =\r\n  \\{a_0, a_1, \\ldots \\}$ and $\\Domain{N} = \\{b_0, b_1, \\ldots \\}$. Starting\r\n  with an arbitrary $p_0 \\in I$, we define an increasing\r\n  sequence of partial isomorphisms $p_0 \\subseteq p_1 \\subseteq p_2\r\n  \\subseteq \\cdots$ as follows:\r\n  \\begin{enumerate}\r\n  \\item if $n+1$ is odd, say $n = 2r$, then using the Forth property\r\n    find a $p_{n+1} \\in I$ such that $p_n \\subseteq p_{n+1}$\r\n    and $a_r$ is in the domain of $p_{n+1}$;\r\n  \\item if $n+1$ is even, say $n+1 =2r$, then using the Back property\r\n    find a $p_{n+1} \\in I$ such that $p_n \\subseteq p_{n+1}$\r\n    and $b_r$ is in the range of $p_{n+1}$.\r\n  \\end{enumerate}\r\nIf we now put:\r\n\\[\r\np = \\bigcup_{n\\ge 0} p_n,\r\n\\]\r\nwe have that $p$ is a an isomorphism between $\\Struct{M}$ and\r\n$\\Struct{N}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Struct",
+                  "Domain"
+                ]
+              },
+              "literal": "  Since $\\Struct{M}$ and $\\Struct{N}$ are !!{enumerable}, let $\\Domain{M} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "{",
+                  "ldots",
+                  "}",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\{a_0, a_1, \\ldots \\}$ and $\\Domain{N} = \\{b_0, b_1, \\ldots \\}$. Starting"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "in"
+                ]
+              },
+              "literal": "  with an arbitrary $p_0 \\in I$, we define an increasing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "subseteq"
+                ]
+              },
+              "literal": "  sequence of partial isomorphisms $p_0 \\subseteq p_1 \\subseteq p_2"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "subseteq",
+                  "cdots"
+                ]
+              },
+              "literal": "  \\subseteq \\cdots$ as follows:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item if $n+1$ is odd, say $n = 2r$, then using the Forth property"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "in",
+                  "subseteq"
+                ]
+              },
+              "literal": "    find a $p_{n+1} \\in I$ such that $p_n \\subseteq p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item if $n+1$ is even, say $n+1 =2r$, then using the Back property"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "in",
+                  "subseteq"
+                ]
+              },
+              "literal": "    find a $p_{n+1} \\in I$ such that $p_n \\subseteq p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "bigcup",
+                  "ge"
+                ]
+              },
+              "literal": "p = \\bigcup_{n\\ge 0} p_n,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "we have that $p$ is a an isomorphism between $\\Struct{M}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "$\\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": "59-60",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M} =\r\n  \\{a_0, a_1, \\ldots \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{N} = \\{b_0, b_1, \\ldots \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$p_0 \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": "62-63",
+                "delimiter": "inline"
+              },
+              "literal": "$p_0 \\subseteq p_1 \\subseteq p_2\r\n  \\subseteq \\cdots$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$n = 2r$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$p_{n+1} \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$p_n \\subseteq p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$a_r$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1 =2r$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$p_{n+1} \\in I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$p_n \\subseteq p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$b_r$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$p_{n+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": "73-75",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\np = \\bigcup_{n\\ge 0} p_n,\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0189-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U07",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:79-83",
+      "discourse_role": "union-isomorphism exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "MODEL.ISOMORPHISM"
+      ],
+      "semantic_core": "Ask for the detailed proof that the union map is an isomorphism.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U07-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "79-83",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Show in detail that $p$ as defined in\r\n  \\olref[mod][bas][pis]{thm:p-isom1} is in fact an isomorphism.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[mod][bas][pis]{thm:p-isom1} is in fact an isomorphism."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U08",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:84-100",
+      "discourse_role": "partial isomorphism implies elementary equivalence",
+      "concepts": [
+        "MODEL.ELEMENTARY_EQUIVALENCE",
+        "PROOF.STRUCTURAL_INDUCTION",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "For purely relational structures, formula induction and back-and-forth extensions yield satisfaction preservation and elementary equivalence. The frozen induction premise omits that its partial isomorphism belongs to the witnessing family I.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-100",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\\ollabel{thm:p-isom2}\r\n  Suppose $\\Struct{M}$ and $\\Struct{N}$ are !!{structure}s for a\r\n  purely relational !!{language} (!!a{language} containing only\r\n  !!{predicate}s, and no !!{function}s or constants). Then if\r\n  $\\Struct{M} \\iso[p] \\Struct{N}$, also $\\Struct{M} \\elemequiv\r\n  \\Struct{N}$.\r\n\\end{thm}\r\n\r\n\\begin{proof}\r\n  By induction on !!{formula}s, one shows that if $a_1$, \\dots, $a_n$ and\r\n  $b_1$, \\dots, $b_n$ are such that there is a partial isomorphism $p$\r\n  mapping each $a_i$ to $b_i$ and $s_1(x_i) =a_i$ and $s_2(x_i) =b_i$\r\n  (for $i =1$, \\dots,~$n$), then $\\Sat{M}{!A}[s_1]$ if\r\n  and only if $\\Sat{N}{!A}[s_2]$. The case for $n=0$\r\n  gives $\\Struct{M} \\elemequiv \\Struct{N}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{thm}\\ollabel{thm:p-isom2}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Suppose $\\Struct{M}$ and $\\Struct{N}$ are !!{structure}s for a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "Struct",
+                  "iso",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  $\\Struct{M} \\iso[p] \\Struct{N}$, also $\\Struct{M} \\elemequiv"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  \\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  By induction on !!{formula}s, one shows that if $a_1$, \\dots, $a_n$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  $b_1$, \\dots, $b_n$ are such that there is a partial isomorphism $p$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "dots",
+                  "Sat"
+                ]
+              },
+              "literal": "  (for $i =1$, \\dots,~$n$), then $\\Sat{M}{!A}[s_1]$ if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "  and only if $\\Sat{N}{!A}[s_2]$. The case for $n=0$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "Struct",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  gives $\\Struct{M} \\elemequiv \\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\iso[p] \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": "89-90",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\elemequiv\r\n  \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$a_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$b_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$b_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$b_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$s_1(x_i) =a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$s_2(x_i) =b_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$i =1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[s_1]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{N}{!A}[s_2]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$n=0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\elemequiv \\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0189-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U09",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:101-107",
+      "discourse_role": "function-language extension remark",
+      "concepts": [
+        "MODEL.GENERATED_SUBSTRUCTURE",
+        "FUNCTION.INTERPRETATION"
+      ],
+      "semantic_core": "With function symbols, compare the substructures generated by the matched tuples and use the induced isomorphism.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U09-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "101-107",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{rem}\r\nIf !!{function}s are present, the previous result is still true, but\r\none needs to consider the isomorphism induced by $p$ between the\r\nsub!!{structure} of $\\Struct{M}$ generated by $a_1$, \\dots, $a_n$ and the\r\nsub!!{structure} of $\\Struct{N}$ generated by $b_1$, \\dots, $b_n$.\r\n\\end{rem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{rem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "Struct",
+                  "dots"
+                ]
+              },
+              "literal": "sub!!{structure} of $\\Struct{M}$ generated by $a_1$, \\dots, $a_n$ and the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "Struct",
+                  "dots"
+                ]
+              },
+              "literal": "sub!!{structure} of $\\Struct{N}$ generated by $b_1$, \\dots, $b_n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{rem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$a_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$b_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$b_n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U10",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:108-120",
+      "discourse_role": "quantifier-rank definition",
+      "concepts": [
+        "FORMULA.QUANTIFIER_RANK",
+        "MODEL.N_EQUIVALENCE"
+      ],
+      "semantic_core": "Quantifier rank is the maximum nesting depth of quantifiers; n-equivalent structures agree on all sentences of rank at most n.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U10-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "108-120",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe previous result can be ``broken down'' into stages by establishing a\r\nconnection between the number of nested quantifiers in !!a{formula} and\r\nhow many times the relevant partial isomorphisms can be extended.\r\n\r\n\\begin{defn}\r\n  For any !!{formula}~$!A$, the \\emph{quantifier rank} of $!A$, denoted\r\n  by $\\QuantRank{!A} \\in \\Nat$, is recursively defined as\r\n  the highest number of nested quantifiers in $!A$.  Two\r\n  !!{structure}s $\\Struct{M}$ and $\\Struct{N}$ are \\emph{$n$-equivalent},\r\n  written $\\Struct{M} \\elemequiv[n] \\Struct{N}$, if they agree on all\r\n  sentences of quantifier rank less than or equal to~$n$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  For any !!{formula}~$!A$, the \\emph{quantifier rank} of $!A$, denoted"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "QuantRank",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "  by $\\QuantRank{!A} \\in \\Nat$, is recursively defined as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "Struct",
+                  "emph"
+                ]
+              },
+              "literal": "  !!{structure}s $\\Struct{M}$ and $\\Struct{N}$ are \\emph{$n$-equivalent},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "Struct",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  written $\\Struct{M} \\elemequiv[n] \\Struct{N}$, if they agree on all"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$\\QuantRank{!A} \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 118,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\elemequiv[n] \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 119,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U11",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:121-133",
+      "discourse_role": "finite-rank equivalence classes proposition",
+      "concepts": [
+        "FORMULA.QUANTIFIER_RANK",
+        "LANGUAGE.FINITE",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "For a finite signature without positive-arity functions, only finitely many rank-at-most-n sentences exist up to logical equivalence. The frozen parenthetical conflicts with the earlier definition of purely relational in this file.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U11-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "121-133",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\\ollabel{prop:qr-finite}\r\n  Let $\\Lang{L}$ be a finite purely relational !!{language}, i.e., a\r\n  !!{language} containing finitely many !!{predicate}s and !!{constant}s,\r\n  and no !!{function}s. Then for each $n \\in \\Nat$ there are\r\n  only finitely many first-order !!{sentence}s in the !!{language}\r\n  $\\Lang{L}$ that have quantifier rank no greater than $n$, up to\r\n  logical equivalence.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  By induction on $n$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:qr-finite}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "  Let $\\Lang{L}$ be a finite purely relational !!{language}, i.e., a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "  and no !!{function}s. Then for each $n \\in \\Nat$ there are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "  $\\Lang{L}$ that have quantifier rank no greater than $n$, up to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 133,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 123,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 125,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 127,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.111",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 111,
+                "source_lines": 127,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.112",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 112,
+                "source_lines": 132,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U12",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:134-141",
+      "discourse_role": "finite-sequence notation",
+      "concepts": [
+        "SEQUENCE.FINITE",
+        "SEQUENCE.CONCATENATION"
+      ],
+      "semantic_core": "Let M-to-the-less-than-omega be all finite domain sequences and write juxtaposition for appending one element.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U12-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "134-141",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\n  Given !!a{structure}~$\\Struct{M}$, let $\\Domain M^{<\\omega}$ be the set of\r\n  all finite sequences over $\\Domain{M}$. We use $\\mathbf{a},\r\n  \\mathbf{b}, \\mathbf{c}, \\ldots$ to range over finite sequences of\r\n  elements. If $\\mathbf{a} \\in \\Domain{M}^{<\\omega}$ and $a \\in \\Domain{M}$, then\r\n  $\\mathbf{a}a$ represents the \\emph{concatenation} of $\\mathbf{a}$ with $a$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "Struct",
+                  "Domain",
+                  "omega"
+                ]
+              },
+              "literal": "  Given !!a{structure}~$\\Struct{M}$, let $\\Domain M^{<\\omega}$ be the set of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "Domain",
+                  "mathbf"
+                ]
+              },
+              "literal": "  all finite sequences over $\\Domain{M}$. We use $\\mathbf{a},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "mathbf",
+                  "ldots"
+                ]
+              },
+              "literal": "  \\mathbf{b}, \\mathbf{c}, \\ldots$ to range over finite sequences of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "mathbf",
+                  "in",
+                  "Domain",
+                  "omega"
+                ]
+              },
+              "literal": "  elements. If $\\mathbf{a} \\in \\Domain{M}^{<\\omega}$ and $a \\in \\Domain{M}$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "mathbf",
+                  "emph"
+                ]
+              },
+              "literal": "  $\\mathbf{a}a$ represents the \\emph{concatenation} of $\\mathbf{a}$ with $a$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.113",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 113,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.114",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 114,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M^{<\\omega}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.115",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 115,
+                "source_lines": 137,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.116",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 116,
+                "source_lines": "137-138",
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a},\r\n  \\mathbf{b}, \\mathbf{c}, \\ldots$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.117",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 117,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a} \\in \\Domain{M}^{<\\omega}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.118",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 118,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.119",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 119,
+                "source_lines": 140,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.120",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 120,
+                "source_lines": 140,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.121",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 121,
+                "source_lines": 140,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U13",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:142-158",
+      "discourse_role": "finite back-and-forth relations",
+      "concepts": [
+        "MODEL.BACK_AND_FORTH",
+        "RELATION.RECURSIVE",
+        "FORMULA.ATOMIC",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Define I-zero by atomic agreement of equal-length tuples and I-n-plus-one by one-step extensions in both directions. The frozen base clause conflates recursion index n with tuple length.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U13-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "142-158",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\n  Given !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, we define\r\n  relations $I_n \\subseteq \\Domain M^{<\\omega} \\times \\Domain N^{<\\omega}$ between\r\n  sequences of equal length, by recursion on $n$ as follows:\r\n   \\begin{enumerate}\r\n   \\item $I_0(\\mathbf{a},\\mathbf{b})$ if and only if $\\mathbf{a}$ and\r\n     $\\mathbf{b}$ satisfy the same atomic !!{formula}s in  $\\Struct{M}$\r\n     and  $\\Struct{N}$; i.e., if $s_1(x_i) = a_i$ and $s_2(x_i) =\r\n     b_i$ and $!A$ is atomic with all !!{variable}s among\r\n     $x_1$, \\dots,~$x_n$, then $\\Sat{M}{!A}[s_1]$ if and\r\n     only if~$\\Sat{N}{!A}[s_2]$.\r\n   \\item $I_{n+1} (\\mathbf{a},\\mathbf{b})$ if and only if for every\r\n     $a\\in \\Domain M$ there is a $b\\in \\Domain N$ such that $I_n\r\n     (\\mathbf{a}a,\\mathbf{b}b)$, and vice-versa.\r\n   \\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Given !!{structure}s $\\Struct{M}$ and $\\Struct{N}$, we define"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 145,
+                "commands": [
+                  "subseteq",
+                  "Domain",
+                  "omega",
+                  "times"
+                ]
+              },
+              "literal": "  relations $I_n \\subseteq \\Domain M^{<\\omega} \\times \\Domain N^{<\\omega}$ between"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 147,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "   \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "item",
+                  "mathbf"
+                ]
+              },
+              "literal": "   \\item $I_0(\\mathbf{a},\\mathbf{b})$ if and only if $\\mathbf{a}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 149,
+                "commands": [
+                  "mathbf",
+                  "Struct"
+                ]
+              },
+              "literal": "     $\\mathbf{b}$ satisfy the same atomic !!{formula}s in  $\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "     and  $\\Struct{N}$; i.e., if $s_1(x_i) = a_i$ and $s_2(x_i) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "dots",
+                  "Sat"
+                ]
+              },
+              "literal": "     $x_1$, \\dots,~$x_n$, then $\\Sat{M}{!A}[s_1]$ if and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "     only if~$\\Sat{N}{!A}[s_2]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "item",
+                  "mathbf"
+                ]
+              },
+              "literal": "   \\item $I_{n+1} (\\mathbf{a},\\mathbf{b})$ if and only if for every"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "     $a\\in \\Domain M$ there is a $b\\in \\Domain N$ such that $I_n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "     (\\mathbf{a}a,\\mathbf{b}b)$, and vice-versa."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "   \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.122",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 122,
+                "source_lines": 144,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.123",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 123,
+                "source_lines": 144,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.124",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 124,
+                "source_lines": 145,
+                "delimiter": "inline"
+              },
+              "literal": "$I_n \\subseteq \\Domain M^{<\\omega} \\times \\Domain N^{<\\omega}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.125",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 125,
+                "source_lines": 146,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.126",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 126,
+                "source_lines": 148,
+                "delimiter": "inline"
+              },
+              "literal": "$I_0(\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.127",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 127,
+                "source_lines": 148,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.128",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 128,
+                "source_lines": 149,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.129",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 129,
+                "source_lines": 149,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.130",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 130,
+                "source_lines": 150,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.131",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 131,
+                "source_lines": 150,
+                "delimiter": "inline"
+              },
+              "literal": "$s_1(x_i) = a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.132",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 132,
+                "source_lines": "150-151",
+                "delimiter": "inline"
+              },
+              "literal": "$s_2(x_i) =\r\n     b_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.133",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 133,
+                "source_lines": 151,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.134",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 134,
+                "source_lines": 152,
+                "delimiter": "inline"
+              },
+              "literal": "$x_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.135",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 135,
+                "source_lines": 152,
+                "delimiter": "inline"
+              },
+              "literal": "$x_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.136",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 136,
+                "source_lines": 152,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[s_1]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.137",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 137,
+                "source_lines": 153,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{N}{!A}[s_2]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.138",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 138,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$I_{n+1} (\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.139",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 139,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$a\\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.140",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 140,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$b\\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.141",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 141,
+                "source_lines": "155-156",
+                "delimiter": "inline"
+              },
+              "literal": "$I_n\r\n     (\\mathbf{a}a,\\mathbf{b}b)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-06",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U14",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:159-165",
+      "discourse_role": "empty-sequence approximation",
+      "concepts": [
+        "MODEL.N_APPROXIMATION",
+        "SEQUENCE.EMPTY"
+      ],
+      "semantic_core": "Write M approximately-n N when I-n relates their empty sequences.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U14-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "159-165",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\begin{defn}\r\n  Write $\\Struct{M} \\approx_n \\Struct{N}$ if\r\n  $I_n(\\emptyseq,\\emptyseq)$ holds of $\\Struct{M}$ and\r\n  $\\Struct{N}$ (where $\\emptyseq$ is the empty sequence).\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "Struct",
+                  "approx"
+                ]
+              },
+              "literal": "  Write $\\Struct{M} \\approx_n \\Struct{N}$ if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "emptyseq",
+                  "Struct"
+                ]
+              },
+              "literal": "  $I_n(\\emptyseq,\\emptyseq)$ holds of $\\Struct{M}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "Struct",
+                  "emptyseq"
+                ]
+              },
+              "literal": "  $\\Struct{N}$ (where $\\emptyseq$ is the empty sequence)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.142",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 142,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\approx_n \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.143",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 143,
+                "source_lines": 163,
+                "delimiter": "inline"
+              },
+              "literal": "$I_n(\\emptyseq,\\emptyseq)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.144",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 144,
+                "source_lines": 163,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.145",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 145,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.146",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 146,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$\\emptyseq$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U15",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:166-174",
+      "discourse_role": "bounded-rank preservation theorem",
+      "concepts": [
+        "THEOREM.BOUNDED_RANK",
+        "FORMULA.QUANTIFIER_RANK",
+        "MODEL.BACK_AND_FORTH"
+      ],
+      "semantic_core": "I-n-related tuples agree on every formula of quantifier rank at most n; for finite relational languages the converse holds.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U15-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.15",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "166-174",
+                "ordinal": 15,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\\ollabel{thm:b-n-f}\r\n  Let $\\Lang{L}$ be a purely relational !!{language}. Then $I_n\r\n  (\\mathbf{a},\\mathbf{b})$ implies that for every $!A$ such that\r\n  $\\QuantRank{!A} \\le n$, we have $\\Sat{M}{!A}[\\mathbf{a}]$ if and\r\n  only if $\\Sat{N}{!A}[\\mathbf{b}]$ (where again $\\mathbf{a}$\r\n  satisfies $!A$ if any $s$ such that $s(x_i) = a_i$ satisfies\r\n  $!A$). Moreover, if $\\Lang{L}$ is finite, the converse also holds.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 167,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{thm}\\ollabel{thm:b-n-f}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "  Let $\\Lang{L}$ be a purely relational !!{language}. Then $I_n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.122",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 169,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  (\\mathbf{a},\\mathbf{b})$ implies that for every $!A$ such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.123",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "QuantRank",
+                  "le",
+                  "Sat",
+                  "mathbf"
+                ]
+              },
+              "literal": "  $\\QuantRank{!A} \\le n$, we have $\\Sat{M}{!A}[\\mathbf{a}]$ if and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.124",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 171,
+                "commands": [
+                  "Sat",
+                  "mathbf"
+                ]
+              },
+              "literal": "  only if $\\Sat{N}{!A}[\\mathbf{b}]$ (where again $\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.125",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 173,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "  $!A$). Moreover, if $\\Lang{L}$ is finite, the converse also holds."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.126",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 174,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.147",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 147,
+                "source_lines": 168,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.148",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 148,
+                "source_lines": "168-169",
+                "delimiter": "inline"
+              },
+              "literal": "$I_n\r\n  (\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.149",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 149,
+                "source_lines": 169,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.150",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 150,
+                "source_lines": 170,
+                "delimiter": "inline"
+              },
+              "literal": "$\\QuantRank{!A} \\le n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.151",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 151,
+                "source_lines": 170,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[\\mathbf{a}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.152",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 152,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{N}{!A}[\\mathbf{b}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.153",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 153,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.154",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 154,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.155",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 155,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.156",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 156,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$s(x_i) = a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.157",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 157,
+                "source_lines": 173,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.158",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 158,
+                "source_lines": 173,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U16",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:175-187",
+      "discourse_role": "forward implication and base converse",
+      "concepts": [
+        "PROOF.INDUCTION",
+        "FORMULA.QUANTIFIER_FREE",
+        "FORMULA.ATOMIC"
+      ],
+      "semantic_core": "Induct on formulas for preservation; for the finite-language converse induct on n, with the base reduced from quantifier-free to atomic agreement.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U16-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.16",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "175-187",
+                "ordinal": 16,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  The proof that $I_n(\\mathbf{a},\\mathbf{b})$ implies that\r\n  $\\mathbf{a}$ and $\\mathbf{b}$ satisfy the same !!{formula}s of\r\n  quantifier rank no greater than $n$ is by an easy induction on\r\n  $!A$. For the converse we proceed by induction on $n$, using\r\n  \\olref{prop:qr-finite}, which ensures that for each $n$\r\n  there are at most finitely many non-equivalent !!{formula}s of that\r\n  quantifier rank.\r\n\r\n  For $n=0$ the hypothesis that $\\mathbf{a}$ and $\\mathbf{b}$ satisfy\r\n  the same quantifier-free !!{formula}s gives that they satisfy the same\r\n  atomic ones, so that $I_0(\\mathbf{a},\\mathbf{b})$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.127",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.128",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  The proof that $I_n(\\mathbf{a},\\mathbf{b})$ implies that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.129",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  $\\mathbf{a}$ and $\\mathbf{b}$ satisfy the same !!{formula}s of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.130",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 181,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref{prop:qr-finite}, which ensures that for each $n$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.131",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  For $n=0$ the hypothesis that $\\mathbf{a}$ and $\\mathbf{b}$ satisfy"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.132",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  atomic ones, so that $I_0(\\mathbf{a},\\mathbf{b})$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.159",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 159,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$I_n(\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.160",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 160,
+                "source_lines": 178,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.161",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 161,
+                "source_lines": 178,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.162",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 162,
+                "source_lines": 179,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.163",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 163,
+                "source_lines": 180,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.164",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 164,
+                "source_lines": 180,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.165",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 165,
+                "source_lines": 181,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.166",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 166,
+                "source_lines": 185,
+                "delimiter": "inline"
+              },
+              "literal": "$n=0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.167",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 167,
+                "source_lines": 185,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.168",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 168,
+                "source_lines": 185,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.169",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 169,
+                "source_lines": 187,
+                "delimiter": "inline"
+              },
+              "literal": "$I_0(\\mathbf{a},\\mathbf{b})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U17",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:188-197",
+      "discourse_role": "successor converse reduction",
+      "concepts": [
+        "PROOF.INDUCTION",
+        "MODEL.BACK_AND_FORTH"
+      ],
+      "semantic_core": "Reduce I-n-plus-one to finding matching one-element extensions whose tuples agree on all rank-at-most-n formulas.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U17-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.17",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "188-197",
+                "ordinal": 17,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n  For the $n+1$ case, suppose that $\\mathbf{a}$ and $\\mathbf{b}$\r\n  satisfy the same !!{formula}s of quantifier rank no greater than\r\n  $n+1$; in order to show that $I_{n+1}(\\mathbf{a},\\mathbf{b})$\r\n  suffices to show that for each $a \\in \\Domain M$ there is a $b \\in\r\n  \\Domain N$ such that $I_n(\\mathbf{a}a,\\mathbf{b}b)$, and by the\r\n  inductive hypothesis again suffices to show that for each $a \\in\r\n  \\Domain M$ there is a $b \\in \\Domain N$ such that $\\mathbf{a}a$ and\r\n  $\\mathbf{b}b$ satisfy the same !!{formula}s of quantifier rank no\r\n  greater than $n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.133",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  For the $n+1$ case, suppose that $\\mathbf{a}$ and $\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.134",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 191,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  $n+1$; in order to show that $I_{n+1}(\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.135",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  suffices to show that for each $a \\in \\Domain M$ there is a $b \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.136",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 193,
+                "commands": [
+                  "Domain",
+                  "mathbf"
+                ]
+              },
+              "literal": "  \\Domain N$ such that $I_n(\\mathbf{a}a,\\mathbf{b}b)$, and by the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.137",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "in"
+                ]
+              },
+              "literal": "  inductive hypothesis again suffices to show that for each $a \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.138",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 195,
+                "commands": [
+                  "Domain",
+                  "in",
+                  "mathbf"
+                ]
+              },
+              "literal": "  \\Domain M$ there is a $b \\in \\Domain N$ such that $\\mathbf{a}a$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.139",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  $\\mathbf{b}b$ satisfy the same !!{formula}s of quantifier rank no"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.170",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 170,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.171",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 171,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.172",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 172,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.173",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 173,
+                "source_lines": 191,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.174",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 174,
+                "source_lines": 191,
+                "delimiter": "inline"
+              },
+              "literal": "$I_{n+1}(\\mathbf{a},\\mathbf{b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.175",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 175,
+                "source_lines": 192,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.176",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 176,
+                "source_lines": "192-193",
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in\r\n  \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.177",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 177,
+                "source_lines": 193,
+                "delimiter": "inline"
+              },
+              "literal": "$I_n(\\mathbf{a}a,\\mathbf{b}b)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.178",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 178,
+                "source_lines": "194-195",
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in\r\n  \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.179",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 179,
+                "source_lines": 195,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.180",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 180,
+                "source_lines": 195,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.181",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 181,
+                "source_lines": 196,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.182",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 182,
+                "source_lines": 197,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U18",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:198-213",
+      "discourse_role": "finite characteristic-formula argument",
+      "concepts": [
+        "FORMULA.CHARACTERISTIC",
+        "FORMULA.CONJUNCTION",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Conjoin finitely many representatives of the satisfied rank-at-most-n equivalence classes, existentially quantify the new element, and transfer the witness. The frozen source incorrectly calls the full syntactic set finite.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U18-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.18",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "198-213",
+                "ordinal": 18,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n  Given $a \\in \\Domain M$, let $!T^a_n$ be set of !!{formula}s\r\n  $!B(x,\\mathbf{y})$ of rank no greater than $n$ satisfied by\r\n  $\\mathbf{a}a$ in $\\Struct{M}$; $!T^a_n$ is finite, so we can\r\n  assume it is a single first-order !!{formula}. It follows that\r\n  $\\mathbf{a}$ satisfies $\\lexists[x][!T^a_n(x,\\mathbf{y})]$, which\r\n  has quantifier rank no greater than $n+1$. By hypothesis\r\n  $\\mathbf{b}$ satisfies the same !!{formula} in $\\Struct{N}$, so that\r\n  there is a $b \\in \\Domain N$ such that $\\mathbf{b}b$ satisfies\r\n  $!T^a_n$; in particular, $\\mathbf{b}b$ satisfies the same\r\n  !!{formula}s of quantifier rank no greater than $n$ as\r\n  $\\mathbf{a}a$. Similarly one shows that for every $b \\in \\Domain N$\r\n  there is $a\\in \\Domain M$ such that $\\mathbf{a}a$ and $\\mathbf{b}b$\r\n  satisfy the same !!{formula}s of quantifier rank no greater than $n$,\r\n  which completes the proof.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.140",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 199,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  Given $a \\in \\Domain M$, let $!T^a_n$ be set of !!{formula}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.141",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 200,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  $!B(x,\\mathbf{y})$ of rank no greater than $n$ satisfied by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.142",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 201,
+                "commands": [
+                  "mathbf",
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\mathbf{a}a$ in $\\Struct{M}$; $!T^a_n$ is finite, so we can"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.143",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 203,
+                "commands": [
+                  "mathbf",
+                  "lexists"
+                ]
+              },
+              "literal": "  $\\mathbf{a}$ satisfies $\\lexists[x][!T^a_n(x,\\mathbf{y})]$, which"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.144",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 205,
+                "commands": [
+                  "mathbf",
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\mathbf{b}$ satisfies the same !!{formula} in $\\Struct{N}$, so that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.145",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 206,
+                "commands": [
+                  "in",
+                  "Domain",
+                  "mathbf"
+                ]
+              },
+              "literal": "  there is a $b \\in \\Domain N$ such that $\\mathbf{b}b$ satisfies"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.146",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 207,
+                "commands": [
+                  "mathbf"
+                ]
+              },
+              "literal": "  $!T^a_n$; in particular, $\\mathbf{b}b$ satisfies the same"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.147",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 209,
+                "commands": [
+                  "mathbf",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  $\\mathbf{a}a$. Similarly one shows that for every $b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.148",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 210,
+                "commands": [
+                  "in",
+                  "Domain",
+                  "mathbf"
+                ]
+              },
+              "literal": "  there is $a\\in \\Domain M$ such that $\\mathbf{a}a$ and $\\mathbf{b}b$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.149",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 213,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.183",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 183,
+                "source_lines": 199,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.184",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 184,
+                "source_lines": 199,
+                "delimiter": "inline"
+              },
+              "literal": "$!T^a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.185",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 185,
+                "source_lines": 200,
+                "delimiter": "inline"
+              },
+              "literal": "$!B(x,\\mathbf{y})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.186",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 186,
+                "source_lines": 200,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.187",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 187,
+                "source_lines": 201,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.188",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 188,
+                "source_lines": 201,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.189",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 189,
+                "source_lines": 201,
+                "delimiter": "inline"
+              },
+              "literal": "$!T^a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.190",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 190,
+                "source_lines": 203,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.191",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 191,
+                "source_lines": 203,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!T^a_n(x,\\mathbf{y})]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.192",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 192,
+                "source_lines": 204,
+                "delimiter": "inline"
+              },
+              "literal": "$n+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.193",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 193,
+                "source_lines": 205,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.194",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 194,
+                "source_lines": 205,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.195",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 195,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.196",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 196,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.197",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 197,
+                "source_lines": 207,
+                "delimiter": "inline"
+              },
+              "literal": "$!T^a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.198",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 198,
+                "source_lines": 207,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.199",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 199,
+                "source_lines": 208,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.200",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 200,
+                "source_lines": 209,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.201",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 201,
+                "source_lines": 209,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.202",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 202,
+                "source_lines": 210,
+                "delimiter": "inline"
+              },
+              "literal": "$a\\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.203",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 203,
+                "source_lines": 210,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{a}a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.204",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 204,
+                "source_lines": 210,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mathbf{b}b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.205",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 205,
+                "source_lines": 211,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0189-SRC-07",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0189-U19",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:214-221",
+      "discourse_role": "n-equivalence corollary",
+      "concepts": [
+        "MODEL.N_EQUIVALENCE",
+        "MODEL.ELEMENTARY_EQUIVALENCE",
+        "MODEL.N_APPROXIMATION"
+      ],
+      "semantic_core": "For purely relational structures in a finite language, empty-sequence n-approximation is equivalent to n-equivalence; elementary equivalence holds exactly when every finite-rank approximation holds.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U19-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.19",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "214-221",
+                "ordinal": 19,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{cor}\\ollabel{cor:b-n-f}\r\n  If $\\Struct{M}$ and $\\Struct{N}$ are purely relational !!{structure}s\r\n  in a finite !!{language}, then $\\Struct{M} \\approx_n\\Struct{N}$ if and\r\n  only if $\\Struct{M} \\elemequiv[n] \\Struct{N}$. In particular\r\n  $\\Struct{M} \\elemequiv \\Struct{N}$ if and only if for each $n$,\r\n  $\\Struct{M} \\approx_n \\Struct{N}$ .\r\n\\end{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.150",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 215,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{cor}\\ollabel{cor:b-n-f}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.151",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 216,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  If $\\Struct{M}$ and $\\Struct{N}$ are purely relational !!{structure}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.152",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 217,
+                "commands": [
+                  "Struct",
+                  "approx"
+                ]
+              },
+              "literal": "  in a finite !!{language}, then $\\Struct{M} \\approx_n\\Struct{N}$ if and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.153",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 218,
+                "commands": [
+                  "Struct",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  only if $\\Struct{M} \\elemequiv[n] \\Struct{N}$. In particular"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.154",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 219,
+                "commands": [
+                  "Struct",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  $\\Struct{M} \\elemequiv \\Struct{N}$ if and only if for each $n$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.155",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 220,
+                "commands": [
+                  "Struct",
+                  "approx"
+                ]
+              },
+              "literal": "  $\\Struct{M} \\approx_n \\Struct{N}$ ."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.156",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 221,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cor}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.206",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 206,
+                "source_lines": 216,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.207",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 207,
+                "source_lines": 216,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.208",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 208,
+                "source_lines": 217,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\approx_n\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.209",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 209,
+                "source_lines": 218,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\elemequiv[n] \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.210",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 210,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\elemequiv \\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.211",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 211,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0189.212",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 212,
+                "source_lines": 220,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M} \\approx_n \\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0189-U20",
+      "source_locator": "content/model-theory/basics/partial-iso.tex:222-223",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Partial Isomorphisms.",
+      "segments": [
+        {
+          "segment_id": "OLP0189-U20-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0189.20",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "222-223",
+                "ordinal": 20,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0189.157",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 223,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "cor:1|defn:6|document:1|enumerate:4|prob:1|proof:4|prop:1|rem:1|thm:3",
+      "import_count": 0,
+      "label_count": 6,
+      "reference_count": 3,
+      "citation_count": 0,
+      "math_segment_count": 212
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 12,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 18,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 29,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 31,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 36,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 42,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 49,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 50,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 52,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 56,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 58,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 64,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 71,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 78,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 80,
+          "event": "begin",
+          "name": "prob",
+          "literal": "\\begin{prob}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 83,
+          "event": "end",
+          "name": "prob",
+          "literal": "\\end{prob}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 85,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 91,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 93,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 21,
+          "source_line": 100,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 22,
+          "source_line": 102,
+          "event": "begin",
+          "name": "rem",
+          "literal": "\\begin{rem}"
+        },
+        {
+          "occurrence": 23,
+          "source_line": 107,
+          "event": "end",
+          "name": "rem",
+          "literal": "\\end{rem}"
+        },
+        {
+          "occurrence": 24,
+          "source_line": 113,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 25,
+          "source_line": 120,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 26,
+          "source_line": 122,
+          "event": "begin",
+          "name": "prop",
+          "literal": "\\begin{prop}"
+        },
+        {
+          "occurrence": 27,
+          "source_line": 129,
+          "event": "end",
+          "name": "prop",
+          "literal": "\\end{prop}"
+        },
+        {
+          "occurrence": 28,
+          "source_line": 131,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 29,
+          "source_line": 133,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 30,
+          "source_line": 135,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 31,
+          "source_line": 141,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 32,
+          "source_line": 143,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 33,
+          "source_line": 147,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 34,
+          "source_line": 157,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 35,
+          "source_line": 158,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 36,
+          "source_line": 161,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 37,
+          "source_line": 165,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 38,
+          "source_line": 167,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 39,
+          "source_line": 174,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 40,
+          "source_line": 176,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 41,
+          "source_line": 213,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 42,
+          "source_line": 215,
+          "event": "begin",
+          "name": "cor",
+          "literal": "\\begin{cor}"
+        },
+        {
+          "occurrence": 43,
+          "source_line": 221,
+          "event": "end",
+          "name": "cor",
+          "literal": "\\end{cor}"
+        },
+        {
+          "occurrence": 44,
+          "source_line": 223,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 36,
+          "literal": "\\ollabel{defn:partialisom}",
+          "line_literal": "\\begin{defn}\\ollabel{defn:partialisom}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 52,
+          "literal": "\\ollabel{thm:p-isom1}",
+          "line_literal": "\\begin{thm}\\ollabel{thm:p-isom1}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 85,
+          "literal": "\\ollabel{thm:p-isom2}",
+          "line_literal": "\\begin{thm}\\ollabel{thm:p-isom2}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 122,
+          "literal": "\\ollabel{prop:qr-finite}",
+          "line_literal": "\\begin{prop}\\ollabel{prop:qr-finite}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 167,
+          "literal": "\\ollabel{thm:b-n-f}",
+          "line_literal": "\\begin{thm}\\ollabel{thm:b-n-f}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 215,
+          "literal": "\\ollabel{cor:b-n-f}",
+          "line_literal": "\\begin{cor}\\ollabel{cor:b-n-f}"
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 17,
+          "literal": "\\olref[iso]{defn:isomorphism}",
+          "line_literal": "  \\olref[iso]{defn:isomorphism} on its domain:"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 82,
+          "literal": "\\olref[mod][bas][pis]{thm:p-isom1}",
+          "line_literal": "  \\olref[mod][bas][pis]{thm:p-isom1} is in fact an isomorphism."
+        },
+        {
+          "occurrence": 3,
+          "source_line": 181,
+          "literal": "\\olref{prop:qr-finite}",
+          "line_literal": "  \\olref{prop:qr-finite}, which ensures that for each $n$"
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 157,
+      "ordered_math_segment_count": 212
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 20 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-223",
+    "formula_replay": "212 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "157 ordered structural lines retain all source command-bearing lines; 44 environment boundary events, 0 active imports, 6 labels, 3 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0189-SRC-01",
+      "status": "stale_part_and_chapter_source_metadata",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "1-3"
+      },
+      "original": "% Part: first-order-logic; % Chapter: model-theory",
+      "rationale": "The file is imported by the Model Theory part driver under the Basics chapter; its source path and enclosing driver identify part model-theory and chapter basics.",
+      "independent_replay": "The Turkish witness retains the same stale comments at lines 1-3.",
+      "smallest_correction": "replace the part value by model-theory and the chapter value by basics",
+      "semantic_effect": "Provenance comments misclassify the reader location; mathematical content is unaffected.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "1-3",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-02",
+      "status": "back_stage_index_skips_b_zero",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "65-70"
+      },
+      "original": "if n+1 is even, say n+1 = 2r, extend so that b_r is in the range",
+      "rationale": "The first even stage has n+1=2 and r=1, so the construction starts with b_1 and never schedules b_0; surjectivity of the union is therefore not proved.",
+      "independent_replay": "The Turkish witness retains b_r under the same n+1=2r indexing at lines 69-71.",
+      "smallest_correction": "use b_{r-1}, or write n=2r+1 and schedule b_r",
+      "semantic_effect": "The union map need not cover b_0 and hence need not be an isomorphism.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "66-71",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-03",
+      "status": "duplicated_indefinite_article",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "72-77"
+      },
+      "original": "p is a an isomorphism",
+      "rationale": "Two indefinite articles occur consecutively.",
+      "independent_replay": "The Turkish witness independently states that p is an isomorphism at line 77.",
+      "smallest_correction": "delete either a or an, retaining an",
+      "semantic_effect": "Reader-facing grammar only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "73-77",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-04",
+      "status": "induction_omits_membership_in_witnessing_family",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "93-99"
+      },
+      "original": "there is a partial isomorphism p mapping each a_i to b_i",
+      "rationale": "The quantified-formula induction needs the Forth and Back extension clauses, which are available only for p in the witnessing family I, not for an arbitrary partial isomorphism. The asserted n=0 case likewise does not follow merely from existence of some nonempty I.",
+      "independent_replay": "The Turkish witness retains the unrestricted phrase a partial isomorphism p at lines 94-99.",
+      "smallest_correction": "require p to be a member of the back-and-forth family I, and derive sentence preservation from any such member rather than assuming the empty map belongs to I",
+      "semantic_effect": "The existential and universal induction steps, and the stated route to elementary equivalence, are unsupported as written.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "94-99",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-05",
+      "status": "inconsistent_purely_relational_signature_definition",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "85-88;122-128"
+      },
+      "original": "purely relational excludes functions and constants at the theorem, but the later proposition calls a language with predicates and constants purely relational",
+      "rationale": "The file gives two incompatible explicit parenthetical definitions of the same term. Constants are excluded in the first and admitted in the second.",
+      "independent_replay": "The Turkish witness retains both incompatible descriptions at lines 85-88 and 123-128.",
+      "smallest_correction": "choose one convention and state the finite-signature proposition consistently; if constants are allowed there, say relational with constants explicitly",
+      "semantic_effect": "The signature class in the proposition is terminologically ambiguous, though its finiteness conclusion can be formulated under either explicit convention.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "85-88;123-128",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-06",
+      "status": "recursion_index_conflated_with_tuple_length",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "143-157"
+      },
+      "original": "I_n is defined on equal-length sequences, but the I_0 clause restricts variables to x_1,...,x_n",
+      "rationale": "The recursion index n controls back-and-forth depth and is independent of the common sequence length; at I_0 the literal index would allow no tuple variables regardless of sequence length.",
+      "independent_replay": "The Turkish witness retains x_1 through x_n in the I_0 clause at lines 145-155.",
+      "smallest_correction": "introduce k as the common tuple length and use x_1 through x_k in the atomic clause",
+      "semantic_effect": "The base relation does not test all atomic formulas in the variables naming its input tuples.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "145-155",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0189-SRC-07",
+      "status": "full_characteristic_type_called_finite",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/partial-iso.tex",
+        "lines": "199-202"
+      },
+      "original": "T^a_n is the set of all satisfied formulas of rank at most n; T^a_n is finite",
+      "rationale": "Even in a finite language there are syntactically infinitely many equivalent formulas. The preceding proposition gives only finitely many equivalence classes, which licenses a finite representative conjunction, not literal finiteness of the full set.",
+      "independent_replay": "The Turkish witness independently says finite modulo equivalence and forms a finite conjunction of representatives at lines 201-205.",
+      "smallest_correction": "replace literal finiteness by finiteness modulo equivalence and explicitly choose a finite conjunction of representatives",
+      "semantic_effect": "The characteristic-formula step invokes an invalid syntactic finiteness claim, though the intended argument is recoverable from the preceding proposition.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/partial-iso.tex",
+        "lines": "201-205",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

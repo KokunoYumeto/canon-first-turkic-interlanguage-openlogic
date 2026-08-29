@@ -1,0 +1,57 @@
+Bölim: Özdeşlikli çözüm ağaclarının sağlamlığı
+
+1. Bölim kimligi ve sağlamlıq önerme-si
+Bu yalnız ⁦FOL⁩ üçün olan bölmədir. Dəqiq fayl kimliyi ⁦\olfileid{fol}{tab}{sid}⁩, başlıq işarəsi isə ⁦\usetoken{S}{identity}⁩-dir.
+Önerme belədir: özdeşlik qa'de-ləri əlavə edilmiş çözüm ağacları sağlamdır; heç bir qapalı çözüm ağacı ödənilə-bilən ola bilməz. Buradakı məqsəd yeni bir özdeşlik tanımı vermək deyil, əvvəlki qa'de-lərin ödənilə-bilən budağı qoruduğunu göstərməkdir. Bölmə ⁦PL⁩ qolu, məşq, məsələ, etiket, sitat yaki əlavə önerme açmır.
+
+2. Budaq qorunması ilə isbat yöntəmi
+İsbat əvvəlki sağlamlıq gerekçəsini davam etdirir. Bir çözüm ağacında ödənilə-bilən budaq varsa, özdeşlik üçün hər hansı bir qa'de tətbiqindən sonra yaranan budağın da ödənilə-bilən qaldığını göstərmək yetər.
+⁦$\Gamma$⁩ budaqdakı bütün işaretli düsturların kümesi olsun. ⁦$\Struct{M}$⁩ quruluşu ⁦$\Gamma$⁩ içindəki hər işaretli düsturu ödəsin. Sonraki iki hal, özdeşlik qa'de-lərinin əlavə etdiyi düyünün bu eyni ⁦$\Struct{M}$⁩ quruluşunda doğru işaretlənməsini yoxlayır; başqa bir quruluş yaki gizli öncül seçilmir.
+
+3. Yansıyan özdeşlik düyünü
+İlk hal budağa doğru işaretli ⁦$\sFmla{\True}{\eq[t][t]}$⁩ düsturunu əlavə edir. ⁦$t$⁩ qapalı terim olduğuna görə hər quruluşda özü ilə eyni dəyəri göstərir; buna görə ⁦$\Sat{M}{\eq[t][t]}$⁩.
+Deməli əvvəl ⁦$\Gamma$⁩-nı ödəyən ⁦$\Struct{M}$⁩ genişləndirilmiş ⁦$\Gamma \cup \{\sFmla{\True}{\eq[t][t]}\}$⁩ kümesini də ödəyir. Bu addımda yeni mənimsətmə, qarşı-hal yaki əlavə isbat ağacı gərək deyil; özdeşliyin yansıması budaq qorunmasını birbaşa verir.
+
+4. Özdeşliklə yerinə qoyma ve iki məhdud düzetiş
+İndi ⁦\TRule{\True}{\eq}⁩ halını alaq. ⁦$\Gamma$⁩ içində həm ⁦$\sFmla{\True}{\eq[t_1][t_2]}$⁩, həm də ⁦$\sFmla{\True}{!A(t_1)}$⁩ vardır. Buna görə ⁦$\Sat{M}{\eq[t_1][t_2]}$⁩ ve ⁦$\Sat{M}{!A(t_1)}$⁩ doğrudur. Qa'de-nin əlavə etməli olduğu düyün doğru işaretli ⁦$\sFmla{\True}{!A(t_2)}$⁩-dir.
+Dondurulmuş qaynaq həmin düyünü ⁦$\sFmla{S}{!A(t_2)}$⁩ yazır. ⁦OLP0111-SRC-01⁩ bu işaret qüsurunu saxlayır: bu paraqraf yalnız doğru özdeşlik qa'de-sini işlədiyi üçün sərbəst ⁦$S$⁩ deyil, ⁦$\True$⁩ gərəkdir. Okuyucu qatı niyyəti açıq göstərir, amma qaynaq baytını dəyişmir.
+İndi ⁦$s$⁩ elə bir deyişken mənimsətməsi olsun ki, ⁦$s(x)=\Value{t_1}{M}$⁩. Birinci ⁦\olref[syn][ass]{prop:sentence-sat-true}⁩ başvurusu ⁦$\Sat{M}{!A(t_1)}[s]$⁩ verir. Yerinə qoyma başvurusu üçün gərəkən bağ
+⁦$\Subst{s}{\Value{t_1}{M}}{x}=s$⁩
+olur; bu, seçilən ⁦$s(x)$⁩ dəyərindən dərhal gəlir. Sonra ⁦\olref[syn][ext]{prop:ext-formulas}⁩ ilə ⁦$\Sat{M}{!A(x)}[s]$⁩ alınır.
+Qaynaq bunun yerinə yalnız ⁦$\varAssign{s}{s}{x}$⁩ yazır. ⁦OLP0111-SRC-02⁩ bu boş bağı qoruyur: öz-özünə ⁦$x$⁩-yaxın olmaq, başvurunun tələb etdiyi yerinə-qoyma bərabərliyini ifadə etmir. Yuxarıdakı bərabərlik yalnız seçilmiş ⁦$s(x)$⁩ dəyərini açıq yazan, məhdud okuyucu düzetişidir.
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩ bizə ⁦$\Value{t_1}{M}=\Value{t_2}{M}$⁩ verir; deməli ⁦$s(x)=\Value{t_2}{M}$⁩ ve həmçinin ⁦$\Subst{s}{\Value{t_2}{M}}{x}=s$⁩. ⁦\olref[syn][ext]{prop:ext-formulas}⁩ ikinci dəfə ⁦$\Sat{M}{!A(t_2)}[s]$⁩ verir. Son ⁦\olref[syn][ass]{prop:sentence-sat-true}⁩ başvurusu mənimsətməni çıxarıb ⁦$\Sat{M}{!A(t_2)}$⁩ neticesinə çatır. Beləcə doğru halın budağı ödənilə-bilən qalır.
+Qaynaq ⁦\TRule{\False}{\eq}⁩ halının bənzər olduğunu söyləyib burada dayanır. Bu taslaq həmin hal üçün yeni addım yaki ayrıca isbat uydurmur; bənzərlik qeydi olduğu kimi qalır. Türkçe şahid birinci işareti bağımsız düzəldir, amma ikinci biçimsel boşluğu saxlayır; heç biri okuyucu seçimi yaki isbat yetkisi daşımır.
+
+5. Sənəd qapanışı
+Özdeşlikli çözüm ağaclarının sağlamlıq bölməsi dəqiq ⁦\end{proof}⁩ ve sonra ⁦\end{document}⁩ sıra-sı ilə qapanır. Bu son vahid yeni qa'de, düstur, budaq, başvuru, məşq, məsələ yaki düzetiş əlavə etmir; yalnız beş vahidlik qaynaq sıra-sını tamamlayır.
+Bu üç yazı görünüşü hələ keçici okuyucu mətnidir. Adlandırma, qarşı-yazı oxunaqlığı, topluluq anlayışı, qəbul, yoxlama, yayım ve qeyri-dominantlıq sübut olunmadığı üçün bütün sonluq qapıları bağlı qalır.
+
+Tam formula qayta-yazım:
+⁦$\eq$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\Gamma$⁩
+⁦$\eq$⁩
+⁦$\sFmla{\True}{\eq[t][t]}$⁩
+⁦$\Sat{M}{\eq[t][t]}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Gamma \cup
+\{\sFmla{\True}{\eq[t][t]}\}$⁩
+⁦$\TRule{\True}{\eq}$⁩
+⁦$\sFmla{S}{!A(t_2)}$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{\True}{\eq[t_1][t_2]}$⁩
+⁦$\sFmla{\True}{!A(t_1)}$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Sat{M}{!A(t_1)}$⁩
+⁦$s$⁩
+⁦$s(x) = \Value{t_1}{M}$⁩
+⁦$\Sat{M}{!A(t_1)}[s]$⁩
+⁦$\varAssign{s}{s}{x}$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Value{t_1}{M} = \Value{t_2}{M}$⁩
+⁦$s(x) = \Value{t_2}{M}$⁩
+⁦$\Sat{M}{!A(t_2)}[s]$⁩
+⁦$\Sat{M}{!A(t_2)}$⁩
+⁦$\TRule{\False}{\eq}$⁩

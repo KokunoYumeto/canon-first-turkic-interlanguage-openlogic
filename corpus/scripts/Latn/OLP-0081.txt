@@ -1,0 +1,437 @@
+Bölim: Seslilik
+
+1. Koşul-lı bölim kimligi ve seslilik maqsad-ı
+Qaynaq ⁦FOL⁩ etiket-i açık iken ⁦\olfileid{fol}{seq}{sou}⁩, başqa halda ⁦\olfileid{pl}{seq}{sou}⁩ kimlik-i-ni seç-er. Bölim başlıq-ı «Seslilik»-dir. Şərh satır-ı dondurulmuş biçim-də ⁦% Section: soundness.tex⁩ yaz-ar; ⁦OLP0081-SRC-00⁩ üçün yalnız sənəd-bilgisi-ni düzelt-en en kiçi biçim ⁦% Section: soundness⁩-dır. Dəqiq qaynaq yoxlama-sı-da dəyiş-mes.
+Bir türetim sistem-i, gerçekte doğru olmayan nerse-lär-ni türet-mes bolsa sesli-dir. Buna göre seslilik güvenlik xassə-si-dir. İstey-en üç netice bunlar-dır: 1) her türetile-bilir ⁦$!A$⁩, ⁦FOL⁩-da keçerli, PL-da totologiya-dır; 2) başqa cümle-lär-den türetile-bilir cümle, onların semantik netice-si-dir; 3) tutarsız cümle küme-si ödənile-mes-dir. Bunlar-dan biri pozul-sa sistem artıq nerse türet-er.
+Bu üç xassə belirli sekvent-lär-niñ türetile-bilir-lig-i men tarif edil-er. Bu sebep men əvvəl sekvent keçerli-lig-i tarif edil-er, sonra her türetile-bilir sekvent-niñ keçerli olduğu gösteril-er. Üç netice bunun sonuç-lar-ı olacaq-dır.
+
+2. Sekvent-ni öde-me, keçerli-lik ve seslilik teorem-i
+⁦FOL⁩ qol-ı-da struktur ⁦$\Struct M$⁩, ⁦PL⁩ qol-ı-da qiymetleme ⁦$\pAssign{v}$⁩, ⁦$\Gamma \Sequent \Delta$⁩ sekvent-i-ni şu halda öde-yər: ya öncül-de bir ⁦$!A \in \Gamma$⁩ yanlış-dır, yəni FOL üçün ⁦$\Sat/{M}{!A}$⁩ yaki PL üçün ⁦$\pSat/{v}{!A}$⁩; ya netice-de bir ⁦$!A \in \Delta$⁩ doğru-dır, yəni FOL üçün ⁦$\Sat{M}{!A}$⁩ yaki PL üçün ⁦$\pSat{v}{!A}$⁩. Bir sekvent, her uyğun struktur yaki qiymetleme onu öde-se, keçerli-dir.
+⁦\ollabel{thm:sequent-soundness}⁩ etiket-li seslilik teorem-i: ⁦$\Log{LK}$⁩, ⁦$\Theta \Sequent \Xi$⁩ sekvent-i-ni türet-er-se, ⁦$\Theta \Sequent \Xi$⁩ keçerli-dir. Sonra-kı uzun gerekçe bu iddia üçün-dür; onun qaynaq-da-ki isbat durum-u tamam deyil.
+
+3. İnduksiya quruluş-u ve eksik başlanğıc hallar
+⁦$\pi$⁩, ⁦$\Theta \Sequent \Xi$⁩ üçün bir türetim, ⁦$n$⁩ ise ⁦$\pi$⁩ içində-ki çıxarım sanı olsun. İsbat ⁦$n$⁩ üzerinde induksiya qur-ar. ⁦$n=0$⁩ iken dondurulmuş İngilizce yalnız ⁦$!A \Sequent !A$⁩ ilkin sekvent-i-ni yoxla-yar: her ⁦$\Struct M$⁩ yaki ⁦$\pAssign{v}$⁩ üçün ⁦$!A$⁩ ya yanlış-dır ya doğru-dır; bu sebep men sekvent keçerli-dir.
+Amma koşul-lı qa'de sistemi ⁦prvTrue⁩ altında ⁦$\Sequent\ltrue$⁩, ⁦prvFalse⁩ altında ⁦$\lfalse\Sequent$⁩ başlanğıc-lär-i-ni də aça bil-er. Dondurulmuş isbat bunlar üçün ayrıca başlanğıc hal ber-mes. ⁦OLP0081-SRC-01⁩ bu boşluq-nı saqla-yar; taslaq iki ispat-nı əlavə et-mes. Buna göre teorem iddia-sı ⁦OLP0081-P01⁩ altında ⁦partially_proved⁩ qal-ar.
+⁦$n>0$⁩ iken en aşağı çıxarım növ-i-ne göre hallar ayrıl-ar. Her öncül türetim-i ⁦$n$⁩-dən qısa olduğu üçün induksiya varsayım-ı her öncül-i keçerli sayma-ga izin ber-er. Əvvəl tək-öncül-lü çıxarım-lär baxıl-ar.
+
+4. Sol ve sağ zayıflatma; buraxıl-an struktur hallar
+Son çıxarım zayıflatma bolsa, netice ya ⁦$!A, \Gamma \Sequent \Delta$⁩ ve qa'de ⁦\LeftR{\Weakening}⁩, ya ⁦$\Gamma \Sequent \Delta, !A$⁩ ve qa'de ⁦\RightR{\Weakening}⁩-dir. İki ağac-da öncül ⁦$\Gamma \fCenter \Delta$⁩-dır; netice-lär sırası men ⁦$!A, \Gamma \fCenter \Delta$⁩ ve ⁦$\Gamma \fCenter \Delta, !A$⁩-dır.
+İnduksiya varsayım-ı ⁦$\Gamma \Sequent \Delta$⁩-nı keçerli ber-er. Demek, her yorum-da ya bir ⁦$!C \in \Gamma$⁩ yanlış, ya bir ⁦$!C \in \Delta$⁩ doğru-dır. Sol zayıflatma-da köhnə yanlış ⁦$!C$⁩ yeni öncül ⁦$\Theta = !A, \Gamma$⁩ içində qal-ar. Sağ zayıflatma-da köhnə doğru ⁦$!C$⁩ yeni netice ⁦$\Xi = \Delta, !A$⁩ içində qal-ar. Her iki halda ⁦$\Theta \Sequent \Xi$⁩ keçerli-dir.
+Dondurulmuş induksiya sol/sağ kontraksiya ve sol/sağ mübadilə üçün ayrıca hal ber-mes. Bunlar ayrıca ⁦Exercise⁩ dep işaretlen-me-yip son isbat-tamamlama məsələ-si-ne buraxıl-ar. ⁦OLP0081-P02B⁩ durum-u ⁦omitted_case_unproved⁩-dır; taslaq dört struktur hal-nı tamamla-mas.
+
+5. Sol inkar ve sağ inkar məşq-i
+Son çıxarım ⁦\LeftR{\lnot}⁩ bolsa, öncül ⁦$\Gamma \Sequent \Delta, !A$⁩, netice ⁦$\lnot !A, \Gamma \Sequent \Delta$⁩-dır. Ağaç ⁦$\Gamma \fCenter \Delta, !A$⁩-dan ⁦$\lnot !A, \Gamma \fCenter \Delta$⁩-ga keç-er; ⁦$\Theta = \lnot !A, \Gamma$⁩ ve ⁦$\Xi = \Delta$⁩.
+Öncül keçerli olduğu üçün üç hal var: (a) bir ⁦$!C \in \Gamma$⁩ yanlış; (b) bir ⁦$!C \in \Delta$⁩ doğru; yaki (c) ⁦$!A$⁩ doğru. (a)-da eyni yanlış cümle ⁦$\Theta$⁩ içində, (b)-də eyni doğru cümle ⁦$\Xi$⁩ içində qal-ar. (c)-də ⁦$\lnot !A$⁩ yanlış olur ve ⁦$\lnot !A \in \Theta$⁩. Buna göre netice her halda keçerli-dir.
+Son çıxarım ⁦\RightR{\lnot}⁩ olan hal qaynaq-da yalnız ⁦Exercise.⁩ söz-ü men beril-er. Bu hal ⁦OLP0081-P02⁩ altında ⁦exercise_unproved⁩ olaraq qal-ar; taslaq çözüm qos-mas.
+
+6. Sol birleşim ve düşürül-müş netice qüsur-u
+Son çıxarım ⁦\LeftR{\land}⁩ bolsa iki biçim var: ⁦$!A \land !B$⁩ sol-da ya ⁦$!A$⁩-dan ya ⁦$!B$⁩-dan alın-ar. Birinci ağac ⁦$!A, \Gamma \fCenter \Delta$⁩-dan ⁦$!A \land !B, \Gamma \fCenter \Delta$⁩-ga keç-er; ⁦$\Theta = !A \land !B, \Gamma$⁩, ⁦$\Xi = \Delta$⁩.
+Öncül keçerli olduğu üçün ya (a) ⁦$!A$⁩ yanlış, ya (b) bir ⁦$!C \in \Gamma$⁩ yanlış, ya (c) bir ⁦$!C \in \Delta$⁩ doğru-dır. (a)-da ⁦$!A \land !B$⁩ yanlış ve öncül-də-dir; (b) ve (c)-də köhnə bağlam şahid-i qal-ar. Buna göre bütün netice ⁦$!A \land !B, \Gamma \Sequent \Delta$⁩ keçerli-dir. ⁦$!B$⁩-dən başlayan ikinci variant eyni gerekçe-ni ⁦$!A$⁩ yerine ⁦$!B$⁩ men qullan-ar.
+Dondurulmuş son cümle yanlış biçim-də yalnız ⁦$\Gamma \Sequent \Delta$⁩ keçerli dep yaza-dı. ⁦OLP0081-SRC-02⁩ bunu gizlet-mes: en kiçi düzetiş bütün ⁦$!A \land !B, \Gamma \Sequent \Delta$⁩ netice-si-dir. Dəqiq yanlış qaynaq biçim-i yoxlama-da qal-ar.
+
+7. Sağ ayrışım
+Son çıxarım ⁦\RightR{\lor}⁩ bolsa iki biçim var: ⁦$!A \lor !B$⁩ sağ-da ya ⁦$!A$⁩-dan ya ⁦$!B$⁩-dan alın-ar. Birinci ağaç ⁦$\Gamma \fCenter \Delta, !A$⁩-dan ⁦$\Gamma \fCenter \Delta, !A \lor !B$⁩-ga keç-er; ⁦$\Theta = \Gamma$⁩, ⁦$\Xi = \Delta, !A \lor !B$⁩.
+Öncül keçerli-dir. Ya (a) ⁦$!A$⁩ doğru, ya (b) bir ⁦$!C \in \Gamma$⁩ yanlış, ya (c) bir ⁦$!C \in \Delta$⁩ doğru-dır. (a)-da ⁦$!A \lor !B$⁩ doğru ve yeni netice-də-dir; (b) ve (c)-də bağlam şahid-i dəyişme-den qal-ar. Her yorum netice-ni öde-yər. ⁦$!B$⁩-dən başlayan ikinci variant eyni gerekçe-ni ⁦$!A$⁩ yerine ⁦$!B$⁩ men qullan-ar.
+
+8. Sağ koşul ve FOL qol-u-nıñ açılma-sı
+Son çıxarım ⁦\RightR{\lif}⁩ bolsa öncül ⁦$!A, \Gamma \Sequent \Delta, !B$⁩, netice ⁦$\Gamma \Sequent \Delta, !A \lif !B$⁩-dır. Ağaç ⁦$!A, \Gamma \fCenter \Delta, !B$⁩-dan ⁦$\Gamma \fCenter \Delta, !A \lif !B$⁩-ga keç-er.
+Öncül keçerli olduğu üçün en az biri var: (a) ⁦$!A$⁩ yanlış; (b) ⁦$!B$⁩ doğru; (c) bir ⁦$!C \in \Gamma$⁩ yanlış; yaki (d) bir ⁦$!C \in \Delta$⁩ doğru. (a) yaki (b)-də ⁦$!A \lif !B$⁩ doğru olur ve netice-də bulun-ar. (c) ve (d)-də bağlam şahid-i qal-ar. Buna göre ⁦$\Gamma \Sequent \Delta, !A \lif !B$⁩ keçerli-dir.
+Bu noktada qaynaq ⁦FOL⁩-a özəl kvantor hallar-ı üçün koşul-lı qol aç-ar. ⁦PL⁩ görünüş-ü bu qol-u göstər-mes, amma qol sərhəd-lər-i dəqiq yoxlama-da saqlan-ar.
+
+9. Sol bütünlük ve sağ varlıq məşq-i
+Son çıxarım ⁦\LeftR{\lforall}⁩ olsun. Bir formül ⁦$!A(x)$⁩ ve qapalı terim ⁦$t$⁩ men öncül ⁦$!A(t), \Gamma \Sequent \Delta$⁩, netice ⁦$\lforall[x][!A(x)], \Gamma \Sequent \Delta$⁩ olur. Ağaç ⁦$!A(t), \Gamma \fCenter \Delta$⁩-dan ⁦$\lforall[x][!A(x)], \Gamma \fCenter \Delta$⁩-ga keç-er.
+Öncül keçerli olduğunda ya (a) ⁦$!A(t)$⁩ yanlış, ya (b) bir ⁦$!C \in \Gamma$⁩ yanlış, ya (c) bir ⁦$!C \in \Delta$⁩ doğru-dır. (a)-da ⁦\olref[syn][sem]{prop:quant-terms}⁩ bildir-er ki ⁦$\lforall[x][!A(x)]$⁩ doğru olsa ⁦$!A(t)$⁩ doğru olur-du; buna göre ⁦$!A(t)$⁩ yanlış iken ⁦$\lforall[x][!A(x)]$⁩ yanlış-dır. (b) ve (c)-də bağlam şahid-i qal-ar. Netice keçerli-dir.
+Son çıxarım ⁦\RightR{\lexists}⁩ olan hal yalnız ⁦Exercise.⁩ olaraq beril-er. ⁦OLP0081-P02⁩ altında ⁦exercise_unproved⁩ qal-ar ve taslaq çözüm ber-mes.
+
+10. Sağ bütünlük özgə-sabit gerekçe-si ve sol varlıq məşq-i
+Son çıxarım ⁦\RightR{\lforall}⁩ olsun. Formül ⁦$!A(x)$⁩ ve sabit ⁦$a$⁩ men öncül ⁦$\Gamma \Sequent \Delta, !A(a)$⁩, netice ⁦$\Gamma \Sequent \Delta, \lforall[x][!A(x)]$⁩-dır. Özgə-sabit şart-ı-na göre ⁦$a$⁩, ⁦$!A(x)$⁩, ⁦$\Gamma$⁩ yaki ⁦$\Delta$⁩ içində körün-mes.
+İxtiyari struktur ⁦$\Struct M$⁩ al. Eger bir ⁦$!C \in \Gamma$⁩ yanlış yaki bir ⁦$!C \in \Delta$⁩ doğru bolsa netice hazır öden-er. Aksi halda bütün ⁦$\Gamma$⁩ cümle-lär-i doğru, bütün ⁦$\Delta$⁩ cümle-lär-i yanlış-dır; gösteril-ecek şey ⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩-dır. Kvantor semantika-sı üçün her değişken atama-sı ⁦$s$⁩ altında ⁦$\Sat{M}{!A(x)}[s]$⁩ gösteril-meli-dir.
+İxtiyari ⁦$s$⁩ seç ve yalnız ⁦$\Assign{a}{M'} = s(x)$⁩ olacak biçim-də ⁦$\Struct{M'}$⁩-ni ⁦$\Struct M$⁩-dən genişlet. ⁦$a$⁩ bağlam-lar-da körün-mediyi üçün genişletme-deyişmezlig-i bütün ⁦$\Gamma$⁩ doğruluq-lär-i-ni ve ⁦$\Delta$⁩ yanlış-lıq-lär-i-ni ⁦$\Struct{M'}$⁩-də saqla-yar. Öncül keçerli olduğu üçün ⁦$\Sat{M'}{!A(a)}$⁩. ⁦$!A(a)$⁩ cümle olduğu üçün bu ⁦$\Sat{M'}{!A(a)}[s]$⁩ ber-er. ⁦$s(x)=\Value{a}{M'}[s]$⁩ olduğundan qiymetleme-deyişmezlig-i ⁦$\Sat{M'}{!A(x)}[s]$⁩ ber-er; ⁦$a$⁩, ⁦$!A(x)$⁩-də körün-mediyi üçün struktur-deyişmezlig-i ⁦$\Sat{M}{!A(x)}[s]$⁩ ber-er. ⁦$s$⁩ ixtiyari olduğu üçün bütünlük doğru-dır.
+Qaynaq satır 249-da dondurulmuş ⁦if suffices to show⁩ yazım qüsur-u var; ⁦OLP0081-SRC-03⁩ onu dəqiq yoxlama-da saqla-yar ve yalnız ⁦it suffices⁩ düzetiş-i-ni qeydə al-ar. Son çıxarım ⁦\LeftR{\lexists}⁩ yalnız ⁦Exercise⁩-dir; ⁦OLP0081-P02⁩ altında ⁦exercise_unproved⁩ qal-ar. Bundan sonra ⁦FOL⁩ qol-u qapan-ar.
+
+11. Kəsim hal-ı ve yanlış bağlam işaret-i
+İndi iki-öncül-lü çıxarım-lar baxıl-ar. Kəsim ağaç-ı ⁦$\Gamma \fCenter \Delta, !A$⁩ ve ⁦$!A, \Pi \fCenter \Lambda$⁩ öncül-lər-i-den ⁦\Cut⁩ men ⁦$\Gamma, \Pi \fCenter \Delta, \Lambda$⁩ netice-si-ni al-ar.
+İnduksiya varsayım-ı iki öncül-ni keçerli ber-er. Her yorum-da ⁦$!A$⁩ ya yanlış ya doğru-dır. ⁦$!A$⁩ yanlış bolsa sol öncül-ni öde-mek üçün yorum ⁦$\Gamma \Sequent \Delta$⁩-nı öde-meli-dir; bu bütün netice-ni də öde-yər. ⁦$!A$⁩ doğru bolsa sağ öncül-ni öde-mek üçün yorum ⁦$\Pi \Sequent \Lambda$⁩-nı öde-meli-dir; bu da bütün netice-ni öde-yər.
+Dondurulmuş son cümle sağ bağlam-nı növ baxımından yanlış ⁦$\Pi \setminus \Lambda$⁩ dep yaz-ar. ⁦OLP0081-SRC-04⁩ dəqiq işaret-ni saqla-yar; sınırlı düzetiş ⁦$\Pi \Sequent \Lambda$⁩-dır. Kəsim isbat-ı bu açıqlanmış sekvent oxunuş-u men anlaşıl-ar, amma qaynaq bayt-lər dəyişme-s.
+
+12. Sağ birleşim ve sol ayrışım məşq-i
+Son çıxarım ⁦\RightR{\land}⁩ bolsa öncül-lər ⁦$\Gamma \Sequent \Delta, !A$⁩ ve ⁦$\Gamma \Sequent \Delta, !B$⁩, netice ⁦$\Gamma \Sequent \Delta, !A \land !B$⁩-dır. Ağaç iki öncül-ni birləşdir-ip bu netice-ni ber-er.
+İxtiyari yorum ⁦$\Gamma \Sequent \Delta$⁩-nı zaten öde-se bit-er. Öde-mes bolsa birinci öncül-niñ keçerli-lig-i ⁦$!A$⁩-nı doğru, ikinci öncül-niñ keçerli-lig-i ⁦$!B$⁩-nı doğru məcbur et-er. Demek ⁦$!A \land !B$⁩ doğru ve netice keçerli-dir.
+Son çıxarım ⁦\LeftR{\lor}⁩ olan hal yalnız ⁦Exercise.⁩-dir. ⁦OLP0081-P02⁩ altında ⁦exercise_unproved⁩ qal-ar; taslaq bu iki-öncül-lü hal üçün isbat icad et-mes.
+
+13. Sol koşul ve qısmi teorem isbat-ı-nıñ sınır-ı
+Son çıxarım ⁦\LeftR{\lif}⁩ bolsa öncül-lər ⁦$\Gamma \Sequent \Delta, !A$⁩ ve ⁦$!B, \Pi \Sequent \Lambda$⁩, netice ⁦$!A \lif !B, \Gamma, \Pi \Sequent \Delta, \Lambda$⁩-dır. Ağaç iki öncül-ni bu netice-gə bağla-yar.
+Bir yorum birleşik bağlam ⁦$\Gamma, \Pi \Sequent \Delta, \Lambda$⁩-nı öde-mes dep varsay. O yorum nə ⁦$\Gamma \Sequent \Delta$⁩-nı, nə ⁦$\Pi \Sequent \Lambda$⁩-nı öde-yər. Birinci öncül keçerli olduğu üçün ⁦$!A$⁩ doğru; ikinci öncül keçerli olduğu üçün ⁦$!B$⁩ yanlış-dır. Demek ⁦$!A \lif !B$⁩ yanlış ve öncül-də-dir; bütün netice öden-er.
+Qaynaq satır 325-də ⁦Since,⁩ içində artıq virgül var. ⁦OLP0081-SRC-05⁩ dəqiq durğu-nı yoxlama-da saqla-yar; oxucu cümle-si virgül-süz oxu-nar. Burada teorem isbat ortam-ı qapan-ar, amma eksik başlanğıc/struktur hallar ve dört ⁦Exercise⁩ sebep-i men ⁦OLP0081-P01⁩ yenə ⁦partially_proved⁩-dır; tamam dep göstəril-mes.
+
+14. FOL ve PL isbat-tamamlama məsələ-lär-i
+Qaynaq iki ayrı koşul-lı məsələ ber-er. ⁦FOL⁩ qol-u «⁦\olref[fol][seq][sou]{thm:sequent-soundness}⁩ isbat-ı-nı tamamla» dey-er. ⁦notFOL⁩ qol-u «⁦\olref[pl][seq][sou]{thm:sequent-soundness}⁩ isbat-ı-nı tamamla» dey-er. Dəqiq ⁦\tagprob{FOL}⁩/⁦\tagendprob⁩ ve ⁦\tagprob{notFOL}⁩/⁦\tagendprob⁩ sınır-lär-i yetkisiz qol eşlikçi-si-ndə aynən qurul-ar.
+İki məsələ ⁦OLP0081-P03⁩ altında ⁦exercise_unproved⁩ qal-ar. Onlar açıq ⁦Exercise⁩ hallar-ı-nı, koşul-lı başlanğıc buraxılmalar-ı-nı ve ayrıca qeyd edil-me-gen struktur buraxılmalar-ı-nı tamamlama-yı oxucu-ga burax-ar. Taslaq heç birini çöz-mes.
+
+15. Zayıf seslilik birbaşa nəticə-si
+⁦\ollabel{cor:weak-soundness}⁩ etiket-li birbaşa nəticə: ⁦$\Proves !A$⁩ bolsa, ⁦$!A$⁩ ⁦FOL⁩ altında keçerli, PL altında totologiya-dır. Bu, boş öncül-lü teorem sekvent-i-ne seslilik nəticə-si-ni birbaşa tətbiq et-er. Ayrı isbat ortam-ı yoxdur; durum ⁦OLP0081-P04⁩ altında ⁦immediate_corollary_then_proved_corollaries⁩ olaraq dəqiq qal-ar.
+
+16. Semantik netice üçün seslilik sonuç-u
+⁦\ollabel{cor:entailment-soundness}⁩ etiket-li sonuç: ⁦$\Gamma \Proves !A$⁩ bolsa, ⁦$\Gamma \Entails !A$⁩.
+Tarif-e göre sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve ⁦$\Gamma_0 \Sequent !A$⁩ türetim-i var. ⁦\olref{thm:sequent-soundness}⁩ men bu sekvent keçerli-dir: her struktur yaki qiymetleme ya bir ⁦$!B \in \Gamma_0$⁩ cümle-si-ni yanlış, ya ⁦$!A$⁩-nı doğru et-er. Eger yorum bütün ⁦$\Gamma$⁩-nı öde-se, ⁦$\Gamma_0$⁩ içində heç bir cümle yanlış ola-mas; demek ⁦$!A$⁩ doğru-dır. Buna göre ⁦$\Gamma \Entails !A$⁩. Bu isbat ⁦OLP0081-P04⁩ altında saqlan-ar.
+
+17. Ödənile-bilir-lik-den tutarlı-lıq sonuç-u
+⁦\ollabel{cor:consistency-soundness}⁩ etiket-li sonuç: ⁦$\Gamma$⁩ ödənile-bilir bolsa, tutarlı-dır. İsbat qarşıt önerme-ni göster-er.
+⁦$\Gamma$⁩ tutarlı deyil dep varsay. Onda sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve boş netice-li ⁦$\Gamma_0 \Sequent \quad$⁩ türetim-i var. Seslilik men bu sekvent keçerli-dir. Demek her struktur yaki qiymetleme üçün bir ⁦$!C \in \Gamma_0$⁩ yanlış-dır. ⁦$\Gamma_0 \subseteq \Gamma$⁩ olduğu üçün bu ⁦$!C$⁩, ⁦$\Gamma$⁩ içində də-dir; heç bir yorum bütün ⁦$\Gamma$⁩-nı öde-mes. Beləce ⁦$\Gamma$⁩ ödənile-mes-dir ve qarşıt yön tamamlan-ar.
+Bu isbat ⁦OLP0081-P04⁩ altında saqlan-ar. Qaynaq dəqiq ⁦\end{document}⁩ men belge-ni qapan-ar.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\Struct
+  M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$!A \in \Delta$⁩
+⁦$\Struct
+  M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Log{LK}$⁩
+⁦$\Theta
+\Sequent \Xi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\pi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$n$⁩
+⁦$\pi$⁩
+⁦$0$⁩
+⁦$\pi$⁩
+⁦$!A \Sequent !A$⁩
+⁦$\Struct M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$n$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$!C \in \Theta$⁩
+⁦$\Theta = !A, \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$!C \in \Xi$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\lnot !A, \Gamma \Sequent \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\lnot !A, \Gamma \fCenter \Delta$⁩
+⁦$\Theta = \lnot !A, \Gamma$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Theta
+  \Sequent \Xi$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$⁩
+⁦$\lnot !A \in
+  \Theta$⁩
+⁦$!C \in \Theta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\Theta
+  \Sequent \Xi$⁩
+⁦$!A
+  \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$!A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$\Theta = !A \land !B, \Gamma$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!A \land !B$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C
+  \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A \land !B, \Gamma \Sequent
+  \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!A
+  \land !B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A
+  \lor !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$\Theta = \Gamma$⁩
+⁦$\Xi = \Delta, !A \lor !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C
+  \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta, !A \lor !B$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$!A \lor !B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$!A, \Gamma \fCenter \Delta, !B$⁩
+⁦$\Gamma \fCenter \Delta, !A \lif !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A,
+  \Gamma \Sequent \Delta, !B$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$~!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$⁩
+⁦$!C \in \Delta, !A \lif !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in
+  \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !A \lif !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !A \lif !B$⁩
+⁦$!A(x)$⁩
+⁦$t$⁩
+⁦$\pi$⁩
+⁦$!A(t), \Gamma \fCenter \Delta$⁩
+⁦$\lforall[x][!A(x)], \Gamma \fCenter \Delta$⁩
+⁦$\lforall[x][!A(x)], \Gamma
+  \Sequent \Delta$⁩
+⁦$\Struct M$⁩
+⁦$!A(t), \Gamma \Sequent \Delta$⁩
+⁦$\Sat/{M}{!A(t)}$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(t)}$⁩
+⁦$\Sat/{M}{!A(t)}$⁩
+⁦$\Sat/{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Struct{M}$⁩
+⁦$\lforall[x][!A(x)], \Gamma
+  \Sequent \Delta$⁩
+⁦$\Struct M$⁩
+⁦$\lforall[x][!A(x)], \Gamma \Sequent \Delta$⁩
+⁦$!A(x)$⁩
+⁦$a$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A(a)$⁩
+⁦$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$⁩
+⁦$a$⁩
+⁦$!A(x)$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Struct M$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$!C \in
+  \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$s$⁩
+⁦$s$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Assign{a}{M'} = s(x)$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M'}{!C}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat/{M'}{!C}$⁩
+⁦$\Sat{M'}{!A(a)}$⁩
+⁦$\Sat{M'}{!A(a)}[s]$⁩
+⁦$!A(a)$⁩
+⁦$\varAssign{s}{s}{x}$⁩
+⁦$s(x) = \Value{a}{M'}[s]$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Sat{M'}{!A(x)}[s]$⁩
+⁦$a$⁩
+⁦$!A(x)$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$s$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$!A, \Pi \fCenter \Lambda$⁩
+⁦$\Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Pi \setminus \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\Gamma \fCenter \Delta, !A \land !B$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent
+  \Delta$⁩
+⁦$\Gamma \fCenter
+  \Delta, !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$!B, \Pi \fCenter \Lambda$⁩
+⁦$!A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma, \Pi \Sequent \Delta, \Lambda$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma,
+  \Pi \Sequent \Delta, \Lambda$⁩
+⁦$\Gamma \Sequent
+  \Delta$⁩
+⁦$\Pi \Sequent \Lambda$⁩
+⁦$\Gamma \Sequent \Delta,
+  !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$!B, \Pi \Sequent \Lambda$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 \subseteq
+\Gamma$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!B \in \Gamma_0$⁩
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma_0$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\Gamma_0
+\subseteq \Gamma$⁩
+⁦$!C$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩

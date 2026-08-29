@@ -1,0 +1,67 @@
+Бөлим: Квантор-лы секвент түретим-ләр-и
+
+1. ФОЛ бөлим кимлиги
+Бу бөлим йалныз ⁦FOL⁩ лане-ы-на аиддир ве ехажт филе кимлик-и ⁦\olfileid{fol}{seq}{prq}⁩-дыр. Башлық квантор-лы түретим-ләр-и ач-ар ве қулланыл-ан систем ⁦$\Log{LK}$⁩-дыр. Қайнақ-та ПЛ бранжҳ-и, импорт йаки ассет йохдур; драфт бунлары ижад ет-мес.
+
+2. Варлық-ның инкар-ы-дан бүтүнлүк-нүң инкар-ы-на
+Мақсад секвент-и ⁦$\lexists[x][\lnot !A(x)] \Sequent \lnot \lforall[x][!A(x)]$⁩-дыр. Квантор қа'де-ләр-и мен ишләр-кенде еиген-сабит шарт-и инференже сыра-сы-ны мәжбур ет-е бил-ер. Бу сәбәб-дән шарт-а бағлы қа'де-ни еркән тәрс тәтбиқ ет-мек, тамам прооф-та исе ону ашағы-да сақла-мақ уйғун-дыр. Гөзлен-ен илкин секвент ⁦$!A(a) \Sequent !A(a)$⁩-дыр. ⁦$\lforall$⁩ ве ⁦$\lexists$⁩ үчүн ейни тәзә ⁦$a$⁩ сечил-ер; башқа сабит-ләр сечил-се ⁦$!A(a) \Sequent !A(b)$⁩ қал-ар ве бу түретиле-мес.
+Прооф сеаржҳ мақсад секвент-и-дән башла-йар. Еиген шарт-и үзүнден әввәл сол варлық қа'де-си ⁦\LeftR{\lexists}⁩ гери-йә тәтбиқ едил-ип ⁦$\lnot !A(a) \Sequent \lnot \lforall[x][!A(x)]$⁩ алын-ар. Сонра ⁦\LeftR{\lnot}⁩ ве ⁦\RightR{\lnot}⁩ гери-йә, арасында ⁦\LeftR{\Exchange}⁩ тәтбиқ едил-ер: ⁦$\lforall[x][!A(x)] \Sequent !A(a)$⁩, сонра ⁦$\lnot !A(a), \lforall[x][!A(x)] \Sequent$⁩, ⁦$\lforall[x][!A(x)], \lnot !A(a) \Sequent$⁩, ве нәҳайәт ⁦$\lnot !A(a) \Sequent \lnot \lforall[x][!A(x)]$⁩. Қалан ⁦\LeftR{\lforall}⁩ аддым-ы ейни ⁦$a$⁩ мен башланғыж ⁦$!A(a) \Sequent !A(a)$⁩-га қапан-ар.
+Тамам ағач ашағы-дан йухары бу ехажт сыра-ны сақла-йар: илкин секвент, сол бүтүнлүк, сол инкар, сол мүбадилә, сағ инкар, сол варлық. ⁦$a$⁩ сон-секвент-дә көрүн-медийи үчүн еиген шарт-и поз-ул-мас; ОЛП0076-П01 прооф диспоситион-ы ⁦proved⁩ оларақ қал-ар. Қайнақ проза-сы сатыр 36–37 ве 80-дә ехажт ⁦\LeftR{\exists}⁩, сатыр 59-да ехажт ⁦\LeftR{\forall}⁩ йаза-ды; дисплай лабел-ләр ве прожежт қа'де-ләр-и ⁦\LeftR{\lexists}⁩ ве ⁦\LeftR{\lforall}⁩ қуллан-ар. Ен кичи боундед нотатион дүзетиш-и баре мажро-лар-ны бу прожежт токен-ләр-и мен әвәз ет-мек-дир. Фрозен соурже аудит-те дәйишме-ден қал-ар; математик нәтижә дәйиш-мес.
+
+3. Алты квантор түретим мәшқ-и
+Қайнақ ашағы-да-кы алты секвент үчүн түретим исте-йәр, амма хеч бир ҳәлл йаки прооф бер-мес. Ҳер бири ОЛП0076-П02 алтында ⁦exercise_unproved⁩ оларақ сақлан-ар:
+1) ⁦$\Sequent (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif \lforall[z][(!A(z) \land !B(z))]$⁩
+2) ⁦$\Sequent (\lexists[x][!A(x)] \lor \lexists[y][!B(y)]) \lif \lexists[z][(!A(z) \lor !B(z))]$⁩
+3) ⁦$\lforall[x][(!A(x) \lif !B)] \Sequent \lexists[y][!A(y)] \lif !B$⁩
+4) ⁦$\lforall[x][\lnot !A(x)] \Sequent \lnot\lexists[x][!A(x)]$⁩
+5) ⁦$\Sequent \lnot\lexists[x][!A(x)] \lif \lforall[x][\lnot !A(x)]$⁩
+6) ⁦$\Sequent \lnot\lexists[x][\lforall[y][((!A(x,y) \lif \lnot !A(y,y)) \land (\lnot !A(y,y) \lif !A(x,y)))]]$⁩
+Драфт бу сорув-лар үчүн йени түретим, ипужу йаки чөзүм қос-май-ды.
+
+4. Сағ контраксийа тәләб ет-ен үч мәшқ
+Даҳа үч секвент йенә чөзүл-ме-ген мәшқ оларақ берил-ер:
+7) ⁦$\Sequent \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$⁩
+8) ⁦$(\lforall[x][!A(x)] \lif !B) \Sequent \lexists[y][(!A(y) \lif !B)]$⁩
+9) ⁦$\Sequent \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$⁩
+Қайнақ бу үчү үчүн ехажт ⁦$\RightR{\Contraction}$⁩ қа'де-си тәләб едил-ер деп билдир-ер. ОЛП0076-П02 диспоситион-ы бурада да ⁦exercise_unproved⁩-дыр; драфт контраксийа талаб-ы-ны сақла-йар, амма үч прооф-у ижад ет-мес. Қайнақ ехажт ⁦\end{document}⁩ билен дожумент-и йап-ар.
+
+Там формула қайта-йазым:
+⁦$\Log{LK}$⁩
+⁦$\lexists[x][\lnot !A(x)]
+\Sequent \lnot \lforall[x][!A(x)]$⁩
+⁦$!A(a) \Sequent !A(a)$⁩
+⁦$a$⁩
+⁦$\lforall$⁩
+⁦$\lexists$⁩
+⁦$!A(a) \Sequent !A(b)$⁩
+⁦$\lexists[x][\lnot !A(x)] \fCenter \lnot \lforall[x][!A(x)]$⁩
+⁦$ \lnot !A(a) \fCenter \lnot \lforall[x][!A(x)]$⁩
+⁦$ \lexists[x][\lnot !A(x)] \fCenter \lnot \lforall[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)] \fCenter !A(a)$⁩
+⁦$\lnot !A(a), \lforall[x][!A(x)] \fCenter $⁩
+⁦$\lforall[x][!A(x)], \lnot !A(a) \fCenter $⁩
+⁦$ \lnot !A(a) \fCenter \lnot \lforall[x] !A(x)$⁩
+⁦$ \lexists[x] \lnot !A(x) \fCenter \lnot \lforall[x] !A(x)$⁩
+⁦$!A(a) \Sequent !A(a)$⁩
+⁦$a$⁩
+⁦$!A$⁩
+⁦$!A(a) \fCenter !A(a)$⁩
+⁦$\lforall[x][!A(x)] \fCenter !A(a)$⁩
+⁦$\lnot !A(a), \lforall[x][!A(x)] \fCenter $⁩
+⁦$\lforall[x][!A(x)], \lnot !A(a) \fCenter $⁩
+⁦$ \lnot !A(a) \fCenter \lnot \lforall[x][!A(x)]$⁩
+⁦$ \lexists[x][ \lnot !A(x)] \fCenter \lnot \lforall[x][!A(x)]$⁩
+⁦$a$⁩
+⁦$\Sequent (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
+\lforall[z][(!A(z) \land !B(z))]$⁩
+⁦$\Sequent (\lexists[x][!A(x)] \lor \lexists[y][!B(y)]) \lif
+\lexists[z][(!A(z) \lor !B(z))]$⁩
+⁦$\lforall[x][(!A(x) \lif !B)] \Sequent \lexists[y][!A(y)] \lif !B$⁩
+⁦$\lforall[x][\lnot !A(x)] \Sequent \lnot\lexists[x][!A(x)]$⁩
+⁦$\Sequent \lnot\lexists[x][!A(x)] \lif \lforall[x][\lnot !A(x)]$⁩
+⁦$\Sequent \lnot\lexists[x][\lforall[y][((!A(x,y) \lif \lnot
+!A(y,y)) \land (\lnot !A(y,y) \lif !A(x,y)))]]$⁩
+⁦$\Sequent \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$⁩
+⁦$(\lforall[x][!A(x)] \lif !B) \Sequent \lexists[y][(!A(y) \lif !B)]$⁩
+⁦$\Sequent \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$⁩
+⁦$\RightR{\Contraction}$⁩

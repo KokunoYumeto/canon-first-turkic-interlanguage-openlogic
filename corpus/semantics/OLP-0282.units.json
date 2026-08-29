@@ -1,0 +1,2045 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0282",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/arithmetization-syntax/coding-symbols.tex",
+    "source_sha256": "7336944ea3fa7b3d1b8b74f6ebf49ffff81c8baafbad35f279428a638872b6d3",
+    "source_bytes": 4447,
+    "manifest_source_lines": 112,
+    "numbered_source_span": "1-111; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/arithmetization-syntax/coding-symbols.tex",
+    "turkish_sha256": "5527972e46d58c44514db05dccbf15b184b20a4d12ba771a1599f05f3f245c2b",
+    "turkish_bytes": 4423,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0282-U01",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "CODE.SYMBOL"
+      ],
+      "semantic_core": "Open coding symbols.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: arithmetization-syntax\r\n% Section: coding-symbols\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{art}{cod}\r\n\\olsection{Coding Symbols}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{inc}{art}{cod}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Coding Symbols}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U02",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:11-29",
+      "discourse_role": "symbol inventory and effective-coding requirement",
+      "concepts": [
+        "LANGUAGE.FIRST_ORDER",
+        "SYMBOL.LOGICAL",
+        "SYMBOL.NONLOGICAL",
+        "CODE.INJECTIVE",
+        "FUNCTION.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Inventory logical and enumerable nonlogical symbols and require an injective numbering from which symbol class and arity can be computed; recall power-of-primes sequence coding.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-29",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe basic language~$\\Lang L$ of first order logic makes use of the symbols\r\n\\[\r\n\\lfalse \\quad \\lnot \\quad \\lor \\quad \\land \\quad \\lif \\quad \\lforall\r\n\\quad \\lexists \\quad \\eq \\quad ( \\quad ) \\quad ,\r\n\\]\r\ntogether with !!{enumerable} sets of variables and !!{constant}s, and\r\n!!{enumerable} sets of !!{function}s and !!{predicate}s of arbitrary\r\narity.  We can assign \\emph{codes} to each of these symbols in such a\r\nway that every symbol is assigned a unique number as its code, and no\r\ntwo different symbols are assigned the same number.  We know that this\r\nis possible since the set of all symbols is !!{enumerable} and so\r\nthere is !!a{bijection} between it and the set of natural numbers.\r\nBut we want to make sure that we can recover the symbol (as well as\r\nsome information about it, e.g., the arity of !!a{function}) from its\r\ncode in a computable way.  There are many possible ways of doing this,\r\nof course.  Here is one such way, which uses primitive recursive\r\nfunctions.  (Recall that $\\tuple{n_0, \\dots, n_k}$ is the number\r\ncoding the sequence of numbers $n_0$, \\dots, $n_k$.)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "The basic language~$\\Lang L$ of first order logic makes use of the symbols"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "lfalse",
+                  "quad",
+                  "lnot",
+                  "lor",
+                  "land",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "\\lfalse \\quad \\lnot \\quad \\lor \\quad \\land \\quad \\lif \\quad \\lforall"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "quad",
+                  "lexists",
+                  "eq"
+                ]
+              },
+              "literal": "\\quad \\lexists \\quad \\eq \\quad ( \\quad ) \\quad ,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "arity.  We can assign \\emph{codes} to each of these symbols in such a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "functions.  (Recall that $\\tuple{n_0, \\dots, n_k}$ is the number"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "coding the sequence of numbers $n_0$, \\dots, $n_k$.)"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "13-16",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lfalse \\quad \\lnot \\quad \\lor \\quad \\land \\quad \\lif \\quad \\lforall\r\n\\quad \\lexists \\quad \\eq \\quad ( \\quad ) \\quad ,\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{n_0, \\dots, n_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$n_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$n_k$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U03",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:30-55",
+      "discourse_role": "symbol-code definition",
+      "concepts": [
+        "CODE.SYMBOL",
+        "TUPLE.CODING",
+        "FUNCTION.ARITY",
+        "PREDICATE.ARITY"
+      ],
+      "semantic_core": "Assign tuple-prefixed codes to logical symbols, variables, constants, functions, and predicates, with arity and index components where required.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-55",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\nIf $s$ is a symbol of~$\\Lang L$, let the \\emph{symbol code}~$\\scode s$ be\r\ndefined as follows:\r\n\\begin{enumerate}\r\n\\item If $s$ is among the logical symbols, $\\scode s$ is given by the\r\n  following table:\r\n\\[\r\n\\begin{array}{cccccccccc}\r\n  \\lfalse & \\lnot & \\lor & \\land & \\lif & \\lforall \\\\\r\n\\tuple{0, 0} & \\tuple{0, 1} & \\tuple{0, 2} & \\tuple{0, 3} &\r\n\\tuple{0, 4} & \\tuple{0, 5} \\\\\r\n\\lexists & \\eq & ( & ) & ,\\\\\r\n\\tuple{0, 6} & \\tuple{0, 7} &\r\n\\tuple{0, 8} & \\tuple{0, 9} & \\tuple{0, 10}\r\n\\end{array}\r\n\\]\r\n\\item If $s$ is the $i$-th variable $\\Obj v_i$, then $\\scode s = \\tuple{1, i}$.\r\n\\item If $s$ is the $i$-th !!{constant}~$\\Obj c_i$, then\r\n  $\\scode s = \\tuple{2, i}$.\r\n\\item If $s$ is the $i$-th $n$-ary !!{function}~$\\Obj f_i^n$, then\r\n  $\\scode s = \\tuple{3, n, i}$.\r\n\\item If $s$ is the $i$-th $n$-ary !!{predicate}~$\\Obj P_i^n$, then\r\n  $\\scode s = \\tuple{4, n, i}$.\r\n\\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "Lang",
+                  "emph",
+                  "scode"
+                ]
+              },
+              "literal": "If $s$ is a symbol of~$\\Lang L$, let the \\emph{symbol code}~$\\scode s$ be"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "item",
+                  "scode"
+                ]
+              },
+              "literal": "\\item If $s$ is among the logical symbols, $\\scode s$ is given by the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{array}{cccccccccc}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lfalse",
+                  "lnot",
+                  "lor",
+                  "land",
+                  "lif",
+                  "lforall",
+                  "\\"
+                ]
+              },
+              "literal": "  \\lfalse & \\lnot & \\lor & \\land & \\lif & \\lforall \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "tuple"
+                ]
+              },
+              "literal": "\\tuple{0, 0} & \\tuple{0, 1} & \\tuple{0, 2} & \\tuple{0, 3} &"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "tuple",
+                  "\\"
+                ]
+              },
+              "literal": "\\tuple{0, 4} & \\tuple{0, 5} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "lexists",
+                  "eq",
+                  "\\"
+                ]
+              },
+              "literal": "\\lexists & \\eq & ( & ) & ,\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "tuple"
+                ]
+              },
+              "literal": "\\tuple{0, 6} & \\tuple{0, 7} &"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "tuple"
+                ]
+              },
+              "literal": "\\tuple{0, 8} & \\tuple{0, 9} & \\tuple{0, 10}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{array}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "item",
+                  "Obj",
+                  "scode",
+                  "tuple"
+                ]
+              },
+              "literal": "\\item If $s$ is the $i$-th variable $\\Obj v_i$, then $\\scode s = \\tuple{1, i}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item If $s$ is the $i$-th !!{constant}~$\\Obj c_i$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "scode",
+                  "tuple"
+                ]
+              },
+              "literal": "  $\\scode s = \\tuple{2, i}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item If $s$ is the $i$-th $n$-ary !!{function}~$\\Obj f_i^n$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "scode",
+                  "tuple"
+                ]
+              },
+              "literal": "  $\\scode s = \\tuple{3, n, i}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item If $s$ is the $i$-th $n$-ary !!{predicate}~$\\Obj P_i^n$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "scode",
+                  "tuple"
+                ]
+              },
+              "literal": "  $\\scode s = \\tuple{4, n, i}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "37-46",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{array}{cccccccccc}\r\n  \\lfalse & \\lnot & \\lor & \\land & \\lif & \\lforall \\\\\r\n\\tuple{0, 0} & \\tuple{0, 1} & \\tuple{0, 2} & \\tuple{0, 3} &\r\n\\tuple{0, 4} & \\tuple{0, 5} \\\\\r\n\\lexists & \\eq & ( & ) & ,\\\\\r\n\\tuple{0, 6} & \\tuple{0, 7} &\r\n\\tuple{0, 8} & \\tuple{0, 9} & \\tuple{0, 10}\r\n\\end{array}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s = \\tuple{1, i}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj c_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s = \\tuple{2, i}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj f_i^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s = \\tuple{3, n, i}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj P_i^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode s = \\tuple{4, n, i}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U04",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:56-66",
+      "discourse_role": "primitive-recursive symbol classifiers",
+      "concepts": [
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "CODE.FUNCTION",
+        "CODE.PREDICATE",
+        "LOGIC.IDENTITY"
+      ],
+      "semantic_core": "State that codes of n-ary function and predicate symbols, including binary equality, are recognized by primitive-recursive relations.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "56-66",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\nThe following relations are primitive recursive:\r\n\\begin{enumerate}\r\n\\item $\\fn{Fn}(x, n)$ iff $x$ is the code of $\\Obj f^n_i$ for\r\n  some~$i$, i.e., $x$ is the code of an $n$-ary !!{function}.\r\n\\item $\\fn{Pred}(x, n)$ iff $x$ is the code of $\\Obj P^n_i$ for\r\n  some~$i$ or $x$ is the code of $\\eq$ and $n = 2$, i.e., $x$ is the\r\n  code of an $n$-ary !!{predicate}.\r\n\\end{enumerate}\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "item",
+                  "fn",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item $\\fn{Fn}(x, n)$ iff $x$ is the code of $\\Obj f^n_i$ for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "item",
+                  "fn",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item $\\fn{Pred}(x, n)$ iff $x$ is the code of $\\Obj P^n_i$ for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "eq"
+                ]
+              },
+              "literal": "  some~$i$ or $x$ is the code of $\\eq$ and $n = 2$, i.e., $x$ is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fn}(x, n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj f^n_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Pred}(x, n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj P^n_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$n = 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U05",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:67-71",
+      "discourse_role": "Goedel number of a symbol sequence",
+      "concepts": [
+        "NUMBERING.GOEDEL",
+        "CODE.SEQUENCE",
+        "CODE.SYMBOL"
+      ],
+      "semantic_core": "Define a symbol sequence Goedel number as the sequence code of its component symbol codes.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "67-71",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\nIf $s_0, \\dots, s_{n-1}$ is a sequence of symbols, its \\emph{G\\\"odel\r\n  number} is $\\tuple{\\scode{s_0}, \\dots, \\scode{s_{n-1}}}$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "dots",
+                  "emph",
+                  "\""
+                ]
+              },
+              "literal": "If $s_0, \\dots, s_{n-1}$ is a sequence of symbols, its \\emph{G\\\"odel"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "tuple",
+                  "scode",
+                  "dots"
+                ]
+              },
+              "literal": "  number} is $\\tuple{\\scode{s_0}, \\dots, \\scode{s_{n-1}}}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$s_0, \\dots, s_{n-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{\\scode{s_0}, \\dots, \\scode{s_{n-1}}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U06",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:72-81",
+      "discourse_role": "symbol code versus one-symbol sequence number",
+      "concepts": [
+        "CODE.SYMBOL",
+        "NUMBERING.GOEDEL",
+        "TERM.VARIABLE",
+        "EXAMPLE"
+      ],
+      "semantic_core": "Distinguish the code of a variable symbol from the Goedel number of the one-symbol term containing that variable, and compute both for v_5.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "72-81",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nNote that \\emph{codes} and \\emph{G\\\"odel numbers} are different\r\nthings. For instance, the variable~$\\Obj v_5$ has a code~$\\scode{\\Obj\r\n  v_5} = \\tuple{1, 5} = 2^2\\cdot 3^6$. But the variable~$\\Obj v_5$\r\nconsidered as a term is also a sequence of symbols (of\r\nlength~$1$). The \\emph{G\\\"odel number}~$\\Gn{\\Obj v_5}$ of the\r\n\\emph{term}~$\\Obj v_5$ is $\\tuple{\\scode{\\Obj v_5}} = 2^{\\scode{\\Obj\r\n    v_5} + 1} = 2^{2^2\\cdot 3^6 + 1}$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "emph",
+                  "\""
+                ]
+              },
+              "literal": "Note that \\emph{codes} and \\emph{G\\\"odel numbers} are different"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Obj",
+                  "scode"
+                ]
+              },
+              "literal": "things. For instance, the variable~$\\Obj v_5$ has a code~$\\scode{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "tuple",
+                  "cdot",
+                  "Obj"
+                ]
+              },
+              "literal": "  v_5} = \\tuple{1, 5} = 2^2\\cdot 3^6$. But the variable~$\\Obj v_5$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "emph",
+                  "\"",
+                  "Gn",
+                  "Obj"
+                ]
+              },
+              "literal": "length~$1$). The \\emph{G\\\"odel number}~$\\Gn{\\Obj v_5}$ of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "emph",
+                  "Obj",
+                  "tuple",
+                  "scode"
+                ]
+              },
+              "literal": "\\emph{term}~$\\Obj v_5$ is $\\tuple{\\scode{\\Obj v_5}} = 2^{\\scode{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "    v_5} + 1} = 2^{2^2\\cdot 3^6 + 1}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_5$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "75-76",
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode{\\Obj\r\n  v_5} = \\tuple{1, 5} = 2^2\\cdot 3^6$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_5$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gn{\\Obj v_5}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_5$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": "79-80",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{\\scode{\\Obj v_5}} = 2^{\\scode{\\Obj\r\n    v_5} + 1} = 2^{2^2\\cdot 3^6 + 1}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U07",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:82-109",
+      "discourse_role": "power-of-primes worked formula example",
+      "concepts": [
+        "CODE.PRIME_POWER",
+        "NUMBERING.GOEDEL",
+        "FORMULA.ATOMIC",
+        "EXAMPLE"
+      ],
+      "semantic_core": "Compute the Goedel number of the explicit equality v_0=c_0 by expanding every symbol code as an exponent in the prime-power sequence code.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U07-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "82-109",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nRecall that if $k_0$, \\dots, $k_{n-1}$ is a sequence of numbers, then\r\nthe code of the sequence $\\tuple{k_0, \\dots, k_{n-1}}$ in the\r\npower-of-primes coding is\r\n\\[\r\n2^{k_0+1}\\cdot3^{k_1+1}\\cdot \\dots \\cdot p_{n-1}^{k_{n-1}+1},\r\n\\]\r\nwhere $p_i$ is the $i$-th prime (starting with $p_0 = 2$). So for\r\ninstance, the formula $\\eq[\\Obj v_0][\\Obj 0]$, or, more explicitly,\r\n${\\eq}(\\Obj v_0,\\Obj c_0)$, has the G\\\"odel number\r\n\\[\r\n\\tuple{\\scode{\\eq},\\scode{(},\\scode{\\Obj v_0},\\scode{,}, \\scode{\\Obj\r\n    c_0},\\scode{)}}.\r\n\\]\r\nHere, $\\scode{\\eq}$ is $\\tuple{0,7} = 2^{0+1}\\cdot\r\n3^{7+1}$, $\\scode{\\Obj v_0}$ is $\\tuple{1,0} = 2^{1+1}\\cdot3^{0+1}$,\r\netc. So $\\Gn{=(\\Obj v_0,\\Obj c_0)}$ is\r\n\\begin{multline*}\r\n2^{\\scode{=} + 1}\\cdot 3^{\\scode{(}+1}\\cdot 5^{\\scode{\\Obj v_0}+1}\r\n\\cdot 7^{\\scode{,} + 1} \\cdot 11^{\\scode{\\Obj c_0}+1} \\cdot\r\n13^{\\scode{)}+1} = \\\\\r\n2^{2^1\\cdot 3^8 + 1}\\cdot 3^{2^1\\cdot 3^9+1}\\cdot 5^{2^2\\cdot 3^1+1}\r\n\\cdot 7^{2^1\\cdot 3^{11} + 1} \\cdot 11^{2^3\\cdot3^1+1} \\cdot\r\n13^{2^1\\cdot3^{10}+1} = \\\\\r\n2^{13\\,123}\\cdot 3^{39\\,367}\\cdot 5^{13}\\cdot 7^{354\\,295}\\cdot11^{25}\\cdot13^{118\\,099}.\r\n\\end{multline*}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "Recall that if $k_0$, \\dots, $k_{n-1}$ is a sequence of numbers, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "the code of the sequence $\\tuple{k_0, \\dots, k_{n-1}}$ in the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "cdot",
+                  "dots"
+                ]
+              },
+              "literal": "2^{k_0+1}\\cdot3^{k_1+1}\\cdot \\dots \\cdot p_{n-1}^{k_{n-1}+1},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "eq",
+                  "Obj"
+                ]
+              },
+              "literal": "instance, the formula $\\eq[\\Obj v_0][\\Obj 0]$, or, more explicitly,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "eq",
+                  "Obj",
+                  "\""
+                ]
+              },
+              "literal": "${\\eq}(\\Obj v_0,\\Obj c_0)$, has the G\\\"odel number"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "tuple",
+                  "scode",
+                  "eq",
+                  "Obj"
+                ]
+              },
+              "literal": "\\tuple{\\scode{\\eq},\\scode{(},\\scode{\\Obj v_0},\\scode{,}, \\scode{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "scode"
+                ]
+              },
+              "literal": "    c_0},\\scode{)}}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "scode",
+                  "eq",
+                  "tuple",
+                  "cdot"
+                ]
+              },
+              "literal": "Here, $\\scode{\\eq}$ is $\\tuple{0,7} = 2^{0+1}\\cdot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "scode",
+                  "Obj",
+                  "tuple",
+                  "cdot"
+                ]
+              },
+              "literal": "3^{7+1}$, $\\scode{\\Obj v_0}$ is $\\tuple{1,0} = 2^{1+1}\\cdot3^{0+1}$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "Gn",
+                  "Obj"
+                ]
+              },
+              "literal": "etc. So $\\Gn{=(\\Obj v_0,\\Obj c_0)}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{multline*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "scode",
+                  "cdot",
+                  "Obj"
+                ]
+              },
+              "literal": "2^{\\scode{=} + 1}\\cdot 3^{\\scode{(}+1}\\cdot 5^{\\scode{\\Obj v_0}+1}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "cdot",
+                  "scode",
+                  "Obj"
+                ]
+              },
+              "literal": "\\cdot 7^{\\scode{,} + 1} \\cdot 11^{\\scode{\\Obj c_0}+1} \\cdot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "scode",
+                  "\\"
+                ]
+              },
+              "literal": "13^{\\scode{)}+1} = \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "2^{2^1\\cdot 3^8 + 1}\\cdot 3^{2^1\\cdot 3^9+1}\\cdot 5^{2^2\\cdot 3^1+1}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "\\cdot 7^{2^1\\cdot 3^{11} + 1} \\cdot 11^{2^3\\cdot3^1+1} \\cdot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "13^{2^1\\cdot3^{10}+1} = \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  ",",
+                  "cdot"
+                ]
+              },
+              "literal": "2^{13\\,123}\\cdot 3^{39\\,367}\\cdot 5^{13}\\cdot 7^{354\\,295}\\cdot11^{25}\\cdot13^{118\\,099}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{multline*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$k_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$k_{n-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{k_0, \\dots, k_{n-1}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": "87-89",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n2^{k_0+1}\\cdot3^{k_1+1}\\cdot \\dots \\cdot p_{n-1}^{k_{n-1}+1},\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$p_0 = 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq[\\Obj v_0][\\Obj 0]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "${\\eq}(\\Obj v_0,\\Obj c_0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": "93-96",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\tuple{\\scode{\\eq},\\scode{(},\\scode{\\Obj v_0},\\scode{,}, \\scode{\\Obj\r\n    c_0},\\scode{)}}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode{\\eq}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": "97-98",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{0,7} = 2^{0+1}\\cdot\r\n3^{7+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$\\scode{\\Obj v_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{1,0} = 2^{1+1}\\cdot3^{0+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gn{=(\\Obj v_0,\\Obj c_0)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0282.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": "100-108",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{multline*}\r\n2^{\\scode{=} + 1}\\cdot 3^{\\scode{(}+1}\\cdot 5^{\\scode{\\Obj v_0}+1}\r\n\\cdot 7^{\\scode{,} + 1} \\cdot 11^{\\scode{\\Obj c_0}+1} \\cdot\r\n13^{\\scode{)}+1} = \\\\\r\n2^{2^1\\cdot 3^8 + 1}\\cdot 3^{2^1\\cdot 3^9+1}\\cdot 5^{2^2\\cdot 3^1+1}\r\n\\cdot 7^{2^1\\cdot 3^{11} + 1} \\cdot 11^{2^3\\cdot3^1+1} \\cdot\r\n13^{2^1\\cdot3^{10}+1} = \\\\\r\n2^{13\\,123}\\cdot 3^{39\\,367}\\cdot 5^{13}\\cdot 7^{354\\,295}\\cdot11^{25}\\cdot13^{118\\,099}.\r\n\\end{multline*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0282-U08",
+      "source_locator": "content/incompleteness/arithmetization-syntax/coding-symbols.tex:110-111",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close coding symbols.",
+      "segments": [
+        {
+          "segment_id": "OLP0282-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0282.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "110-111",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0282.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-111",
+    "formula_replay": "69 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "80 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "asset_replay": "0 frozen asset dependencies; the ordered dependency list remains bound by the frozen closure row",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

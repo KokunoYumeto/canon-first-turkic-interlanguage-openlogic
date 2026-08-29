@@ -1,0 +1,108 @@
+OLP-0170
+
+1. Birinci-tartip teoriya örnäk-lär-i bölüm-i açıl-ar.
+
+2. İrrefleksivlik, tam qarşılaşdırıla-bilänlik ve keçişlilik qatı doğrusal tartip-lär-i aksiomlaşdır-ar. Dondurul-muş tərs tasvir qatı söz-i-ni burax-ar; doğrusal tartip-ni alışıl-ğan refleksiv anlam-da oqusaq bu iddia yanlış, başqa halda qeyri-müəyyən-dir.
+
+3. Bir sabit ve bir eki-yer-li funksiya belgi-si olan dil-də oñ birim element-i, assosiativlik ve hər element üçün oñ teskari-niñ varlıq-ı qrup-lar-ı aksiomlaşdır-ar.
+
+4. Ardıl funksiya-nıñ inyektivlik-i, sıfır-nıñ ardıl olmama-sı, toplama ve çarpma-nıñ rekursiv bənd-lär-i, tartip-niñ açıq tanım-ı ve induksiya şema-sı-nıñ hər örnäk-i sunul-ğan arifmetika teoriya-sı-nı aksiomlaşdır-ar.
+
+5. Saf küme-lär urelement qullan-ma-dan üret-il-er: onların üzv-lär-i yenä saf küme-lär-dir ve başlanğıç hal boş küme-dir.
+
+6. Göstäril-än namzät saf-küme sistema-sı boş küme varlıq-ı-nı, uzantı-teñlik-i, cütleme-ni, birləşim-i ve naiv özellik-men küme qurma şema-sı-nıñ barça örnäk-lär-i-ni iddia et-er.
+
+7. Sınır-sız özellik-men küme qurma öz-i-ne üzv emes barça küme-lär-iñ küme-si-ni ver-er ve Russell qayşılıq-ı-nı doğur-ar. Buna görə namzät teoriya qanaatlandırıla-alma-yar.
+
+8. Mereologiya eki-yer-li parça-olma qatnas-ı-nı başlanğıç al-ar. Refleksivlik, antisimmetriya ve keçişlilik onu qısmi tartip et-er; bu qatnas küme üzvlük-i-nden ayrıdır.
+
+9. Aksiom-lar parça-olma qatnas-ı-na qısmi tartip şart-lar-ı-nı qoy-ar ve hər eki obyekt üçün onların en-kiçik ortaq bütün-i-ni talab et-er. Bu bütün mereologik summa-dır.
+
+10. Qosımça tamamlayıcı-parça prinsip-i de-yär: bir obyekt-niñ düzgün B parça-sı varsa, B men ortaq parça-sı yoq tamamlayıcı C parça-sı da bar-dır; B men C-niñ füzyon-ı bütün obyekt-i ver-er.
+
+11. Teoriya örnäk-lär-i belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\Lang L_<$⁩
+⁦\begin{align*}
+\{\quad & \lforall[x][\lnot x < x], \\
+& \lforall[x][\lforall[y][((x < y \lor y <
+    x) \lor x = y)]], \\
+& \lforall[x][\lforall[y][\lforall[z][((x < y
+      \land y < z) \lif x < z)]]] \quad \}
+\end{align*}⁩
+⁦$R$⁩
+⁦$X$⁩
+⁦$\Struct M$⁩
+⁦$\Domain M = X$⁩
+⁦$\Assign{<}{M} = R$⁩
+⁦$\Obj 1$⁩
+⁦$\cdot$⁩
+⁦\begin{align*}
+& \lforall[x][\eq[(x \cdot \Obj 1)][x]]\\
+& \lforall[x][\lforall[y][\lforall[z][\eq[(x \cdot (y \cdot z))][((x
+          \cdot y) \cdot z)]]]]\\
+& \lforall[x][\lexists[y][\eq[(x \cdot y)][\Obj 1]]]
+\end{align*}⁩
+⁦$\Lang L_A$⁩
+⁦\begin{align*}
+& \lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]\\
+& \lforall[x][\eq/[\Obj 0][x']]\\
+& \lforall[x][\eq[(x + \Obj 0)][x]]\\
+& \lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]\\
+& \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]]\\
+& \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]]\\
+& \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y])]]]\\
+\intertext{plus all sentences of the form}
+& (!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif \lforall[x][!A(x)]
+\end{align*}⁩
+⁦$<$⁩
+⁦\begin{align*}
+& \lexists[x][\lnot \lexists[y][y \in x]]\\
+& \lforall[x][\lforall[y][(\lforall[z](z \in x \liff z \in y) \lif 
+\eq[x][y])]]\\
+& \lforall[x][\lforall[y][\lexists[z][\lforall[u][(u \in z \liff
+(\eq[u][x] \lor \eq[u][y]))]]]]\\
+& \lforall[x][\lexists[y][\lforall[z][(z \in y \liff \lexists[u][(z \in
+        u \land u \in x)])]]]\\
+\intertext{plus all sentences of the form} &
+\lexists[x][\lforall[y][(y \in x \liff !A(y))]]
+\end{align*}⁩
+⁦$\emptyset$⁩
+⁦$X$⁩
+⁦$Y$⁩
+⁦$\{X, Y\}$⁩
+⁦$X$⁩
+⁦$\cup X$⁩
+⁦$\cup X$⁩
+⁦$X$⁩
+⁦$!A(x)$⁩
+⁦$\Setabs{x}{!A(x)}$⁩
+⁦$!A(y)$⁩
+⁦$\lnot y \in y$⁩
+⁦\[
+\lexists[x][\lforall[y][(y \in x \liff \lnot y \in y)]]
+\]⁩
+⁦$\Obj P$⁩
+⁦$\Atom{\Obj P}{x, y}$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\Assign{\Obj P}{M}$⁩
+⁦\begin{align*}
+& \lforall[x][\Atom{\Obj P}{x,x}] \\
+& \lforall[x][\lforall[y][((\Part{x}{y} \land \Part{y}{x})
+      \lif \eq[x][y])]] \\
+& \lforall[x][\lforall[y][\lforall[z][((\Part{x}{y} \land
+        \Part{y}{z}) \lif \Part{x}{z})]]]\\
+\intertext{Moreover, any two objects have a mereological sum (an object that has
+  these two objects as parts, and is minimal in this respect).}  &
+\lforall[x][\lforall[y][\lexists[z][\lforall[u][(\Part{z}{u} \liff
+        (\Part{x}{u} \land \Part{y}{u}))]]]]
+\end{align*}⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$z$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$z$⁩
+⁦$x$⁩

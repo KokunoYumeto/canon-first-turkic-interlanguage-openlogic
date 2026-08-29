@@ -1,0 +1,41 @@
+OLP-0285
+
+1. Arifmetika-laştırıl-gan Yer Almaştırma bölim-i-ni aç.
+
+2. Formula-da u deyişken-i-niñ her serbest oluş-ı yerine t terim-i-ni qoy-ıw amal-ı-n hatırla; deyişken, formula ve terim Goedel san-ları üstindeki alın-gan amal-nıñ primitiv rekursiv eken-i-ni bildir.
+
+3. A, t ve u-nıñ Goedel san-ları-n A-da t-ni u yerine qoy-gan nusqa-nıñ Goedel san-ı-na eşle-gen primitiv-rekursiv Subst funksiya-sı-n bildir.
+
+4. Kodlan-gan formula-nı primitiv rekursiya menen tara; hedef deyişken-niñ serbest oluş-ı-nda kodlan-gan terim-ni birleştir, başqa halda cari simvol-nı qos ve netice-ni formula uzunlıq-ı-nda qiymatlandır.
+
+5. FreeFor-ni kodlan-gan terim-niñ kodlan-gan formula-da kodlan-gan deyişken üçün serbest eken-i-ni tanı-gan primitiv-rekursiv munasibet dep bildir ve isbat-ı-n tapşırıq qıl.
+
+6. FreeFor isbat-ı-n tapşırıq et ve dokument-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$u$⁩
+⁦$!A$⁩
+⁦$t$⁩
+⁦$\Subst{!A}{t}{u}$⁩
+⁦$\fn{Subst}(x, y, z)$⁩
+⁦\[
+\fn{Subst}(\Gn{!A}, \Gn{t}, \Gn{u}) = \Gn{\Subst{!A}{t}{u}}.
+\]⁩
+⁦$\fn{hSubst}$⁩
+⁦\begin{multline*}
+\begin{aligned}
+\fn{hSubst}(x, y, z, 0) & = \emptyseq \\
+\fn{hSubst}(x, y, z, i+1) & =
+\end{aligned}\\
+\begin{cases}
+\fn{hSubst}(x, y, z, i) \concat y & \text{if $\fn{FreeOcc}(x, z, i)$} \\
+\fn{append}(\fn{hSubst}(x, y, z, i), (x)_{i}) & \text{otherwise.}
+\end{cases}
+\end{multline*}⁩
+⁦$\fn{FreeOcc}(x, z, i)$⁩
+⁦$\fn{Subst}(x, y, z)$⁩
+⁦$\fn{hSubst}(x, y, z, \len{x})$⁩
+⁦$\fn{FreeFor}(x, y, z)$⁩
+⁦$y$⁩
+⁦$z$⁩
+⁦$x$⁩

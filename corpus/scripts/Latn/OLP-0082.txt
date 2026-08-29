@@ -1,0 +1,63 @@
+Bölim: Özdeşlik men türetim-lär
+
+1. FOL özdeşlik-türetim bölim kimligi
+Bu bölim yalnız ⁦FOL⁩ okuyucu yolu-na aiddir ve fayl kimlik-i ⁦\olfileid{fol}{seq}{ide}⁩-dır. Başlıq özdeşlik men türetim-lär-i aç-ar. Özdeşlik qullan-an türetim-lär adi ⁦$\Log{LK}$⁩ quruluş-u-na əlavə ilkin sekvent-lär ve çıxarım qa'de-lär-i iste-yər. Qaynaq-ta PL qol-u, daxil-etmə yaki köməkçi varlıq yoxdur; taslaq bunlar-nı icad et-mes.
+
+2. Özdeşlik üçün ilkin sekvent ve iki yerine-qoyma qa'de-si
+Tanım. Her qapalı ⁦$t$⁩ terim-i üçün ⁦${} \Sequent \eq[t][t]$⁩ bir ilkin sekvent-dir. Bu, qapalı terim-iñ öz-ü-ne özdeş olduğu-nu sağ-da hiç öncül olmadan ber-er.
+⁦$t_1$⁩ ve ⁦$t_2$⁩ qapalı terim-lär olsun. Birinci ⁦$\eq$⁩ qa'de-si ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_1)$⁩ öncül-ü-nden ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$⁩ sonuc-u-na keç-er. İkinci yön eyni özdeşlik öncül-ü men ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$⁩-den ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_1)$⁩-ga qayt-ar. İki qa'de-də də ⁦$\eq[t_1][t_2]$⁩, ⁦$\Gamma$⁩, ve ⁦$\Delta$⁩ yer-i-ni saqla-yar; yalnız sağ-da-kı gösteril-en ⁦$!A(t_1)$⁩ ve ⁦$!A(t_2)$⁩ bir-biri yerine qoyul-ar.
+
+3. Özdeş-lär-niñ bir-biri yerine qoyula-bilirligi
+⁦$s$⁩ ve ⁦$t$⁩ qapalı terim-lär ise, ⁦$\eq[s][t], !A(s) \Proves !A(t)$⁩. Tamam türetim ilkin ⁦$!A(s) \Sequent !A(s)$⁩ men başla-yar. ⁦\LeftR{\Weakening}⁩ sol-a ⁦$\eq[s][t]$⁩ qos-ip ⁦$\eq[s][t], !A(s) \Sequent !A(s)$⁩ al-ar. Sonra ⁦$\eq$⁩ qa'de-si sağ-da ⁦$!A(s)$⁩-ni ⁦$!A(t)$⁩ men əvəz et-ip ⁦$\eq[s][t], !A(s) \Sequent !A(t)$⁩ ber-er. Bu prinsip özdeş-lär-niñ yerine-qoyula-bilirligi, yaki Leibniz qanun-u, dep bilin-er. Görsetim ⁦OLP0082-P01⁩ altında ⁦proved⁩ qal-ar.
+
+4. Özdeşlik-niñ simmetriya ve keçişlilik türetim-lär-i
+⁦$\Log{LK}$⁩ içinde ⁦$\eq$⁩ simmetrik ve keçişli-dir.
+Simmetriya üçün ilkin ⁦$\Sequent \eq[t_1][t_1]$⁩ alın-ar. ⁦\LeftR{\Weakening}⁩ bunu ⁦$\eq[t_1][t_2] \Sequent \eq[t_1][t_1]$⁩ et-er. ⁦$!A(x)$⁩ olaraq ⁦$\eq[x][t_1]$⁩ seçil-se, ⁦$\eq$⁩ qa'de-si ⁦$\eq[t_1][t_2] \Sequent \eq[t_2][t_1]$⁩ ber-er.
+Keçişlilik üçün ilkin ⁦$\eq[t_1][t_2] \Sequent \eq[t_1][t_2]$⁩ alın-ar. Sol zayıflatma men ⁦$\eq[t_2][t_3], \eq[t_1][t_2] \Sequent \eq[t_1][t_2]$⁩ alın-ar. Bu kez ⁦$!A(x)$⁩ olaraq ⁦$\eq[t_1][x]$⁩ seçil-er; ⁦$\eq$⁩ qa'de-si sonucu ⁦$\eq[t_2][t_3], \eq[t_1][t_2] \Sequent \eq[t_1][t_3]$⁩ et-er. Son ⁦\LeftR{\Exchange}⁩ addım-ı öncül-lär-i qaynaq sıra-sı-na qoy-up ⁦$\eq[t_1][t_2], \eq[t_2][t_3] \Sequent \eq[t_1][t_3]$⁩ ber-er. İki ağaç da tamam-dır ve ⁦OLP0082-P01⁩ altında ⁦proved⁩ qal-ar.
+
+5. İki çözül-me-gen özdeşlik soruw-u
+Qaynaq aşağı-da-kı iki sekvent üçün türetim iste-yər, amma hiç bir çözüm, ipucu yaki isbat ber-mes. İkisi də ⁦OLP0082-P02⁩ altında ⁦exercise_unproved⁩ olaraq saqlan-ar:
+1) ⁦$\Sequent \lforall[x][\lforall[y][((x = y \land !A(x)) \lif !A(y))]]$⁩
+2) ⁦$\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land !A(z)) \lif y = z)]] \Sequent \lexists[x][(!A(x) \land \lforall[y][(!A(y) \lif y = x)])]$⁩
+Birinci soruw kvantor-lı yerine-qoyma-nı, ikinci soruw varlıq ve tek-lik öncül-lär-i-nden tek tanıq-lı varlıq sonucu-nu iste-yər. Taslaq yeni türetim qos-may-dı. Qaynaq dəqiq ⁦\end{document}⁩ men sənəd-i yap-ar.
+
+Tam formula qayta-yazım:
+⁦$\eq$⁩
+⁦$t$⁩
+⁦${} \Sequent \eq[t][t]$⁩
+⁦$\eq$⁩
+⁦$t_1$⁩
+⁦$t_2$⁩
+⁦$ \eq[t_1][t_2], \Gamma \fCenter \Delta, !A(t_1) $⁩
+⁦$\eq$⁩
+⁦$\eq[t_1][t_2], \Gamma \fCenter \Delta, !A(t_2)$⁩
+⁦$\eq[t_1][t_2], \Gamma \fCenter \Delta, !A(t_2) $⁩
+⁦$\eq$⁩
+⁦$\eq[t_1][t_2], \Gamma  \fCenter \Delta, !A(t_1)$⁩
+⁦$s$⁩
+⁦$t$⁩
+⁦$\eq[s][t], !A(s)
+\Proves !A(t)$⁩
+⁦$ !A(s) \fCenter !A(s)$⁩
+⁦$\eq[s][t], !A(s)  \fCenter !A(s)$⁩
+⁦$\eq$⁩
+⁦$\eq[s][t], !A(s)  \fCenter !A(t)$⁩
+⁦$\Log{LK}$⁩
+⁦$\eq$⁩
+⁦$ \fCenter \eq[t_1][t_1] $⁩
+⁦$ \eq[t_1][t_2] \fCenter \eq[t_1][t_1] $⁩
+⁦$\eq$⁩
+⁦$ \eq[t_1][t_2] \fCenter \eq[t_2][t_1]$⁩
+⁦$ \eq[t_1][t_2] \fCenter \eq[t_1][t_2] $⁩
+⁦$\eq[t_2][t_3], \eq[t_1][t_2]  \fCenter \eq[t_1][t_2] $⁩
+⁦$\eq$⁩
+⁦$\eq[t_2][t_3], \eq[t_1][t_2]  \fCenter \eq[t_1][t_3]$⁩
+⁦$\eq[t_1][t_2], \eq[t_2][t_3]  \fCenter \eq[t_1][t_3]$⁩
+⁦$\eq[x][t_1]$⁩
+⁦$!A(x)$⁩
+⁦$!A(x)$⁩
+⁦$\eq[t_1][x]$⁩
+⁦$\Sequent \lforall[x][\lforall[y][((x = y \land !A(x)) \lif !A(y))]]$⁩
+⁦$\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land
+    !A(z)) \lif y = z)]] \Sequent 
+\lexists[x][(!A(x) \land \lforall[y][(!A(y) \lif y = x)])]$⁩

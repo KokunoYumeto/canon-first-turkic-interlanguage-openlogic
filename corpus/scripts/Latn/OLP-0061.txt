@@ -1,0 +1,214 @@
+Bölim: Män-beriw ve qanaatlandırıw
+
+1. Bölim başlığı
+Bu bölim-niñ atı ‘Män-beriw ve qanaatlandırıw’-dır; män-beriw ataması qaynaqta P termin token-i men beril-er.
+
+2. Doğruluq qiymat-ları ve män-beriw
+Doğruluq qiymat-larınıñ kümesi ⁦$\{\True,\False\}$⁩-dır; bunlar ‘doğru’ ve ‘yalğan’ dep oqıl-ar. ⁦$\Lang{L_0}$⁩ üçün bir män-beriw ⁦$\pAssign{v}$⁩ her propozisional deyişken-ge bu eki qiymat-tan birini ber-en tam funksiya-dır: ⁦$\pAssign{v}:\PVar\to\{\True,\False\}$⁩.
+
+3. İnduktiv bahalaw funksiyası
+Berilgen ⁦$\pAssign{v}$⁩ män-beriw-den formula-lar üstünde ⁦$\pValue{v}:\Frm[L_0]\to\{\True,\False\}$⁩ bahalaw funksiyası induktiv ta'rif et-il-er. ⁦prvFalse⁩ aktiv bolsa ⁦$\pValue{v}(\lfalse)=\False$⁩; ⁦prvTrue⁩ aktiv bolsa ⁦$\pValue{v}(\ltrue)=\True$⁩; her deyişken üçün ⁦$\pValue{v}(\Obj p_n)=\pAssign{v}(\Obj p_n)$⁩. ⁦prvNot⁩ bənd-i ⁦$\pValue{v}(\lnot !A)=\begin{cases}\True&\pValue{v}(!A)=\False\\\False&\text{otherwise}\end{cases}$⁩ dep beril-er. ⁦prvAnd⁩ bənd-i ve-bağlağıç-nı yalnız eki parça da doğru iken doğru qıl-ar: ⁦$\pValue{v}(!A\land !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\True\land\pValue{v}(!B)=\True)$⁩. ⁦prvOr⁩ bənd-i ⁦$\pValue{v}(!A\lor !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\True\lor\pValue{v}(!B)=\True)$⁩; ⁦prvIf⁩ bənd-i ⁦$\pValue{v}(!A\lif !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\False\lor\pValue{v}(!B)=\True)$⁩; ⁦prvIff⁩ bənd-i ise ⁦$\pValue{v}(!A\liff !B)=\True\Longleftrightarrow\pValue{v}(!A)=\pValue{v}(!B)$⁩. Her bağlağıç bənd-i öz tag-i aktiv bolğan halda qana kir-er; qaynaqta berilgen yalğan hal-lar da bu doğru hal-larnıñ qarşı hal-ları sıpatında saqlan-ar.
+
+4. Doğruluq tabloları
+Bahalaw bənd-ları şu tag-governed tablolar men qayta körsətil-er. ⁦prvNot⁩ üçün ⁦$\lnot:[\True\mapsto\False,\False\mapsto\True]$⁩. Eki-orınlı tablolar ⁦TT,TF,FT,FF⁩ sırası men beril-er: ⁦prvAnd⁩ üçün ⁦$\land:[TT\mapsto T,TF\mapsto F,FT\mapsto F,FF\mapsto F]$⁩; ⁦prvOr⁩ üçün ⁦$\lor:[TT\mapsto T,TF\mapsto T,FT\mapsto T,FF\mapsto F]$⁩; ⁦prvIf⁩ üçün ⁦$\lif:[TT\mapsto T,TF\mapsto F,FT\mapsto T,FF\mapsto T]$⁩; ⁦prvIff⁩ üçün ⁦$\liff:[TT\mapsto T,TF\mapsto F,FT\mapsto F,FF\mapsto T]$⁩. ⁦notprvNot,notprvAnd,notprvOr,notprvIf⁩ manfiy tag butağı yalnız vertikal aralıq qos-ar; mantıq qiymat bənd-i qos-may-dı.
+
+5. Üç-orınlı bağlağıç çalışması
+Problem ⁦$\Lang{L_0}$⁩ til-ine ⁦$\diamondsuit(!A,!B,!C)$⁩ üç-orınlı bağlağıçını qos-uw-nı öner-er. Onıñ berilgen bahalawı şudur: ⁦$\pValue{v}(\diamondsuit(!A,!B,!C))=\begin{cases}\pValue{v}(!B)&\pValue{v}(!A)=\True\\\pValue{v}(!C)&\pValue{v}(!A)=\False\end{cases}$⁩. Oquwşıdan ⁦$\operatorname{TruthTable}(\diamondsuit)$⁩ yaz-uw soral-ar. Bu draft sorawnı saqlay-dı, amma doğruluq tablosını qurıp bermey-di; çalışma çözüm bu bölüm-de beril-me-ir.
+
+6. Yerlik anıqlaw teoreması
+⁦thm:LocalDetermination⁩ teoreması sabit ⁦$!A$⁩ formula-sında körün-en her ⁦$\Obj p_n$⁩ üçün eki män-beriw bir-dey bolsa, ya'ni ⁦$(\forall\Obj p_n\in\operatorname{Var}(!A))\;\pAssign{v_1}(\Obj p_n)=\pAssign{v_2}(\Obj p_n)$⁩ bolsa, onda olar-nıñ bahalaw-ları da bu formula üstünde bir-dey bol-ar: ⁦$\pValue{v_1}(!A)=\pValue{v_2}(!A)$⁩. Qaynaq defect-i gizlen-mey-di: exact gloss ⁦some formula~!A⁩ dep yaza-dı; en kiçi reader düzetişi ⁦the formula~!A⁩, ya da ‘⁦p_n occurs in !A⁩’ dep oqıw-dır. Bu düzetiş frozen qaynaq ornı-na keç-mey-di ve source authority emes. Türkçe şahid sabit formula oqılışını ayrıca aydınlat-ar, amma yalnız witness-only kontrast-dır.
+
+7. Yerlik anıqlaw üçün berilgen ispat
+Qaynaq ispatı yalnız ‘⁦By induction on $!A$.⁩’ dep ber-er. Oquw metni buni ⁦$\text{structural induction on }!A$⁩ dep izah et-er, amma başlanğıç ya bağlağıç hal-larını uydur-may-dı ve tolıqtır-may-dı.
+
+8. Qanaatlandırıw-nıñ induktiv ta'rifi
+⁦defn:satisfaction⁩ ta'rifi ⁦$\pSat{v}{!A}$⁩ ni ‘⁦$\pAssign{v}$⁩ män-beriw-i ⁦$!A$⁩ formula-sını qanaatlandır-ar’ dep oqır; ayrı ⁦$\pSat/{v}{!A}$⁩ makrosı qanaatlandırmaslıq-nı bildir-er. ⁦prvFalse⁩ aktiv bolsa ⁦$\pSat/{v}{\lfalse}$⁩, ⁦prvTrue⁩ aktiv bolsa ⁦$\pSat{v}{\ltrue}$⁩. Deyişken bənd-i ⁦$\pSat{v}{\Obj p_i}\Longleftrightarrow\pAssign{v}(\Obj p_i)=\True$⁩. ⁦prvNot⁩ üçün ⁦$\pSat{v}{\lnot !B}\Longleftrightarrow\pSat/{v}{!B}$⁩; ⁦prvAnd⁩ üçün ⁦$\pSat{v}{!B\land !C}\Longleftrightarrow(\pSat{v}{!B}\land\pSat{v}{!C})$⁩; ⁦prvOr⁩ üçün ⁦$\pSat{v}{!B\lor !C}\Longleftrightarrow(\pSat{v}{!B}\lor\pSat{v}{!C})$⁩; ⁦prvIf⁩ üçün ⁦$\pSat{v}{!B\lif !C}\Longleftrightarrow(\pSat/{v}{!B}\lor\pSat{v}{!C})$⁩; ⁦prvIff⁩ üçün ⁦$\pSat{v}{!B\liff !C}\Longleftrightarrow((\pSat{v}{!B}\land\pSat{v}{!C})\lor(\pSat/{v}{!B}\land\pSat/{v}{!C}))$⁩. Formula kümesi üçün bənd ⁦$\pSat{v}{\Gamma}\Longleftrightarrow(\forall !A\in\Gamma)\,\pSat{v}{!A}$⁩ dep her üzv-ni talab et-er.
+
+9. Qanaatlandırıw men doğru bahalaw eşdegerligi
+⁦prop:sat-value⁩ önermesi qanaatlandırıw-nı bahalaw men bağlay-dı: ⁦$\pSat{v}{!A}\Longleftrightarrow\pValue{v}(!A)=\True$⁩. Bu biconditional bir yöndegi yeterlilik dep qısqartıl-may-dı.
+
+10. Eşdegerlik üçün berilgen ispat
+Qaynaq yine yalnız ‘⁦By induction on~$!A$.⁩’ dep yaza-dı. Bu draft onı ⁦$\text{structural induction on }!A$⁩ usulı sıpatında saqlay-dı; yazılmağan induksiya hal-larını ya ara netijeler-ni icad et-mey-di.
+
+11. İspat çalışması
+Son problem oquwşıdan ⁦\olref[pl][syn][val]{prop:sat-value}⁩ önermesini ispat et-üw-ni soray-dı. Bu ikinci problem de çözüm bu bölüm-de beril-me-ir; draft referens-ni saqlay-dı ve ispat çözümü-ni bermey-di.
+
+Tam formula qayta-yazım:
+⁦$\{\True, \False\}$⁩
+⁦$\Lang{L_0}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\pAssign{v} \colon
+\PVar \to \{\True, \False \}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$⁩
+⁦\begin{align*}
+    \iftag{prvFalse}{\pValue{v}(\lfalse) & = \False; \\}{}
+    \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
+    \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
+    \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
+        \True & \text{if } \pValue{v}(!A) = \False;\\
+        \False & \text{otherwise.}
+      \end{cases} \\ }{}
+    \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \True$ and $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \False$ or $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \True$ or $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \False$ and $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \False$ or $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \True$ and $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \pValue{v}(!B)$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+      \end{cases}}{}
+\end{align*}⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \pValue{v}(!B)$⁩
+⁦$\pValue{v}(!A) \neq \pValue{v}(!B)$⁩
+⁦$!A$⁩
+⁦$ \lnot !A$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lor !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \liff !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\Lang{L_0}$⁩
+⁦$\diamondsuit$⁩
+⁦\begin{gather*}
+  \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
+    \pValue{v}( !B ) &
+    \text{if $\pValue{v}(!A) = \True$;}\\
+    \pValue{v}( !C ) &
+    \text{if $\pValue{v}(!A) = \False $}.
+  \end{cases}
+\end{gather*}⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!A) = \False $⁩
+⁦$\pAssign{v_1}$⁩
+⁦$\pAssign{v_2}$⁩
+⁦$!A$⁩
+⁦$\pAssign{v_1}(\Obj p_n) =
+\pAssign{v_2}(\Obj p_n)$⁩
+⁦$\Obj p_n$⁩
+⁦$!A$⁩
+⁦$\pValue{v_1}$⁩
+⁦$\pValue{v_2}$⁩
+⁦$!A$⁩
+⁦$\pValue{v_1}(!A) = \pValue{v_2}(!A)$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pSat/{v}{!A}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pSat/{v}{\indfrm}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pAssign{v}(\Obj p_i) = \True$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat/{v}{!B}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat/{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\Gamma$⁩
+⁦$\pSat{v}{\Gamma}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$!A$⁩

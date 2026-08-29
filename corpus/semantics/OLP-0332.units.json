@@ -1,0 +1,2431 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0332",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/second-order-logic/metatheory/second-order-arithmetic.tex",
+    "source_sha256": "98b9ea14e07c131a798a54d4bb78ac429c45a58c1e1f53b36b5e2176e9c90771",
+    "source_bytes": 5306,
+    "manifest_source_lines": 133,
+    "numbered_source_span": "1-132; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/second-order-logic/metatheory/second-order-arithmetic.tex",
+    "turkish_sha256": "d4e520e18ba095d28983732d8dc5dd7f32c590caaaab3d5bcff4fa7537966fd0",
+    "turkish_bytes": 5529,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0332-U01",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:1-12",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEORY.SECOND_ORDER_ARITHMETIC"
+      ],
+      "semantic_core": "Open second-order arithmetic.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: second-order-logic\r\n% Chapter: metatheory\r\n% Section: second-order-arithmetic\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sol}{met}{spa}\r\n\r\n\\olsection{Second-order Arithmetic}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{sol}{met}{spa}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Second-order Arithmetic}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U02",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:13-30",
+      "discourse_role": "first-order Peano arithmetic baseline",
+      "concepts": [
+        "THEORY.PEANO_ARITHMETIC",
+        "THEORY.ROBINSON_Q",
+        "SCHEMA.INDUCTION"
+      ],
+      "semantic_core": "List the eight Robinson-Q axioms and the first-order induction schema with one instance for each arithmetic formula.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-30",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "Recall that the theory $\\Th{PA}$ of Peano arithmetic includes the\r\neight axioms of~$\\Th{Q}$,\r\n\\begin{align*}\r\n& \\lforall[x][\\eq/[x'][\\Obj 0]]\\\\\r\n& \\lforall[x][\\lforall[y][(\\eq[x'][y'] \\lif \\eq[x][y])]]\\\\\r\n& \\lforall[x][(\\eq[x][\\Obj 0] \\lor \\lexists[y][\\eq[x][y']])]\\\\ \r\n& \\lforall[x][\\eq[(x + \\Obj 0)][x]]\\\\\r\n& \\lforall[x][\\lforall[y][\\eq[(x + y')][(x + y)']]]\\\\\r\n& \\lforall[x][\\eq[(x \\times \\Obj 0)][\\Obj 0]]\\\\\r\n& \\lforall[x][\\lforall[y][\\eq[(x \\times y')][((x \\times y) + x)]]]\\\\\r\n& \\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][\\eq[(z' + x)][y]])]]\\\\\r\n\\intertext{plus all sentences of the form}\r\n& (!A(\\Obj 0) \\land \\lforall[x][(!A(x) \\lif !A(x'))]) \\lif \\lforall[x][!A(x)].\r\n\\end{align*}\r\nThe latter is a ``schema,'' i.e., a pattern that generates infinitely\r\nmany !!{sentence}s of the language of arithmetic, one for each\r\n!!{formula}~$!A(x)$. We call this schema the (first-order)\r\n\\emph{axiom schema of induction}. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "Recall that the theory $\\Th{PA}$ of Peano arithmetic includes the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "eight axioms of~$\\Th{Q}$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "Obj",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\eq/[x'][\\Obj 0]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][(\\eq[x'][y'] \\lif \\eq[x][y])]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "Obj",
+                  "lor",
+                  "lexists",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][(\\eq[x][\\Obj 0] \\lor \\lexists[y][\\eq[x][y']])]\\\\ "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "Obj",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\eq[(x + \\Obj 0)][x]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][\\eq[(x + y')][(x + y)']]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "times",
+                  "Obj",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\eq[(x \\times \\Obj 0)][\\Obj 0]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "times",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][\\eq[(x \\times y')][((x \\times y) + x)]]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "lforall",
+                  "liff",
+                  "lexists",
+                  "eq",
+                  "\\"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][\\eq[(z' + x)][y]])]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "\\intertext{plus all sentences of the form}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "Obj",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "& (!A(\\Obj 0) \\land \\lforall[x][(!A(x) \\lif !A(x'))]) \\lif \\lforall[x][!A(x)]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{axiom schema of induction}. "
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": "15-26",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n& \\lforall[x][\\eq/[x'][\\Obj 0]]\\\\\r\n& \\lforall[x][\\lforall[y][(\\eq[x'][y'] \\lif \\eq[x][y])]]\\\\\r\n& \\lforall[x][(\\eq[x][\\Obj 0] \\lor \\lexists[y][\\eq[x][y']])]\\\\ \r\n& \\lforall[x][\\eq[(x + \\Obj 0)][x]]\\\\\r\n& \\lforall[x][\\lforall[y][\\eq[(x + y')][(x + y)']]]\\\\\r\n& \\lforall[x][\\eq[(x \\times \\Obj 0)][\\Obj 0]]\\\\\r\n& \\lforall[x][\\lforall[y][\\eq[(x \\times y')][((x \\times y) + x)]]]\\\\\r\n& \\lforall[x][\\lforall[y][(x < y \\liff \\lexists[z][\\eq[(z' + x)][y]])]]\\\\\r\n\\intertext{plus all sentences of the form}\r\n& (!A(\\Obj 0) \\land \\lforall[x][(!A(x) \\lif !A(x'))]) \\lif \\lforall[x][!A(x)].\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U03",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:31-43",
+      "discourse_role": "single second-order induction axiom",
+      "concepts": [
+        "THEORY.SECOND_ORDER_ARITHMETIC",
+        "AXIOM.INDUCTION",
+        "SET.INDUCTIVE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Replace the induction schema by one sentence quantifying over every subset closed under successor, while retaining an unmatched closing parenthesis in the explanatory domain equality.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-43",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "In \\emph{second-order} Peano arithmetic~$\\Th{PA^2}$, induction\r\ncan be stated as a single sentence. $\\Th{PA^2}$\r\nconsists of the first eight axioms above plus the (second-order)\r\n\\emph{induction axiom}:\r\n\\[\r\n\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif \\lforall[x][X(x)])].\r\n\\]\r\nIt says that if a subset~$X$ of the !!{domain}\r\ncontains~$\\Assign{\\Obj{0}}{M}$ and with any~$x \\in \\Domain{M}$ also\r\ncontains~$\\Assign{\\prime}{M}(x)$ (i.e., it is ``closed under\r\nsuccessor'') it contains everything in the !!{domain} (i.e., $X =\r\n\\Domain{M})$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "emph",
+                  "Th"
+                ]
+              },
+              "literal": "In \\emph{second-order} Peano arithmetic~$\\Th{PA^2}$, induction"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "can be stated as a single sentence. $\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{induction axiom}:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "lforall",
+                  "Obj",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif \\lforall[x][X(x)])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Assign",
+                  "Obj",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "contains~$\\Assign{\\Obj{0}}{M}$ and with any~$x \\in \\Domain{M}$ also"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "contains~$\\Assign{\\prime}{M}(x)$ (i.e., it is ``closed under"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "\\Domain{M})$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "35-37",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif \\lforall[x][X(x)])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\Obj{0}}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "41-42",
+                "delimiter": "inline"
+              },
+              "literal": "$X =\r\n\\Domain{M})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0332-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0332-U04",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:44-53",
+      "discourse_role": "standard-domain theorem",
+      "concepts": [
+        "THEOREM.STANDARD_MODEL",
+        "THEORY.SECOND_ORDER_ARITHMETIC",
+        "TERM.NUMERAL"
+      ],
+      "semantic_core": "State that every model of second-order Peano arithmetic contains exactly the numeral values and therefore no nonstandard numbers.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "44-53",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "The induction axiom guarantees that any !!{structure} satisfying it\r\ncontains only those !!{element}s of~$\\Domain{M}$ the axioms require to\r\nbe there, i.e., the values of~$\\num{n}$ for $n \\in \\Nat$. A model of\r\n$\\Th{PA^2}$ contains no non-standard numbers.\r\n\r\n\\begin{thm}\r\n\\ollabel{thm:sol-pa-standard}\r\nIf $\\Sat{M}{\\Th{PA^2}}$ then $\\Domain{M} =\r\n\\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "contains only those !!{element}s of~$\\Domain{M}$ the axioms require to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "num",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "be there, i.e., the values of~$\\num{n}$ for $n \\in \\Nat$. A model of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "$\\Th{PA^2}$ contains no non-standard numbers."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{thm:sol-pa-standard}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Sat",
+                  "Th",
+                  "Domain"
+                ]
+              },
+              "literal": "If $\\Sat{M}{\\Th{PA^2}}$ then $\\Domain{M} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "Setabs",
+                  "Value",
+                  "num",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "\\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\num{n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\Th{PA^2}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "51-52",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M} =\r\n\\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U05",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:54-79",
+      "discourse_role": "standard-domain proof",
+      "concepts": [
+        "PROOF.SET_INCLUSION",
+        "AXIOM.INDUCTION",
+        "SET.NATURAL_NUMBERS"
+      ],
+      "semantic_core": "Let N be the set of numeral values, prove it contains zero and is successor-closed, apply second-order induction, and obtain both domain inclusions.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-79",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nLet $N = \\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$, and suppose\r\n$\\Sat{M}{\\Th{PA^2}}$. Of course, for any $n \\in \\Nat$,\r\n$\\Value{\\num{n}}{M} \\in \\Domain{M}$, so $N \\subseteq \\Domain{M}$.\r\n\r\nNow for inclusion in the other direction. Consider a variable\r\nassignment $s$ with $s(X) = N$. By assumption,\r\n\\begin{align*}\r\n\\Sat{M}{\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x)\r\n      \\lif X(x'))]) \\lif \\lforall[x][X(x)])]}, & \\text{ thus}\\\\\r\n\\Sat{M}{(X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif\r\n  \\lforall[x][X(x)]}[s]. & \r\n\\end{align*}\r\nConsider the antecedent of this conditional.  $\\Value{\\Obj{0}}{M} \\in\r\nN$, and so $\\Sat{M}{X(\\Obj{0})}[s]$.  The second conjunct,\r\n$\\lforall[x][(X(x) \\lif X(x'))]$ is also satisfied. For suppose $x \\in\r\nN$. By definition of~$N$, $x = \\Value{\\num{n}}{M}$ for some~$n$.  That\r\ngives $\\Assign{\\prime}{M}(x) = \\Value{\\num{n+1}}{M} \\in N$. So,\r\n$\\Assign{\\prime}{M}(x) \\in N$.\r\n\r\nWe have that $\\Sat{M}{X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]}[s]$.\r\nConsequently, $\\Sat{M}{\\lforall[x][X(x)]}[s]$. But that means that for\r\nevery $x \\in \\Domain{M}$ we have $x \\in s(X) = N$. So, $\\Domain{M}\r\n\\subseteq N$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "Setabs",
+                  "Value",
+                  "num",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "Let $N = \\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$, and suppose"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "Sat",
+                  "Th",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\Th{PA^2}}$. Of course, for any $n \\in \\Nat$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Value",
+                  "num",
+                  "in",
+                  "Domain",
+                  "subseteq"
+                ]
+              },
+              "literal": "$\\Value{\\num{n}}{M} \\in \\Domain{M}$, so $N \\subseteq \\Domain{M}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "Sat",
+                  "lforall",
+                  "Obj",
+                  "land"
+                ]
+              },
+              "literal": "\\Sat{M}{\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "lif",
+                  "lforall",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "      \\lif X(x'))]) \\lif \\lforall[x][X(x)])]}, & \\text{ thus}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "Sat",
+                  "Obj",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\Sat{M}{(X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "  \\lforall[x][X(x)]}[s]. & "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Value",
+                  "Obj",
+                  "in"
+                ]
+              },
+              "literal": "Consider the antecedent of this conditional.  $\\Value{\\Obj{0}}{M} \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "Sat",
+                  "Obj"
+                ]
+              },
+              "literal": "N$, and so $\\Sat{M}{X(\\Obj{0})}[s]$.  The second conjunct,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "lforall",
+                  "lif",
+                  "in"
+                ]
+              },
+              "literal": "$\\lforall[x][(X(x) \\lif X(x'))]$ is also satisfied. For suppose $x \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Value",
+                  "num"
+                ]
+              },
+              "literal": "N$. By definition of~$N$, $x = \\Value{\\num{n}}{M}$ for some~$n$.  That"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "Assign",
+                  "prime",
+                  "Value",
+                  "num",
+                  "in"
+                ]
+              },
+              "literal": "gives $\\Assign{\\prime}{M}(x) = \\Value{\\num{n+1}}{M} \\in N$. So,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Assign",
+                  "prime",
+                  "in"
+                ]
+              },
+              "literal": "$\\Assign{\\prime}{M}(x) \\in N$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Sat",
+                  "Obj",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "We have that $\\Sat{M}{X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]}[s]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Sat",
+                  "lforall"
+                ]
+              },
+              "literal": "Consequently, $\\Sat{M}{\\lforall[x][X(x)]}[s]$. But that means that for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "every $x \\in \\Domain{M}$ we have $x \\in s(X) = N$. So, $\\Domain{M}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "subseteq"
+                ]
+              },
+              "literal": "\\subseteq N$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$N = \\Setabs{\\Value{\\num{n}}{M}}{n \\in \\Nat}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\Th{PA^2}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Value{\\num{n}}{M} \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\subseteq \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$s(X) = N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "62-67",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\Sat{M}{\\lforall[X][((X(\\Obj 0) \\land \\lforall[x][(X(x)\r\n      \\lif X(x'))]) \\lif \\lforall[x][X(x)])]}, & \\text{ thus}\\\\\r\n\\Sat{M}{(X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]) \\lif\r\n  \\lforall[x][X(x)]}[s]. & \r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": "68-69",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Value{\\Obj{0}}{M} \\in\r\nN$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{X(\\Obj{0})}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(X(x) \\lif X(x'))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "70-71",
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in\r\nN$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$x = \\Value{\\num{n}}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M}(x) = \\Value{\\num{n+1}}{M} \\in N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M}(x) \\in N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{X(\\Obj 0) \\land \\lforall[x][(X(x) \\lif X(x'))]}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lforall[x][X(x)]}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in s(X) = N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": "77-78",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}\r\n\\subseteq N$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U06",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:80-91",
+      "discourse_role": "categoricity corollary",
+      "concepts": [
+        "THEOREM.CATEGORICITY",
+        "STRUCTURE.ISOMORPHISM",
+        "THEORY.ROBINSON_Q"
+      ],
+      "semantic_core": "Conclude that every two models of second-order Peano arithmetic are isomorphic because each is a standard Q-model exhausted by numeral values.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "80-91",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{cor}\r\n\\ollabel{cor:sol-pa-categorical}\r\nAny two models of~$\\Th{PA^2}$ are isomorphic.\r\n\\end{cor}\r\n\r\n\\begin{proof}\r\nBy \\olref{thm:sol-pa-standard}, the domain of any model of $\\Th{PA^2}$\r\nis exhausted by $\\Value{\\num{n}}{M}$. Any such model is also a model\r\nof~$\\Th{Q}$. By \\olref[mod][mar][stm]{prop:thq-standard}, any such\r\nmodel is standard, i.e., isomorphic to~$\\Struct{N}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{cor:sol-pa-categorical}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "Any two models of~$\\Th{PA^2}$ are isomorphic."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "olref",
+                  "Th"
+                ]
+              },
+              "literal": "By \\olref{thm:sol-pa-standard}, the domain of any model of $\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Value",
+                  "num"
+                ]
+              },
+              "literal": "is exhausted by $\\Value{\\num{n}}{M}$. Any such model is also a model"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "Th",
+                  "olref"
+                ]
+              },
+              "literal": "of~$\\Th{Q}$. By \\olref[mod][mar][stm]{prop:thq-standard}, any such"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "model is standard, i.e., isomorphic to~$\\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Value{\\num{n}}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U07",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:92-104",
+      "discourse_role": "reduced second-order arithmetic theory",
+      "concepts": [
+        "THEORY.SECOND_ORDER_ARITHMETIC",
+        "RELATION.DEFINABLE",
+        "FUNCTION.ADDITION",
+        "FUNCTION.MULTIPLICATION"
+      ],
+      "semantic_core": "State that the two successor axioms plus second-order induction suffice because order, addition, and multiplication are second-order definable.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "92-104",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nAbove we defined $\\Th{PA^2}$ as the theory that contains the first eight \r\narithmetical axioms plus the second-order induction axiom.  In fact, thanks\r\nto the expressive power of second-order logic, only the \\emph{first two} \r\nof the arithmetical axioms plus induction are needed for second-order Peano \r\narithmetic.\r\n\r\n\\begin{prop}\\ollabel{prop:sol-pa-definable}\r\nLet $\\Th{PA^{2\\dagger}}$ be the second-order theory containing the\r\nfirst two arithmetical axioms (the successor axioms) and the\r\nsecond-order induction axiom. Then $\\le$, $+$, and $\\times$ are definable\r\nin $\\Th{PA^{2\\dagger}}$.\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "Th"
+                ]
+              },
+              "literal": "Above we defined $\\Th{PA^2}$ as the theory that contains the first eight "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "to the expressive power of second-order logic, only the \\emph{first two} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:sol-pa-definable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "Th",
+                  "dagger"
+                ]
+              },
+              "literal": "Let $\\Th{PA^{2\\dagger}}$ be the second-order theory containing the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "le",
+                  "times"
+                ]
+              },
+              "literal": "second-order induction axiom. Then $\\le$, $+$, and $\\times$ are definable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "Th",
+                  "dagger"
+                ]
+              },
+              "literal": "in $\\Th{PA^{2\\dagger}}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^{2\\dagger}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$\\times$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^{2\\dagger}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U08",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:105-115",
+      "discourse_role": "defining order",
+      "concepts": [
+        "RELATION.ORDER",
+        "SET.INDUCTIVE",
+        "FORMULA.SECOND_ORDER"
+      ],
+      "semantic_core": "Define n less than or equal to m by membership of m in every successor-closed set containing n.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "105-115",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nTo show that $\\le$ is definable, we have to find a formula~$!A_\\le(x, y)$\r\nsuch that $\\Sat{N}{!A_\\le(\\num n, \\num m)}$ iff $n \\le m$. Consider the formula\r\n\\[\r\n!B(x, Y) \\ident Y(x) \\land \\lforall[y][(Y(y) \\lif Y(y'))]\r\n\\]\r\nClearly, $!B(\\num n, Y)$ is satisfied by a set $Y \\subseteq \\Nat$ iff\r\n$\\Setabs{m}{n \\le m} \\subseteq Y$, so we can take $!A_\\le(x, y) \\ident\r\n\\lforall[Y][(!B(x, Y) \\lif Y(y))]$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "To show that $\\le$ is definable, we have to find a formula~$!A_\\le(x, y)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "Sat",
+                  "le",
+                  "num"
+                ]
+              },
+              "literal": "such that $\\Sat{N}{!A_\\le(\\num n, \\num m)}$ iff $n \\le m$. Consider the formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "ident",
+                  "land",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "!B(x, Y) \\ident Y(x) \\land \\lforall[y][(Y(y) \\lif Y(y'))]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "num",
+                  "subseteq",
+                  "Nat"
+                ]
+              },
+              "literal": "Clearly, $!B(\\num n, Y)$ is satisfied by a set $Y \\subseteq \\Nat$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "Setabs",
+                  "le",
+                  "subseteq",
+                  "ident"
+                ]
+              },
+              "literal": "$\\Setabs{m}{n \\le m} \\subseteq Y$, so we can take $!A_\\le(x, y) \\ident"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\lforall[Y][(!B(x, Y) \\lif Y(y))]$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$!A_\\le(x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{N}{!A_\\le(\\num n, \\num m)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\le m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": "109-111",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n!B(x, Y) \\ident Y(x) \\land \\lforall[y][(Y(y) \\lif Y(y'))]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 112,
+                "delimiter": "inline"
+              },
+              "literal": "$!B(\\num n, Y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 112,
+                "delimiter": "inline"
+              },
+              "literal": "$Y \\subseteq \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 113,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Setabs{m}{n \\le m} \\subseteq Y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": "113-114",
+                "delimiter": "inline"
+              },
+              "literal": "$!A_\\le(x, y) \\ident\r\n\\lforall[Y][(!B(x, Y) \\lif Y(y))]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U09",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:116-126",
+      "discourse_role": "defining addition",
+      "concepts": [
+        "FUNCTION.ADDITION",
+        "FUNCTION.RECURSION",
+        "VARIABLE.BOUND",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Encode addition by existentially quantifying a function that begins at x and commutes with successor, while retaining the frozen use of free x instead of bound w in the recurrence.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "116-126",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "To see that addition is definable observe that $k+l=m$ iff there is a\r\nfunction $u$ such that $u(0)=k$, $u(n')=u(n)'$ for all $n$, and $m = u(l)$. \r\nWe can use this equivalence to define addition in $\\Th{PA^{2\\dagger}}$ \r\nby the following formula:\r\n\\[\r\n!A_+(x,y,z) \\ident \\lexists[u][(u(\\Obj 0)=x \\land \\lforall[w][u(x')=u\r\n (x)'] \\land u(y)=z)]\r\n\\] \r\nIt should be clear that $\\Sat{N}{!A_+(\\num k, \\num l, \\num m)}$ \r\niff $k+l=m$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "Th",
+                  "dagger"
+                ]
+              },
+              "literal": "We can use this equivalence to define addition in $\\Th{PA^{2\\dagger}}$ "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "ident",
+                  "lexists",
+                  "Obj",
+                  "land",
+                  "lforall"
+                ]
+              },
+              "literal": "!A_+(x,y,z) \\ident \\lexists[u][(u(\\Obj 0)=x \\land \\lforall[w][u(x')=u"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": " (x)'] \\land u(y)=z)]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\] "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "Sat",
+                  "num"
+                ]
+              },
+              "literal": "It should be clear that $\\Sat{N}{!A_+(\\num k, \\num l, \\num m)}$ "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$k+l=m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$u$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$u(0)=k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$u(n')=u(n)'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$m = u(l)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 118,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Th{PA^{2\\dagger}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": "120-123",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n!A_+(x,y,z) \\ident \\lexists[u][(u(\\Obj 0)=x \\land \\lforall[w][u(x')=u\r\n (x)'] \\land u(y)=z)]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 124,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{N}{!A_+(\\num k, \\num l, \\num m)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0332.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 125,
+                "delimiter": "inline"
+              },
+              "literal": "$k+l=m$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0332-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0332-U10",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:127-130",
+      "discourse_role": "definability problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "FUNCTION.MULTIPLICATION"
+      ],
+      "semantic_core": "Ask the reader to complete the proof, including multiplication.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U10-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "127-130",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nComplete the proof of \\olref[sol][met][spa]{prop:sol-pa-definable}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "Complete the proof of \\olref[sol][met][spa]{prop:sol-pa-definable}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0332-U11",
+      "source_locator": "content/second-order-logic/metatheory/second-order-arithmetic.tex:131-132",
+      "discourse_role": "section close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0332-U11-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0332.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "131-132",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0332.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 11 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-132",
+    "formula_replay": "70 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "94 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0332-SRC-01",
+      "status": "unmatched_parenthesis_after_induction_domain_equality",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/metatheory/second-order-arithmetic.tex",
+        "lines": "38-42"
+      },
+      "original": "X = Domain{M})",
+      "rationale": "The explanatory equality has no matching opening parenthesis.",
+      "independent_replay": "Turkish lines 38-43 independently removes the unmatched closing parenthesis.",
+      "smallest_correction": "delete the closing parenthesis after Domain{M}",
+      "semantic_effect": "Punctuation topology defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/metatheory/second-order-arithmetic.tex",
+        "lines": "38-43",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0332-SRC-02",
+      "status": "addition_recursion_binds_w_but_uses_free_x",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/metatheory/second-order-arithmetic.tex",
+        "lines": "116-123"
+      },
+      "original": "forall w [u(x prime)=u(x) prime]",
+      "rationale": "The recurrence universally binds w but both occurrences inside it use x, which is the initial-value parameter and remains fixed. The intended successor recursion is u(w prime)=u(w) prime.",
+      "independent_replay": "Turkish lines 117-124 independently uses the bound w in both positions.",
+      "smallest_correction": "replace both recurrence occurrences of x with w",
+      "semantic_effect": "The displayed formula does not require u to commute with successor on arbitrary arguments and therefore does not define addition.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/metatheory/second-order-arithmetic.tex",
+        "lines": "117-124",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

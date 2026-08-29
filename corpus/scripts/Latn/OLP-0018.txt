@@ -1,0 +1,202 @@
+⁦OLP-0018⁩ — Ağaç-lar
+
+⁦OLP0018-U01⁩ — Ağaç-lar
+Ağaç — mantıq-nıñ her bölüm-i-de muhim rol al-ğan özel qısmi sıra tür-i.
+Sonlu ağaç-lar temel mantıq-ta körün-er: formula qurılış-ı sintaksis ağaç-ı-na bölün-ip anla-ıl-a-bil-ir; köp türetim sistemi-de türetim-lar sonlu ağaç görnüş-i-ni al-ir.
+Sonsuz ağaç-lar önerme mantıq-ı ve birinci-sıra mantıq tamlıq teorema-lar-ı-nıñ isbat-ı-da körün-er ve matematik mantıq boyınça geniş qollan-il-ir.
+
+⁦OLP0018-U02⁩ — Grafik misal ve ata sezgi-si
+Toplam-teoriyalı ağaç anlayış-ı grafik teoriyası-dağı ağaç anlayış-ı men yaqın. Manba-dağı sonlu ağaç-nıñ qural-ıw-ı:
+⁦r → {a,b}; a → {c,d,e}⁩
+En alt düyün ⁦r⁩ — kök. Onıñ bala-lar-ı ⁦a⁩ ve ⁦b⁩; ⁦a⁩-nıñ bala-lar-ı ⁦c,d,e⁩. Kök-ten başqa her düyün-niñ şekil-de darhol altında tam bir ata düyün bar.
+Eger qıra-lar boyınça ⁦x⁩-ten joğarı ⁦y⁩-ge bar-ıl-sa, ⁦x⁩, ⁦y⁩-niñ ata-düyün-i dep qaral-ir:
+⁦ANCESTOR(x,y)\Longleftrightarrow y\text{ is reachable upward from }x⁩
+
+⁦OLP0018-U03⁩ — Qısmi sıra üçün eki anlayış
+Ağaç-tağı ata-düyün qatnas-ı qattı qısmi sıra. Toplam-teoriyalı tarif üçün eki anlayış gerek.
+Qısmi sıra ⁦≤⁩ ber-il-gen ⁦A⁩ toplam-ı-da ⁦x⁩ en kiçik element, eger ⁦x∈A⁩ ve her ⁦y∈A⁩ üçün ⁦x≤y⁩:
+⁦LEAST_A(x)\Longleftrightarrow(x\in A\land\forall y\in A\,x\le y)⁩
+Toplam ⁦≤⁩ men iyi-sıralı, eger onıñ her boş emes işki-toplam-ı en kiçik element-ge iye:
+⁦WELL_ORDER_A(\le)\Longleftrightarrow\forall B\subseteq A(B\neq\emptyset\rightarrow\exists x\in B\,LEAST_B(x))⁩
+
+⁦OLP0018-U04⁩ — Ağaç tarif-i
+Tarif. Ağaç — ⁦T=⟨A,≤⟩⁩ çift-i; burada ⁦A⁩ toplam ve ⁦≤⁩ onıñ üstinde qısmi sıra.
+Ağaç-ta tam bir en kiçik element ⁦r∈A⁩ bar; ol kök dep atal-ir. Her ⁦x∈A⁩ üçün ⁦{y | y≤x}⁩ — ⁦x⁩-ni de qos-ğan öncül bölüm — ⁦≤⁩ men iyi-sıralı:
+⁦TREE(\tuple{A,\le})\Longleftrightarrow(PARTIAL_ORDER_A(\le)\land\exists!r\in A\,LEAST_A(r)\land\forall x\in A\,WELL_ORDER_{\Setabs{y}{y\le x}}(\le))⁩
+
+⁦OLP0018-U05⁩ — Darhol ardıl
+Tarif. ⁦T=⟨A,≤⟩⁩ bir ağaç dep al. Eger ⁦x,y∈A⁩, ⁦x<y⁩ ve ⁦x<z<y⁩ şart-ı-nı qanaatlandır-ğan hiçbir ⁦z∈A⁩ yoq ise, ⁦y⁩ — ⁦x⁩-niñ darhol ardıl-ı:
+⁦SUCCESSOR_T(y,x)\Longleftrightarrow(x,y\in A\land x<y\land\neg\exists z\in A(x<z\land z<y))⁩
+
+⁦OLP0018-U06⁩ — Bala ve ata atama-lar-ı
+Bir düyün-niñ ardıl-lar-ı onıñ bala-lar-ı dep de atal-ir: ardıl = bala.
+Eger ⁦y⁩ — ⁦x⁩-niñ ardıl-ı ise, ⁦x⁩ — ⁦y⁩-niñ öncül-i ya ata-sı: öncül = ata.
+⁦SUCCESSOR_T(y,x)\Longleftrightarrow CHILD_T(y,x)⁩; ⁦SUCCESSOR_T(y,x)\Longrightarrow(PREDECESSOR_T(x,y)\land PARENT_T(x,y))⁩.
+
+⁦OLP0018-U07⁩ — Önerme: öncül-niñ bir-tekligi
+Önerme. Ağaç-nıñ kök emes her düyün-i en köp bir darhol öncül-ge iye:
+⁦TREE(\tuple{A,\le})\Longrightarrow\forall x\in A(x\neq r\rightarrow|\{y:PREDECESSOR_T(y,x)\}|\le1)⁩
+
+⁦OLP0018-U08⁩ — İsbat
+İsbat plan-ı: eki ayrı öncül faraz et; iyi-sıra olar-nı karşılaştır-ar; bir-i aralıq düyün çıq-ar.
+Eki ayrı düyün ⁦y₁⁩ ve ⁦y₂⁩, ⁦x⁩-ten qattı aşağı-da dep faraz et:
+⁦y_1<x\land y_2<x\land y_1\neq y_2⁩
+Onda eki-element-li toplam, ⁦x⁩-niñ qattı öncül-lar toplam-ı-nıñ işki-toplam-ı:
+⁦\{y_1,y_2\}\subseteq\Setabs{z}{z<x}⁩
+Qattı öncül-lar bölümü ⁦≤⁩ men iyi-sıralı; demek, ⁦{y₁,y₂}⁩ en kiçik element-ge iye. Ol ⁦y₁⁩ ya ⁦y₂⁩; bunıñ üçün düyün-lar karşılaştırıl-a-bil-ir:
+⁦y_1\le y_2\lor y_2\le y_1⁩
+Olar ayrı ekeni üçün qarşılaştırıw qattı; eki-si de ⁦x⁩-ten aşağı-da. Demek, bir-i ekinci-si men ⁦x⁩ arasında:
+⁦y_1<y_2<x\lor y_2<y_1<x⁩
+Buna göre ⁦y₁⁩ ve ⁦y₂⁩ eki-si birden ⁦x⁩-niñ darhol öncül-i ola-almas.
+
+⁦OLP0018-U09⁩ — Sonsuz ve sonlu-dallan-ğan ağaç
+Tarif. ⁦T=⟨A,≤⟩⁩ ağaç sonsuz, ancaq ve ancaq ⁦A⁩ sonsuz toplam ise; aksi halda sonlu:
+⁦INFINITE(T)\Longleftrightarrow INFINITE(A)⁩
+Ağaç sonlu-dallan-ğan, eger her ⁦x∈A⁩ yalñız sonlu köp darhol ardıl-ga iye:
+⁦FINITELY_BRANCHING(T)\Longleftrightarrow\forall x\in A\,|\{y:SUCCESSOR_T(y,x)\}|<\infty⁩
+
+⁦OLP0018-U10⁩ — Butaq tarif-i ve manba hata-sı
+Tarif. ⁦T=⟨A,≤⟩⁩ ağaç-nıñ butaq-ı — maksimal zınjır ⁦B⊆A⁩. ⁦B⁩-degi her eki düyün karşılaştırıl-a-bil-ir; maksimal-lıq üçün ⁦B⁩ dışı-dağı her düyün ⁦B⁩-niñ en az bir düyün-i men karşılaştırıl-may-ir.
+Dondurıl-ğan manba-nıñ formula oqılış-ı bağlan-ma-ğan ⁦X⁩-ni qollan-ir; hata-lı görnüş:
+⁦B\subseteq A\land\forall x,y\in B(x\le y\lor y\le x)\land\forall z\in X\setminus B\,\exists u\in B(\neg z\le u\land\neg u\le z)⁩
+İşçi reader görünüş-i yalñız belgili alt-toplam ⁦A⁩ men en kiçik düzetiw-ni qollan-ir:
+⁦B\subseteq A\land\forall x,y\in B(x\le y\lor y\le x)\land\forall z\in A\setminus B\,\exists u\in B(\neg z\le u\land\neg u\le z)⁩
+Ağaç ⁦T⁩-niñ barça butaq-lar toplam-ı-nıñ işaret-i ⁦[T]⁩.
+
+⁦OLP0018-U11⁩ — Sonsuz eki-li ağaç
+Klassik sonlu-dallan-ğan misal — 0 ve 1-den qural-ğan barça sonlu dizgi-lar-nıñ sonsuz eki-li ağaç-ı. Bu toplam eki işaret men yazıl-ir:
+⁦\{0,1\}^*=\Bin^*⁩
+Sıra uzartıw qatnas-ı ⁦⊑⁩ men ber-il-ir; misal: ⁦101\sqsubseteq101101⁩.
+Her eki-li dizgi ⁦s⁩ soñ-ı-na 0 ya 1 qos-ıw men uzartıl-ir. Buna görə her ⁦s⁩ tam eki darhol ardıl ⁦s0⁩ ve ⁦s1⁩-ge iye; ağaç sonsuz ve sonlu-dallan-ğan. Kök — boş sıra:
+⁦SUCCESSORS(s)=\{s0,s1\};\quad ROOT=\emptyseq⁩
+
+⁦OLP0018-U12⁩ — Tabiiy san sıra-lar-ı ağaç-ı
+Tabiiy san-lar-dan qural-ğan barça sonlu sıra-lar toplam-ı ⁦ℕ*⁩ da uzartıw ⁦⊑⁩ boyınça ağaç. Ol sonlu-dallan-ğan emes: her ⁦s∈ℕ*⁩ üçün her ⁦n∈ℕ⁩-ge bir ⁦sn⁩ ardıl bar:
+⁦s\in\Nat^*\Longrightarrow SUCCESSORS(s)=\{sn:n\in\Nat\}⁩
+Eger ⁦A⊆ℕ*⁩ uzartıw-nıñ aşağı yön-i-ne jabıq, yani ⁦s∈A⁩ ve ⁦s'⊑s⁩ ise ⁦s'∈A⁩, onda ⁦A⁩ — ⁦ℕ*⁩-nıñ işki-ağaç-ı:
+⁦A\subseteq\Nat^*\land\forall s\in A\,\forall s'\sqsubseteq s(s'\in A)⁩
+Her sonlu ağaç ⁦ℕ*⁩ içindeki sonlu işki-ağaç olaraq temsil etil-e-bil-ir.
+
+⁦OLP0018-U13⁩ — König lemma-sı
+König lemma-sı. Her sonsuz sonlu-dallan-ğan ağaç en az bir sonsuz butaq-qa iye:
+⁦FINITELY_BRANCHING(T)\land INFINITE(T)\Longrightarrow\exists B\in[T]\,INFINITE(B)⁩
+Manba isbat bermey-ir. Dondurıl-ğan TeX at-ı ⁦K\H{o}nig⁩ yazıl-ğan ve ⁦Kőnig⁩ dep görün-er; reader görünüş-i standart ⁦König⁩ at-ı-nı qollan-ir.
+
+⁦OLP0018-U14⁩ — Zayıf König lemma-sı
+Hesaplan-a-bil-ir-lik teoriyası-da geniş qollanıl-ğan zayıf König lemma-sı — aldınğı netice-niñ özel hal-ı: sonlu eki-li dizgi-lar toplam-ı-nıñ her sonsuz işki-ağaç-ı sonsuz butaq-qa iye:
+⁦T\subseteq\{0,1\}^*\land SUBTREE(T)\land INFINITE(T)\Longrightarrow\exists B\in[T]\,INFINITE(B)⁩
+Bu adda da dondurıl-ğan manba ⁦K\H{o}nig⁩ diakritika hata-sı-nı saqla-ğan; reader görünüş-i ⁦König⁩ dep düzelt-ir. Manba bu özel hal üçün de isbat bermey-ir.
+
+Tam formula qayta-yazım:
+⁦$r$⁩
+⁦$a$⁩
+⁦$c$⁩
+⁦$d$⁩
+⁦$e$⁩
+⁦$b$⁩
+⁦$r$⁩
+⁦$r$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$A$⁩
+⁦$\le$⁩
+⁦$x \in A$⁩
+⁦$y \in A$⁩
+⁦$x \le y$⁩
+⁦$\le$⁩
+⁦$T = \tuple{A, \le}$⁩
+⁦$A$⁩
+⁦$\le$⁩
+⁦$A$⁩
+⁦$r \in A$⁩
+⁦$x \in A$⁩
+⁦$\Setabs{y}{y \le x}$⁩
+⁦$\le$⁩
+⁦$T = \tuple{A, \le}$⁩
+⁦$x,y \in A$⁩
+⁦$x < y$⁩
+⁦$z \in A$⁩
+⁦$x < z < y$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$x \in A$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\tuple{A,\le}$⁩
+⁦$x \in A$⁩
+⁦$y_1 < x$⁩
+⁦$y_2 < x$⁩
+⁦$y_1 \neq y_2$⁩
+⁦$\{y_1,
+  y_2\} \subseteq \Setabs{z}{z<x}$⁩
+⁦$\Setabs{z}{z<x}$⁩
+⁦$\le$⁩
+⁦$\{y_1, y_2\}$⁩
+⁦$y_1$⁩
+⁦$y_2$⁩
+⁦$y_1 \le y_2$⁩
+⁦$y_2 \le y_1$⁩
+⁦$y_1 \neq y_2$⁩
+⁦$y_1 < y_2$⁩
+⁦$y_2 < y_1$⁩
+⁦$y_1 < x$⁩
+⁦$y_2 < x$⁩
+⁦$y_1 < y_2
+  < x$⁩
+⁦$y_2 < y_1 < x$⁩
+⁦$y_1$⁩
+⁦$y_2$⁩
+⁦$x$⁩
+⁦$T = \tuple{A, \le}$⁩
+⁦$A$⁩
+⁦$T$⁩
+⁦$x \in A$⁩
+⁦$T$⁩
+⁦$T = \tuple{A, \le}$⁩
+⁦$T$⁩
+⁦$T$⁩
+⁦$B \subseteq A$⁩
+⁦$x, y \in B$⁩
+⁦$x \le y$⁩
+⁦$y \le x$⁩
+⁦$z \in X \setminus B$⁩
+⁦$u \in B$⁩
+⁦$z \le u$⁩
+⁦$u \le z$⁩
+⁦$[T]$⁩
+⁦$T$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$\{0,1\}^*$⁩
+⁦$\Bin^*$⁩
+⁦$\sqsubseteq$⁩
+⁦$101 \sqsubseteq 101101$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$s$⁩
+⁦$s0$⁩
+⁦$s1$⁩
+⁦$\emptyseq$⁩
+⁦$\Nat^*$⁩
+⁦$\sqsubseteq$⁩
+⁦$s \in \Nat^*$⁩
+⁦$sn$⁩
+⁦$n \in \Nat$⁩
+⁦$A
+\subseteq \Nat^*$⁩
+⁦$\sqsubseteq$⁩
+⁦$\Nat^*$⁩
+⁦$A$⁩
+⁦$s \in A$⁩
+⁦$s' \sqsubseteq s$⁩
+⁦$s' \in A$⁩
+⁦$\Nat^*$⁩
+⁦$T = \tuple{A,\le}$⁩
+⁦$T$⁩
+⁦$\{0,1\}^*$⁩

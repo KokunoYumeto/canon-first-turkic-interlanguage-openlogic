@@ -1,0 +1,70 @@
+ОЛП-0518
+
+1. Маддий шарт бөлим-и-ни ач.
+
+2. Ингилиз тил-и-деги шартты жүмле-ләр-ни ве онларын маддий шарт мен формал йазыл-ушы-ны таныт. Донмуш манба бир сөз қате-си-ни сақла-ар.
+
+3. Маддий шарт-ның доғрулуқ шарт-ы-ны анықла.
+
+4. Маддий шарт үчүн түретим теорема-сы-ны билдир.
+
+5. Маддий шарт-ның темел семантик нәтиже-ләр-и ве ешдеғерлик-ләр-и-ни тиз.
+
+6. Маддий импликасийа не үчүн адий, рийазиййат-дан тыш шартты жүмле-ләр-и йахшы моделле-ме-ушы-ны изаҳла.
+
+7. Маддий шарт бөлим-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\lif$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\lif$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pAssign v$⁩
+⁦$\pSat{v}{!A \lif !B}$⁩
+⁦$\pSat/{v}{!A}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\lif$⁩
+⁦\begin{align}
+  \text{If } \Gamma, !A \Entails !B \text{ then } \Gamma \Entails !A \lif !B
+\end{align}⁩
+⁦$!A \lif !B$⁩
+⁦$\lnot !A \lor !B$⁩
+⁦\begin{align}
+  !A \lif !B & \Entails \lnot !A \lor !B\\
+  \lnot !A \lor !B & \Entails !A \lif !B
+  \intertext{A material conditional is entailed by its consequent and
+    by the negation of its antecedent:}
+  !B & \Entails !A \lif !B\\
+  \lnot !A & \Entails !A \lif !B
+  \intertext{A false material conditional is equivalent to the
+    conjunction of its antecedent and the negation of its consequent:
+    if $!A \lif !B$ is false, $!A \land \lnot !B$ is true, and vice versa:}
+  \lnot(!A \lif !B) & \Entails !A \land \lnot !B\\
+  !A \land \lnot !B & \Entails \lnot(!A \lif !B)
+  \intertext{The material conditional supports modus ponens:}
+  !A, !A \lif !B & \Entails !B
+  \intertext{The material conditional agglomerates:}
+  !A \lif !B,  !A \lif !C & \Entails !A \lif (!B \land !C)
+  \intertext{We can always strengthen the antecedent, i.e., the
+    conditional is \emph{monotonic}:}
+  !A \lif !B & \Entails (!A \land !C) \lif !B
+  \intertext{The material conditional is transitive, i.e., the chain
+    rule is valid:}
+  !A \lif !B, !B \lif !C & \Entails !A \lif !C
+  \intertext{The material conditional is equivalent to its
+    contrapositive:}
+  !A \lif !B & \Entails \lnot !B \lif \lnot !A\\
+  \lnot !B \lif \lnot !A & \Entails !A \lif !B
+\end{align}⁩
+⁦$!A \lif !B$⁩
+⁦$!A \land \lnot !B$⁩
+⁦$\lif$⁩

@@ -1,0 +1,62 @@
+OLP-0222
+
+1. Adi başlanğıç rekursiya-ga endiril-ä bilän alternativ şema-lar bölüm-i açıl-ar.
+
+2. Eki funksiya birlikdə tanımlan-ar; hər bir-i-niñ ardıl qiymat-ı hər eki əvvəlki qiymat-a bağlı-dır. Bu, eyni-zamanlı rekursiya olaraq belgilen-er.
+
+3. Ardıl adım-a barça əvvəlki qiymat-lar-nıñ tam kodlan-ğan tizbek-i-ni qullanmaq-a izin veril-er; sıfırıncı märhələ-də bu tizbek boş-dur.
+
+4. Əvvəlki-qiymat-lar üzär-indä rekursiya, h-ni cari märhələ-dän aşağı-da hesablan-ğan k indeks-i-də çağır-ar; indeks uyğun emes-sa negiz qiymat-ı-na geri dön-er.
+
+5. Məşq natural-san qalıq funksiya-sı-nı əvvəlki-qiymat-lar rekursiya-sı men tanımlamaq-nı talab et-er; sıfır modul-u üzrə qalıq sıfır belgilen-er.
+
+6. Yan parametr-lär-i märhələ-lär arasında dəyiş-ä bil-än rekursiya veril-er ve adi başlanğıç rekursiya-nıñ onu simulyasiya et-ä bildik-i iddia edil-er.
+
+7. Alternativ rekursiya-lar belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦\begin{align*}
+h_0(\vec x, 0) & = f_0(\vec x) \\
+h_1(\vec x, 0) & = f_1(\vec x) \\
+h_0(\vec x, y+1) & = g_0(\vec x, y, h_0(\vec x, y), h_1(\vec x, y)) \\
+h_1(\vec x, y+1) & = g_1(\vec x, y, h_0(\vec x, y), h_1(\vec x, y))
+\end{align*}⁩
+⁦$h(\vec x, y+1)$⁩
+⁦$h(\vec x, 0)$⁩
+⁦$h(\vec x, y)$⁩
+⁦\begin{align*}
+h(\vec x, 0) & = f(\vec x) \\
+h(\vec x, y+1) & = g(\vec x, y, \tuple{h(\vec x, 0), \dots, h(\vec x, y)}).
+\end{align*}⁩
+⁦\[
+h(\vec x, y) = g(\vec x, y, \tuple{h(\vec x, 0), \dots, h(\vec x, y-1)})
+\]⁩
+⁦$g$⁩
+⁦$y$⁩
+⁦$0$⁩
+⁦$h$⁩
+⁦\begin{align*}
+h(\vec x, y) & = \begin{cases}
+  g(\vec x, y, h(\vec x, k(\vec x, y))) & \text{if $k(\vec x, y) < y$} \\
+  f(\vec x) & \text{otherwise}
+\end{cases}
+\end{align*}⁩
+⁦$k(\vec x, y) < y$⁩
+⁦$h$⁩
+⁦$y$⁩
+⁦$h$⁩
+⁦$k$⁩
+⁦$r(x,y)$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$y > 0$⁩
+⁦$r(x,y)$⁩
+⁦$y$⁩
+⁦$x = z\times y + r(x,y)$⁩
+⁦$z$⁩
+⁦$y=0$⁩
+⁦$r(x,0) = 0$⁩
+⁦\begin{align*}
+h(\vec x, 0) & = f(\vec x) \\
+h(\vec x, y+1) & = g(\vec x, y, h(k(\vec x), y))
+\end{align*}⁩

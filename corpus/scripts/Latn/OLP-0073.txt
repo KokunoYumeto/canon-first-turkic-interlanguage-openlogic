@@ -1,0 +1,48 @@
+Bölim: Struktural sekvent qa'de-lär-i
+
+1. Bölim kimlik-i ve struktural qa'de-lär-niñ işi
+Qaynaq sürücü-si exact ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ sänäd sinif-i men açıl-ar ve ⁦\begin{document}⁩ men başla-yar. Sonra ⁦\iftag{FOL}⁩ şert-i sınal-ar: ⁦FOL⁩ aktiv bolsa ⁦\olfileid{fol}{seq}{srl}⁩, aktiv emes bolsa ⁦\olfileid{pl}{seq}{srl}⁩ kimlik-i seçil-er. Ortaq reader başlıq-ı exact ⁦\olsection{Structural Rules}⁩ qaynaq başlığı-nı ‘Struktural sekvent qa'de-lär-i’ dep ber-er. Mantıqi qa'de-lär işlät-il-en cümle-ni premisa sıra-sı-nıñ en sol-u yaki en sağ-ı-da talap et-gen-i üçün, struktural qa'de-lär sıra-lar-nı idarä et-er: yer däyiş-tir-iw cümle-ni uyğun yer-ge apar-ar, qısqart-ıw eki eyni cümle-ni bir qıl-ar, zäiflät-iw ise her eki taraf-dan birine cümle qos-ar. Bu unit bir ⁦FOL⁩/⁦PL⁩ kimlik budağı-nı saqlay-ar; import yaki asset yoxdur.
+
+2. Sol ve sağ zäiflät-iw
+Sol zäiflät-iw qa'de-si ⁦\LeftR{\Weakening}⁩ bir-premisalı-dır: exact premisa ⁦$ \Gamma \fCenter \Delta $⁩-dan exact netice ⁦$ !A, \Gamma \fCenter \Delta$⁩ alın-ar. Yä'ni ⁦!A⁩ antecedent-niñ en sol-u-na qosıl-ar; ⁦\Gamma⁩ ve ⁦\Delta⁩ saqlan-ar. Sağ zäiflät-iw qa'de-si ⁦\RightR{\Weakening}⁩ da bir-premisalı-dır: exact premisa ⁦$ \Gamma \fCenter \Delta$⁩-dan exact netice ⁦$ \Gamma \fCenter \Delta, !A$⁩ alın-ar. Burada ⁦!A⁩ succedent-niñ en sağ-ı-na qosıl-ar. Qa'de mövcud formula-nı çıxar-may-dı; yalnız körsät-il-gen taraf-ga bir formula qos-ar.
+
+3. Sol ve sağ qısqart-ıw
+Sol qısqart-ıw qa'de-si ⁦\LeftR{\Contraction}⁩ bir-premisalı-dır: exact premisa ⁦$ !A, !A, \Gamma \fCenter \Delta $⁩-da yan-yana turğan eki ⁦!A⁩, exact netice ⁦$ !A, \Gamma \fCenter \Delta$⁩-da bir nusqa bol-ar. Sağ qısqart-ıw qa'de-si ⁦\RightR{\Contraction}⁩ da bir-premisalı-dır: exact premisa ⁦$ \Gamma \fCenter \Delta, !A, !A$⁩-dan exact netice ⁦$ \Gamma \fCenter \Delta, !A$⁩ alın-ar. Qısqart-ıw yalnız eyni ve yan-yana eki nusqa-nı bir qıl-ar; ⁦!A⁩-nı bütünü men sil-mes ve başqa formula-lar-nı birleştirmes.
+
+4. Yer däyiş-tir-iw ve eki xätli qısqartma
+Sol yer däyiş-tir-iw qa'de-si ⁦\LeftR{\Exchange}⁩ bir-premisalı-dır: exact premisa ⁦$ \Gamma, !A, !B, \Pi \fCenter \Delta $⁩-dan exact netice ⁦$ \Gamma, !B, !A, \Pi \fCenter \Delta$⁩ alın-ar. Yalnız yan-yana ⁦!A⁩ ve ⁦!B⁩ yer-lär-i-ni däyiş-er; dış bağlam-lar qal-ar. Sağ yer däyiş-tir-iw qa'de-si ⁦\RightR{\Exchange}⁩ da bir-premisalı-dır: exact premisa ⁦$ \Gamma \fCenter \Delta, !A, !B, \Lambda$⁩-dan exact netice ⁦$ \Gamma \fCenter \Delta, !B, !A, \Lambda$⁩ alın-ar. Qaynaq ayrıca bildir-er ki, zäiflät-iw, qısqart-ıw ve yer däyiş-tir-iw çıqarım-lar-ı-nıñ bir sıra-sı köp yerde eki inference xät-i men qısqa körsät-il-er. Bu eki xät yeni primitive qa'de emes; adı çekil-gen struktural addım-lar sıra-sı-nıñ qısqartma-sı-dır.
+
+5. Kes-iw qa'de-si ve sänäd sonu
+Qaynaq ‘cut’ dep atay-an kes-iw qa'de-si tam zäruri emes dep bildir-er, amma çıqarım-lar-nı yeniden qullan-ıw ve birleştir-iw-ni xeyli asan qıl-ar. Exact nested display source evidence olaraq bütünü men saqlan-ar:
+⁦\[
+\Axiom$ \Gamma \fCenter \Delta, !A$
+\Axiom$ !A, \Pi \fCenter \Lambda $
+\RightLabel{\Cut}
+\BinaryInf$ \Gamma, \Pi \fCenter \Delta, \Lambda$
+\DisplayProof
+\]⁩
+Bu eki-premisalı schema-da birinci premisa-nıñ sağ-ı-da ve eki-nci premisa-nıñ sol-u-da ortaq ⁦!A⁩ bar-dır. Netice-de ortaq ⁦!A⁩ çıx-ar; sol bağlam-lar ⁦\Gamma, \Pi⁩, sağ bağlam-lar ⁦\Delta, \Lambda⁩ sıra-sı men birik-er. Tam zäruri emes degen qeyd qa'de-ni yanlış qıl-may-dı ve taslaq heç bir kes-iw eliminatsiya ispat-ı uydur-may-dı. Sonunda exact ⁦\end{document}⁩ sänäd-ni qapat-ar.
+
+Tam formula qayta-yazım:
+⁦$ \Gamma \fCenter \Delta $⁩
+⁦$ !A, \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A$⁩
+⁦$ !A, !A, \Gamma \fCenter \Delta $⁩
+⁦$ !A, \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma, !A, !B, \Pi \fCenter \Delta $⁩
+⁦$ \Gamma, !B, !A, \Pi \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A, !B, \Lambda$⁩
+⁦$ \Gamma \fCenter \Delta, !B, !A, \Lambda$⁩
+⁦\[
+\Axiom$ \Gamma \fCenter \Delta, !A$
+\Axiom$ !A, \Pi \fCenter \Lambda $
+\RightLabel{\Cut}
+\BinaryInf$ \Gamma, \Pi \fCenter \Delta, \Lambda$
+\DisplayProof
+\]⁩
+⁦$ \Gamma \fCenter \Delta, !A$⁩
+⁦$ !A, \Pi \fCenter \Lambda $⁩
+⁦$ \Gamma, \Pi \fCenter \Delta, \Lambda$⁩

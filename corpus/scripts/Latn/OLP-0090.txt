@@ -1,0 +1,172 @@
+Bölim: Kvantor-lu türetim-lär
+
+1. FOL bölim kimlik-i ve əhatə-si
+Bu bölim yalnız ⁦FOL⁩ oxucu yol-ı-na aiddir. Dəqiq sənəd kimlik-i ⁦\olfileid{fol}{ntd}{prq}⁩, başlıq-ı isə kvantor-lu türetim-lär-dir. Qaynaq üç tamam örnək, sonra altı adi ve üç klassik məşq ber-er. ⁦PL⁩ üçün ayrıca qol yoxdur ve bölim başqa mətn yaki varlıq çağır-mas; taslaq da bunlar-nı icad et-mes.
+
+2. Özgə-deyişken qa'de-si-ni əvvəl planlama
+Kvantor-lu isbat-da özgə-deyişken koşul-ı pozıl-mamalı-dır. Bu koşul-a bağlı qa'de-lär-ni geriyə qurma-da əvvəl seç-mek yararlı-dır; tamam isbat ağac-ı-da onlar aşağı-da qal-ar. Birinci maqsad ⁦$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$⁩-dır: yəni bə'zi ⁦$x$⁩ üçün ⁦$!A(x)$⁩ yanlış ise, bütün ⁦$x$⁩-lär üçün ⁦$!A(x)$⁩ doğru deyil. Bu maqsad ⁦OLP0090-P01⁩ daxilində ⁦proved_after_two_ledgered_notational_repairs⁩ olaraq saqlan-ar.
+
+3. Koşul kirgizme-si, mövcudluq çıxarma-sı ve düşürül-en inkar
+Maqsad-nıñ son qa'de-si ⁦\Intro{\lif}⁩ seçil-er. İşaret-i 1 olan ⁦$\Discharge{\lexists[x][\lnot !A(x)]}{1}$⁩ fərz-i altında ⁦$\lnot \lforall[x][!A(x)]$⁩ türetil-meli-dir. Bunun üçün təzə sabit ⁦$a$⁩ men ⁦\Elim{\lexists}⁩ qurul-ar: müvəqqəti ⁦$\Discharge{\lnot !A(a)}{2}$⁩ fərz-i altında eyni ⁦$\lnot \lforall[x][!A(x)]$⁩ nəticə-si alın-ar, sonra 2 işaret-i boşaltıl-ar ve dış koşul qapan-ar.
+Qaynaq qüsur-u gizlen-mes. Özgə-deyişken koşul-ı-nı açıqlayan İngilizce cümle dondurulmuş biçim-də yanlış ⁦$\lexists[x][!A(x)]$⁩ formula-sı-nı göstər-er; isbat ağac-lär-i isə doğru inkar-lı ⁦$\lexists[x][\lnot !A(x)]$⁩ öncül-i-ni saqla-yar. ⁦OLP0090-SRC-01⁩ dondurulmuş yanlışlığı dəqiq saqla-yar; düzetiş yalnız qaynaq-səlahiyyət-i olmayan şərh-dir ve sessiz qaynaq əvəzi deyil.
+
+4. Bütünlük fərz-i altın-da inkar kirgizme
+⁦$\lnot \lforall[x][!A(x)]$⁩ almaq üçün ⁦\Intro{\lnot}⁩ tətbiq edil-er. İşaret-i 3 olan ⁦$\Discharge{\lforall[x][!A(x)]}{3}$⁩ fərz-i, hələ açıq ⁦$\Discharge{\lnot !A(a)}{2}$⁩ men birlikdə, ⁦$\lfalse$⁩-a götürül-er. Sonra 3 işaret-i boşaltıl-ip ⁦$\lnot \lforall[x][!A(x)]$⁩ alın-ar; ⁦\Elim{\lexists}⁩ 2 işaret-i-ni, dış ⁦\Intro{\lif}⁩ isə 1 işaret-i-ni boşalt-ar. Üç fərz-boşaltma əhatə-si bir-biri-ne qarışdırıl-mas.
+
+5. Birinci türetim-i tamamlama
+Bütünlük fərz-i ⁦$\Discharge{\lforall[x][!A(x)]}{3}$⁩ içindən ⁦\Elim{\lforall}⁩ men eyni təzə ⁦$a$⁩-ya örneklendiril-ip ⁦$!A(a)$⁩ alın-ar. Bu formula ⁦$\Discharge{\lnot !A(a)}{2}$⁩ men ⁦\Elim{\lnot}⁩-ga gir-er ve ⁦$\lfalse$⁩ ber-er. Sıra-sı men ⁦\Intro{\lnot}⁩, ⁦\Elim{\lexists}⁩ ve ⁦\Intro{\lif}⁩ tətbiq edil-ip ⁦$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$⁩ tamamlan-ar. ⁦$a$⁩ heç bir boşaltıl-mağan dayaq fərz-i-də görünmedigi üçün özgə-deyişken koşul-ı öden-er.
+
+6. Son özgə-sabit yoxlama-sı ve operator ad-quruluş qüsur-u
+Tamam birinci ağac-da özgə-sabit ⁦$a$⁩ yalnız ⁦\Elim{\lexists}⁩ alt-türetim-i içində-dir ve qa'de-niñ bağlı olduğu heç bir dış fərz-də görün-mes. Buna görə isbat semantik olaraq doğru-dır.
+Amma son İngilizce yoxlama cümle-si qa'de işaret-i-ni dondurulmuş ⁦\Elim{\exists}⁩ olaraq yaz-ar; layihə daxilində işlən-en operator nişan-ı ⁦\lexists⁩-dir ve isbat ağac-lär-i dəqiq ⁦\Elim{\lexists}⁩ qullan-ar. ⁦OLP0090-SRC-02⁩ bu ad-quruluş sapma-sı-nı saqla-yar. En kiçi düzetiş ⁦\Elim{\exists}⁩-i ⁦\Elim{\lexists}⁩ men əvəz et-mek-dir; Türkçe tanıq bunu müstəqil düzeltse də səlahiyyət deyil.
+
+7. İkinci maqsad ve boşaltıl-mayan öncül-lär
+İkinci örnək-də maqsad ⁦$\lexists[x][!C(x,b)]$⁩-dır. İki boşaltıl-mayan öncül qal-ar: ⁦$\lexists[x][(!A(x) \land !B(x))]$⁩ ve ⁦$\lforall[x][(!B(x) \lif !C(x,b))]$⁩. Burada mövcud bir ⁦$A$⁩-ve-⁦$B$⁩ tanıq-ı, tümel ⁦$B$⁩-den-⁦$C$⁩ koşul-ı men birleştiril-ip bə'zi ⁦$C(x,b)$⁩ tanıq-ı çıxarıl-ar. Öncül-lär boşaltıl-mas; yalnız varlıq çıxarma üçün açıl-an yerli fərz boşaltıl-ar.
+
+8. Varlıq çıxarma-sı ve birleşim-den çıxarım
+Özgə-deyişken koşul-lu qa'de əvvəl qurul-ar. ⁦$\lexists[x][(!A(x) \land !B(x))]$⁩ öncül-i men təzə ⁦$a$⁩ seçil-ip ⁦$\Discharge{!A(a) \land !B(a)}{1}$⁩ yerli fərz-i açıl-ar. Bu alt-türetim ⁦$\lexists[x][!C(x,b)]$⁩ nəticə-si-ni vermeli-dir; sonra ⁦\Elim{\lexists}⁩ 1 işaret-i-ni boşalt-ar. Yerli birleşim-dən ⁦\Elim{\land}⁩ men ⁦$!B(a)$⁩ alın-ar. ⁦$!A(a)$⁩ bu isbat üçün ayrıca qullanıl-mas, amma birleşim fərz-i dəqiq qal-ar.
+
+9. Tümel örnekleme ve koşul çıxarma
+İkinci boşaltıl-mayan öncül ⁦$\lforall[x][(!B(x) \lif !C(x,b))]$⁩-dır. ⁦\Elim{\lforall}⁩ özgə-deyişken koşul-u olmadan ⁦$x$⁩ yerinə eyni ⁦$a$⁩-nı qoy-ar ve ⁦$!B(a) \lif !C(a,b)$⁩ ber-er. Birleşim-den gəl-en ⁦$!B(a)$⁩ men bu koşul ⁦\Elim{\lif}⁩-ga gir-er; nəticə ⁦$!C(a,b)$⁩-dır. Tümel örnekleme, birleşim çıxarma ve koşul çıxarma sırası qaynaq ağac-ı-na uyğun qal-ar.
+
+10. Varlıq kirgizme-si men ikinci isbat-ı qapatma
+⁦$!C(a,b)$⁩-den ⁦\Intro{\lexists}⁩ men ⁦$\lexists[x][!C(x,b)]$⁩ alın-ar. Son ⁦\Elim{\lexists}⁩ yerli ⁦$\Discharge{!A(a) \land !B(a)}{1}$⁩ fərz-i-ni boşalt-ar ve eyni maqsad-ı boşaltıl-mayan iki öncül-dən çıxar-ar. Təzə ⁦$a$⁩ nə nəticə-də, nə də tümel öncül-də sərbəst görün-er; beləce özgə-deyişken koşul-ı saxlan-ar ve ikinci örnək tamam isbat olaraq ⁦OLP0090-P01⁩-də qal-ar.
+
+11. Üçüncü maqsad üçün ziddiyyət plan-ı
+Üçüncü örnək ⁦$\lnot\lforall[x][!A(x)]$⁩ maqsad-ı-nı iki öncül-dən çıxar-ar: ⁦$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$⁩ ve ⁦$\lnot\lexists[y][!B(y)]$⁩. Son operator inkar olduğu üçün işaret-i 1 olan ⁦$\Discharge{\lforall[x][!A(x)]}{1}$⁩ fərz-i açıl-ar; onun altında ⁦$\lfalse$⁩ türetil-meli, sonra ⁦\Intro{\lnot}⁩ men fərz boşaltıl-malı-dır.
+
+12. Üçüncü türetim-i tamamlama
+Koşul öncül-i ⁦$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$⁩ men müvəqqəti ⁦$\Discharge{\lforall[x][!A(x)]}{1}$⁩ ⁦\Elim{\lif}⁩-ga gir-er ve ⁦$\lexists[y][!B(y)]$⁩ ber-er. Bu nəticə digər boşaltıl-mayan öncül ⁦$\lnot\lexists[y][!B(y)]$⁩ men ⁦\Elim{\lnot}⁩-ga gir-ip ⁦$\lfalse$⁩ çıkar-ar. Son ⁦\Intro{\lnot}⁩ 1 işaret-i-ni boşalt-ar ve ⁦$\lnot\lforall[x][!A(x)]$⁩ alın-ar. Bu üçüncü örnək-də özgə-deyişken şart-lı nicelik kirgizme yaki çıxarma addım-ı yoxdur; ziddiyyət koşul ve inkar qa'de-lär-i men tamamlan-ar.
+
+13. Altı adi kvantor məşq-i
+Qaynaq aşağı-da-kı altı türetim-i məsələ olaraq iste-yər ve isbat ber-mes:
+1) ⁦$\Proves (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif \lforall[z][(!A(z) \land !B(z))]$⁩
+2) ⁦$\Proves (\lexists[x][!A(x)] \lor \lexists[y][!B(y)]) \lif \lexists[z][(!A(z) \lor !B(z))]$⁩
+3) ⁦$\lforall[x][(!A(x) \lif !B)] \Proves \lexists[y][!A(y)] \lif !B$⁩
+4) ⁦$\lforall[x][\lnot !A(x)] \Proves \lnot\lexists[x][!A(x)]$⁩
+5) ⁦$\Proves \lnot\lexists[x][!A(x)] \lif \lforall[x][\lnot !A(x)]$⁩
+6) ⁦$\Proves \lnot\lexists[x][\lforall[y][((!A(x,y) \lif \lnot !A(y,y)) \land (\lnot !A(y,y) \lif !A(x,y)))]]$⁩
+Bu altı formula ⁦OLP0090-P02⁩ altında ⁦exercise_unproved⁩ qal-ar. Taslaq heç bir ağac, ipucu, çözüm yaki əlavə isbat durum-u icad et-mes.
+
+14. Klassik qapanış tələb et-en üç məşq
+Son məsələ toplu-sı dəqiq üç türetim iste-yər:
+1) ⁦$\Proves \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$⁩
+2) ⁦$(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$⁩
+3) ⁦$\Proves \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$⁩
+Qaynaq dəqiq olaraq üçü üçün də ⁦$\FalseCl$⁩ qa'de-si tələb edil-er dep bildir-er. Buna görə bunlar klassik məşq-lär-dir, amma isbat-lar qaynaq-da yoxdur; hamısı ⁦OLP0090-P02⁩ altında ⁦exercise_unproved⁩ qal-ar.
+
+15. Sənəd son-ı
+Kvantor-lu türetim-lär bölim-i dəqiq ⁦\end{document}⁩ işaret-i men qapan-ar. Bu son birim yeni formula, isbat addım-ı, qüsur düzetiş-i, məşq həll-i, başqa mətn yaki varlıq əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$⁩
+⁦$\Discharge{\lexists[x][\lnot !A(x)]}{1}$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][!A(x)]$⁩
+⁦$\Discharge{\lexists[x][\lnot !A(x)]}{1}$⁩
+⁦$\Discharge{\lnot !A(a)}{2}$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$\lnot !A(a)$⁩
+⁦$\Discharge{\lexists[x][\lnot !A(x)]}{1}$⁩
+⁦$\Discharge{\lnot !A(a)}{2}, \Discharge{\lforall[x][!A(x)]}{3}$⁩
+⁦$\lfalse$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$⁩
+⁦$x$⁩
+⁦$a$⁩
+⁦$\Discharge{\lexists[x][\lnot !A(x)]}{1}$⁩
+⁦$\Discharge{\lnot !A(a)}{2}$⁩
+⁦$\Discharge{\lforall[x][!A(x)]}{3}$⁩
+⁦$!A(a)$⁩
+⁦$\lfalse$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lnot \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$⁩
+⁦$a$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][(!A(x) 
+\land !B(x))]$⁩
+⁦$\lforall[x][(!B(x) \lif !C(x,b))]$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][!C(x, b)]$⁩
+⁦$\lexists[x][(!A(x)
+  \land !B(x))]$⁩
+⁦$\lexists[x][(!A(x) \land !B(x))]$⁩
+⁦$\Discharge{!A(a) \land !B(a)}{1}$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$!B$⁩
+⁦$!B(a)$⁩
+⁦$\lexists[x][(!A(x) \land !B(x)])$⁩
+⁦$\Discharge{!A(a) 
+\land !B(a)}{1}$⁩
+⁦$!B(a)$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lforall[x][(!B(x) \lif
+  !C(x,b))]$⁩
+⁦$x$⁩
+⁦$a$⁩
+⁦$!B(a) \lif !C(a, b)$⁩
+⁦$!B(a) \lif !C(a,b)$⁩
+⁦$!B(a)$⁩
+⁦$\lexists[x][(!A(x) \land !B(x))]$⁩
+⁦$\lforall[x][(!B(x) \lif !C(x,b))]$⁩
+⁦$!B(a) \lif !C(a,b)$⁩
+⁦$\Discharge{!A(a) 
+\land !B(a)}{1}$⁩
+⁦$!B(a)$⁩
+⁦$!C(a,b)$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][(!A(x) \land !B(x))]$⁩
+⁦$\lforall[x][(!B(x) \lif !C(x,b))]$⁩
+⁦$!B(a) \lif !C(a,b)$⁩
+⁦$\Discharge{!A(a) 
+\land !B(a)}{1}$⁩
+⁦$!B(a)$⁩
+⁦$!C(a,b)$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lexists[x][!C(x,b)]$⁩
+⁦$\lnot\lforall[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)] 
+\lif \lexists[y][!B(y)]$⁩
+⁦$\lnot\lexists[y][!B(y)]$⁩
+⁦$\lnot\lforall[x][!A(x)]$⁩
+⁦$\Discharge{\lforall[x][!A(x)]}{1}$⁩
+⁦$\lfalse$⁩
+⁦$\lnot\lforall[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$⁩
+⁦$\Discharge{\lforall[x][!A(x)]}{1}$⁩
+⁦$\lexists[y][!B(y)]$⁩
+⁦$\lfalse$⁩
+⁦$\lnot\lforall[x][!A(x)]$⁩
+⁦$\lnot\lexists[y][!B(y)]$⁩
+⁦$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$⁩
+⁦$\Discharge{\lforall[x][!A(x)]}{1}$⁩
+⁦$\lexists[y][!B(y)]$⁩
+⁦$\lfalse$⁩
+⁦$\lnot\lforall[x][!A(x)]$⁩
+⁦$\Proves (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
+\lforall[z][(!A(z) \land !B(z))]$⁩
+⁦$\Proves (\lexists[x][!A(x)] \lor \lexists[y][!B(y)]) \lif
+\lexists[z][(!A(z) \lor !B(z))]$⁩
+⁦$\lforall[x][(!A(x) \lif !B)] \Proves \lexists[y][!A(y)] \lif !B$⁩
+⁦$\lforall[x][\lnot !A(x)] \Proves \lnot\lexists[x][!A(x)]$⁩
+⁦$\Proves \lnot\lexists[x][!A(x)] \lif \lforall[x][\lnot !A(x)]$⁩
+⁦$\Proves \lnot\lexists[x][\lforall[y][((!A(x,y) \lif \lnot
+!A(y,y)) \land (\lnot !A(y,y) \lif !A(x,y)))]]$⁩
+⁦$\Proves \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$⁩
+⁦$(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$⁩
+⁦$\Proves \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$⁩
+⁦$\FalseCl$⁩

@@ -1,0 +1,293 @@
+Bölim: Sağlamlıq
+
+1. Ortaq FOL/PL bölim kimlik-i
+Bu sağlamlıq bölim-i ⁦FOL⁩ men ⁦PL⁩ okuyucu yol-lar-ı üçün ortaq-dır. Dəqiq ⁦\iftag{FOL}⁩ qol-ı ⁦\olfileid{fol}{ntd}{sou}⁩ kimlik-i-ni, qarşı qol ⁦\olfileid{pl}{ntd}{sou}⁩ kimlik-i-ni seç-er. Eki məna görünüş-i ayrı qal-ar: FOL-da yapı men deyişken mən-beriw-i, PL-də doğruluq mən-beriw-i işlən-er. Qol-lar, teorem-lər ve məşq-lər bir-biri-ne qatıl-mas.
+
+2. Sağlamlıq güvence-si
+Bir türetim düzen-i sağlam ise, gerçekte məna baxım-ı-ndan çıxma-yan şeyi türet-mes. Bu üç güvence ber-er: fərz-siz türetil-en cümle FOL-da hər yapı-da, PL-də hər doğruluq mən-beriw-i-də doğru-dır; bə'zi cümle-lər-den türetil-en cümle onların məna nəticə-si-dir; tutarsız cümle toplu-sı sağlan-maz-dır. Bunlardan biri pozıl-sa düzen həddindən çox şey türet-er. Sağlamlıq buna görə türetim düzen-i üçün bir təhlükəsizlik sərhəd-i-dir.
+
+3. Sağlamlıq teorem-i
+⁦thm:soundness⁩ teorem-i belə-dir: ⁦$!A$⁩ cümle-si boşaltıl-mağan fərz-lər ⁦$\Gamma$⁩-dan türetil-er isə, ⁦$\Gamma \Entails !A$⁩. Burada biçim-sal türetim men məna-sal nəticə eynileşdiril-mes; teorem birinci-dən ikinci-yə güvenli keçiş-i göstər-er. Əsas isbat durum-ı ⁦OLP0095-P01⁩ altında ⁦partially_proved⁩ qal-ar, çünkü qaynaq yalnız seçil-en çıxarım hallar-ı-nı isbatla-yar.
+
+4. İnduksiya əsası ve son çıxarım-a indirgeme
+⁦$\delta$⁩, ⁦$!A$⁩ üçün bir türetim olsun. İnduksiya ⁦$\delta$⁩-da-kı çıxarım say-ı üzre ged-er. Say ⁦$0$⁩ ise ağac yalnız boşaltıl-mağan ⁦$!A$⁩ fərz-i-dir; bütün fərz-lər-i sağlay-an her ⁦$\Struct{M}$⁩ yapı-sı yaki ⁦$\pAssign{v}$⁩ doğruluq mən-beriw-i ⁦$!A$⁩-nı da sağlay-ar. Say ⁦$n$⁩ ise son çıxarım-ıñ alt-türetim-lər-i ⁦$n$⁩-dən az addım-lı-dır. İnduksiya fərziyyə-si onların nəticə-lər-i-ni öz açıq fərz-lər-i-nden məna baxım-ı-ndan ber-er; qal-an iş son qa'de-niñ nəticə-si-ni bütün ağac-ıñ açıq fərz-lər-i-nden göstər-mek-dir.
+
+5. İnkar kirgizme hal-ı
+Son qa'de ⁦\Intro{\lnot}⁩ olsun. ⁦$\Gamma, \Discharge{!A}{n}$⁩ fərz-lär-i altın-da ⁦$\lfalse$⁩ türetil-ip ⁦$\lnot !A$⁩ alın-ar. İnduksiya fərziyyə-si ⁦$\Gamma \cup \{!A\}$⁩-nı məna baxım-ı-ndan imkansız ed-er. Əgər bir FOL yapı-sı yaki PL doğruluq mən-beriw-i ⁦$\Gamma$⁩-nı sağlayıp ⁦$\lnot !A$⁩-nı yanlış et-se, o ⁦$!A$⁩-nı da sağlay-ar ve beləce ⁦$\Gamma \cup \{!A\}$⁩-nı sağlay-ar; bu ziddiyyət-dir. Demek ⁦$\Gamma \Entails \lnot !A$⁩.
+
+6. Birleşim çıxarma hal-ı
+Son qa'de ⁦\Elim{\land}⁩ men ⁦$!A \land !B$⁩-den ⁦$!A$⁩ çıxar-sın. Alt-türetim üçün induksiya fərziyyə-si ⁦$\Gamma \Entails !A \land !B$⁩ ber-er. ⁦$\Gamma$⁩-nı sağlay-an hər yorum birleşim-i sağlay-ar; birleşim-iñ doğruluq koşul-ı hem ⁦$!A$⁩, hem ⁦$!B$⁩-ni ber-er. Buna görə ⁦$\Gamma \Entails !A$⁩; ⁦$!B$⁩-ni çıxaran simmetrik görünüş eyni dəlil men işlən-er. FOL-dakı ⁦$\Sat{M}{\cdot}$⁩ men PL-də-ki ⁦$\pSat{v}{\cdot}$⁩ qol-lar-ı ayrı saxlan-ar.
+
+7. Ayrışım kirgizme hal-ı
+Son qa'de ⁦\Intro{\lor}⁩ men ⁦$!A$⁩-dan ⁦$!A \lor !B$⁩ çıxar-sın. İnduksiya fərziyyə-si ⁦$\Gamma \Entails !A$⁩ ber-er. ⁦$\Gamma$⁩-nı sağlay-an hər yorum ⁦$!A$⁩-nı sağladığı üçün ayrışım-ı da sağlay-ar; demek ⁦$\Gamma \Entails !A \lor !B$⁩. ⁦$!B$⁩-dən ayrışım kirgizme görünüş-i simmetrik-dir. Qaynaq yalnız bu kirgizme hal-lar-ı-nı burada isbatla-yar.
+
+8. Koşul kirgizme hal-ı
+Son qa'de ⁦\Intro{\lif}⁩ olsun: ⁦$\Gamma, \Discharge{!A}{n}$⁩ altın-da ⁦$!B$⁩ türetil-ip ⁦$!A \lif !B$⁩ alın-ar. İnduksiya fərziyyə-si ⁦$\Gamma \cup \{!A\} \Entails !B$⁩ ber-er. Əgər ⁦$\Gamma$⁩-nı sağlay-an bir yorum ⁦$!A \lif !B$⁩-ni yanlış et-se, ⁦$!A$⁩ doğru ve ⁦$!B$⁩ yanlış ol-ar; bu yorum ⁦$\Gamma \cup \{!A\}$⁩-nı sağlayıp ⁦$!B$⁩-ni sağlamaz və induksiya nəticə-si-ne zidd ol-ar. Buna görə ⁦$\Gamma \Entails !A \lif !B$⁩.
+
+9. Yalan-dan çıkarım ve klassik qapanış məşq-i
+Son qa'de ⁦\FalseInt⁩ ise alt-türetim ⁦$\Gamma$⁩-dan ⁦$\lfalse$⁩ ber-er ve qa'de istənilən ⁦$!A$⁩-nı çıkar-ar. İnduksiya fərziyyə-si ⁦$\Gamma \Entails \lfalse$⁩ de-yər. Amma ⁦$\lfalse$⁩ heç bir yapı yaki doğruluq mən-beriw-i tərəfindən sağlan-madığı üçün ⁦$\Gamma$⁩-nı sağlay-an yorum yoxdur; beləce ⁦$\Gamma \Entails !A$⁩ boş hal sebäbi men doğru-dır. Buna qarşı ⁦\FalseCl⁩ klassik qapanış hal-ı qaynaq-da yalnız məşq-dir; o ⁦OLP0095-P02⁩ altında ⁦exercise_unproved⁩ qal-ar.
+
+10. FOL tümel kirgizme isbat-ı ve eki məşq
+Bu vahid yalnız ⁦FOL⁩ qol-ı-da tümel kirgizme-ni isbatla-yar. Alt-türetim ⁦$\Gamma$⁩-dan ⁦$!A(a)$⁩ ber-er ve təzə ⁦$a$⁩ men ⁦\Intro{\lforall}⁩ nəticə ⁦$\lforall[x][!A(x)]$⁩ olur. İstənilən deyişken mən-beriw-i ⁦$s$⁩ üçün ⁦$\Struct{M'}$⁩, ⁦$\Struct{M}$⁩ kimi olub yalnız ⁦$\Assign{a}{M'} = s(x)$⁩ seçil-er. ⁦$a$⁩ nə ⁦$\Gamma$⁩-da, nə ⁦$!A(x)$⁩-də keçdigi üçün uzanım eyniligi bağ-lär-i ⁦$\Sat{M}{\Gamma}$⁩-dan ⁦$\Sat{M}{!A(x)}[s]$⁩-ə, sonra ⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩-ə götür-er.
+Varlıq kirgizme ⁦\Intro{\lexists}⁩ ve tümel çıxarma qaynaq-da məşq-dir. Dondurul-an son məşq işaret-i yanlış ⁦\Elim{\forall}⁩ yaz-ar; layihə simge-si-ne uyğun en kiçi düzetiş ⁦\Elim{\lforall}⁩-dır. ⁦OLP0095-SRC-01⁩ yanlış buyruq-u dəqiq saqla-yar; Türkçe tanıq müstəqil düzeltse də yetki deyil. Bu eki hal ⁦OLP0095-P02⁩ altında ⁦exercise_unproved⁩ qal-ar.
+
+11. Çox-öncül qa'de-lər ve FOL qol-ı
+Bir-öncül hallar-dan sonra isbat çox-öncül qa'de-lər-ə keç-er: ⁦\Elim{\lor}⁩, ⁦\Intro{\land}⁩ ve ⁦\Elim{\lif}⁩ hər iki məntiq-də; ⁦\Elim{\lexists}⁩ isə yalnız FOL qol-ı-da nəzərə alın-ar. Bu keçiş öz-ü teorem isbat-ı-na yeni məna nəticə-si qos-mas; qa'de sayım-ı-nı ve koşullu kapsam-ı belirle-yər.
+
+12. Birleşim kirgizme hal-ı
+Son qa'de ⁦\Intro{\land}⁩ olsun. Bir alt-türetim ⁦$\Gamma_1$⁩-dan ⁦$!A$⁩, digəri ⁦$\Gamma_2$⁩-dən ⁦$!B$⁩ ber-er; nəticə ⁦$!A \land !B$⁩-dır. İnduksiya fərziyyə-lär-i ⁦$\Gamma_1 \Entails !A$⁩ men ⁦$\Gamma_2 \Entails !B$⁩-ni ber-er. ⁦$\Gamma_1 \cup \Gamma_2$⁩-ni sağlay-an hər yorum eki fərz toplu-sı-nı da, dolayısı men hem ⁦$!A$⁩, hem ⁦$!B$⁩-ni sağlay-ar. Buna görə ⁦$\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$⁩.
+
+13. Koşul çıxarma isbat-ı ve qal-an məşq hallar-ı
+Son qa'de ⁦\Elim{\lif}⁩ ise ⁦$\Gamma_1$⁩-dan ⁦$!A \lif !B$⁩, ⁦$\Gamma_2$⁩-dən ⁦$!A$⁩ türetil-er ve ⁦$!B$⁩ çıxar. İnduksiya fərziyyə-lär-i ⁦$\Gamma_1 \Entails !A \lif !B$⁩ men ⁦$\Gamma_2 \Entails !A$⁩ ber-er. ⁦$\Gamma_1 \cup \Gamma_2$⁩-ni sağlay-an hər yorum koşul-u ve onun öncül-i-ni sağlay-ar, buna görə ⁦$!B$⁩-ni də sağlay-ar.
+Qal-an hallar tamamlan-mas: ayrışım çıxarma ⁦\Elim{\lor}⁩, inkar çıxarma ⁦\Elim{\lnot}⁩ ve FOL-da mövcudluq çıxarma ⁦\Elim{\lexists}⁩ qaynaq məşq-lər-i-dir. Bunlar da ⁦OLP0095-P02⁩ altında ⁦exercise_unproved⁩ qal-ar; taslaq onların isbat-lar-ı-nı icad et-mes.
+
+14. FOL ve PL üçün tamamla-ma məsələ-lər-i
+Qaynaq eki ayrı koşullu məsələ saqla-yar. FOL qol-ı ⁦\olref[fol][ntd][sou]{thm:soundness}⁩ isbat-ı-nı, PL qol-ı ⁦\olref[pl][ntd][sou]{thm:soundness}⁩ isbat-ı-nı tamamla-mağı iste-yər. Qoruyucu işaret başlanğıc ve son sərhəd-lər-i ayrıdır; biri digəri-ne çevril-mes. Eki tapşırıq ⁦OLP0095-P03⁩ altında ⁦exercise_unproved⁩ qal-ar.
+
+15. Zəif sağlamlıq nəticə-si
+⁦cor:weak-soundness⁩ belə de-yər: ⁦$\Proves !A$⁩ ise, ⁦$!A$⁩ FOL-da hər yapı-da, PL-də hər doğruluq mən-beriw-i-də doğru-dır. Burada açıq fərz toplu-sı boş-dur; əsas teorem-də-ki ⁦$\Gamma \Entails !A$⁩ nəticə-si birbaşa fərz-siz hala tətbiq edil-er. Bu nəticə əsas isbat-ı tamamla-yan yeni çıxarım hal-ı deyil; ⁦OLP0095-P04⁩ altında ⁦immediate_corollary_then_proved⁩ durum-ı men ayrı saqlan-ar.
+
+16. Sağlanabilirlik-den tutarlıq nəticə-si
+⁦cor:consistency-soundness⁩: hər sağlan-bilir ⁦$\Gamma$⁩ tutarlı-dır. İsbat qarşıt-ters yön-den ged-er. ⁦$\Gamma$⁩ tutarsız ise ⁦$\Gamma \Proves \lfalse$⁩. Sağlamlıq-dan ⁦$\Gamma$⁩-nı sağlay-an hər FOL yapı-sı yaki PL doğruluq mən-beriw-i ⁦$\lfalse$⁩-ı da sağlamalı-dır. Amma hər yapı ve mən-beriw üçün ⁦$\Sat/{M}{\lfalse}$⁩ ve ⁦$\pSat/{v}{\lfalse}$⁩; demek ⁦$\Gamma$⁩-nı sağlay-an yorum yoxdur və ⁦$\Gamma$⁩ sağlan-maz-dır. Bu isbat da ⁦OLP0095-P04⁩ altında ⁦immediate_corollary_then_proved⁩ qal-ar.
+
+17. Belge son-ı
+Sağlamlıq bölim-i dəqiq ⁦\end{document}⁩ hadise-si men qapan-ar. Bu son vahid yeni çıxarım hal-ı, məşq çözüm-i, qüsur düzetiş-i, yönləndirmə, qol yaki nəticə əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\delta$⁩
+⁦$0$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A$⁩
+⁦$\delta$⁩
+⁦$n$⁩
+⁦$n$⁩
+⁦$!A$⁩
+⁦$\Gamma, \Discharge{!A}{n}$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\delta_1$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$\delta$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!A \land !B$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\Gamma \Entails !A \land !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$!A
+  \lor !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$!A$⁩
+⁦$!A \lor !B$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$⁩
+⁦$!A
+  \lor !B$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\Gamma, \Discharge{!A}{n}$⁩
+⁦$\delta_1$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!B$⁩
+⁦$\delta_1$⁩
+⁦$\Gamma \cup \{!A\} \Entails
+  !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\delta$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma \Entails !A \lif !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$!B$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\Gamma \Entails !A \lif !B$⁩
+⁦$\delta$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\Gamma \Entails \lfalse$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$⁩
+⁦$\Gamma \Entails/ \lfalse$⁩
+⁦$\delta$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$!A(a)$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$!A(a)$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$s$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$\Gamma$⁩
+⁦$\Sat{M}{!B}[s]$⁩
+⁦$!B \in \Gamma$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Assign{a}{M'} = s(x)$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Sat{M'}{\Gamma}$⁩
+⁦$\Gamma \Entails
+  !A(a)$⁩
+⁦$\Sat{M'}{!A(a)}$⁩
+⁦$!A(a)$⁩
+⁦$\Sat{M'}{!A(a)}[s]$⁩
+⁦$\Sat{M'}{!A(x)}[s]$⁩
+⁦$\Sat{M'}{!A(a)}$⁩
+⁦$!A(a)$⁩
+⁦$\Subst{!A(x)}{a}{x}$⁩
+⁦$\Sat{M'}{!A(x)}[s]$⁩
+⁦$a$⁩
+⁦$!A(x)$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$s$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\delta$⁩
+⁦$\Gamma_1$⁩
+⁦$\delta_1$⁩
+⁦$!A$⁩
+⁦$\Gamma_2$⁩
+⁦$\delta_2$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$\Gamma_1$⁩
+⁦$\delta_1$⁩
+⁦$!B$⁩
+⁦$\Gamma_2$⁩
+⁦$\delta_2$⁩
+⁦$\delta$⁩
+⁦$\Gamma_1 \cup
+  \Gamma_2$⁩
+⁦$\Gamma_1 \cup \Gamma_2 \Entails
+  !A \land !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma_1 \Entails !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\Gamma_2 \Entails
+  !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$\delta$⁩
+⁦$\Gamma_1$⁩
+⁦$\delta_1$⁩
+⁦$!A \lif !B$⁩
+⁦$\Gamma_2$⁩
+⁦$\delta_2$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Gamma_1$⁩
+⁦$\delta_1$⁩
+⁦$!A$⁩
+⁦$\Gamma_2$⁩
+⁦$\delta_2$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
+    \Gamma_2}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$⁩
+⁦$\Gamma_1 \Entails !A \lif !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A
+    \lif !B}$⁩
+⁦$\Gamma_2 \Entails !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves \lfalse$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma$⁩
+⁦$\lfalse$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩

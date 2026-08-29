@@ -1,0 +1,125 @@
+OLP-0219
+
+1. Asal-lar bölüm-i açıl-ar.
+
+2. x-niñ y-ni bölmä-si, x men çarpıl-dıq-da y ver-än z-niñ varlıq-ı men tanımlan-ar; arama z-ni y-gä qadar sınırla-nar ve bölün-ä bilmä-niñ başlanğıç rekursiv olduğu çıxarıl-ar. Dondurul-muş qalıq izah-ı bölün-än men bölən-ni tərs qoy-ar, sıfır bölən-də işlä-mä-yär ve sınır-nı barça tanıq-lar-a artıq genəl de-yär.
+
+3. Prime-x, x-niñ en-az eki olması ve x-gä qadar hər y bölən-i-niñ ya bir ya x olması men tanımlan-ar; asal qatnas-ı-nıñ başlanğıç rekursiv olduğu çıxarıl-ar.
+
+4. Asal-lar sıfırıncı-da eki-dən başlayıp hər adım-da əvvəlki asal-dan sonrakı asal-nı almaq men sanal-ar. Sonrakı asal, Euclid sınır-ı qullanıl-araq en-çox x-faktorial-artı-bir-ä qadar sınır-lı minimallaşdırma men tapıl-ar. Dondurul-muş yardımçı mötərizə qapatıl-ma-ğan qal-ar ve nəticä cümle-si-də fel men onun tamamlayıcı cümle-si arasında yanlış vergül bulun-ar.
+
+5. x en-az eki bolsa, x-gä qadar barça asal-lar çarpıl-ar; hasil-ä bir eklen-əndä ya öz-i asal, ya x-dən böyük asal bölən-i var-dır. Hasil x faktorial-ı men sınırla-naraq x-dən böyük ve en-çox x-faktorial-artı-bir olan asal alın-ar. Dondurul-muş ispat x sıfır yaki bir olanda mövcud emes en-böyük asal fərz-i-ni qullan-ar ve bu eki negiz hal-nı qamtı-ma-yar.
+
+6. Məşq tam-san bölmä-si üçün sınır-lı minimallaşdırma tanım-ı vermäk-ni talab et-er.
+
+7. Asal-lar belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$x$⁩
+⁦$y$⁩
+⁦$x \mid y$⁩
+⁦$x \mid y$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$> 0$⁩
+⁦$x \nmid y$⁩
+⁦$x \mid y$⁩
+⁦$z$⁩
+⁦$x \cdot z = y$⁩
+⁦$z$⁩
+⁦$\leq y$⁩
+⁦$x \mid y$⁩
+⁦$z \le y$⁩
+⁦$x \cdot z = y$⁩
+⁦$x \mid y$⁩
+⁦$=$⁩
+⁦\[
+x \mid y \defiff \bexists{z \leq y}{(x \cdot z) = y}.
+\]⁩
+⁦$x \mid y$⁩
+⁦$x$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$1$⁩
+⁦$y \mid x$⁩
+⁦$y = 1$⁩
+⁦$y=x$⁩
+⁦$x$⁩
+⁦$y \mid x$⁩
+⁦$y \le x$⁩
+⁦$y > x$⁩
+⁦$y \nmid x$⁩
+⁦$\fn{Prime}(x)$⁩
+⁦$x$⁩
+⁦\[
+\fn{Prime}(x) \defiff x \geq 2 \land \bforall{y \leq x}{(y \mid x \lif y
+  = 1 \lor y = x)}
+\]⁩
+⁦$2$⁩
+⁦$3$⁩
+⁦$5$⁩
+⁦$7$⁩
+⁦$11$⁩
+⁦$p(x)$⁩
+⁦$x$⁩
+⁦$p(0) =
+2$⁩
+⁦$p(1) = 3$⁩
+⁦$p(2) = 5$⁩
+⁦$p(x)$⁩
+⁦$p_x$⁩
+⁦$p_0=2$⁩
+⁦$p_1=3$⁩
+⁦$\fn{nextPrime(x)}$⁩
+⁦$x$⁩
+⁦$p$⁩
+⁦\begin{align*}
+  p(0) & = 2\\
+  p(x+1) & = \fn{nextPrime}(p(x))
+\end{align*}⁩
+⁦$\fn{nextPrime}(x)$⁩
+⁦$y$⁩
+⁦$y > x$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$\fact{x}+1$⁩
+⁦\[
+  \fn{nextPrime(x)} =
+  \bmin{y \leq \fact{x}+1}{(y > x \land \fn{Prime}(y))}.
+\]⁩
+⁦$\fn{nextPrime}(x)$⁩
+⁦$p(x)$⁩
+⁦$p_n$⁩
+⁦$\le x$⁩
+⁦$p =
+p_0\cdot p_1 \cdot \dots \cdot p_n$⁩
+⁦$\le x$⁩
+⁦$p+1$⁩
+⁦$x$⁩
+⁦$p+1$⁩
+⁦$p+1$⁩
+⁦$q \mid p+1$⁩
+⁦$q < p+1$⁩
+⁦$\le x$⁩
+⁦$p+1$⁩
+⁦$p$⁩
+⁦$p_i \le x$⁩
+⁦$p$⁩
+⁦$0$⁩
+⁦$p_i \le x$⁩
+⁦$p+1$⁩
+⁦$1$⁩
+⁦$p_i \nmid p+1$⁩
+⁦$q$⁩
+⁦$>
+x$⁩
+⁦$< p+1$⁩
+⁦$p \le \fact{x}$⁩
+⁦$> x$⁩
+⁦$\le
+\fact{x}+1$⁩
+⁦$d(x, y)$⁩

@@ -1,0 +1,124 @@
+ОЛП-0332
+
+1. Екинчи-дәреже арифметика бөлим-и-ни ач.
+
+2. Секиз Робинсон-Қ аксиома-сы-ны ве ҳер арифметика формула-сы-на бир нусқа бер-ген биринчи-дәреже индуксия схема-сы-ны тиз.
+
+3. Индуксия схема-сы-ны варис астында капалы ҳер алт-топлам үстинде кванторла-ган тек екинчи-дәреже сөйлем менен алмаштыр. Донмуш домен тең-лик изаҳ-ы-да еши булунма-ган жабыв қавс-и қал-ган.
+
+4. Екинчи-дәреже Пеано арифметика-сы-ның ҳер модель-и анжақ нумерал қиймат-лары-н сақла-йар; стандарт-тыш сан йоқ.
+
+5. Н-ни нумерал қиймат-лар топлам-ы деп ал. Н сыфыр-ны сақла-йар ве варис астында капалы; екинчи-дәреже индуксия-ны қулланып домен менен Н арасындаки еки алт-топлам кир-ив-и-ни ал.
+
+6. Ҳер еки екинчи-дәреже Пеано арифметика модель-и изоморф-тыр: ҳер бири нумерал қиймат-лары менен там дол-ган стандарт Қ модель-и-дир.
+
+7. Еки варис аксиома-сы ве екинчи-дәреже индуксия жет-ерли: сыра, қос-ув ве көбейт-ув екинчи-дәреже формула-лар менен анықлан-а билир.
+
+8. н м-ден кичик я тең бол-ув-ны бөйле анықла: н-ни сақла-ган ве варис астында капалы ҳер топлам м-ни де сақла-йар.
+
+9. Қос-ув-ны, х-ден башла-ган ве варис менен коммутасийа ет-ген бир функция-ны варлық квантор-у менен бағлап кодла. Донмуш рекурсия-да бағлан-ган в орны-на азат х қулланыл-ган.
+
+10. Көбейт-ув-ны да қамра-ган анықлан-а билир-лик исбат-ы-ны тамамла.
+
+11. Бөлим документ-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\Th{PA}$⁩
+⁦$\Th{Q}$⁩
+⁦\begin{align*}
+& \lforall[x][\eq/[x'][\Obj 0]]\\
+& \lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]\\
+& \lforall[x][(\eq[x][\Obj 0] \lor \lexists[y][\eq[x][y']])]\\ 
+& \lforall[x][\eq[(x + \Obj 0)][x]]\\
+& \lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]\\
+& \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]]\\
+& \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]]\\
+& \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]]\\
+\intertext{plus all sentences of the form}
+& (!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif \lforall[x][!A(x)].
+\end{align*}⁩
+⁦$!A(x)$⁩
+⁦$\Th{PA^2}$⁩
+⁦$\Th{PA^2}$⁩
+⁦\[
+\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif \lforall[x][X(x)])].
+\]⁩
+⁦$X$⁩
+⁦$\Assign{\Obj{0}}{M}$⁩
+⁦$x \in \Domain{M}$⁩
+⁦$\Assign{\prime}{M}(x)$⁩
+⁦$X =
+\Domain{M})$⁩
+⁦$\Domain{M}$⁩
+⁦$\num{n}$⁩
+⁦$n \in \Nat$⁩
+⁦$\Th{PA^2}$⁩
+⁦$\Sat{M}{\Th{PA^2}}$⁩
+⁦$\Domain{M} =
+\Setabs{\Value{\num{n}}{M}}{n \in \Nat}$⁩
+⁦$N = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$⁩
+⁦$\Sat{M}{\Th{PA^2}}$⁩
+⁦$n \in \Nat$⁩
+⁦$\Value{\num{n}}{M} \in \Domain{M}$⁩
+⁦$N \subseteq \Domain{M}$⁩
+⁦$s$⁩
+⁦$s(X) = N$⁩
+⁦\begin{align*}
+\Sat{M}{\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x)
+      \lif X(x'))]) \lif \lforall[x][X(x)])]}, & \text{ thus}\\
+\Sat{M}{(X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif
+  \lforall[x][X(x)]}[s]. & 
+\end{align*}⁩
+⁦$\Value{\Obj{0}}{M} \in
+N$⁩
+⁦$\Sat{M}{X(\Obj{0})}[s]$⁩
+⁦$\lforall[x][(X(x) \lif X(x'))]$⁩
+⁦$x \in
+N$⁩
+⁦$N$⁩
+⁦$x = \Value{\num{n}}{M}$⁩
+⁦$n$⁩
+⁦$\Assign{\prime}{M}(x) = \Value{\num{n+1}}{M} \in N$⁩
+⁦$\Assign{\prime}{M}(x) \in N$⁩
+⁦$\Sat{M}{X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]}[s]$⁩
+⁦$\Sat{M}{\lforall[x][X(x)]}[s]$⁩
+⁦$x \in \Domain{M}$⁩
+⁦$x \in s(X) = N$⁩
+⁦$\Domain{M}
+\subseteq N$⁩
+⁦$\Th{PA^2}$⁩
+⁦$\Th{PA^2}$⁩
+⁦$\Value{\num{n}}{M}$⁩
+⁦$\Th{Q}$⁩
+⁦$\Struct{N}$⁩
+⁦$\Th{PA^2}$⁩
+⁦$\Th{PA^{2\dagger}}$⁩
+⁦$\le$⁩
+⁦$+$⁩
+⁦$\times$⁩
+⁦$\Th{PA^{2\dagger}}$⁩
+⁦$\le$⁩
+⁦$!A_\le(x, y)$⁩
+⁦$\Sat{N}{!A_\le(\num n, \num m)}$⁩
+⁦$n \le m$⁩
+⁦\[
+!B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
+\]⁩
+⁦$!B(\num n, Y)$⁩
+⁦$Y \subseteq \Nat$⁩
+⁦$\Setabs{m}{n \le m} \subseteq Y$⁩
+⁦$!A_\le(x, y) \ident
+\lforall[Y][(!B(x, Y) \lif Y(y))]$⁩
+⁦$k+l=m$⁩
+⁦$u$⁩
+⁦$u(0)=k$⁩
+⁦$u(n')=u(n)'$⁩
+⁦$n$⁩
+⁦$m = u(l)$⁩
+⁦$\Th{PA^{2\dagger}}$⁩
+⁦\[
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
+ (x)'] \land u(y)=z)]
+\]⁩
+⁦$\Sat{N}{!A_+(\num k, \num l, \num m)}$⁩
+⁦$k+l=m$⁩

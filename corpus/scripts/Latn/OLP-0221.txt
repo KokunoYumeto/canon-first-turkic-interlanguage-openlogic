@@ -1,0 +1,63 @@
+OLP-0221
+
+1. Sonlu kök-lü ağaç-lar-ı natural san-lar men kodlama bölüm-i açıl-ar.
+
+2. Sonlu ağaç bir kök-dän, istäk-ä bağlı etiket-dän ve sıfır yaki daha köp dərhal alt-ağaç-dan qurıl-ar; onun quruluş-ı tizbek kod-lar-ı men təmsil edil-er. Dondurul-muş dərhal-alt-ağaç adlandırma qol-u bağlayıcı fel-ni burax-ar.
+
+3. Ağaç əvvəl dərhal alt-ağaç-lar say-ı, sonra onların kod-lar-ı, sonra varsa kök etiket-i men kodlan-ar; tek-düyün-lü ve eki-uşaq-lı örnäk-lär veril-er.
+
+4. Kodlan-ğan ağaç-nıñ hər alt-ağaç kod-u-nı içe al-an tizbek-ni ver-än funksiya-nıñ başlanğıç rekursiv olduğu iddia edil-er.
+
+5. Dərhal alt-ağaç-lar çıxarıl-ar; tizbek-qiymat-lı başlanğıç rekursiv funksiya kodlan-ğan element-lär üzär-indä qatlan-ar, ardıcıl alt-ağaç səviyyə-lär-i toplan-ar ve ağaç kod-u sonlu däränlik sınır-ı olaraq qullanıl-ar. Dondurul-muş ispat g-f belgi-si-ndän izahsız g-gä keç-er, toplanma-lı yardımçı-nı yalnız tam n səviyyä-si dep yanlış tasvir et-er ve daxili indeks-i tizbek uzunluq-ı-na bərabər alıp son element-dän bir addım aş-ar.
+
+6. Məşq hər alt-ağaç kod-u-nı yalnız bir dəfə içe al-an alternativ alt-ağaç sanama-sı vermäk-ni talab et-er.
+
+7. Ağaç-kodlama belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\tuple{k, d_1, \dots, d_k}$⁩
+⁦$k$⁩
+⁦$d_1$⁩
+⁦$d_k$⁩
+⁦$l$⁩
+⁦$\tuple{0,l}$⁩
+⁦$l_1$⁩
+⁦$l_2$⁩
+⁦$l_3$⁩
+⁦$\tuple{2,
+  \tuple{0, l_2}, \tuple{0, l_3}, l_1}$⁩
+⁦$\fn{SubtreeSeq}(t)$⁩
+⁦$t$⁩
+⁦$\fn{ISubtrees}(t) = \fn{subseq}(t, 1, (t)_0)$⁩
+⁦$t$⁩
+⁦$\fn{hSubtreeSeq}(t,n)$⁩
+⁦$n$⁩
+⁦$t$⁩
+⁦$0$⁩
+⁦$t$⁩
+⁦$t$⁩
+⁦$n+1$⁩
+⁦$t$⁩
+⁦$n$⁩
+⁦$n$⁩
+⁦$f(x)$⁩
+⁦$g_f(s, k) = f((s)_0) \concat
+  \dots \concat f((s)_k)$⁩
+⁦\begin{align*}
+      g(s, 0) & = f((s)_0)\\
+      g(s, k+1) & = g(s, k) \concat f((s)_{k+1})
+    \end{align*}⁩
+⁦$s$⁩
+⁦$h(s) = g_{\fn{ISubtrees}}(s, \len{s})$⁩
+⁦$s$⁩
+⁦$\fn{hSubtreeSeq}$⁩
+⁦\begin{align*}
+      \fn{hSubtreeSeq}(t, 0) & = \tuple{t} \\
+      \fn{hSubtreeSeq}(t, n+1) & = \fn{hSubtreeSeq}(t, n) \concat
+      h(\fn{hSubtreeSeq}(t, n)).
+    \end{align*}⁩
+⁦$t$⁩
+⁦$t$⁩
+⁦$t$⁩
+⁦$\fn{hSubtreeSeq}(t, t)$⁩
+⁦$\fn{hSubtreeSeq}$⁩

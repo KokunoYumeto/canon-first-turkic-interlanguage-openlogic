@@ -1,0 +1,1321 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0344",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/lambda-calculus/introduction/syntax.tex",
+    "source_sha256": "91d509f0d6774790541545165eebc43344fde3c1154814a7f25613cbf971df33",
+    "source_bytes": 2560,
+    "manifest_source_lines": 73,
+    "numbered_source_span": "1-72; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/lambda-calculus/introduction/syntax.tex",
+    "turkish_sha256": "c5560d79dca60d7143d530a8e218dcf18cc557f8777fcdd8ba1642f5bdb17559",
+    "turkish_bytes": 2527,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0344-U01",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LAMBDA.SYNTAX"
+      ],
+      "semantic_core": "Open the syntax of the lambda calculus.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: lambda-calculus\r\n% Chapter: introduction\r\n% Section: syntax\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{lam}{int}{syn}\r\n\\olsection{The Syntax of the Lambda Calculus}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{lam}{int}{syn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Syntax of the Lambda Calculus}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0344-U02",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:11-23",
+      "discourse_role": "inductive term formation",
+      "concepts": [
+        "LAMBDA.TERM",
+        "SYNTAX.INDUCTIVE_DEFINITION",
+        "LAMBDA.APPLICATION",
+        "LAMBDA.ABSTRACTION"
+      ],
+      "semantic_core": "Generate terms from variables, optional constants, application, and abstraction; name the two compound forms.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-23",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOne starts with a sequence of variables $x$, $y$, $z$,~\\dots and some\r\nconstant symbols $a$, $b$, $c$,~\\dots. The set of terms is defined\r\ninductively, as follows:\r\n\\begin{enumerate}\r\n\\item Each variable is a term.\r\n\\item Each constant is a term.\r\n\\item If $M$ and $N$ are terms, so is $(MN)$.\r\n\\item If $M$ is a term and $x$ is a variable, then $(\\lambd[x][M])$ is a\r\n  term.\r\n\\end{enumerate}\r\nTerms of the form $(MN)$ are called \\emph{applications} and those of\r\nthe form $(\\lambd[x][M])$ \\emph{abstractions}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "One starts with a sequence of variables $x$, $y$, $z$,~\\dots and some"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "constant symbols $a$, $b$, $c$,~\\dots. The set of terms is defined"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Each variable is a term."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Each constant is a term."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item If $M$ and $N$ are terms, so is $(MN)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "item",
+                  "lambd"
+                ]
+              },
+              "literal": "\\item If $M$ is a term and $x$ is a variable, then $(\\lambd[x][M])$ is a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "Terms of the form $(MN)$ are called \\emph{applications} and those of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "lambd",
+                  "emph"
+                ]
+              },
+              "literal": "the form $(\\lambd[x][M])$ \\emph{abstractions}."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$c$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$(MN)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][M])$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$(MN)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][M])$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0344-U03",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:24-29",
+      "discourse_role": "pure calculus and metavariables",
+      "concepts": [
+        "LAMBDA.PURE",
+        "SYNTAX.METAVARIABLE",
+        "VARIABLE"
+      ],
+      "semantic_core": "Define the pure calculus by omitting constants and reserve lowercase letters for variables and uppercase letters for terms.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "24-29",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe system without any constants at all is called the \\emph{pure}\r\nlambda calculus. We'll mainly be working in the pure\r\n$\\lambd$-calculus, so all lowercase letters will stand for variables.\r\nWe use uppercase letters ($M$, $N$, etc.) to stand for terms of the\r\n$\\lambd$-calculus."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "The system without any constants at all is called the \\emph{pure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "$\\lambd$-calculus, so all lowercase letters will stand for variables."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "$\\lambd$-calculus."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0344-U04",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:30-45",
+      "discourse_role": "parsing and multiple-abstraction conventions",
+      "concepts": [
+        "LAMBDA.PARSING",
+        "LAMBDA.ASSOCIATIVITY",
+        "LAMBDA.SCOPE",
+        "LAMBDA.MULTIPLE_ABSTRACTION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Make application left-associative, give abstraction widest scope, and expand multiple abstraction into nested unary abstractions; retain a frozen preposition typo.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U04-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-45",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWe will follow a few notational conventions:\r\n\r\n\\begin{conv}\r\n\\begin{enumerate}\r\n\\item When parentheses are left out, application takes place from left\r\n  to right. For example, if $M$, $N$, $P$, and $Q$ are terms, then\r\n  $MNPQ$ abbreviates $(((MN)P)Q)$.\r\n\\item Again, when parentheses are left out, lambda abstraction is to\r\n  be given the widest scope possible. From example, $\\lambd[x][MNP]$ is\r\n  read $(\\lambd[x][((MN)P)])$.\r\n\\item A lambda can be used to abstract multiple variables. For\r\n  example, $\\lambd[xyz][M]$ is short for\r\n  $\\lambd[x][\\lambd[y][\\lambd[z][M]]]$.\r\n\\end{enumerate}\r\n\\end{conv}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{conv}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item When parentheses are left out, application takes place from left"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Again, when parentheses are left out, lambda abstraction is to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "  be given the widest scope possible. From example, $\\lambd[x][MNP]$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "  read $(\\lambd[x][((MN)P)])$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item A lambda can be used to abstract multiple variables. For"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "  example, $\\lambd[xyz][M]$ is short for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "  $\\lambd[x][\\lambd[y][\\lambd[z][M]]]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{conv}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$MNPQ$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$(((MN)P)Q)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][MNP]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][((MN)P)])$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[xyz][M]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][\\lambd[y][\\lambd[z][M]]]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0344-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0344-U05",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:46-57",
+      "discourse_role": "parenthesis-elision example",
+      "concepts": [
+        "LAMBDA.PARSING",
+        "EXAMPLE"
+      ],
+      "semantic_core": "Expand a compact multiple-abstraction and application term into its fully parenthesized form, instruct the reader to memorize the conventions, and preserve the joke that they are initially maddening but ultimately less so than a morass of parentheses.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "46-57",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nFor example,\r\n\\[\r\n\\lambd[xy][xxyx \\lambd[z][xz]]\r\n\\]\r\nabbreviates\r\n\\[\r\n\\lambd[x][\\lambd[y][((((xx)y)x)(\\lambd[z][(xz)]))]].\r\n\\]\r\nYou should memorize these conventions. They will drive you crazy at\r\nfirst, but you will get used to them, and after a while they will\r\ndrive you less crazy than having to deal with a morass of parentheses."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "\\lambd[xy][xxyx \\lambd[z][xz]]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "\\lambd[x][\\lambd[y][((((xx)y)x)(\\lambd[z][(xz)]))]]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "48-50",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lambd[xy][xxyx \\lambd[z][xz]]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "52-54",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\lambd[x][\\lambd[y][((((xx)y)x)(\\lambd[z][(xz)]))]].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0344-U06",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:58-70",
+      "discourse_role": "alpha equivalence and free variables",
+      "concepts": [
+        "LAMBDA.ALPHA_EQUIVALENCE",
+        "VARIABLE.BOUND",
+        "VARIABLE.FREE"
+      ],
+      "semantic_core": "Identify alpha-equivalent terms up to bound-variable renaming and distinguish bound from free variable occurrences in an example.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "58-70",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nTwo terms that differ only in the names of the bound variables are\r\ncalled $\\alpha$-equivalent; for example, $\\lambd[x][x]$ and\r\n$\\lambd[y][y]$. It will be convenient to think of these as being the\r\n``same'' term; in other words, when we say that $M$ and $N$ are the\r\nsame, we also mean ``up to renamings of the bound variables.''\r\nVariables that are in the scope of a $\\lambd$ are called ``bound'',\r\nwhile others are called ``free.'' There are no free variables in the\r\nprevious example; but in\r\n\\[\r\n(\\lambd[z][yz])x\r\n\\]\r\n$y$ and $x$ are free, and $z$ is bound."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "alpha",
+                  "lambd"
+                ]
+              },
+              "literal": "called $\\alpha$-equivalent; for example, $\\lambd[x][x]$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "$\\lambd[y][y]$. It will be convenient to think of these as being the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "Variables that are in the scope of a $\\lambd$ are called ``bound'',"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "(\\lambd[z][yz])x"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\alpha$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][x]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[y][y]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": "67-69",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n(\\lambd[z][yz])x\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0344.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0344-U07",
+      "source_locator": "content/lambda-calculus/introduction/syntax.tex:71-72",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the syntax section.",
+      "segments": [
+        {
+          "segment_id": "OLP0344-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0344.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "71-72",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0344.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 7 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-72",
+    "formula_replay": "40 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "41 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 theorem/proof dispositions recorded without upgrading sketches, roadmaps, delegated checks, or unproved statements",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "conv:1|document:1|enumerate:2",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 40,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 15,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 21,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 33,
+          "event": "begin",
+          "name": "conv",
+          "literal": "\\begin{conv}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 34,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 44,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 45,
+          "event": "end",
+          "name": "conv",
+          "literal": "\\end{conv}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 72,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 41,
+      "ordered_math_segment_count": 40
+    }
+  },
+  "proof_disposition_inventory": [],
+  "source_defects": [
+    {
+      "defect_id": "OLP0344-SRC-01",
+      "status": "wrong_preposition_in_example_marker",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/introduction/syntax.tex",
+        "lines": "38-40"
+      },
+      "original": "From example, lambda x.MNP is read ...",
+      "rationale": "The conventional discourse marker is For example; From example is an English preposition error.",
+      "independent_replay": "Turkish lines 34-36 independently use the equivalent of For example.",
+      "smallest_correction": "replace From with For",
+      "semantic_effect": "Reader-facing grammar only; the stated widest-scope parsing convention remains clear.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/introduction/syntax.tex",
+        "lines": "34-36",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

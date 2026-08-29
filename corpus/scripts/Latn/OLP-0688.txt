@@ -1,0 +1,334 @@
+OLP-0688
+
+1. ispat·delil term·atama-lar-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. ispat·delil term·atama-lar-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. ispat·delil term·atama-lar-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. Bu saf yapı qadam-i önerme-tip qısım-i-nın ispat-term alt-fayl kimlik-i-ni belgile-ir. Heç term qurıcı-sı ya tip qayda-sı iddia-sı qos-ma-ir; yalnız manba·derek-köz graf-i-de ispat·delil term·atama material-i-nın däqiq·aniq yer-i-ni sabitler.
+
+5. ispat·delil term·atama-lar-i bölim-i aç-il-ir.
+
+6. N1i faraz·boljam-lar-i deyişken·aylanma etiket al-ir; N2i sol kontekst-i deyişken-formula jübü-lar-i-ni taşıy-ip hər dügün-de qaysı faraz-lar açıq ekan-i-ni göster-ir. tN2i buna sağ netije-nin necə ispat-lan-ğan-i-ni kodla-ğan bir term·atama qos-ir. Böylece her sekvent kontekst, ispat term-i ve ispat-lan-ğan formula-nı birlikte daşıy-ir; term usı dügün-de bitken alt-ispat qurılım-i-ni kodla-ir.
+
+6.F1 ⁦$!A^x$⁩
+
+6.F2 ⁦$\Gamma \Sequent !A$⁩
+
+6.F3 ⁦$\Gamma$⁩
+
+6.F4 ⁦$!A$⁩
+
+6.F5 ⁦$\Gamma$⁩
+
+6.F6 ⁦$!A$⁩
+
+6.F7 ⁦$\Gamma \Sequent N : !A$⁩
+
+6.F8 ⁦$\Gamma$⁩
+
+6.F9 ⁦$!A$⁩
+
+6.F10 ⁦$x: !B$⁩
+
+6.F11 ⁦$\Gamma$⁩
+
+6.F12 ⁦$N$⁩
+
+7. İspat term·atama-lar-i faraz etiket deyişken-lar-i ve hər netije-ereje·çıqarım-qaydası iç-in ayrı funksiya belgi-si men qurıl-ir. Kirgiziw belgi-lar-i qurıcı, joq-etüw belgi-lar-i dağıtıcı bol-ir; argument san-i qayda öncül san-i-na teñ. Məsələn bağlam-kirgiziw eki öncül sebäbi men eki-yerli qurıcı, bağlam-joq-etüw bir ana-öncül sebäbi men bir-yerli dağıtıcı qollan-ir. Bir qayda faraz bosat-sa, onun qurıcı-sı uyğun deyişken-ni bağla-ir; şartlı-kirgiziw öncül kontekst-i-degi alğı-formula etiketi-ni netije kontekst-i-den sil-ip usı etiketi term abstraksiya-sı içinde bağla-ir. Böylece term-degi bağlanıs qaysı etiketli faraz uçraş-lar-i-nın hangi qadam-da bosatıl-ğan-i-ni däqiq·aniq kayd-et-ir ve ispat daraht-i-ni geri-qurıw-ga yeterli bilgi saqla-ir.
+
+7.F1 ⁦$x$⁩
+
+7.F2 ⁦$y$⁩
+
+7.F3 ⁦$c^\land$⁩
+
+7.F4 ⁦$d^\land_1$⁩
+
+7.F5 ⁦\[
+\Axiom$\Gamma_1 \fCenter N: !A$
+\Axiom$\Gamma_2 \fCenter M: !B$
+\RightLabel{\Intro{\land}}
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
+\DisplayProof
+\quad
+\Axiom$\Gamma \fCenter N: !A \land !B$
+\RightLabel{\Elim{\land}[1]}
+\UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
+\DisplayProof
+\]⁩
+
+7.F6 ⁦$\Gamma_1 \fCenter N: !A$⁩
+
+7.F7 ⁦$\Gamma_2 \fCenter M: !B$⁩
+
+7.F8 ⁦$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $⁩
+
+7.F9 ⁦$\Gamma \fCenter N: !A \land !B$⁩
+
+7.F10 ⁦$\Gamma \fCenter d^\land_1(N) : !A$⁩
+
+7.F11 ⁦$x:!A$⁩
+
+7.F12 ⁦$x:!A, \Gamma \Sequent !B$⁩
+
+7.F13 ⁦$\Gamma \Sequent !A \lif !B$⁩
+
+7.F14 ⁦$c^{\lif}$⁩
+
+7.F15 ⁦$x$⁩
+
+7.F16 ⁦$x$⁩
+
+7.F17 ⁦$N$⁩
+
+7.F18 ⁦$c^{\lif}([x]N)$⁩
+
+7.F19 ⁦\[
+\Axiom$x:!A, \Gamma \fCenter N: !B$
+\RightLabel{\Intro{\lif}}
+\UnaryInf$\Gamma \fCenter c^{\lif}([x]N) : !A \lif !B$
+\DisplayProof
+\]⁩
+
+7.F20 ⁦$x:!A, \Gamma \fCenter N: !B$⁩
+
+7.F21 ⁦$\Gamma \fCenter c^{\lif}([x]N) : !A \lif !B$⁩
+
+8. Öncül formula-lar netije formula-sı-ni bir-tek belgile-me-gen qayda-lar-da ispat term-i-ne ek bilgi yazıl-mak kerek. Ayırıw kirgiziw hangi başqa bileşen men hangi taraf enjeksiyası qurıl-ğan-i-ni, falsity-kapanıs hedef formula-nı, varlıqsallıq ya başka kvantor qadam-i da bağlanan formula şema-sı-ni term işaret-i-de daşıy-ir. Bu bilgi original ispat-ni term-den tam geri-qurıw-ni mümkün qil-ir.
+
+8.F1 ⁦$c^{\lif}([x:!A]N)$⁩
+
+8.F2 ⁦\[
+\Axiom$\Gamma \fCenter N:!A$
+\RightLabel{\Intro{\lor}[1]}
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
+\DisplayProof
+\quad
+\Axiom$\Gamma \fCenter N:\lfalse$
+\RightLabel{\FalseInt}
+\UnaryInf$\Gamma \fCenter d^\lfalse_{!A}(N):!A$
+\DisplayProof
+\]⁩
+
+8.F3 ⁦$\Gamma \fCenter N:!A$⁩
+
+8.F4 ⁦$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$⁩
+
+8.F5 ⁦$\Gamma \fCenter N:\lfalse$⁩
+
+8.F6 ⁦$\Gamma \fCenter d^\lfalse_{!A}(N):!A$⁩
+
+9. Bu qurıcı, dağıtıcı ve bağlayıcı-lar men her sekvent kontekst, ispat term·atama-sı ve netije formula-sı-nı daşıy-tın sekvent-biçimli tN2i tabiiy netijelew sistema-sı qurıl-ir. Her doğru tN2i qadam-i term qurılım-i-ni öncül term-lar-dan bir-tek belgile-ip end-ispat kod-i-ni üret-ir.
+
+9.F1 ⁦$\Gamma
+\Sequent N : !A$⁩
+
+9.F2 ⁦$N$⁩
+
+10. tN2i ispat term-lar-i tipli lambda term-lar-i men yakın bol-ğan iç-in generic qurıcı-dağıtıcı at-lar ornı-na standart lambda notatsiya-sı seç-il-ir. Şartlı kirgiziw abstraksiya, şartlı joq-etüw qollanım, bağlam kirgiziw jübü, bağlam joq-etüw proyeksiya, ayırıw qayda-lar-i enjeksiyalar ve case term-i men yazıl-ir.
+
+10.F1 ⁦$c^{\lif}([x:!A]N)$⁩
+
+10.F2 ⁦$\lambd[\typeof{x}{!A}][N]$⁩
+
+10.F3 ⁦$d^{\lif}(N,M)$⁩
+
+10.F4 ⁦$(NM)$⁩
+
+10.F5 ⁦$\pair{N}{M}$⁩
+
+10.F6 ⁦$c^\land(N,M)$⁩
+
+10.F7 ⁦$\proj{i}{N}$⁩
+
+10.F8 ⁦$d^\land_i(N)$⁩
+
+11. İspat term·atama-lar-i induktiv qurıl-ir: her deyişken bir aksioma term-i; abstraksiya bir deyişken-ni bağla-ir; qollanım eki term-ni, jübü eki term-ni birleştir-ir; proyeksiya bir jübü term-den seçili bileşen-ni al-ir; enjeksiyalar bir term-ni belgili toplam tip-i-ne qoy-ir; case term-i iki bağlı qol men bir toplam term-i-ni iş-et-ir; falsity dağıtıcısı bir yalğanlıq term-i ve hedef formula bilgisi-ni al-ir.
+
+11.F1 ⁦$x$⁩
+
+11.F2 ⁦$x$⁩
+
+11.F3 ⁦$!A$⁩
+
+11.F4 ⁦$N$⁩
+
+11.F5 ⁦$\lambd[\typeof{x}{!A}][N]$⁩
+
+11.F6 ⁦$N$⁩
+
+11.F7 ⁦$M$⁩
+
+11.F8 ⁦$(NM)$⁩
+
+11.F9 ⁦$N$⁩
+
+11.F10 ⁦$M$⁩
+
+11.F11 ⁦$\pair{N}{M}$⁩
+
+11.F12 ⁦$N$⁩
+
+11.F13 ⁦$\proj{i}{N}$⁩
+
+11.F14 ⁦$i$⁩
+
+11.F15 ⁦$1$⁩
+
+11.F16 ⁦$2$⁩
+
+11.F17 ⁦$N$⁩
+
+11.F18 ⁦$!A$⁩
+
+11.F19 ⁦$\inj[!A]{i}{!M}$⁩
+
+11.F20 ⁦$i$⁩
+
+11.F21 ⁦$1$⁩
+
+11.F22 ⁦$2$⁩
+
+11.F23 ⁦$M$⁩
+
+11.F24 ⁦$N_1$⁩
+
+11.F25 ⁦$N_2$⁩
+
+11.F26 ⁦$x_1$⁩
+
+11.F27 ⁦$x_2$⁩
+
+11.F28 ⁦$\dcase{M}{x_1}{N_1}{x_2}{N_2}$⁩
+
+11.F29 ⁦$N$⁩
+
+11.F30 ⁦$!A$⁩
+
+11.F31 ⁦$\abort{!A}{N}$⁩
+
+12. Sintaktik olaraq qurıl-a-bil-gen her ispat term doğru ispat kod-i emes. Məsələn jübü qurıcı-sı bağlam tip-i üret-ir, ama onu şartlı funksiya kimi qollanım-da ana-öncül qil-maq tip uyumsuz bol-ir. Yalnız tN2i tip ve qayda hüküm-lar-i men türet-il-e-bil-gen term-lar doğru; keste her qurıcı-dağıtıcı iç-in gerekli öncül tip-lar-i ve netije tip-i-ni belgile-ir.
+
+12.F1 ⁦$\pair{N}{M}$⁩
+
+12.F2 ⁦$!A \land !B$⁩
+
+12.F3 ⁦$(\pair{N}{M}P)$⁩
+
+13. ispat·delil term·atama-lar-i iç-in belgili alt-fayl sıra men import qil-il-ir.
+
+14. ispat·delil term·atama-lar-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$!A^x$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma \Sequent N : !A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$x: !B$⁩
+⁦$\Gamma$⁩
+⁦$N$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$c^\land$⁩
+⁦$d^\land_1$⁩
+⁦\[
+\Axiom$\Gamma_1 \fCenter N: !A$
+\Axiom$\Gamma_2 \fCenter M: !B$
+\RightLabel{\Intro{\land}}
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
+\DisplayProof
+\quad
+\Axiom$\Gamma \fCenter N: !A \land !B$
+\RightLabel{\Elim{\land}[1]}
+\UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
+\DisplayProof
+\]⁩
+⁦$\Gamma_1 \fCenter N: !A$⁩
+⁦$\Gamma_2 \fCenter M: !B$⁩
+⁦$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $⁩
+⁦$\Gamma \fCenter N: !A \land !B$⁩
+⁦$\Gamma \fCenter d^\land_1(N) : !A$⁩
+⁦$x:!A$⁩
+⁦$x:!A, \Gamma \Sequent !B$⁩
+⁦$\Gamma \Sequent !A \lif !B$⁩
+⁦$c^{\lif}$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$N$⁩
+⁦$c^{\lif}([x]N)$⁩
+⁦\[
+\Axiom$x:!A, \Gamma \fCenter N: !B$
+\RightLabel{\Intro{\lif}}
+\UnaryInf$\Gamma \fCenter c^{\lif}([x]N) : !A \lif !B$
+\DisplayProof
+\]⁩
+⁦$x:!A, \Gamma \fCenter N: !B$⁩
+⁦$\Gamma \fCenter c^{\lif}([x]N) : !A \lif !B$⁩
+⁦$c^{\lif}([x:!A]N)$⁩
+⁦\[
+\Axiom$\Gamma \fCenter N:!A$
+\RightLabel{\Intro{\lor}[1]}
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
+\DisplayProof
+\quad
+\Axiom$\Gamma \fCenter N:\lfalse$
+\RightLabel{\FalseInt}
+\UnaryInf$\Gamma \fCenter d^\lfalse_{!A}(N):!A$
+\DisplayProof
+\]⁩
+⁦$\Gamma \fCenter N:!A$⁩
+⁦$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$⁩
+⁦$\Gamma \fCenter N:\lfalse$⁩
+⁦$\Gamma \fCenter d^\lfalse_{!A}(N):!A$⁩
+⁦$\Gamma
+\Sequent N : !A$⁩
+⁦$N$⁩
+⁦$c^{\lif}([x:!A]N)$⁩
+⁦$\lambd[\typeof{x}{!A}][N]$⁩
+⁦$d^{\lif}(N,M)$⁩
+⁦$(NM)$⁩
+⁦$\pair{N}{M}$⁩
+⁦$c^\land(N,M)$⁩
+⁦$\proj{i}{N}$⁩
+⁦$d^\land_i(N)$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$!A$⁩
+⁦$N$⁩
+⁦$\lambd[\typeof{x}{!A}][N]$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$(NM)$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$\pair{N}{M}$⁩
+⁦$N$⁩
+⁦$\proj{i}{N}$⁩
+⁦$i$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$N$⁩
+⁦$!A$⁩
+⁦$\inj[!A]{i}{!M}$⁩
+⁦$i$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$M$⁩
+⁦$N_1$⁩
+⁦$N_2$⁩
+⁦$x_1$⁩
+⁦$x_2$⁩
+⁦$\dcase{M}{x_1}{N_1}{x_2}{N_2}$⁩
+⁦$N$⁩
+⁦$!A$⁩
+⁦$\abort{!A}{N}$⁩
+⁦$\pair{N}{M}$⁩
+⁦$!A \land !B$⁩
+⁦$(\pair{N}{M}P)$⁩

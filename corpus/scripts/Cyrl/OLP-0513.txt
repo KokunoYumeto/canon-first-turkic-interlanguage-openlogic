@@ -1,0 +1,146 @@
+ОЛП-0513
+
+1. Интуисийонист таблеау қаида-лар-ы бөлим-и-ни ач.
+
+2. Префикс-ли бирлестир-үв ве айыр-ув қаида-лар-ы-ны таныт. Донмуш парантез, бир дүнйада доғру бол-ган бирлестир-үв-ниң ҳисселер-и башқа еришиле-билир дүнйа-ларда доғру эмес деп йалған билдир-ер; оқув изаҳ-ы давамлылық-ны сақла-ар.
+
+3. Дөрт префикс-ли бирлестир-үв ве айыр-ув қаида-сы-ны көрсет.
+
+4. Еришиле-билир префикс-лер-де доғрулуқ давамлылық-ы ве йалғанлық-ның доғру бол-ушы мен дал қапаныш-ы-ны анықла.
+
+5. Ортақ башланғыч префикс-и-ни қуллан-ган таблеау мен түретилебилирлик-ни анықла; донмуш қурулуш жүмле-си плурал мүбтәда мен сингулар фиил-и уйғунсуз қош-ар.
+
+6. Доғру ве йалған импликасийа қаида-лар-ы-ны изаҳла. Донмуш доғру-қаида изаҳ-ы будақ ишарет-лер-и-ни терс йаза-ар ве еки просе қаида ат-ы ишарет мен бағлағыч аргумент-лер-и-ни йер деғиштир-ер; оқув изаҳ-ы жәдвел-деки доғру будақ-ланыш ве аргумент сыра-сы-ны қуллан-ар.
+
+7. Префикс-ли инкар ве импликасийа қаида-лар-ы-ны, онларын тазелик шарт-лар-ы мен бирликдә көрсет.
+
+8. Интуисийонист таблеау қаида-лар-ы бөлим-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\sFmla{S}{!A}[\sigma]$⁩
+⁦$\sigma$⁩
+⁦$!A
+\land !B$⁩
+⁦$\sigma$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\sigma$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦\[\def\arraystretch{3}\begin{array}{|c|c|}
+    \hline
+    \AxiomC{\sFmla{\True}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\land}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\True}{!B}[\sigma]}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\land}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\False}{!B}[\sigma]$}
+    \DisplayProof
+    \\[2ex]
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lor}}
+    \UnaryInfC{$\sFmla{\True}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lor}}
+    \UnaryInfC{\sFmla{\False}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma]}
+    \DisplayProof
+    \\[2ex]
+    \hline
+  \end{array}\]⁩
+⁦$\sFmla{\False}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\False}{!B}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma]$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$!A$⁩
+⁦$\sigma$⁩
+⁦$\sigma.{*}$⁩
+⁦\[
+\sFmla{\True}{!A}[\sigma] \quad\text{and}\quad \sFmla{\False}{!A}[\sigma.{*}]
+\]⁩
+⁦$\sigma$⁩
+⁦$!A$⁩
+⁦\[
+\sFmla{\False}{!A}[\sigma] \quad\text{and}\quad \sFmla{\True}{!A}[\sigma.{*}]
+\]⁩
+⁦$*$⁩
+⁦$\sFmla{\True}{\bot}[\sigma]$⁩
+⁦$1$⁩
+⁦\[
+!B_1, \dots, !B_n \Proves !A
+\]⁩
+⁦\[
+\sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
+\sFmla{\False}{!A}[1].
+\]⁩
+⁦$\lif$⁩
+⁦$\TRule{\lif}{\True}$⁩
+⁦$\sFmla{\True}{!A \lif !B}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma.{*}]$⁩
+⁦$\sFmla{\False}{!B}[\sigma.{*}]$⁩
+⁦$\sigma.{*}$⁩
+⁦$\sigma.{*}$⁩
+⁦$\sigma$⁩
+⁦$\sFmla{\True}{!A}[\sigma]$⁩
+⁦$\sFmla{\False}{!B}[\sigma]$⁩
+⁦$\TRule{\lif}{\False}$⁩
+⁦$\sFmla{\False}{!A \lif !B}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma.n]$⁩
+⁦$\sFmla{\False}{!B}[\sigma.n]$⁩
+⁦$\sigma.n$⁩
+⁦$\lnot$⁩
+⁦$\lnot !A$⁩
+⁦$!A \lif \lfalse$⁩
+⁦\[\def\arraystretch{3}\begin{array}{|c|c|}
+    \hline
+    \AxiomC{\sFmla{\True}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\True}{\lnot}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma.{*}]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\False}{\lnot}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma.n]}
+    \DisplayProof
+    \\[1ex]
+    \text{$\sigma.{*}$ is used} & \text{$\sigma.n$ is new}\\
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lif}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma.{*}] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma.{*}]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lif}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma.n]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma.n]}
+    \DisplayProof
+    \\[1ex]
+    \text{$\sigma.{*}$ is used} & \text{$\sigma.n$ is new}\\
+    \hline
+  \end{array}\]⁩
+⁦$\sFmla{\False}{!A}[\sigma.{*}]$⁩
+⁦$\sigma.{*}$⁩
+⁦$\sigma.n$⁩
+⁦$\sFmla{\False}{!A}[\sigma.{*}] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma.{*}]$⁩
+⁦$\sigma.{*}$⁩
+⁦$\sigma.n$⁩
+⁦$\lnot$⁩
+⁦$\lif$⁩

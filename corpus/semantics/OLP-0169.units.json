@@ -1,0 +1,946 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0169",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/models-theories/expressing-props-of-structures.tex",
+    "source_sha256": "939bbd9f240291eefaf1926db84c710e635642e1c0b083d6bb8fd7c62b302db0",
+    "source_bytes": 2967,
+    "manifest_source_lines": 66,
+    "numbered_source_span": "1-65; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/models-theories/expressing-props-of-structures.tex",
+    "turkish_sha256": "debdd887ba45998886cefb54b0b608b09510b4dbc4547efa7cd3f4c94aabe2c4",
+    "turkish_bytes": 3086,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0169-U01",
+      "source_locator": "content/first-order-logic/models-theories/expressing-props-of-structures.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "STRUCTURE.PROPERTY",
+        "EXPRESSIBILITY"
+      ],
+      "semantic_core": "Open expressibility of structural properties.",
+      "segments": [
+        {
+          "segment_id": "OLP0169-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0169.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: models-theories\r\n% Section: expressing-props-of-structures\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{mat}{exs}\r\n\r\n\\olsection{Expressing Properties of \\printtoken{P}{structure}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{mat}{exs}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "printtoken"
+                ]
+              },
+              "literal": "\\olsection{Expressing Properties of \\printtoken{P}{structure}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0169-U02",
+      "source_locator": "content/first-order-logic/models-theories/expressing-props-of-structures.tex:12-37",
+      "discourse_role": "conditions on structures and expressibility limits",
+      "concepts": [
+        "STRUCTURE.PROPERTY",
+        "SENTENCE.EXPRESSIBILITY",
+        "MODEL.CLASS"
+      ],
+      "semantic_core": "First-order sentences may constrain interpretations and describe structural classes, but not every intended condition is expressible; literal equality of a domain with the external natural-number set is not first-order expressible.",
+      "segments": [
+        {
+          "segment_id": "OLP0169-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0169.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-37",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nIt is often useful and important to express conditions on\r\nfunctions and relations, or more generally, that the functions and\r\nrelations in a structure satisfy these conditions.  For instance, we\r\nwould like to have ways of distinguishing those !!{structure}s for a\r\nlanguage which ``capture'' what we want the !!{predicate}s to ``mean''\r\nfrom those that do not.  Of course we're completely free to specify\r\nwhich !!{structure}s we ``intend,'' e.g., we can specify that the\r\ninterpretation of the !!{predicate}~$\\le$ must be an ordering, or that\r\nwe are only interested in interpretations of~$\\Lang L$ in which the\r\ndomain consists of sets and $\\Obj \\in$ is interpreted by the ``is\r\n!!a{element} of'' relation.  But can we do this with !!{sentence}s of\r\nthe language?  In other words, which conditions on\r\n!!a{structure}~$\\Struct M$ can we express by !!a{sentence} (or perhaps\r\na set of !!{sentence}s) in the language of~$\\Struct M$?  There are\r\nsome conditions that we will not be able to express.  For instance,\r\nthere is no sentence of~$\\Lang L_A$ which is only true in a\r\n!!{structure}~$\\Struct M$ if $\\Domain M = \\Nat$.  We cannot express\r\n``the domain contains only natural numbers.''  But there are\r\n``structural properties'' of !!{structure}s that we perhaps can\r\nexpress.  Which properties of !!{structure}s can we express by\r\n!!{sentence}s?  Or, to put it another way, which collections of\r\n!!{structure}s can we describe as those making !!a{sentence} (or set\r\nof !!{sentence}s) true?\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "interpretation of the !!{predicate}~$\\le$ must be an ordering, or that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "we are only interested in interpretations of~$\\Lang L$ in which the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Obj",
+                  "in"
+                ]
+              },
+              "literal": "domain consists of sets and $\\Obj \\in$ is interpreted by the ``is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!a{structure}~$\\Struct M$ can we express by !!a{sentence} (or perhaps"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "a set of !!{sentence}s) in the language of~$\\Struct M$?  There are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "there is no sentence of~$\\Lang L_A$ which is only true in a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "Struct",
+                  "Domain",
+                  "Nat"
+                ]
+              },
+              "literal": "!!{structure}~$\\Struct M$ if $\\Domain M = \\Nat$.  We cannot express"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj \\in$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L_A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M = \\Nat$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0169-U03",
+      "source_locator": "content/first-order-logic/models-theories/expressing-props-of-structures.tex:38-43",
+      "discourse_role": "model-of-a-set definition",
+      "concepts": [
+        "MODEL.OF_THEORY",
+        "SEMANTICS.SATISFACTION",
+        "SENTENCE.SET"
+      ],
+      "semantic_core": "A structure M is a model of a sentence set Γ exactly when M satisfies every member of Γ.",
+      "segments": [
+        {
+          "segment_id": "OLP0169-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0169.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "38-43",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}[Model of a set]\r\nLet $\\Gamma$ be a set of !!{sentence}s in a language~$\\Lang L$.  We\r\nsay that !!a{structure}~$\\Struct M$ \\emph{is a model of}~$\\Gamma$ if\r\n$\\Sat{M}{!A}$ for all $!A \\in \\Gamma$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}[Model of a set]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Gamma",
+                  "Lang"
+                ]
+              },
+              "literal": "Let $\\Gamma$ be a set of !!{sentence}s in a language~$\\Lang L$.  We"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "Struct",
+                  "emph",
+                  "Gamma"
+                ]
+              },
+              "literal": "say that !!a{structure}~$\\Struct M$ \\emph{is a model of}~$\\Gamma$ if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "Sat",
+                  "in",
+                  "Gamma"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A}$ for all $!A \\in \\Gamma$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\in \\Gamma$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0169-U04",
+      "source_locator": "content/first-order-logic/models-theories/expressing-props-of-structures.tex:44-63",
+      "discourse_role": "partial-order axiomatization example",
+      "concepts": [
+        "ORDER.PARTIAL",
+        "RELATION.REFLEXIVE",
+        "RELATION.ANTISYMMETRIC",
+        "RELATION.TRANSITIVE"
+      ],
+      "semantic_core": "Reflexivity, antisymmetry, and transitivity sentences characterize structures whose interpretation of ≤ is a partial order, yielding the first-order theory of partial orders.",
+      "segments": [
+        {
+          "segment_id": "OLP0169-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0169.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "44-63",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nThe sentence $\\lforall[x][x \\le x]$ is true in~$\\Struct M$ iff\r\n$\\Assign{\\le}{M}$ is a reflexive relation.  The sentence\r\n$\\lforall[x][\\lforall[y][((x \\le y \\land y \\le x) \\lif x = y)]]$ is\r\ntrue in~$\\Struct M$ iff $\\Assign{\\le}{M}$ is anti-symmetric.  The\r\nsentence $\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y \\land y \\le z)\r\n      \\lif x \\le z)]]]$ is true in~$\\Struct M$ iff $\\Assign{\\le}{M}$\r\nis transitive.  Thus, the models of\r\n\\begin{align*}\r\n\\{\\quad &\\lforall[x][x \\le x], \\\\\r\n   & \\lforall[x][\\lforall[y][((x \\le y \\land y \\le\r\n    x) \\lif x = y)]], \\\\\r\n   &\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y\r\n      \\land y \\le z) \\lif x \\le z)]]] \\quad \\}\r\n\\end{align*}\r\nare exactly those structures in which~$\\Assign{\\le}{M}$ is reflexive,\r\nanti-symmetric, and transitive, i.e., a partial order.  Hence, we can take\r\nthem as axioms for the \\emph{first-order theory of partial orders}.\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "lforall",
+                  "le",
+                  "Struct"
+                ]
+              },
+              "literal": "The sentence $\\lforall[x][x \\le x]$ is true in~$\\Struct M$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Assign",
+                  "le"
+                ]
+              },
+              "literal": "$\\Assign{\\le}{M}$ is a reflexive relation.  The sentence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "lforall",
+                  "le",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "$\\lforall[x][\\lforall[y][((x \\le y \\land y \\le x) \\lif x = y)]]$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Struct",
+                  "Assign",
+                  "le"
+                ]
+              },
+              "literal": "true in~$\\Struct M$ iff $\\Assign{\\le}{M}$ is anti-symmetric.  The"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "lforall",
+                  "le",
+                  "land"
+                ]
+              },
+              "literal": "sentence $\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y \\land y \\le z)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "lif",
+                  "le",
+                  "Struct",
+                  "Assign"
+                ]
+              },
+              "literal": "      \\lif x \\le z)]]]$ is true in~$\\Struct M$ iff $\\Assign{\\le}{M}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "{",
+                  "quad",
+                  "lforall",
+                  "le",
+                  "\\"
+                ]
+              },
+              "literal": "\\{\\quad &\\lforall[x][x \\le x], \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "lforall",
+                  "le",
+                  "land"
+                ]
+              },
+              "literal": "   & \\lforall[x][\\lforall[y][((x \\le y \\land y \\le"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    x) \\lif x = y)]], \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "lforall",
+                  "le"
+                ]
+              },
+              "literal": "   &\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "land",
+                  "le",
+                  "lif",
+                  "quad",
+                  "}"
+                ]
+              },
+              "literal": "      \\land y \\le z) \\lif x \\le z)]]] \\quad \\}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Assign",
+                  "le"
+                ]
+              },
+              "literal": "are exactly those structures in which~$\\Assign{\\le}{M}$ is reflexive,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "them as axioms for the \\emph{first-order theory of partial orders}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][x \\le x]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\le}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][((x \\le y \\land y \\le x) \\lif x = y)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\le}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "50-51",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y \\land y \\le z)\r\n      \\lif x \\le z)]]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\le}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": "53-59",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\{\\quad &\\lforall[x][x \\le x], \\\\\r\n   & \\lforall[x][\\lforall[y][((x \\le y \\land y \\le\r\n    x) \\lif x = y)]], \\\\\r\n   &\\lforall[x][\\lforall[y][\\lforall[z][((x \\le y\r\n      \\land y \\le z) \\lif x \\le z)]]] \\quad \\}\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0169.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\le}{M}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0169-U05",
+      "source_locator": "content/first-order-logic/models-theories/expressing-props-of-structures.tex:64-65",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close expressibility of structural properties.",
+      "segments": [
+        {
+          "segment_id": "OLP0169-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0169.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "64-65",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0169.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-65",
+    "formula_replay": "25 ordered active delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "36 ordered command-bearing source lines retained one-for-one with exact bytes",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

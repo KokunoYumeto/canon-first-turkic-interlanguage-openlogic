@@ -1,0 +1,290 @@
+OLP-0684
+
+1. semantik-tablos·ağaş-usul manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. semantik-tablos·ağaş-usul için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. semantik-tablos·ağaş-usul manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. semantik-tablos·ağaş-usul manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. semantik-tablos·ağaş-usul bölim-i aç-il-ir.
+
+6. Semantik-tablos·ağaş-usul sistem-lar-i sekvent-esap-ga yakın ve el ya yazılım arama-sı-na uyğun ispat sistem-lar-i bol-ir. Sekvent daraht-i ornına belgi-li formula daraht-i qurıl-ir; qayda-lar sekvent qayda-lar-i-ni yansıt-ir. Hər açık dal bir model adayı-nı tasvir-et-gen iç-in usul semantic tableau ya truth tree dep de at-il-ir.
+
+7. Belgi-li tablo daraht-i aqiqi ya yalğan işaretli formula-lar-dan tur-ir ve aşağı-ga böyü-ir. Başlangıç dügün-lar ispat-lanacaq sekvent-nı geçersiz qil-ğan model şart-lar-i-ni qoy-ir: sol formula-lar aqiqi, sağ formula-lar yalğan işaret al-ir. Böyle qurılım mümkün emes-liği göster-il-se original sekvent geçerli bol-ir.
+
+7.F1 ⁦$\sFmla{\True}{!A}$⁩
+
+7.F2 ⁦$\sFmla{\False}{!A}$⁩
+
+7.F3 ⁦$!A, !B \Sequent !C, !D$⁩
+
+7.F4 ⁦$\sFmla{\True}{!A}, \sFmla{\True}{!B},
+\sFmla{\False}{!C}, \sFmla{\True}{!D}$⁩
+
+7.F5 ⁦$!A$⁩
+
+7.F6 ⁦$!B$⁩
+
+7.F7 ⁦$!C$⁩
+
+7.F8 ⁦$!D$⁩
+
+7.F9 ⁦$!A, !B \Sequent !C, !D$⁩
+
+8. Her en aşağı yapraq bir dal-uzatıw qayda-sı men genişlet-il-ir: qayda ya aynı dal-ga birden dügün qos-ir, ya eki qardaş dügün men dal-ni iki-ge ayır-ir. Qayda usı dal üstünde bulunan istengen uyğun belgi-li formula-ga qollan-a-bil-ir. Klassik Tc iç-in barça uzatıw qayda-lar-i Tc keste-sinde ber-il-ir.
+
+9. semantik-tablos·ağaş-usul iç-in belgili alt-fayl sıra men import qil-il-ir.
+
+10. Tc dal-uzatıw qayda-lar-i G3c qayda-lar-i-nın aşağı yön-ge çevril-gen biçim-i bol-ir. Aqiqi işaret formula-nın sekvent sol tərəf-i-de baş formula bol-ma-sı-na, yalğan işaret sağ tərəf-de baş formula bol-ma-sı-na qarşı kel-ir; dallanma yapısı G3c öncül san-i-na bir-bir qarşı bol-ir.
+
+10.F1 ⁦$\True$⁩
+
+10.F2 ⁦$\False$⁩
+
+11. Bir tablo dal-i aynı formula-nın hem aqiqi, hem yalğan işaretli uçraş-i-ni içer-se jabıq·kapalı bol-ir. Daraht-tağı barça dal-lar jabıl-sa bütün semantik-tablos·ağaş-usul jabıq bol-ir. Beril-gen clause ülgi-si bağlam ve ayırıw qayda-lar-i men dal-lan-ir; her son dal qarşı işaretli eyni atom jübü-ne çat-ip jabıl-ir, dolayısıyla başlangıç formula toplami bir model-de birlikte doğru bol-a-al-ma-ir.
+
+11.F1 ⁦$\sFmla{\True}{!A}$⁩
+
+11.F2 ⁦$\sFmla{\False}{!A}$⁩
+
+11.F3 ⁦$!A \lor (!B \land !C) \Sequent (!A \lor !B) \land
+(!A \lor !C)$⁩
+
+11.F4 ⁦$\sFmla{\True}{!A \lor (!B \land
+!C)}$⁩
+
+11.F5 ⁦$\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$⁩
+
+12. Tekseriw işaret-i bir belgi-li formula üstünde gerekli qayda onun altındaki barça dal-lar-da qollanıl-ğan-i-ni göster-ir. Jabıw işaret-i karşı işaretli eyni formula sebebi men dal son-i-ni bildir-ir. Qayda yanındaki satır san-i qaysı üst belgi-li formula-nın qollanım nöqtası bol-ğan-i-ni açık belgile-ir.
+
+12.F1 ⁦$\otimes$⁩
+
+13. Tablo arama-sı mərhələ men qurıl-ir. Sıfır mərhələ-da başlangıç belgi-li formula-lar üstte yazıl-ir. Her sonrakı mərhələ-da her açıq yapraq iç-in en üst, hali tekseril-me-gen formula seç-il-ip uyğun dal-uzatıw qayda-sı qollan-ir. Formula-nı içer-gen barça alt dal-lar işlen-gen-den sonra usı formula tekseril-gen dep belgile-il-ir.
+
+13.F1 ⁦$0$⁩
+
+13.F2 ⁦$n+1$⁩
+
+14. Aqiqi barçalıq ve yalğan varlıqsallıq formula-lar bir kez tekserilip bırakıl-ma-ir, çünki her uyğun term örnegi gerek. Her mərhələ-da her dal üstünde bunlar-ga yeni örnek qayda-sı qollan-ir. Seçili term dal-dağı sabit-lar ve başlangıç funksiya-lar-i-dan qurıl-ğan, ilgili işaretli örnegi hali dal-da bulun-ma-ğan ilk term bol-ir; sabit yoq bolsa ilk sabit qollan-ir.
+
+14.F1 ⁦$\sFmla{\True}{\lforall}$⁩
+
+14.F2 ⁦$\sFmla{\False}{\lexists}$⁩
+
+14.F3 ⁦$\TRule{\True}{\forall}$⁩
+
+14.F4 ⁦$\TRule{\False}{\lexists}$⁩
+
+14.F5 ⁦$t$⁩
+
+14.F6 ⁦$t$⁩
+
+14.F7 ⁦$\Obj
+c_0$⁩
+
+14.F8 ⁦$\sFmla{\True}{!B(t)}$⁩
+
+14.F9 ⁦$\sFmla{\False}{!B(t)}$⁩
+
+15. Arama jabıq tablo ber-me-se, ya barça bileşik formula-lar işlen-gen sonlu açıq dal qal-ir, ya sonlu-dallan-ğan sonsuz daraht oluş-ir ve König lemma-sı sonsuz dal ber-ir. Açıq dal-dan term-model qurıl-ir: aqiqi işaretli formula-lar model-de aqiqi, yalğan işaretli-lar yalğan bol-ir. Bu başlangıç sekvent-ge qarşı-model bol-ir.
+
+15.F1 ⁦$\Struct{M}$⁩
+
+15.F2 ⁦$\sFmla{\True}{!A}$⁩
+
+15.F3 ⁦$\Sat{M}{!A}$⁩
+
+15.F4 ⁦$\sFmla{\False}{!A}$⁩
+
+15.F5 ⁦$\Sat/{M}{!A}$⁩
+
+15.F6 ⁦$\Theta =
+\Setabs{!A}{\sFmla{\True}{!A} \text{ on the branch}}$⁩
+
+15.F7 ⁦$\Xi =
+\Setabs{!A}{\sFmla{\False}{!A} \text{ on the branch}}$⁩
+
+16. Arama ile qurıl-ğan tablo G3c ispat-i-na çevril-ir. Her tablo dügün-i-ne aqiqi işaretli formula-lar sol-da, yalğan işaretli-lar sağ-da turğan sekvent bağlan-ir. Her dal-uzatıw qadam-i karşı G3c qayda-sı-na çevril-ir; jabıq dal eyni formula eki tərəf-te turğan aksioma sekvent-i-de bit-ir. Ardıcıl eyni sekvent etiket-lar-i silin-ir; kök-te başlangıç sekvent qal-ir.
+
+16.F1 ⁦$\Gamma \Sequent
+\Delta$⁩
+
+16.F2 ⁦$\Gamma \Sequent
+\Delta$⁩
+
+16.F3 ⁦$\sFmla{\True}{!A}$⁩
+
+16.F4 ⁦$!A, \Pi \Sequent \Lambda$⁩
+
+16.F5 ⁦$\sFmla{\False}{!A}$⁩
+
+16.F6 ⁦$\Pi \Sequent
+\Lambda, !A$⁩
+
+16.F7 ⁦$!A$⁩
+
+16.F8 ⁦$\sFmla{\True}{!A}$⁩
+
+16.F9 ⁦$\sFmla{\False}{!A}$⁩
+
+16.F10 ⁦$!A, \Pi \Sequent \Lambda,
+!A$⁩
+
+16.F11 ⁦\[\small
+\Axiom$!A \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !B$
+\Axiom$!A \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
+\Axiom$!B, !C \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !B$
+\Axiom$!B, !C \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !C$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\DisplayProof
+\]⁩
+
+16.F12 ⁦$!A \fCenter !A, !B$⁩
+
+16.F13 ⁦$!A \fCenter !A \lor !B$⁩
+
+16.F14 ⁦$!A \fCenter !A, !C$⁩
+
+16.F15 ⁦$!A \fCenter !A \lor !C$⁩
+
+16.F16 ⁦$!A \fCenter (!A \lor !B) \land (!A \lor !C)$⁩
+
+16.F17 ⁦$!B, !C \fCenter !A, !B$⁩
+
+16.F18 ⁦$!B, !C \fCenter !A \lor !B$⁩
+
+16.F19 ⁦$!B \land !C \fCenter !A \lor !B$⁩
+
+16.F20 ⁦$!B, !C \fCenter !A, !C$⁩
+
+16.F21 ⁦$!B, !C \fCenter !A \lor !C$⁩
+
+16.F22 ⁦$!B \land !C \fCenter !A \lor !C$⁩
+
+16.F23 ⁦$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$⁩
+
+16.F24 ⁦$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$⁩
+
+17. semantik-tablos·ağaş-usul manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$!A, !B \Sequent !C, !D$⁩
+⁦$\sFmla{\True}{!A}, \sFmla{\True}{!B},
+\sFmla{\False}{!C}, \sFmla{\True}{!D}$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!D$⁩
+⁦$!A, !B \Sequent !C, !D$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$!A \lor (!B \land !C) \Sequent (!A \lor !B) \land
+(!A \lor !C)$⁩
+⁦$\sFmla{\True}{!A \lor (!B \land
+!C)}$⁩
+⁦$\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$⁩
+⁦$\otimes$⁩
+⁦$0$⁩
+⁦$n+1$⁩
+⁦$\sFmla{\True}{\lforall}$⁩
+⁦$\sFmla{\False}{\lexists}$⁩
+⁦$\TRule{\True}{\forall}$⁩
+⁦$\TRule{\False}{\lexists}$⁩
+⁦$t$⁩
+⁦$t$⁩
+⁦$\Obj
+c_0$⁩
+⁦$\sFmla{\True}{!B(t)}$⁩
+⁦$\sFmla{\False}{!B(t)}$⁩
+⁦$\Struct{M}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\Sat{M}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\Sat/{M}{!A}$⁩
+⁦$\Theta =
+\Setabs{!A}{\sFmla{\True}{!A} \text{ on the branch}}$⁩
+⁦$\Xi =
+\Setabs{!A}{\sFmla{\False}{!A} \text{ on the branch}}$⁩
+⁦$\Gamma \Sequent
+\Delta$⁩
+⁦$\Gamma \Sequent
+\Delta$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$!A, \Pi \Sequent \Lambda$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\Pi \Sequent
+\Lambda, !A$⁩
+⁦$!A$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$!A, \Pi \Sequent \Lambda,
+!A$⁩
+⁦\[\small
+\Axiom$!A \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !B$
+\Axiom$!A \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
+\Axiom$!B, !C \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !B$
+\Axiom$!B, !C \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !C$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\DisplayProof
+\]⁩
+⁦$!A \fCenter !A, !B$⁩
+⁦$!A \fCenter !A \lor !B$⁩
+⁦$!A \fCenter !A, !C$⁩
+⁦$!A \fCenter !A \lor !C$⁩
+⁦$!A \fCenter (!A \lor !B) \land (!A \lor !C)$⁩
+⁦$!B, !C \fCenter !A, !B$⁩
+⁦$!B, !C \fCenter !A \lor !B$⁩
+⁦$!B \land !C \fCenter !A \lor !B$⁩
+⁦$!B, !C \fCenter !A, !C$⁩
+⁦$!B, !C \fCenter !A \lor !C$⁩
+⁦$!B \land !C \fCenter !A \lor !C$⁩
+⁦$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$⁩
+⁦$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$⁩

@@ -1,0 +1,252 @@
+Bölim: Türetim örnek-lär-i
+
+1. Ortaq FOL/PL bölim kimligi
+Bu bölim ⁦FOL⁩ ve ⁦PL⁩ oxucu yol-lar-ı üçün ortaq-dır. ⁦FOL⁩ qol-ı dəqiq ⁦\olfileid{fol}{ntd}{pro}⁩ kimlik-i-ni, başqa qol dəqiq ⁦\olfileid{pl}{ntd}{pro}⁩ kimlik-i-ni seç-er. Bölim başlıq-ı «Türetim örnek-lär-i»-dir. Qaynaq burada təbii türetim ağac-lär-i-ni aşağı-dan yuxarı qurma usul-ı-nı ve sonra tamam ağac-lär-ni göster-er; qol-lar bir-biri-ne qarışdırıl-mas.
+
+2. Birleşim-den ilk birleşen teorem-i-ni geriyə qurma
+İlk maqsad ⁦$(!A \land !B) \lif !A$⁩ cümle-si üçün türetim-dir. Geriyə qurma-da əvvəl isten-en netice ağaç-nıñ alt-ı-na yazıl-ar. Netice-niñ baş operator-ı ⁦$\lif$⁩ olduğu üçün son qa'de ⁦\Intro{\lif}⁩ seçil-er. Bunun üçün işaret-i 1 olan ⁦$\Discharge{!A \land !B}{1}$⁩ fərz-i açıl-ar ve onun altında ⁦$!A$⁩ türetil-meli-dir.
+Fərz-də yalnız ⁦$\land$⁩ operator-ı bar; ⁦\Elim{\land}⁩ birinci birleşen-ni çıxar-ip ⁦$!A$⁩ ber-er. Sonra ⁦\Intro{\lif}⁩, 1 işaret-li fərz-i boşalt-ar ve ⁦$(!A \land !B) \lif !A$⁩ netice-si-ni ber-er. Tamam sıra belə-dir: ⁦$\Discharge{!A \land !B}{1}$⁩, ⁦\Elim{\land}⁩, ⁦$!A$⁩, sonra 1 işaret-i men ⁦\Intro{\lif}⁩ ve maqsad. Bütün açıl-an fərz-lär boşaltıl-dı; bu bir doğru tamam türetim-dir ve ⁦OLP0089-P01⁩ altında ⁦proved_after_one_ledgered_rule_label_repair⁩ qeyd-i-ne daxil-dir, amma bu ilk ağac öz-ü heç bir düzetiş tələb et-mes.
+
+3. Ayrışım-dan iç koşul-a: dış qat-nı açma
+İkinci maqsad ⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩-dır. Əvvəl maqsad alt-a yazıl-ar. Cümle-də ⁦$\lnot$⁩, ⁦$\lor$⁩ ve iki ⁦$\lif$⁩ körün-se də geriyə seçim-ni yalnız baş operator olan ilk ⁦$\lif$⁩ idarə et-er; iç operator-lar sonra baxıl-ar.
+Bu sebep men dış ⁦\Intro{\lif}⁩ tətbiq edil-er. İşaret-i 1 olan ⁦$\Discharge{\lnot !A \lor !B}{1}$⁩ fərz-i açıl-ar ve onun altın-da ⁦$!A \lif !B$⁩ türetil-meli-dir. Son dış çıxarım bu fərz-i boşalt-ip ilk maqsad-ı qaytaracaq-dır.
+
+4. Ayrışım hallar-ı ve qol-ba-qol koşul kirgizme
+İndi ya alt-dan yuxarı başqa ⁦\Intro{\lif}⁩ seçile-bilir, ya üst-den aşağı ⁦\Elim{\lor}⁩ men ayrışım fərz-i iki hal-a bölüne-bilir. Qaynaq ikinci yol-u seç-er. ⁦$\lnot !A \lor !B$⁩ sol öncül olur; digər iki öncül, sırası men ⁦$\lnot !A$⁩ ve ⁦$!B$⁩ hal fərz-lär-i altın-da eyni ⁦$!A \lif !B$⁩ netice-si-ni ber-meli-dir. ⁦\Elim{\lor}⁩ bu iki hal fərz-i-ni 2 işaret-i men boşalt-ar.
+Her qol-da ⁦$!A \lif !B$⁩ üçün ⁦\Intro{\lif}⁩ seçil-er. ⁦$\lnot !A$⁩ qol-ı-na ⁦$\Discharge{!A}{3}$⁩ əlavə edil-er; ⁦$!B$⁩ qol-ı-na ⁦$\Discharge{!A}{4}$⁩ əlavə edil-er. Böylece sol qol-da ⁦$\lnot !A$⁩ ve ⁦$!A$⁩-dan, sağ qol-da ⁦$!B$⁩ ve müvəqqəti ⁦$!A$⁩-dan ⁦$!B$⁩ alın-malı-dır. 3 ve 4 işaret-lär-i ayrı saqlan-ar; sonra iki koşul nəticə-si ⁦\Elim{\lor}⁩ men birleş-er ve dış 1 işaret-li fərz ⁦\Intro{\lif}⁩ men boşaltıl-ar.
+
+5. Ziddiyyət qol-u, yalan ve qaynaq qa'de-işaret qüsur-u
+Sol hal-da ⁦$\Discharge{\lnot !A}{2}$⁩ ve ⁦$\Discharge{!A}{3}$⁩ bir-biri-ne zidd-dir. Doğru qa'de ⁦\Elim{\lnot}⁩ bu iki öncül-den ⁦$\lfalse$⁩ al-ar. Sonra ⁦\FalseInt⁩ yalan-dan isten-en ⁦$!B$⁩-ni çıxar-ar; 3 işaret-li ⁦$!A$⁩ fərz-i ⁦\Intro{\lif}⁩ men boşaltıl-ip ⁦$!A \lif !B$⁩ alın-ar.
+Qısmi ağaç satır 119–124 doğru olaraq ⁦\Elim{\lnot}⁩ yaza-dı. Amma dondurulmuş tamam İngilizce ağaç eyni ikili çıxarım üstüne yanlış ⁦\Intro{\lfalse}⁩ işaret-i qoy-ar. Qa'de siyahı-sı-da bu biçim-də bir yalan-kirgizme qa'de-si yoxdur. ⁦OLP0089-SRC-01⁩ yanlış işaret-i dəqiq yoxlama-da saqla-yar; en kiçi ve yeganə quruluş-doğru düzetiş onu ⁦\Elim{\lnot}⁩ men əvəz et-mek-dir. Türkçe tanıq bu düzetiş-i müstəqil qullan-ar, amma səlahiyyət deyil. Bu düzetiş sebep-i men ikinci örnək ⁦OLP0089-P01⁩ altında ⁦proved_after_one_ledgered_rule_label_repair⁩ qal-ar.
+
+6. Birbaşa ⁦$!B$⁩ qol-u ve sıfır fərz boşaltma
+Sağ hal-da ⁦$!B$⁩ artıq fərz-dir. Türetim tanım-ı fərz-lär-i boşaltma-ga izin ber-er, amma her açıl-an fərz-ni mütləq qullan-maq yaki boşalt-maq tələb et-mes. ⁦$!B$⁩-dən ⁦$!B$⁩ üçün heç çıxarım lazım deyil; bu sebep men ayrıca ⁦$!A$⁩ fərz-i ağac-dan silin-er.
+Sağ qol-da ⁦$\Discharge{!B}{2}$⁩ tək qal-ar ve ⁦\Intro{\lif}⁩ ⁦$!A \lif !B$⁩ netice-si-ni ber-er. Bu xüsusi ⁦\Intro{\lif}⁩ gerçekte heç bir ⁦$!A$⁩ fərz-i-ni boşalt-mas; bu, zayıflatma-ga uyğun sıfır-boşaltma tətbiq-dir. İki qol ⁦\Elim{\lor}⁩ men 2 işaret-i altında birleş-er, dış ⁦\Intro{\lif}⁩ 1 işaret-i-ni boşalt-ar. Düzetiş edilmiş sol işaret men tamam ⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩ ağac-ı qapan-ar.
+
+7. Klassik yalan qapanış-ı ve orta-nıñ dışlanma-sı
+Üçüncü örnək ⁦$!A \lor \lnot !A$⁩-nı fərz-siz türet-er. ⁦\FalseCl⁩ qa'de-si, netice-niñ alt-formula-sı olmayan bir fərz-i boşalta bildigi üçün ⁦\FalseInt⁩-dən daha güçlü-dir. Yalnız ⁦\FalseInt⁩-ga izin ber-en intuitionist mantıq-da bu klassik qa'de yoxdur. Buna göre örnək intuitionist isbat olaraq təqdim edil-mes.
+Birbaşa ⁦\Intro{\lor}⁩ ya ⁦$!A$⁩-nı ya ⁦$\lnot !A$⁩-nı fərz-siz tələb ed-er ve bu yol işlem-es. Son çare olaraq ⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩ fərz-i açıl-ar, onun altında ⁦$\lfalse$⁩ aran-ar, sonra ⁦\FalseCl⁩ 1 işaret-li fərz-i boşalt-ip ⁦$!A \lor \lnot !A$⁩ ber-er.
+
+8. Orta-nıñ dışlanma-sı üçün iki ziddiyyət qol-u
+Dış ⁦$\lnot(!A \lor \lnot !A)$⁩ fərz-i altında ⁦$\lfalse$⁩ almaq üçün ⁦\Elim{\lnot}⁩-ga uyğun hem ⁦$\lnot !A$⁩, hem ⁦$!A$⁩ qurul-ar. İki qol eyni 1 işaret-li dış fərz-i qullan-ar.
+⁦$\lnot !A$⁩ qol-u üçün müvəqqəti ⁦$\Discharge{!A}{2}$⁩ açıl-ar ve onun altında ⁦$\lfalse$⁩ aran-ar; sonra ⁦\Intro{\lnot}⁩ 2 işaret-i-ni boşalt-ip ⁦$\lnot !A$⁩ ber-er. Sağ-da-kı ⁦$!A$⁩ qol-u isə hələ qurul-mağa qal-ar. Bu mərhələ yalnız isbat skelet-i-dir; sonraki iki birim iki qol-u tamamlay-ar.
+
+9. İnkar qol-u-nı tamamlama
+Müvəqqəti ⁦$!A$⁩ fərz-i-nden ⁦\Intro{\lor}⁩ men ⁦$!A \lor \lnot !A$⁩ alın-ar. Bu cümle, 1 işaret-li ⁦$\lnot(!A \lor \lnot !A)$⁩ fərz-i men ⁦\Elim{\lnot}⁩-ga veril-ip ⁦$\lfalse$⁩ çıkar-ar. ⁦\Intro{\lnot}⁩, 2 işaret-li ⁦$!A$⁩ fərz-i-ni boşalt-ar ve ⁦$\lnot !A$⁩ ber-er.
+Beləce dış ziddiyyət-niñ sol öncül-i tamam-dır: onun açıq fərz-i yalnız 1 işaret-li dış inkardır. Bu qol-da klassik qapanış hələ qullanıl-mas; yalnız ayrışım kirgizme, inkar çıxarma ve inkar kirgizme var.
+
+10. Müsbət qol ve tamam klassik isbat
+Sağ qol-da ⁦$\Discharge{\lnot !A}{3}$⁩ fərz-i açıl-ar. Ondan ⁦\Intro{\lor}⁩ men ⁦$!A \lor \lnot !A$⁩ alın-ar; dış ⁦$\lnot(!A \lor \lnot !A)$⁩ men ⁦\Elim{\lnot}⁩ ⁦$\lfalse$⁩ ber-er. ⁦\FalseCl⁩, 3 işaret-li ⁦$\lnot !A$⁩ fərz-i-ni boşalt-ip ⁦$!A$⁩ al-ar.
+İndi əldə edil-en ⁦$\lnot !A$⁩ ve ⁦$!A$⁩, ⁦\Elim{\lnot}⁩ men dış ⁦$\lfalse$⁩-nı ber-er. Son ⁦\FalseCl⁩ 1 işaret-li ⁦$\lnot(!A \lor \lnot !A)$⁩ fərz-i-ni boşalt-ip ⁦$!A \lor \lnot !A$⁩-nı fərz-siz çıxar-ar. Bütün 1, 2, 3 boşaltma bağ-lär-i qapan-ar. ⁦OLP0089-P02⁩ durum-u ⁦proved_classically⁩-dır; klassik dayaq açık saqlan-ar.
+
+11. Dört başlanğıc türetim məşq-i
+Qaynaq aşağı-da-kı dört türetim-ni məsələ olaraq iste-yər ve həll ber-mes:
+1) ⁦$!A \land (!B \land !C) \Proves (!A \land !B) \land !C$⁩
+2) ⁦$!A \lor (!B \lor !C) \Proves (!A \lor !B) \lor !C$⁩
+3) ⁦$!A \lif (!B \lif !C) \Proves !B \lif (!A \lif !C)$⁩
+4) ⁦$!A \Proves \lnot\lnot !A$⁩
+Birleşim/ayrışım assosiativ-lig-i, koşul öncül-lär-i-niñ yer dəyişme-si ve çift inkar kirgizme burada yalnız məsələ mətni-dir. Bunlar ⁦OLP0089-P03⁩ altında ⁦exercise_unproved⁩ qal-ar; taslaq ağac, ipucu yaki çözüm qos-mas.
+
+12. On iki orta seviye önerme məşq-i
+Bu məsələ toplu-sı on iki ayrı türetim iste-yər:
+1) ⁦$(!A \lor !B) \lif !C \Proves !A \lif !C$⁩
+2) ⁦$(!A \lif !C) \land (!B \lif !C) \Proves (!A \lor !B) \lif !C$⁩
+3) ⁦$\Proves \lnot(!A \land \lnot !A)$⁩
+4) ⁦$!B \lif !A \Proves \lnot !A \lif \lnot !B$⁩
+5) ⁦$\Proves (!A \lif \lnot !A) \lif \lnot !A$⁩
+6) ⁦$\Proves \lnot(!A \lif !B) \lif \lnot !B$⁩
+7) ⁦$!A \lif !C \Proves \lnot (!A \land \lnot !C)$⁩
+8) ⁦$!A \land \lnot !C \Proves \lnot (!A \lif !C)$⁩
+9) ⁦$!A \lor !B, \lnot !B \Proves !A$⁩
+10) ⁦$\lnot !A \lor \lnot !B \Proves \lnot(!A \land !B)$⁩
+11) ⁦$\Proves (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$⁩
+12) ⁦$\Proves \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$⁩
+Qaynaq bu toplu üçün ayrıca ⁦\FalseCl⁩ tələb-i yaz-mas. Taslaq onların durum-u-nı yükselt-mes: hamısı ⁦OLP0089-P03⁩ altında ⁦exercise_unproved⁩-dır ve heç bir türetim əlavə edil-mes.
+
+13. Klassik qapanış tələb et-en səkkiz məşq
+Son məsələ toplu-sı səkkiz türetim sıra-lar:
+1) ⁦$\lnot(!A \lif !B) \Proves !A$⁩
+2) ⁦$\lnot(!A \land !B) \Proves \lnot !A \lor \lnot !B$⁩
+3) ⁦$!A \lif !B \Proves \lnot !A \lor !B$⁩
+4) ⁦$\Proves \lnot \lnot !A \lif !A$⁩
+5) ⁦$!A \lif !B, \lnot !A \lif !B \Proves !B$⁩
+6) ⁦$(!A \land !B) \lif !C \Proves (!A \lif !C) \lor (!B \lif !C)$⁩
+7) ⁦$(!A \lif !B) \lif !A \Proves !A$⁩
+8) ⁦$\Proves (!A \lif !B) \lor (!B \lif !C)$⁩
+Qaynaq dəqiq olaraq bu səkkiz-in hamısı üçün ⁦$\FalseCl$⁩ qa'de-si tələb edil-er dep bildir-er. Buna görə onlar klassik məşq-lär-dir, amma heç biri çözül-me-gen-dir. ⁦OLP0089-P03⁩ durum-u ⁦exercise_unproved⁩ qal-ar.
+
+14. Sənəd son-ı
+Türetim örnek-lär-i bölim-i burada bit-er. Qaynaq dəqiq ⁦\end{document}⁩ men qapan-ar. Bu son birim yeni formül, qa'de, isbat addım-ı yaki məşq əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$(!A \land !B) \lif !A$⁩
+⁦$(!A\land !B) \lif !A$⁩
+⁦$\lif$⁩
+⁦$\Discharge{!A \land !B}{1}$⁩
+⁦$!A$⁩
+⁦$(!A\land !B) \lif !A$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$\land$⁩
+⁦$\land$⁩
+⁦$\Discharge{!A \land !B}{1}$⁩
+⁦$!A$⁩
+⁦$(!A\land !B) \lif !A$⁩
+⁦$(!A \land
+!B) \lif !A$⁩
+⁦$(\lnot !A \lor !B)
+\lif (!A \lif !B)$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$\lnot$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\lif$⁩
+⁦$\lnot$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\Discharge{\lnot !A \lor !B}{1}$⁩
+⁦$!A \lif !B$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$\lnot !A \lor !B$⁩
+⁦$!A \lif !B$⁩
+⁦$\lnot !A \lor !B$⁩
+⁦$\Discharge{\lnot !A \lor !B}{1}$⁩
+⁦$\Discharge{\lnot !A}{2}$⁩
+⁦$!A \lif !B$⁩
+⁦$\Discharge{!B}{2}$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$!A
+\lif !B$⁩
+⁦$\Discharge{\lnot !A \lor !B}{1}$⁩
+⁦$\Discharge{\lnot !A}{2}, \Discharge{!A}{3}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Discharge{!B}{2}, \Discharge{!A}{4}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$!B$⁩
+⁦$\lnot !A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\lnot
+!A$⁩
+⁦$!A$⁩
+⁦$\Discharge{\lnot !A}{2}$⁩
+⁦$\Discharge{!A}{3}$⁩
+⁦$\lfalse$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$\Discharge{\lnot !A \lor !B}{1}$⁩
+⁦$\Discharge{\lnot !A}{2}$⁩
+⁦$\Discharge{!A}{3}$⁩
+⁦$\lfalse$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Discharge{!B}{2}, \Discharge{!A}{4}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$\Discharge{\lnot !A \lor !B}{1}$⁩
+⁦$\Discharge{\lnot !A}{2}$⁩
+⁦$\Discharge{!A}{3}$⁩
+⁦$\lfalse$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Discharge{!B}{2}$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\Intro{\lor}$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot(!A \lor
+\lnot !A)$⁩
+⁦$\lfalse$⁩
+⁦$\Elim{\lnot}$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lnot !A$⁩
+⁦$\Intro{\lnot}$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}, \Discharge{!A}{2}$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\Elim{\lnot}$⁩
+⁦$\lnot(!A \lor \lnot !A)$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$!A$⁩
+⁦$\Intro{\lor}$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$\Discharge{!A}{2}$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$!A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$\Discharge{!A}{2}$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{\lnot(!A \lor \lnot !A)}{1}$⁩
+⁦$\Discharge{\lnot !A}{3}$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor \lnot !A$⁩
+⁦$!A \land (!B \land !C) \Proves (!A \land !B) \land !C$⁩
+⁦$!A \lor (!B \lor !C) \Proves (!A \lor !B) \lor !C$⁩
+⁦$!A \lif (!B \lif !C) \Proves !B \lif (!A \lif !C)$⁩
+⁦$!A \Proves \lnot\lnot !A$⁩
+⁦$(!A \lor !B) \lif !C \Proves !A \lif !C$⁩
+⁦$(!A \lif !C) \land (!B \lif !C) \Proves (!A \lor !B) \lif !C$⁩
+⁦$\Proves \lnot(!A \land \lnot !A)$⁩
+⁦$!B \lif !A \Proves \lnot !A \lif \lnot !B$⁩
+⁦$\Proves (!A \lif \lnot !A) \lif \lnot !A$⁩
+⁦$\Proves \lnot(!A \lif !B) \lif \lnot !B$⁩
+⁦$!A \lif !C \Proves \lnot (!A \land \lnot !C)$⁩
+⁦$!A \land \lnot !C \Proves \lnot (!A \lif !C)$⁩
+⁦$!A \lor !B, \lnot !B \Proves !A$⁩
+⁦$\lnot !A \lor \lnot !B \Proves \lnot(!A \land !B)$⁩
+⁦$\Proves (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$⁩
+⁦$\Proves \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$⁩
+⁦$\lnot(!A \lif !B) \Proves !A$⁩
+⁦$\lnot(!A \land !B) \Proves \lnot !A \lor \lnot !B$⁩
+⁦$!A \lif !B \Proves \lnot !A \lor !B$⁩
+⁦$\Proves \lnot \lnot !A \lif !A$⁩
+⁦$!A \lif !B, \lnot !A \lif !B \Proves !B$⁩
+⁦$(!A \land !B) \lif !C \Proves (!A \lif !C) \lor (!B \lif !C)$⁩
+⁦$(!A \lif !B) \lif !A \Proves !A$⁩
+⁦$\Proves (!A \lif !B) \lor (!B \lif !C)$⁩
+⁦$\FalseCl$⁩

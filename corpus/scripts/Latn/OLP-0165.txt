@@ -1,0 +1,122 @@
+OLP-0165
+
+1. Uzantı-teñlik bölüm-i açıl-ar; dondurul-muş qaynaq meta-məlumat-ı bölüm-i yanlış olaraq yerinə-qoyma dep adlandır-ar.
+
+2. A-nıñ qanaat-i-na yalnız soha ölçem-i, A-da bulun-an logik emes belgi-lär-iñ yorum-lar-ı ve A-nıñ serbest deyişken-lär-i-ne veril-än atama qiymat-lar-ı təsir et-er. Bu malumat-da uyğun qurılım-lar jabıq A-nıñ doğru-luq-ı-da uyğun-dır.
+
+3. Eyni soha-lı eki qurılım, A-da bulun-an hər sabit, predikat ve funksiya-da uyğun olsa, term-lär-ä eyni qiymat ve A-ga eyni qanaat ver-er. Däqiqlik-lär məşq olaraq buraxıl-ar.
+
+4. Eyni soha-da olub mantıq-cümle-də bulun-an barça belgi-lär-də uyğun eki qurılım-dan biri bu cümle-ni qanaatlandır-ar tam o zaman ki o biri də qanaatlandır-ar.
+
+5. t-də x yer-inä t-prime qoyul-ğan term-ni s altında hesablamak, ävväl t-prime-ni s altında hesablayıp sonra s-niñ x qiymat-ı-nı bu nəticä men yenile-yərək t-ni hesablamak-a teñ-dir.
+
+6. Sabit ve deyişken hal-lar-ı doğrudan-dır; funksiya hal-ı yerinə-qoyma-nı hər argument üzär-inä daşı-yar ve induksiya färz-i-ni qullan-ar. Dondurul-muş hesab sətir-i ard-arda eki teñlik işärät-i yaz-ar.
+
+7. Tutma-sız yerinə-qoyma formula qanaat-i men yer dəyişdir-ä bil-er: atama, qoyul-an term-niñ qiymat-ı men hədəf deyişken-də yenilen-se eyni qanaat alın-ar. İspat məşq olaraq veril-er.
+
+8. Ya ävväl sintaktik yerinə-qoyma yürütülüp sonra term qiymat-ı yaki formula qanaat-i hesablan-ar, ya da qoyulacaq term-niñ qiymat-ı ävväl hesablanıp atama yenilen-er. Uzantı-teñlik eki yol-uñ eyni nəticä verdik-i-ni qarantıla-yar; sonra belge qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\Struct M$⁩
+⁦$s$⁩
+⁦$\Struct M$⁩
+⁦$s$⁩
+⁦$!A$⁩
+⁦$\Struct M$⁩
+⁦$\Struct M'$⁩
+⁦$!A$⁩
+⁦$\Struct M$⁩
+⁦$\Struct M'$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Struct M_1$⁩
+⁦$\Struct M_2$⁩
+⁦$\Domain{M_1} = \Domain{M_2}$⁩
+⁦$s$⁩
+⁦$\Domain{M_1} = \Domain{M_2}$⁩
+⁦$\Assign{c}{M_1} = \Assign{c}{M_2}$⁩
+⁦$\Assign{R}{M_1}=\Assign{R}{M_2}$⁩
+⁦$\Assign{f}{M_1} = \Assign{f}{M_2}$⁩
+⁦$c$⁩
+⁦$R$⁩
+⁦$f$⁩
+⁦$!A$⁩
+⁦$\Sat{M_1}{!A}[s]$⁩
+⁦$\Sat{M_2}{!A}[s]$⁩
+⁦$t$⁩
+⁦$\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Struct{M_1}$⁩
+⁦$\Struct{M_2}$⁩
+⁦$\Sat{M_1}{!A}$⁩
+⁦$\Sat{M_2}{!A}$⁩
+⁦$\Struct M$⁩
+⁦$t$⁩
+⁦$t'$⁩
+⁦$s$⁩
+⁦$\Value{\Subst{t}{t'}{x}}{M}[s] =
+\Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$⁩
+⁦$t$⁩
+⁦$t$⁩
+⁦$t\ident c$⁩
+⁦$\Subst{t}{t'}{x} =
+  c$⁩
+⁦$\Value{c}{M}[s] = \Assign{c}{M} =
+  \Value{c}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$⁩
+⁦$t$⁩
+⁦$x$⁩
+⁦$t \ident y$⁩
+⁦$\Subst{t}{t'}{x} = y$⁩
+⁦$\Value{y}{M}[s] =
+  \Value{y}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$⁩
+⁦$\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$⁩
+⁦$t \ident x$⁩
+⁦$\Subst{t}{t'}{x} = t'$⁩
+⁦$\Value{x}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}] = \Value{t'}{M}[s]$⁩
+⁦$\Subst{s}{\Value{t'}{M}[s]}{x}$⁩
+⁦$t \ident \Atom{f}{t_1,\dots,t_n}$⁩
+⁦\begin{multline*}
+  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
+  \begin{aligned}[b]
+& = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
+& \qquad    \text{ by definition of $\Subst{t}{t'}{x}$}\\
+& = \Assign{f}{M}(\Value{\Subst{t_1}{t'}{x}}{M}[s], \dots,
+    \Value{\Subst{t_n}{t'}{x}}{M}[s])\\
+    & \qquad  \text{ by definition of $\Value{\Atom{f}{\dots}}{M}[s]$}\\
+& = \Assign{f}{M}(\Value{t_1}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}], \dots,
+   \Value{t_n}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}])\\
+& \qquad    \text{ by induction hypothesis}\\
+& = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]
+    \text{ by definition of $\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$}
+  \end{aligned}
+\end{multline*}⁩
+⁦$\Subst{t}{t'}{x}$⁩
+⁦$\Value{\Atom{f}{\dots}}{M}[s]$⁩
+⁦$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$⁩
+⁦$\Struct M$⁩
+⁦$!A$⁩
+⁦$t'$⁩
+⁦$s$⁩
+⁦$\Sat{M}{\Subst{!A}{t'}{x}}[s]$⁩
+⁦$\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$⁩
+⁦$t$⁩
+⁦$!A$⁩
+⁦$t'$⁩
+⁦$\Subst{t}{t'}{x}$⁩
+⁦$\Subst{!A}{t'}{x}$⁩
+⁦$\Struct M$⁩
+⁦$s$⁩
+⁦$\Struct{M}$⁩
+⁦$s$⁩
+⁦$m = \Value{t'}{M}[s]$⁩
+⁦$t'$⁩
+⁦$\Struct{M}$⁩
+⁦$s$⁩
+⁦$\Subst{s}{m}{x}$⁩
+⁦$t$⁩
+⁦$\Struct{M}$⁩
+⁦$\Subst{s}{m}{x}$⁩
+⁦$\Sat{M}{!A}[\Subst{s}{m}{x}]$⁩

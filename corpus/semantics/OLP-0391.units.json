@@ -1,0 +1,2334 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0391",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+    "source_sha256": "e831e5ce1375c0ea5b2743d8c8c45cf0d8299dde538cdf46284e34a968c665a1",
+    "source_bytes": 4122,
+    "manifest_source_lines": 91,
+    "numbered_source_span": "1-90; source has terminal CRLF and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+    "turkish_sha256": "dc351a6146e60b1d5bf3ae48a5ecf225e7db4fc4ab42d4337028a1e0f3bd95dc",
+    "turkish_bytes": 4170,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0391-U01",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LOGIC.MANY_VALUED",
+        "LOGIC.CLASSICAL"
+      ],
+      "semantic_core": "Open the comparison of many-valued logics with classical logic.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: many-valued-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: sublogics\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{mvl}{syn}{sub}\r\n\r\n\\olsection{Many-valued logics as sublogics of~$\\LogCL$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{mvl}{syn}{sub}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "LogCL"
+                ]
+              },
+              "literal": "\\olsection{Many-valued logics as sublogics of~$\\LogCL$}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 11,
+                "delimiter": "inline"
+              },
+              "literal": "$\\LogCL$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0391-U02",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:12-21",
+      "discourse_role": "classical restriction premise",
+      "concepts": [
+        "TRUTH_FUNCTION.RESTRICTION",
+        "TRUTH_VALUE.BOOLEAN",
+        "LOGIC.CLASSICAL"
+      ],
+      "semantic_core": "Require many-valued truth functions to agree with the classical ones on Boolean inputs for negation, conjunction, disjunction, and conditional.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-21",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe usual many-valued logics are all defined using matrices in which\r\nthe value of a truth-function for arguments in $\\{\\True, \\False\\}$\r\nagrees with the classical truth functions. Specifically, in these\r\nlogics, if $x \\in \\{\\True, \\False\\}$, then $\\tf{\\lnot}[\\Log L](x) =\r\n\\tf{\\lnot}[\\LogCL](x)$, and for $\\star$ any one of $\\land$, $\\lor$,\r\n$\\lif$, if $x, y \\in \\{\\True, \\False\\}$, then $\\tf{\\star}[\\Log L](x,y) =\r\n\\tf{\\star}[\\LogCL](x,y)$. In other words, the truth functions for\r\n$\\lnot$, $\\land$, $\\lor$, $\\lif$ restricted to $\\{\\True,\\False\\}$ are\r\nexactly the classical truth functions."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "{",
+                  "True",
+                  "False",
+                  "}"
+                ]
+              },
+              "literal": "the value of a truth-function for arguments in $\\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "tf",
+                  "lnot",
+                  "Log"
+                ]
+              },
+              "literal": "logics, if $x \\in \\{\\True, \\False\\}$, then $\\tf{\\lnot}[\\Log L](x) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "tf",
+                  "lnot",
+                  "LogCL",
+                  "star",
+                  "land",
+                  "lor"
+                ]
+              },
+              "literal": "\\tf{\\lnot}[\\LogCL](x)$, and for $\\star$ any one of $\\land$, $\\lor$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "lif",
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "tf",
+                  "star",
+                  "Log"
+                ]
+              },
+              "literal": "$\\lif$, if $x, y \\in \\{\\True, \\False\\}$, then $\\tf{\\star}[\\Log L](x,y) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "tf",
+                  "star",
+                  "LogCL"
+                ]
+              },
+              "literal": "\\tf{\\star}[\\LogCL](x,y)$. In other words, the truth functions for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "lnot",
+                  "land",
+                  "lor",
+                  "lif",
+                  "{",
+                  "True",
+                  "False",
+                  "}"
+                ]
+              },
+              "literal": "$\\lnot$, $\\land$, $\\lor$, $\\lif$ restricted to $\\{\\True,\\False\\}$ are"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "16-17",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\lnot}[\\Log L](x) =\r\n\\tf{\\lnot}[\\LogCL](x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\land$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lor$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$x, y \\in \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "18-19",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\star}[\\Log L](x,y) =\r\n\\tf{\\star}[\\LogCL](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\land$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lor$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\True,\\False\\}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0391-U03",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:22-39",
+      "discourse_role": "classical-agreement proposition",
+      "concepts": [
+        "PROPOSITION",
+        "EVALUATION.AGREEMENT",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Claim equality of many-valued and classical evaluations for Boolean-valued assignments, retaining the unbound-variable condition and unrestricted formula scope.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "22-39",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\\ollabel{prop:mvl-cl}\r\n  Suppose that a many-valued logic~$\\Log L$ contains the connectives\r\n  $\\lnot$, $\\land$, $\\lor$, $\\lif$ in its language, $\\True, \\False \\in\r\n  V$, and its truth\r\n  functions satisfy:\r\n  \\begin{enumerate}\r\n    \\item\\ollabel{prop:not} $\\tf{\\lnot}[\\Log L](x) = \\tf{\\lnot}[\\LogCL](x)$ if $x =\r\n    \\True$ or $x = \\False$;\r\n    \\item\\ollabel{prop:land} $\\tf{\\land}[\\Log L](x,y) = \\tf{\\land}[\\LogCL](x,y)$,\r\n    \\item\\ollabel{prop:lor} $\\tf{\\lor}[\\Log L](x,y) = \\tf{\\lor}[\\LogCL](x,y)$,\r\n    \\item\\ollabel{prop:lif} $\\tf{\\lif}[\\Log L](x,y) = \\tf{\\lif}[\\LogCL](x,y)$,\r\n    if $x, y \\in \\{\\True, \\False\\}$.\r\n  \\end{enumerate}\r\n  Then, for any valuation $\\pAssign v$ into~$V$ such that $\\pAssign\r\n  v(p) \\in \\{\\True,\\False\\}$, $\\pValue v[\\Log L](!A) = \\pValue\r\n  v[\\LogCL](!A)$.\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:mvl-cl}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Log"
+                ]
+              },
+              "literal": "  Suppose that a many-valued logic~$\\Log L$ contains the connectives"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "lnot",
+                  "land",
+                  "lor",
+                  "lif",
+                  "True",
+                  "False",
+                  "in"
+                ]
+              },
+              "literal": "  $\\lnot$, $\\land$, $\\lor$, $\\lif$ in its language, $\\True, \\False \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "tf",
+                  "lnot",
+                  "Log",
+                  "LogCL"
+                ]
+              },
+              "literal": "    \\item\\ollabel{prop:not} $\\tf{\\lnot}[\\Log L](x) = \\tf{\\lnot}[\\LogCL](x)$ if $x ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "True",
+                  "False"
+                ]
+              },
+              "literal": "    \\True$ or $x = \\False$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "tf",
+                  "land",
+                  "Log",
+                  "LogCL"
+                ]
+              },
+              "literal": "    \\item\\ollabel{prop:land} $\\tf{\\land}[\\Log L](x,y) = \\tf{\\land}[\\LogCL](x,y)$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "tf",
+                  "lor",
+                  "Log",
+                  "LogCL"
+                ]
+              },
+              "literal": "    \\item\\ollabel{prop:lor} $\\tf{\\lor}[\\Log L](x,y) = \\tf{\\lor}[\\LogCL](x,y)$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "tf",
+                  "lif",
+                  "Log",
+                  "LogCL"
+                ]
+              },
+              "literal": "    \\item\\ollabel{prop:lif} $\\tf{\\lif}[\\Log L](x,y) = \\tf{\\lif}[\\LogCL](x,y)$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}"
+                ]
+              },
+              "literal": "    if $x, y \\in \\{\\True, \\False\\}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "pAssign"
+                ]
+              },
+              "literal": "  Then, for any valuation $\\pAssign v$ into~$V$ such that $\\pAssign"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "pValue",
+                  "Log"
+                ]
+              },
+              "literal": "  v(p) \\in \\{\\True,\\False\\}$, $\\pValue v[\\Log L](!A) = \\pValue"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "LogCL"
+                ]
+              },
+              "literal": "  v[\\LogCL](!A)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Log L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\land$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lor$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "25-26",
+                "delimiter": "inline"
+              },
+              "literal": "$\\True, \\False \\in\r\n  V$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\lnot}[\\Log L](x) = \\tf{\\lnot}[\\LogCL](x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "29-30",
+                "delimiter": "inline"
+              },
+              "literal": "$x =\r\n    \\True$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$x = \\False$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\land}[\\Log L](x,y) = \\tf{\\land}[\\LogCL](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\lor}[\\Log L](x,y) = \\tf{\\lor}[\\LogCL](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tf{\\lif}[\\Log L](x,y) = \\tf{\\lif}[\\LogCL](x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$x, y \\in \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign v$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$V$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": "36-37",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign\r\n  v(p) \\in \\{\\True,\\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "37-38",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\Log L](!A) = \\pValue\r\n  v[\\LogCL](!A)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0391-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0391-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0391-U04",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:40-68",
+      "discourse_role": "structural-induction proof",
+      "concepts": [
+        "PROOF.STRUCTURAL_INDUCTION",
+        "EVALUATION.AGREEMENT",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Prove variable, negation, and conjunction cases and delegate disjunction and conditional by similarity, while retaining the missing nullary-atomic and extra-connective cases.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "40-68",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  By induction on~$!A$.\r\n  \\begin{enumerate}\r\n  \\item If $!A \\ident p$ is atomic, we have $\\pValue v[\\Log L](!A) =\r\n  \\pAssign v(p) = \\pValue\r\n  v[\\LogCL](!A)$.\r\n  \\item If $!A \\ident \\lnot B$, we have\r\n  \\begin{align*}\r\n    \\pValue v[\\Log L](!A) & = \\tf{\\lnot}[\\Log L](\\pValue v[\\Log L](!B)) & &\\text{by \\olref[val]{defn:pValue}}\\\\\r\n    & = \\tf{\\lnot}[\\Log L](\\pValue v[\\LogCL](!B)) && \\text{by inductive hypothesis}\\\\\r\n    & = \\tf{\\lnot}[\\LogCL](\\pValue v[\\LogCL](!B)) \r\n&&\\text{by assumption \\olref{prop:not},}\\\\\r\n&&&\\text{since $\\pValue v[\\LogCL](!B) \\in \\{\\True, \\False\\}$,}\\\\\r\n& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}.\r\n\\end{align*}\r\n\\item If $!A \\ident (!B \\land !C)$, we have\r\n\\begin{align*}\r\n  \\pValue v[\\Log L](!A) & = \\tf{\\land}[\\Log L](\\pValue v[\\Log L](!B), \\pValue v[\\Log L](!C)) & &\\text{by \\olref[val]{defn:pValue}}\\\\\r\n  & = \\tf{\\land}[\\Log L](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) && \\text{by inductive hypothesis}\\\\\r\n  & = \\tf{\\land}[\\LogCL](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) \r\n&&\\text{by assumption \\olref{prop:land},}\\\\\r\n&&&\\text{since $\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C) \\in \\{\\True, \\False\\}$,}\\\\\r\n& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}.\r\n\\end{align*}\r\n\\end{enumerate}\r\nThe cases where $!A \\ident (!B \\lor !C)$ and $!A \\ident (!B \\lif !C)$\r\nare similar.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "item",
+                  "ident",
+                  "pValue",
+                  "Log"
+                ]
+              },
+              "literal": "  \\item If $!A \\ident p$ is atomic, we have $\\pValue v[\\Log L](!A) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "pAssign",
+                  "pValue"
+                ]
+              },
+              "literal": "  \\pAssign v(p) = \\pValue"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "LogCL"
+                ]
+              },
+              "literal": "  v[\\LogCL](!A)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "item",
+                  "ident",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\item If $!A \\ident \\lnot B$, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "pValue",
+                  "Log",
+                  "tf",
+                  "lnot",
+                  "text",
+                  "olref",
+                  "\\"
+                ]
+              },
+              "literal": "    \\pValue v[\\Log L](!A) & = \\tf{\\lnot}[\\Log L](\\pValue v[\\Log L](!B)) & &\\text{by \\olref[val]{defn:pValue}}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "tf",
+                  "lnot",
+                  "Log",
+                  "pValue",
+                  "LogCL",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "    & = \\tf{\\lnot}[\\Log L](\\pValue v[\\LogCL](!B)) && \\text{by inductive hypothesis}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "tf",
+                  "lnot",
+                  "LogCL",
+                  "pValue"
+                ]
+              },
+              "literal": "    & = \\tf{\\lnot}[\\LogCL](\\pValue v[\\LogCL](!B)) "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "text",
+                  "olref",
+                  "\\"
+                ]
+              },
+              "literal": "&&\\text{by assumption \\olref{prop:not},}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "text",
+                  "pValue",
+                  "LogCL",
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "\\"
+                ]
+              },
+              "literal": "&&&\\text{since $\\pValue v[\\LogCL](!B) \\in \\{\\True, \\False\\}$,}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "pValue",
+                  "LogCL",
+                  "text",
+                  "olref"
+                ]
+              },
+              "literal": "& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "item",
+                  "ident",
+                  "land"
+                ]
+              },
+              "literal": "\\item If $!A \\ident (!B \\land !C)$, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "pValue",
+                  "Log",
+                  "tf",
+                  "land",
+                  "text",
+                  "olref",
+                  "\\"
+                ]
+              },
+              "literal": "  \\pValue v[\\Log L](!A) & = \\tf{\\land}[\\Log L](\\pValue v[\\Log L](!B), \\pValue v[\\Log L](!C)) & &\\text{by \\olref[val]{defn:pValue}}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "tf",
+                  "land",
+                  "Log",
+                  "pValue",
+                  "LogCL",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  & = \\tf{\\land}[\\Log L](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) && \\text{by inductive hypothesis}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "tf",
+                  "land",
+                  "LogCL",
+                  "pValue"
+                ]
+              },
+              "literal": "  & = \\tf{\\land}[\\LogCL](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "text",
+                  "olref",
+                  "\\"
+                ]
+              },
+              "literal": "&&\\text{by assumption \\olref{prop:land},}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "text",
+                  "pValue",
+                  "LogCL",
+                  "in",
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "\\"
+                ]
+              },
+              "literal": "&&&\\text{since $\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C) \\in \\{\\True, \\False\\}$,}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "pValue",
+                  "LogCL",
+                  "text",
+                  "olref"
+                ]
+              },
+              "literal": "& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "ident",
+                  "lor",
+                  "lif"
+                ]
+              },
+              "literal": "The cases where $!A \\ident (!B \\lor !C)$ and $!A \\ident (!B \\lif !C)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": "44-46",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\Log L](!A) =\r\n  \\pAssign v(p) = \\pValue\r\n  v[\\LogCL](!A)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident \\lnot B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": "48-55",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n    \\pValue v[\\Log L](!A) & = \\tf{\\lnot}[\\Log L](\\pValue v[\\Log L](!B)) & &\\text{by \\olref[val]{defn:pValue}}\\\\\r\n    & = \\tf{\\lnot}[\\Log L](\\pValue v[\\LogCL](!B)) && \\text{by inductive hypothesis}\\\\\r\n    & = \\tf{\\lnot}[\\LogCL](\\pValue v[\\LogCL](!B)) \r\n&&\\text{by assumption \\olref{prop:not},}\\\\\r\n&&&\\text{since $\\pValue v[\\LogCL](!B) \\in \\{\\True, \\False\\}$,}\\\\\r\n& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\LogCL](!B) \\in \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident (!B \\land !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": "57-64",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\pValue v[\\Log L](!A) & = \\tf{\\land}[\\Log L](\\pValue v[\\Log L](!B), \\pValue v[\\Log L](!C)) & &\\text{by \\olref[val]{defn:pValue}}\\\\\r\n  & = \\tf{\\land}[\\Log L](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) && \\text{by inductive hypothesis}\\\\\r\n  & = \\tf{\\land}[\\LogCL](\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C)) \r\n&&\\text{by assumption \\olref{prop:land},}\\\\\r\n&&&\\text{since $\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C) \\in \\{\\True, \\False\\}$,}\\\\\r\n& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\LogCL](!B),\\pValue v[\\LogCL](!C) \\in \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident (!B \\lor !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident (!B \\lif !C)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0391-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0391-U05",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:69-76",
+      "discourse_role": "entailment-inclusion corollary",
+      "concepts": [
+        "COROLLARY",
+        "SEMANTIC.ENTAILMENT",
+        "DESIGNATED_VALUE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Under classical designation of truth and non-designation of falsity, claim that many-valued entailment is contained in classical entailment, without restricting Gamma and B to the shared four-connective fragment required by the preceding proposition.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-76",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{cor}\r\n  If a many-valued logic satisfies the conditions of\r\n  \\olref{prop:mvl-cl}, $\\True \\in V^+$ and $\\False \\notin V^+$, then\r\n  ${\\Entails[\\Log L]} \\subseteq {\\Entails[\\LogCL]}$, i.e., if $\\Gamma\r\n  \\Entails[\\Log L] !B$ then $\\Gamma \\Entails[\\LogCL] !B$. In\r\n  particular, every tautology of $\\Log L$ is also a classical tautology.\r\n\\end{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "olref",
+                  "True",
+                  "in",
+                  "False",
+                  "notin"
+                ]
+              },
+              "literal": "  \\olref{prop:mvl-cl}, $\\True \\in V^+$ and $\\False \\notin V^+$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Entails",
+                  "Log",
+                  "subseteq",
+                  "LogCL",
+                  "Gamma"
+                ]
+              },
+              "literal": "  ${\\Entails[\\Log L]} \\subseteq {\\Entails[\\LogCL]}$, i.e., if $\\Gamma"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "Entails",
+                  "Log",
+                  "Gamma",
+                  "LogCL"
+                ]
+              },
+              "literal": "  \\Entails[\\Log L] !B$ then $\\Gamma \\Entails[\\LogCL] !B$. In"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Log"
+                ]
+              },
+              "literal": "  particular, every tautology of $\\Log L$ is also a classical tautology."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cor}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\True \\in V^+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\False \\notin V^+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "${\\Entails[\\Log L]} \\subseteq {\\Entails[\\LogCL]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "73-74",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma\r\n  \\Entails[\\Log L] !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails[\\LogCL] !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Log L$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0391-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0391-U06",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:77-89",
+      "discourse_role": "contrapositive proof of inclusion",
+      "concepts": [
+        "PROOF.CONTRAPOSITIVE",
+        "COUNTERVALUATION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Turn a classical Boolean countervaluation into a many-valued countervaluation, retaining the final misuse of entailment notation for valuation satisfaction.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "77-89",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  We prove the contrapositive. Suppose $\\Gamma \\Entails/[\\LogCL] !B$.\r\n  Then there is some !!{valuation}~$\\pAssign v\\colon \\PVar \\to\r\n  \\{\\True, \\False\\}$ such that $\\pValue v[\\LogCL](!A) = \\True$ for all\r\n  $!A \\in \\Gamma$ and $\\pValue v[\\LogCL](!B) = \\False$. Since $\\True,\r\n  \\False \\in V$, the !!{valuation}~$\\pAssign v$ is also !!a{valuation}\r\n  for~$\\Log L$. By \\olref{prop:mvl-cl}, $\\pValue v[\\Log L](!A) =\r\n  \\True$ for all $!A \\in \\Gamma$ and $\\pValue v[\\Log L](!B) = \\False$.\r\n  Since $\\True \\in V^+$ and $\\False \\notin V^+$ that means $\\pAssign v\r\n  \\Entails[\\Log L] \\Gamma$ and $\\pAssign v \\Entails/[\\Log L] !B$,\r\n  i.e., $\\Gamma \\Entails/[\\Log L] !B$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "Gamma",
+                  "Entails",
+                  "LogCL"
+                ]
+              },
+              "literal": "  We prove the contrapositive. Suppose $\\Gamma \\Entails/[\\LogCL] !B$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "pAssign",
+                  "colon",
+                  "PVar",
+                  "to"
+                ]
+              },
+              "literal": "  Then there is some !!{valuation}~$\\pAssign v\\colon \\PVar \\to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "{",
+                  "True",
+                  "False",
+                  "}",
+                  "pValue",
+                  "LogCL"
+                ]
+              },
+              "literal": "  \\{\\True, \\False\\}$ such that $\\pValue v[\\LogCL](!A) = \\True$ for all"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "in",
+                  "Gamma",
+                  "pValue",
+                  "LogCL",
+                  "False",
+                  "True"
+                ]
+              },
+              "literal": "  $!A \\in \\Gamma$ and $\\pValue v[\\LogCL](!B) = \\False$. Since $\\True,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "False",
+                  "in",
+                  "pAssign"
+                ]
+              },
+              "literal": "  \\False \\in V$, the !!{valuation}~$\\pAssign v$ is also !!a{valuation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "Log",
+                  "olref",
+                  "pValue"
+                ]
+              },
+              "literal": "  for~$\\Log L$. By \\olref{prop:mvl-cl}, $\\pValue v[\\Log L](!A) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "True",
+                  "in",
+                  "Gamma",
+                  "pValue",
+                  "Log",
+                  "False"
+                ]
+              },
+              "literal": "  \\True$ for all $!A \\in \\Gamma$ and $\\pValue v[\\Log L](!B) = \\False$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "True",
+                  "in",
+                  "False",
+                  "notin",
+                  "pAssign"
+                ]
+              },
+              "literal": "  Since $\\True \\in V^+$ and $\\False \\notin V^+$ that means $\\pAssign v"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "Entails",
+                  "Log",
+                  "Gamma",
+                  "pAssign"
+                ]
+              },
+              "literal": "  \\Entails[\\Log L] \\Gamma$ and $\\pAssign v \\Entails/[\\Log L] !B$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Gamma",
+                  "Entails",
+                  "Log"
+                ]
+              },
+              "literal": "  i.e., $\\Gamma \\Entails/[\\Log L] !B$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails/[\\LogCL] !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": "80-81",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign v\\colon \\PVar \\to\r\n  \\{\\True, \\False\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\LogCL](!A) = \\True$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\in \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\LogCL](!B) = \\False$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": "82-83",
+                "delimiter": "inline"
+              },
+              "literal": "$\\True,\r\n  \\False \\in V$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign v$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Log L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": "84-85",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\Log L](!A) =\r\n  \\True$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\in \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pValue v[\\Log L](!B) = \\False$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$\\True \\in V^+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$\\False \\notin V^+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": "86-87",
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign v\r\n  \\Entails[\\Log L] \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$\\pAssign v \\Entails/[\\Log L] !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0391.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails/[\\Log L] !B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0391-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0391-U07",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/sublogics.tex:90-90",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the sublogics section.",
+      "segments": [
+        {
+          "segment_id": "OLP0391-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0391.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": 90,
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0391.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 7 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-90",
+    "formula_replay": "65 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "70 ordered structural lines retain all source command-bearing lines; exact active environments, imports, labels, references, citations, comments, tag controls, assets, and document boundaries are inventoried",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "2 theorem/proof dispositions recorded without upgrading exercises, incomplete inductions, asserted claims, or conditional corollaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:2|cor:1|document:1|enumerate:2|proof:2|prop:1",
+      "import_count": 0,
+      "label_count": 5,
+      "reference_count": 8,
+      "citation_count": 0,
+      "math_segment_count": 65,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 23,
+          "event": "begin",
+          "name": "prop",
+          "literal": "\\begin{prop}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 28,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 35,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 39,
+          "event": "end",
+          "name": "prop",
+          "literal": "\\end{prop}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 41,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 43,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 48,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 55,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 57,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 64,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 65,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 68,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 70,
+          "event": "begin",
+          "name": "cor",
+          "literal": "\\begin{cor}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 76,
+          "event": "end",
+          "name": "cor",
+          "literal": "\\end{cor}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 78,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 89,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 90,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 23,
+          "literal": "\\ollabel{prop:mvl-cl}",
+          "line_literal": "\\begin{prop}\\ollabel{prop:mvl-cl}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 29,
+          "literal": "\\ollabel{prop:not}",
+          "line_literal": "    \\item\\ollabel{prop:not} $\\tf{\\lnot}[\\Log L](x) = \\tf{\\lnot}[\\LogCL](x)$ if $x ="
+        },
+        {
+          "occurrence": 3,
+          "source_line": 31,
+          "literal": "\\ollabel{prop:land}",
+          "line_literal": "    \\item\\ollabel{prop:land} $\\tf{\\land}[\\Log L](x,y) = \\tf{\\land}[\\LogCL](x,y)$,"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 32,
+          "literal": "\\ollabel{prop:lor}",
+          "line_literal": "    \\item\\ollabel{prop:lor} $\\tf{\\lor}[\\Log L](x,y) = \\tf{\\lor}[\\LogCL](x,y)$,"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 33,
+          "literal": "\\ollabel{prop:lif}",
+          "line_literal": "    \\item\\ollabel{prop:lif} $\\tf{\\lif}[\\Log L](x,y) = \\tf{\\lif}[\\LogCL](x,y)$,"
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 49,
+          "literal": "\\olref[val]{defn:pValue}",
+          "line_literal": "    \\pValue v[\\Log L](!A) & = \\tf{\\lnot}[\\Log L](\\pValue v[\\Log L](!B)) & &\\text{by \\olref[val]{defn:pValue}}\\\\"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 52,
+          "literal": "\\olref{prop:not}",
+          "line_literal": "&&\\text{by assumption \\olref{prop:not},}\\\\"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 54,
+          "literal": "\\olref[val]{defn:pValue}",
+          "line_literal": "& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}."
+        },
+        {
+          "occurrence": 4,
+          "source_line": 58,
+          "literal": "\\olref[val]{defn:pValue}",
+          "line_literal": "  \\pValue v[\\Log L](!A) & = \\tf{\\land}[\\Log L](\\pValue v[\\Log L](!B), \\pValue v[\\Log L](!C)) & &\\text{by \\olref[val]{defn:pValue}}\\\\"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 61,
+          "literal": "\\olref{prop:land}",
+          "line_literal": "&&\\text{by assumption \\olref{prop:land},}\\\\"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 63,
+          "literal": "\\olref[val]{defn:pValue}",
+          "line_literal": "& = \\pValue v[\\LogCL](!A) &&\\text{by \\olref[val]{defn:pValue}}."
+        },
+        {
+          "occurrence": 7,
+          "source_line": 72,
+          "literal": "\\olref{prop:mvl-cl}",
+          "line_literal": "  \\olref{prop:mvl-cl}, $\\True \\in V^+$ and $\\False \\notin V^+$, then"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 84,
+          "literal": "\\olref{prop:mvl-cl}",
+          "line_literal": "  for~$\\Log L$. By \\olref{prop:mvl-cl}, $\\pValue v[\\Log L](!A) ="
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: many-valued-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: syntax-and-semantics"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: sublogics"
+        }
+      ],
+      "ordered_tag_control_lines": [],
+      "ordered_branch_control_lines": [],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 70,
+      "ordered_math_segment_count": 65
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0391-P01",
+      "claim": "Boolean-valued assignments receive the same formula evaluations in L and classical logic",
+      "status": "structural_induction_with_scope_and_base_case_gaps",
+      "source_lines": "23-68",
+      "disposition": "Variable, negation, and conjunction cases are shown and disjunction and conditional are delegated by similarity; the unrestricted formula scope, unbound p, and missing nullary-atomic case are ledgered."
+    },
+    {
+      "claim_id": "OLP0391-P02",
+      "claim": "Under classical designation, many-valued entailment is contained in classical entailment",
+      "status": "contrapositive_proof_dependent_on_repaired_fragment_theorem",
+      "source_lines": "70-89",
+      "disposition": "The Boolean countervaluation argument is valid for the shared fragment after repairing the preceding proposition; the final valuation relation is written with entailment rather than satisfaction and is ledgered."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0391-SRC-01",
+      "status": "valuation_condition_has_unbound_variable",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "36-38"
+      },
+      "original": "such that $\\pAssign v(p) \\in \\{\\True,\\False\\}$",
+      "rationale": "The condition contains p without a quantifier and therefore constrains at most an unspecified variable rather than the whole valuation range.",
+      "independent_replay": "Turkish lines 36-38 independently add her p in PVar için, explicitly quantifying every propositional variable.",
+      "smallest_correction": "write such that $\\pAssign v(p) \\in \\{\\True,\\False\\}$ for every $p \\in \\PVar$",
+      "semantic_effect": "The induction requires every atomic variable to receive a Boolean value.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "36-38",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0391-SRC-02",
+      "status": "formula_scope_exceeds_shared_connective_fragment",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "23-38;70-75"
+      },
+      "original": "Then, for any valuation ... $\\pValue v[\\Log L](!A) = \\pValue v[\\LogCL](!A)$; the corollary likewise quantifies entailment without a shared-fragment restriction.",
+      "rationale": "The assumptions constrain only negation, conjunction, disjunction, and conditional. A formula using any additional connective of L may lack a classical interpretation or may be interpreted differently.",
+      "independent_replay": "Turkish lines 24-38 and 68-73 retain the unrestricted formula and entailment scope.",
+      "smallest_correction": "restrict A, Gamma, and B to the common fragment generated by propositional variables and the four listed connectives; alternatively require identical full signatures and agreement for every connective",
+      "semantic_effect": "As stated, the proposition is undefined or false outside the shared fragment, and the corollary inherits that scope failure.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "24-38;68-73",
+        "status": "same_unrestricted_scope_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0391-SRC-03",
+      "status": "nullary_atomic_induction_case_omitted",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "41-47"
+      },
+      "original": "If $!A \\ident p$ is atomic",
+      "rationale": "The chapter syntax declares both propositional variables and zero-place connectives atomic, but the proof treats only a variable p and the proposition assumes no agreement for nullary connectives.",
+      "independent_replay": "Turkish lines 41-46 retain the variable-only atomic case.",
+      "smallest_correction": "either restrict the theorem to the four-connective fragment with no constants, or add matching assumptions and a base case for every shared zero-place connective",
+      "semantic_effect": "For example, a shared falsity constant interpreted as true by L falsifies the advertised conclusion while satisfying the listed four connective assumptions.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "41-46",
+        "status": "same_induction_gap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0391-SRC-04",
+      "status": "valuation_uses_entailment_notation",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "86-88"
+      },
+      "original": "$\\pAssign v \\Entails[\\Log L] \\Gamma$ and $\\pAssign v \\Entails/[\\Log L] !B$",
+      "rationale": "Entailment relates a premise set to a formula; a valuation satisfies or fails to satisfy formulas and sets.",
+      "independent_replay": "Turkish lines 84-87 independently use $\\pSat{v}{\\Gamma}[\\Log L]$ and $\\pSat/{v}{!B}[\\Log L]$.",
+      "smallest_correction": "replace the two entailment expressions by the corresponding satisfaction expressions",
+      "semantic_effect": "The final countermodel is described with category-incorrect notation, though the preceding value equations establish the intended satisfaction facts.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+        "lines": "84-87",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

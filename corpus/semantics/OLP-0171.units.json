@@ -1,0 +1,2386 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0171",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/models-theories/expressing-relations.tex",
+    "source_sha256": "4463b194f95a1e7649f0ee833e2851273e78e760d9db32f67f925c8d551daa7d",
+    "source_bytes": 5120,
+    "manifest_source_lines": 123,
+    "numbered_source_span": "1-122; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/models-theories/expressing-relations.tex",
+    "turkish_sha256": "bca970dc5fd1c59493d81069977d180fef0872a985b6adfded012c9758c65987",
+    "turkish_bytes": 5542,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0171-U01",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:1-12",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "RELATION.EXPRESSION",
+        "DEFINABILITY"
+      ],
+      "semantic_core": "Open expression of relations in structures.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: models-theories\r\n% Section: expressing-relations\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{mat}{exr}\r\n\r\n\\olsection{Expressing Relations in \\article{structure}\r\n  \\printtoken{S}{structure}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{mat}{exr}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "article"
+                ]
+              },
+              "literal": "\\olsection{Expressing Relations in \\article{structure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "printtoken"
+                ]
+              },
+              "literal": "  \\printtoken{S}{structure}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U02",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:13-40",
+      "discourse_role": "atomic and complex relation expression",
+      "concepts": [
+        "RELATION.EXPRESSION",
+        "ASSIGNMENT.VARIABLE",
+        "FORMULA.COMPLEX"
+      ],
+      "semantic_core": "Under assignments, an atomic formula expresses the relation interpreting its predicate; connectives and quantifiers let complex formulas express relations not primitive in the structure.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-40",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nOne main use !!{formula}s can be put to is to express properties and\r\nrelations in !!a{structure}~$\\Struct M$ in terms of the primitives of\r\nthe language~$\\Lang L$ of~$\\Struct M$.  By this we mean the following:\r\nthe !!{domain} of $\\Struct M$ is a set of objects.  The !!{constant}s,\r\n!!{function}s, and !!{predicate}s are interpreted in~$\\Struct M$ by\r\nsome objects in~$\\Domain M$, functions on~$\\Domain M$, and relations\r\non~$\\Domain M$.  For instance, if $\\Obj A^2_0$ is in $\\Lang L$, then\r\n$\\Struct M$ assigns to it a relation~$R = \\Assign{{\\Obj\r\n  A^2_0}}{M}$. Then the formula $\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}$\r\n\\emph{expresses} that very relation, in the following sense: if a\r\nvariable assignment~$s$ maps $\\Obj v_1$ to $a \\in \\Domain{M}$ and\r\n$\\Obj v_2$ to $b \\in \\Domain M$, then\r\n\\[\r\nRab \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}}[s].\r\n\\]\r\nNote that we have to involve variable assignments here: we can't just\r\nsay ``$Rab$ iff $\\Sat{M}{\\Atom{\\Obj A^2_0}{a, b}}$'' because $a$ and\r\n  $b$ are not symbols of our language: they are !!{element}s\r\n  of~$\\Domain{M}$.\r\n\r\nSince we don't just have atomic !!{formula}s, but can combine them\r\nusing the logical connectives and the quantifiers, more complex\r\n!!{formula}s can define other relations which aren't directly built\r\ninto~$\\Struct M$.  We're interested in how to do that, and\r\nspecifically, which relations we can define in !!a{structure}.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "relations in !!a{structure}~$\\Struct M$ in terms of the primitives of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Lang",
+                  "Struct"
+                ]
+              },
+              "literal": "the language~$\\Lang L$ of~$\\Struct M$.  By this we mean the following:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "the !!{domain} of $\\Struct M$ is a set of objects.  The !!{constant}s,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{function}s, and !!{predicate}s are interpreted in~$\\Struct M$ by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "some objects in~$\\Domain M$, functions on~$\\Domain M$, and relations"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Domain",
+                  "Obj",
+                  "Lang"
+                ]
+              },
+              "literal": "on~$\\Domain M$.  For instance, if $\\Obj A^2_0$ is in $\\Lang L$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Struct",
+                  "Assign",
+                  "Obj"
+                ]
+              },
+              "literal": "$\\Struct M$ assigns to it a relation~$R = \\Assign{{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "  A^2_0}}{M}$. Then the formula $\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{expresses} that very relation, in the following sense: if a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "Obj",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "variable assignment~$s$ maps $\\Obj v_1$ to $a \\in \\Domain{M}$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Obj",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Obj v_2$ to $b \\in \\Domain M$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "text",
+                  "quad",
+                  "Sat",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "Rab \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}}[s]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Sat",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "say ``$Rab$ iff $\\Sat{M}{\\Atom{\\Obj A^2_0}{a, b}}$'' because $a$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "  of~$\\Domain{M}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "into~$\\Struct M$.  We're interested in how to do that, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj A^2_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "22-23",
+                "delimiter": "inline"
+              },
+              "literal": "$R = \\Assign{{\\Obj\r\n  A^2_0}}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "27-29",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nRab \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{\\Obj A^2_0}{\\Obj v_1, \\Obj v_2}}[s].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$Rab$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\Atom{\\Obj A^2_0}{a, b}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U03",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:41-53",
+      "discourse_role": "formal definition of expressed relation",
+      "concepts": [
+        "RELATION.EXPRESSION",
+        "VARIABLE.FREE",
+        "SEMANTICS.SATISFACTION"
+      ],
+      "semantic_core": "A formula whose free variables are among v₁ through vₙ expresses R on M exactly when its satisfaction under every matching assignment agrees with R on the assigned tuple.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-53",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\nLet $!A(\\Obj v_1,\\dots, \\Obj v_n)$ be !!a{formula} of $\\Lang L$ in\r\nwhich only $\\Obj v_1$,\\dots, $\\Obj v_n$ occur free, and let $\\Struct\r\nM$ be !!a{structure} for~$\\Lang L$. $!A(\\Obj v_1,\\dots, \\Obj v_n)$\r\n\\emph{expresses the relation}~$R \\subseteq \\Domain M^n$ iff\r\n\\[\r\nRa_1\\dots a_n \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{!A}{\\Obj\r\n    v_1,\\dots, \\Obj v_n}}[s]\r\n\\]\r\nfor any variable assignment~$s$ with $s(\\Obj v_i) = a_i$ ($i = 1,\r\n\\dots, n$).\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Obj",
+                  "dots",
+                  "Lang"
+                ]
+              },
+              "literal": "Let $!A(\\Obj v_1,\\dots, \\Obj v_n)$ be !!a{formula} of $\\Lang L$ in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "Obj",
+                  "dots",
+                  "Struct"
+                ]
+              },
+              "literal": "which only $\\Obj v_1$,\\dots, $\\Obj v_n$ occur free, and let $\\Struct"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "Lang",
+                  "Obj",
+                  "dots"
+                ]
+              },
+              "literal": "M$ be !!a{structure} for~$\\Lang L$. $!A(\\Obj v_1,\\dots, \\Obj v_n)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "emph",
+                  "subseteq",
+                  "Domain"
+                ]
+              },
+              "literal": "\\emph{expresses the relation}~$R \\subseteq \\Domain M^n$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "dots",
+                  "text",
+                  "quad",
+                  "Sat",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "Ra_1\\dots a_n \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{!A}{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "dots",
+                  "Obj"
+                ]
+              },
+              "literal": "    v_1,\\dots, \\Obj v_n}}[s]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "for any variable assignment~$s$ with $s(\\Obj v_i) = a_i$ ($i = 1,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "\\dots, n$)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(\\Obj v_1,\\dots, \\Obj v_n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj v_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "44-45",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct\r\nM$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(\\Obj v_1,\\dots, \\Obj v_n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$R \\subseteq \\Domain M^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "47-50",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nRa_1\\dots a_n \\text{\\quad iff\\quad} \\Sat{M}{\\Atom{!A}{\\Obj\r\n    v_1,\\dots, \\Obj v_n}}[s]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$s(\\Obj v_i) = a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": "51-52",
+                "delimiter": "inline"
+              },
+              "literal": "$i = 1,\r\n\\dots, n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U04",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:54-67",
+      "discourse_role": "arithmetic definability examples",
+      "concepts": [
+        "MODEL.STANDARD_ARITHMETIC",
+        "RELATION.DEFINABILITY",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "In the standard arithmetic model, formulas define ≤, successor, predecessor, and <; one frozen occurrence of v₂ lacks the object-language styling marker used by every peer occurrence.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-67",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nIn the standard model of arithmetic~$\\Struct N$, the !!{formula} $\\Obj\r\nv_1 < \\Obj v_2 \\lor \\eq[\\Obj v_1][\\Obj v_2]$ expresses the $\\le$\r\nrelation on~$\\Nat$. The !!{formula} $\\eq[\\Obj v_2][\\Obj v_1']$\r\nexpresses the successor relation, i.e., the relation $R \\subseteq\r\n\\Nat^2$ where $Rnm$ holds if $m$ is the successor of~$n$. The formula\r\n$\\eq[\\Obj v_1][\\Obj v_2']$ expresses the predecessor relation.  The\r\n!!{formula}s $\\lexists[\\Obj v_3][(\\eq/[\\Obj v_3][\\Obj 0] \\land\r\n  \\eq[\\Obj v_2][(\\Obj v_1 + \\Obj v_3)])]$ and $\\lexists[\\Obj\r\n  v_3][\\eq[(\\Obj v_1 + {\\Obj v_3}')][v_2]]$ both express the $\\Obj <$\r\nrelation.  This means that the predicate symbol~$<$ is actually\r\nsuperfluous in the language of arithmetic; it can be defined.\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "Struct",
+                  "Obj"
+                ]
+              },
+              "literal": "In the standard model of arithmetic~$\\Struct N$, the !!{formula} $\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "Obj",
+                  "lor",
+                  "eq",
+                  "le"
+                ]
+              },
+              "literal": "v_1 < \\Obj v_2 \\lor \\eq[\\Obj v_1][\\Obj v_2]$ expresses the $\\le$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Nat",
+                  "eq",
+                  "Obj"
+                ]
+              },
+              "literal": "relation on~$\\Nat$. The !!{formula} $\\eq[\\Obj v_2][\\Obj v_1']$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "subseteq"
+                ]
+              },
+              "literal": "expresses the successor relation, i.e., the relation $R \\subseteq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Nat"
+                ]
+              },
+              "literal": "\\Nat^2$ where $Rnm$ holds if $m$ is the successor of~$n$. The formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "eq",
+                  "Obj"
+                ]
+              },
+              "literal": "$\\eq[\\Obj v_1][\\Obj v_2']$ expresses the predecessor relation.  The"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "lexists",
+                  "Obj",
+                  "eq",
+                  "land"
+                ]
+              },
+              "literal": "!!{formula}s $\\lexists[\\Obj v_3][(\\eq/[\\Obj v_3][\\Obj 0] \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "eq",
+                  "Obj",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\eq[\\Obj v_2][(\\Obj v_1 + \\Obj v_3)])]$ and $\\lexists[\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "eq",
+                  "Obj"
+                ]
+              },
+              "literal": "  v_3][\\eq[(\\Obj v_1 + {\\Obj v_3}')][v_2]]$ both express the $\\Obj <$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "56-57",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj\r\nv_1 < \\Obj v_2 \\lor \\eq[\\Obj v_1][\\Obj v_2]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq[\\Obj v_2][\\Obj v_1']$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": "59-60",
+                "delimiter": "inline"
+              },
+              "literal": "$R \\subseteq\r\n\\Nat^2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$Rnm$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq[\\Obj v_1][\\Obj v_2']$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "62-63",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj v_3][(\\eq/[\\Obj v_3][\\Obj 0] \\land\r\n  \\eq[\\Obj v_2][(\\Obj v_1 + \\Obj v_3)])]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": "63-64",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj\r\n  v_3][\\eq[(\\Obj v_1 + {\\Obj v_3}')][v_2]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj <$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0171-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0171-U05",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:68-78",
+      "discourse_role": "definability in theories",
+      "concepts": [
+        "THEORY.DEFINABILITY",
+        "LANGUAGE.PRIMITIVE",
+        "RELATION.DERIVED"
+      ],
+      "semantic_core": "A theory with few primitive predicates can nevertheless define other important domain relations systematically from those primitives.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "68-78",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nThis idea is not just interesting in specific !!{structure}s, but\r\ngenerally whenever we use a language to describe an intended model or\r\nmodels, i.e., when we consider theories.  These theories often only\r\ncontain a few !!{predicate}s as basic symbols, but in the domain they\r\nare used to describe often many other relations play an important\r\nrole.  If these other relations can be systematically expressed by the\r\nrelations that interpret the basic !!{predicate}s of the language, we\r\nsay we can \\emph{define} them in the language.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "say we can \\emph{define} them in the language."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U06",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:79-88",
+      "discourse_role": "arithmetic relation-definition exercise",
+      "concepts": [
+        "EXERCISE.DEFINITION",
+        "ARITHMETIC.DIVISIBILITY",
+        "ARITHMETIC.PRIME"
+      ],
+      "semantic_core": "Construct arithmetic formulas for betweenness, divisibility, and primality.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "79-88",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nFind !!{formula}s in $\\Lang L_A$ which define the following relations:\r\n\\begin{enumerate}\r\n\\item $n$ is between $i$ and $j$;\r\n\\item $n$ evenly divides $m$ (i.e., $m$ is a multiple of $n$);\r\n\\item $n$ is a prime number (i.e., no number other than $1$ and $n$ evenly\r\n  divides~$n$).\r\n\\end{enumerate}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "Find !!{formula}s in $\\Lang L_A$ which define the following relations:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item $n$ is between $i$ and $j$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item $n$ evenly divides $m$ (i.e., $m$ is a multiple of $n$);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item $n$ is a prime number (i.e., no number other than $1$ and $n$ evenly"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L_A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$j$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U07",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:89-99",
+      "discourse_role": "relational-operation exercise",
+      "concepts": [
+        "EXERCISE.DEFINITION",
+        "RELATION.INVERSE",
+        "RELATION.COMPOSITION",
+        "RELATION.TRANSITIVE_CLOSURE"
+      ],
+      "semantic_core": "From a formula defining R, define its inverse and relative product and assess expression of its transitive closure.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U07-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "89-99",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nSuppose the formula $!A(\\Obj v_1, \\Obj v_2)$ expresses the relation $R\r\n\\subseteq \\Domain M^2$ in !!a{structure}~$\\Struct M$.  Find formulas\r\nthat express the following relations:\r\n\\begin{enumerate}\r\n\\item the inverse $R^{-1}$ of $R$;\r\n\\item the relative product $R \\mid R$;\r\n\\end{enumerate}\r\nCan you find a way to express $R^+$, the transitive closure of~$R$?\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "Suppose the formula $!A(\\Obj v_1, \\Obj v_2)$ expresses the relation $R"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "subseteq",
+                  "Domain",
+                  "Struct"
+                ]
+              },
+              "literal": "\\subseteq \\Domain M^2$ in !!a{structure}~$\\Struct M$.  Find formulas"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item the inverse $R^{-1}$ of $R$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "item",
+                  "mid"
+                ]
+              },
+              "literal": "\\item the relative product $R \\mid R$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(\\Obj v_1, \\Obj v_2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": "91-92",
+                "delimiter": "inline"
+              },
+              "literal": "$R\r\n\\subseteq \\Domain M^2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$R^{-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$R \\mid R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$R^+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U08",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:100-119",
+      "discourse_role": "order-structure definability exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "MODEL.NATURAL_ORDER",
+        "SET.COFINITE"
+      ],
+      "semantic_core": "In the natural-number strict-order structure, prove definability of each singleton, every finite subset, and every cofinite subset.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U08-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "100-119",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nLet $\\Lang{L}$ be the language containing a 2-place predicate symbol\r\n$<$ only (no other !!{constant}s, !!{function}s or !!{predicate}s---\r\nexcept of course~$\\eq$). Let $\\Struct{N}$ be the structure such that\r\n$\\Domain{N} = \\Nat$, and $\\Assign{<}{N} = \\Setabs{\\tuple{n,m}}{n <\r\n  m}$. Prove the following:\r\n\\begin{enumerate}\r\n\\item $\\{ 0 \\}$ is definable in $\\Struct{N}$;\r\n\\item $\\{ 1 \\}$ is definable in $\\Struct{N}$;\r\n\\item $\\{ 2 \\}$ is definable in $\\Struct{N}$;\r\n\\item for each $n \\in \\Nat$, the set $\\{ n \\}$ is definable in\r\n  $\\Struct{N}$;\r\n\\item every finite subset of $\\Domain{N}$ is definable in\r\n  $\\Struct{N}$;\r\n\\item every co-finite subset of $\\Domain{N}$ is definable in\r\n  $\\Struct{N}$ (where $X \\subseteq \\Nat$ is co-finite iff\r\n  $\\Nat \\setminus X$ is finite).\r\n\\end{enumerate}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "Let $\\Lang{L}$ be the language containing a 2-place predicate symbol"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "eq",
+                  "Struct"
+                ]
+              },
+              "literal": "except of course~$\\eq$). Let $\\Struct{N}$ be the structure such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "Domain",
+                  "Nat",
+                  "Assign",
+                  "Setabs",
+                  "tuple"
+                ]
+              },
+              "literal": "$\\Domain{N} = \\Nat$, and $\\Assign{<}{N} = \\Setabs{\\tuple{n,m}}{n <"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "item",
+                  "{",
+                  "}",
+                  "Struct"
+                ]
+              },
+              "literal": "\\item $\\{ 0 \\}$ is definable in $\\Struct{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "item",
+                  "{",
+                  "}",
+                  "Struct"
+                ]
+              },
+              "literal": "\\item $\\{ 1 \\}$ is definable in $\\Struct{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "item",
+                  "{",
+                  "}",
+                  "Struct"
+                ]
+              },
+              "literal": "\\item $\\{ 2 \\}$ is definable in $\\Struct{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "item",
+                  "in",
+                  "Nat",
+                  "{",
+                  "}"
+                ]
+              },
+              "literal": "\\item for each $n \\in \\Nat$, the set $\\{ n \\}$ is definable in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\Struct{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "item",
+                  "Domain"
+                ]
+              },
+              "literal": "\\item every finite subset of $\\Domain{N}$ is definable in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\Struct{N}$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "item",
+                  "Domain"
+                ]
+              },
+              "literal": "\\item every co-finite subset of $\\Domain{N}$ is definable in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "Struct",
+                  "subseteq",
+                  "Nat"
+                ]
+              },
+              "literal": "  $\\Struct{N}$ (where $X \\subseteq \\Nat$ is co-finite iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "Nat",
+                  "setminus"
+                ]
+              },
+              "literal": "  $\\Nat \\setminus X$ is finite)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{N} = \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": "105-106",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{<}{N} = \\Setabs{\\tuple{n,m}}{n <\r\n  m}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{ 0 \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{ 1 \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{ 2 \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 111,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 111,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{ n \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 112,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 113,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$X \\subseteq \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0171.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat \\setminus X$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0171-U09",
+      "source_locator": "content/first-order-logic/models-theories/expressing-relations.tex:120-122",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close expression of relations.",
+      "segments": [
+        {
+          "segment_id": "OLP0171-U09-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0171.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "120-122",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0171.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 9 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-122",
+    "formula_replay": "all 92 CLOSURE-counted math segments are retained one-for-one as exact delimited source bytes",
+    "structure_replay": "84 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0171-SRC-01",
+      "status": "object_language_variable_style_marker_omitted",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/models-theories/expressing-relations.tex",
+        "lines": "62-66"
+      },
+      "original": "\\eq[(\\Obj v_1 + {\\Obj v_3}')][v_2]",
+      "rationale": "Every peer occurrence in the example marks official object-language variables with \\Obj; the final v_2 alone is typeset as an unmarked metavariable.",
+      "independent_replay": "The immediately preceding equivalent definition uses \\Obj v_2, and the Turkish witness at lines 66-69 retains the same unmarked v_2.",
+      "smallest_correction": "replace [v_2] with [\\Obj v_2]",
+      "semantic_effect": "The intended variable is recoverable, but literal symbol-class styling is inconsistent inside the defining formula.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/models-theories/expressing-relations.tex",
+        "lines": "66-69",
+        "status": "same_notation_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

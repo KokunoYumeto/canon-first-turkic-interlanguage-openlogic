@@ -1,0 +1,71 @@
+⁧ئولپ-0518
+
+1. ماددىي شەرت بۆلۈم-ى-نى ئاچ.
+
+2. ئىنگىلىز تىل-ى-دەگى شەرتلىك جۈملە-لەر-نى ۋە ئونلارىن ماددىي شەرت مەن فورمال يازىل-ۇشى-نى تانىت. دونمۇش مانبا بىر سۆز قاتە-سى-نى ساقلا-ار.
+
+3. ماددىي شەرت-نىڭ دوغرۇلۇق شەرت-ى-نى ئانىقلا.
+
+4. ماددىي شەرت ئۈچۈن تۈرەتىم تېئورېما-سى-نى بىلدۈر.
+
+5. ماددىي شەرت-نىڭ تەمەل سەمانتىك نەتىجە-لەر-ى ۋە ئەشدەغەرلىك-لەر-ى-نى تىز.
+
+6. ماددىي ئىمپلىكاسىيا نە ئۈچۈن ئادىي، رىيازىييات-دىن تىش شەرتلىك جۈملە-لەر-ى ياخشى مودەللە-مە-ۇشى-نى ئىزاھلا.
+
+7. ماددىي شەرت بۆلۈم-ى-نى سونلاندىر.
+
+تام فورمۇلا قايتا-يازىم:
+⁦$\lif$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\lif$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pAssign v$⁩
+⁦$\pSat{v}{!A \lif !B}$⁩
+⁦$\pSat/{v}{!A}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\lif$⁩
+⁦\begin{align}
+  \text{If } \Gamma, !A \Entails !B \text{ then } \Gamma \Entails !A \lif !B
+\end{align}⁩
+⁦$!A \lif !B$⁩
+⁦$\lnot !A \lor !B$⁩
+⁦\begin{align}
+  !A \lif !B & \Entails \lnot !A \lor !B\\
+  \lnot !A \lor !B & \Entails !A \lif !B
+  \intertext{A material conditional is entailed by its consequent and
+    by the negation of its antecedent:}
+  !B & \Entails !A \lif !B\\
+  \lnot !A & \Entails !A \lif !B
+  \intertext{A false material conditional is equivalent to the
+    conjunction of its antecedent and the negation of its consequent:
+    if $!A \lif !B$ is false, $!A \land \lnot !B$ is true, and vice versa:}
+  \lnot(!A \lif !B) & \Entails !A \land \lnot !B\\
+  !A \land \lnot !B & \Entails \lnot(!A \lif !B)
+  \intertext{The material conditional supports modus ponens:}
+  !A, !A \lif !B & \Entails !B
+  \intertext{The material conditional agglomerates:}
+  !A \lif !B,  !A \lif !C & \Entails !A \lif (!B \land !C)
+  \intertext{We can always strengthen the antecedent, i.e., the
+    conditional is \emph{monotonic}:}
+  !A \lif !B & \Entails (!A \land !C) \lif !B
+  \intertext{The material conditional is transitive, i.e., the chain
+    rule is valid:}
+  !A \lif !B, !B \lif !C & \Entails !A \lif !C
+  \intertext{The material conditional is equivalent to its
+    contrapositive:}
+  !A \lif !B & \Entails \lnot !B \lif \lnot !A\\
+  \lnot !B \lif \lnot !A & \Entails !A \lif !B
+\end{align}⁩
+⁦$!A \lif !B$⁩
+⁦$!A \land \lnot !B$⁩
+⁦$\lif$⁩
+⁩

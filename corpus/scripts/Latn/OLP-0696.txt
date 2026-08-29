@@ -1,0 +1,379 @@
+OLP-0696
+
+1. Fayl üst-bilgi-si İngiliz otorite kimlik-in saqla-ir.
+
+2. Alt-fayl bağlanış-lar-ı bu bölüm qurılım-in belgi-le-ir.
+
+3. Okur içerik bölüg-i mında başla-ir.
+
+4. Tip-saqlaýış fayl kimlik-i.
+
+5. Tip-ni Saqlaw.
+
+6. Qısqartıw ve yer-değiştirme çevrim-lar-ı tN2i ve tN3i üçün doğrudan tanımlan-ir. tN3i, N lambda-term-inin Γ bağlam-ına göre tip-in, Γ ⊢ N:A sekvent-inin tN3i ispat-ı bar bolgan A formula-sı dep tanımla-ir. Lambda-term-lar-dakı beta-qısqartıw qayda-lar-ı ispat-lardakı qısqartıw ve yer-değiştirme çevrim-lar-ın tam aynalağanı üçün beta-çevrim-den sonra N-nin Γ-ge göre A tip-i özgerme-ir. Bu özellik tip-ni saqlaw dep atal-ir.
+
+6.F1 ⁦$\lambd$⁩
+
+6.F2 ⁦$N$⁩
+
+6.F3 ⁦$\Gamma$⁩
+
+6.F4 ⁦$!A$⁩
+
+6.F5 ⁦$\Gamma \Sequent N
+: !A$⁩
+
+6.F6 ⁦$\beta$⁩
+
+6.F7 ⁦$\lambd$⁩
+
+6.F8 ⁦$\lambd$⁩
+
+6.F9 ⁦$\Gamma$⁩
+
+6.F10 ⁦$\beta$⁩
+
+7. Eger M, Γ bağlam-ında A tip-in taşısa ve M bir adım-da N-ge qısqarsa, N de aynı Γ bağlam-ında A tip-in taşır.
+
+7.F1 ⁦$N$⁩
+
+7.F2 ⁦$!A$⁩
+
+7.F3 ⁦$\Gamma$⁩
+
+7.F4 ⁦$N \redone N'$⁩
+
+7.F5 ⁦$N'$⁩
+
+7.F6 ⁦$!A$⁩
+
+7.F7 ⁦$\Gamma$⁩
+
+8. İnduksiya N term qurılım-ı ve Γ ⊢ N:A ispat-ının boy-ı üstünde yürür. N içinde M alt-term-i bar bolsa, ispat içinde Γ′ ⊢ M:B biçim-inde biten uyğun alt-ispat bulun-ir. M redex bolsa bu alt-ispat-ga çevrim qollanıp onun reductum-u M′ üçün Γ′ ⊢ M′:B ispat-ı alın-ir. Eski alt-ispat-nı yenisi menen ve N içindeki M-ni M′ menen almaştırıw, N′ term-i üçün aynı dış hüküm Γ ⊢ N′:A ispat-in ber-ir.
+
+8.F1 ⁦$N$⁩
+
+8.F2 ⁦$\delta$⁩
+
+8.F3 ⁦$\Gamma
+  \Sequent N : !A$⁩
+
+8.F4 ⁦$M$⁩
+
+8.F5 ⁦$N$⁩
+
+8.F6 ⁦$\delta$⁩
+
+8.F7 ⁦$\delta_1$⁩
+
+8.F8 ⁦$\Gamma' \Sequent M : !B$⁩
+
+8.F9 ⁦$M$⁩
+
+8.F10 ⁦$\delta_1$⁩
+
+8.F11 ⁦$\delta_1$⁩
+
+8.F12 ⁦$\delta_1'$⁩
+
+8.F13 ⁦$\Gamma' \Sequent M'
+  : !B$⁩
+
+8.F14 ⁦$M'$⁩
+
+8.F15 ⁦$M$⁩
+
+8.F16 ⁦$\delta_1$⁩
+
+8.F17 ⁦$\delta$⁩
+
+8.F18 ⁦$\delta_1'$⁩
+
+8.F19 ⁦$\delta'$⁩
+
+8.F20 ⁦$\Gamma \Sequent N' : !A$⁩
+
+8.F21 ⁦$N'$⁩
+
+8.F22 ⁦$N$⁩
+
+8.F23 ⁦$M$⁩
+
+8.F24 ⁦$M'$⁩
+
+9. Birleşme kirgiziw-i artınça joq-etüw-i misal-ında term beta-qısqartıw-ı, aynı tipli daha qısqa ispat-ga doğrudan uyğun kel-ir.
+
+9.F1 ⁦\[
+  \bottomAlignProof
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_1 : !B_1$
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_2 : !B_2$
+  \RightLabel{\Intro{\land}}
+  \BinaryInf$\Gamma \fCenter \pair{N_1}{N_2} : !B_1 \land !B_2$
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInf$\Gamma \fCenter \proj{i}{\pair{N_1}{N_2}} : !B_i$
+  \DisplayProof
+  \quad\redone\quad
+  \bottomAlignProof
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_i : !B_i$
+  \DisplayProof
+  \]⁩
+
+9.F2 ⁦$\Gamma \fCenter N_1 : !B_1$⁩
+
+9.F3 ⁦$\Gamma \fCenter N_2 : !B_2$⁩
+
+9.F4 ⁦$\Gamma \fCenter \pair{N_1}{N_2} : !B_1 \land !B_2$⁩
+
+9.F5 ⁦$\Gamma \fCenter \proj{i}{\pair{N_1}{N_2}} : !B_i$⁩
+
+9.F6 ⁦$\Gamma \fCenter N_i : !B_i$⁩
+
+9.F7 ⁦$\delta_1'$⁩
+
+9.F8 ⁦$N_i$⁩
+
+9.F9 ⁦$\beta$⁩
+
+9.F10 ⁦$\proj{i}{\pair{N_1}{N_2}}$⁩
+
+9.F11 ⁦$\delta_1$⁩
+
+10. Ayırma-joq-etüw artınça başqa çıkarım kelgen çevrim-de de sağ ispat-term, sol ispat-term-in beta-qısqarğan netije-si-dir. Burada δ ispat-ı, δ_i qol-ispat-ındaki x_i:A_i biçimli barça aksioma orun-lar-ına qoyul-ir. Bu qoyıw-nın gerçekten Γ bağlam-ından C netije-li bir ispat ürettiği, δ_i boy-ı üstünde induksiya menen ayrıca doğrulanma-lı-dır. Bu doğrulama almaştırıw kapsam-in ve son tip-ni saqla-ir.
+
+10.F1 ⁦\begin{multline*}
+  \bottomAlignProof
+  \AxiomC{$\delta_2$}
+  \Deduce$x: !B_1, \Gamma \fCenter N : !B_2$
+  \RightLabel{\Intro{\lif}}
+  \UnaryInf$\Gamma \fCenter \lambd[\typeof{x}{!B_1}][N] : !B_1 \lif !B_2$
+  \AxiomC{}
+  \RightLabel{$\delta_3$}
+  \Deduce$\Gamma \fCenter M : !B_1$
+  \RightLabel{\Elim{\lif}}
+  \BinaryInf$\Gamma \fCenter (\lambd[\typeof{x}{!B_1}][N] M) : !B_2$
+  \DisplayProof
+  \quad\redone\\
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta_3$}
+  \Deduce$\Gamma \fCenter M : !B_1$
+  \RightLabel{$\Subst{\delta_2}{\delta_3}{x:!B_1}$}
+  \Deduce$\Gamma \fCenter \Subst{N}{M}{x} : !B_2$
+  \DisplayProof
+  \end{multline*}⁩
+
+10.F2 ⁦$\delta_2$⁩
+
+10.F3 ⁦$x: !B_1, \Gamma \fCenter N : !B_2$⁩
+
+10.F4 ⁦$\Gamma \fCenter \lambd[\typeof{x}{!B_1}][N] : !B_1 \lif !B_2$⁩
+
+10.F5 ⁦$\delta_3$⁩
+
+10.F6 ⁦$\Gamma \fCenter M : !B_1$⁩
+
+10.F7 ⁦$\Gamma \fCenter (\lambd[\typeof{x}{!B_1}][N] M) : !B_2$⁩
+
+10.F8 ⁦$\delta_3$⁩
+
+10.F9 ⁦$\Gamma \fCenter M : !B_1$⁩
+
+10.F10 ⁦$\Subst{\delta_2}{\delta_3}{x:!B_1}$⁩
+
+10.F11 ⁦$\Gamma \fCenter \Subst{N}{M}{x} : !B_2$⁩
+
+10.F12 ⁦$\beta$⁩
+
+10.F13 ⁦$\delta_2$⁩
+
+10.F14 ⁦$\Gamma' \Sequent x:!B_1$⁩
+
+10.F15 ⁦$\delta_2$⁩
+
+10.F16 ⁦$\delta_3$⁩
+
+10.F17 ⁦$\Gamma \Sequent M:!B_1$⁩
+
+10.F18 ⁦$\Subst{\delta_2}{\delta_3}{x:!B_1}$⁩
+
+10.F19 ⁦$\Gamma \Sequent
+  \Subst{N}{M}{x} : !B_2$⁩
+
+11. İspat ve term arasındaki qatıy bağ ilerleme netije-sin ber-ir. Γ-ge göre A tipli N term-i normal emes ve M redex alt-term-in taşısa, uyğun tN3i ispat içinde Γ′ ⊢ M:B-de biten çevrim-qollanır alt-ispat bar. M öz reductum-u menen almaştırılıp N bir addım-da N′-ge qısqarğanda, aynı ispat çevrim-i Γ ⊢ N′:A ispat-in qur-ir. Demek her normal-emes iyi-tipli term başqa bir term-ge beta-qısqar-ir; bu özellik ilerleme dep atal-ir.
+
+11.F1 ⁦$\lambd$⁩
+
+11.F2 ⁦$N$⁩
+
+11.F3 ⁦$\lambd$⁩
+
+11.F4 ⁦$!A$⁩
+
+11.F5 ⁦$\Gamma$⁩
+
+11.F6 ⁦$M$⁩
+
+11.F7 ⁦$\delta$⁩
+
+11.F8 ⁦$\Gamma \Sequent N : !A$⁩
+
+11.F9 ⁦$\Gamma'
+\Sequent M: !B$⁩
+
+11.F10 ⁦$N \redone
+N'$⁩
+
+11.F11 ⁦$M$⁩
+
+11.F12 ⁦$\delta$⁩
+
+11.F13 ⁦$\Gamma \Sequent
+N' : !A$⁩
+
+11.F14 ⁦$\lambd$⁩
+
+11.F15 ⁦$\beta$⁩
+
+12. İlerleme menen tip-ni saqlaw birlikte şunu ber-ir: iyi-tipli, normal bolmağan term toqtap qal-mas; bir adım-da aynı tipli iyi-tipli term-ge qısqar-ir.
+
+12.F1 ⁦$\beta$⁩
+
+12.F2 ⁦$\lambd$⁩
+
+13. Okur içerik bölüg-i mında bit-ir.
+
+Tam formula qayta-yazım:
+⁦$\lambd$⁩
+⁦$N$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma \Sequent N
+: !A$⁩
+⁦$\beta$⁩
+⁦$\lambd$⁩
+⁦$\lambd$⁩
+⁦$\Gamma$⁩
+⁦$\beta$⁩
+⁦$N$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$N \redone N'$⁩
+⁦$N'$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$N$⁩
+⁦$\delta$⁩
+⁦$\Gamma
+  \Sequent N : !A$⁩
+⁦$M$⁩
+⁦$N$⁩
+⁦$\delta$⁩
+⁦$\delta_1$⁩
+⁦$\Gamma' \Sequent M : !B$⁩
+⁦$M$⁩
+⁦$\delta_1$⁩
+⁦$\delta_1$⁩
+⁦$\delta_1'$⁩
+⁦$\Gamma' \Sequent M'
+  : !B$⁩
+⁦$M'$⁩
+⁦$M$⁩
+⁦$\delta_1$⁩
+⁦$\delta$⁩
+⁦$\delta_1'$⁩
+⁦$\delta'$⁩
+⁦$\Gamma \Sequent N' : !A$⁩
+⁦$N'$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$M'$⁩
+⁦\[
+  \bottomAlignProof
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_1 : !B_1$
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_2 : !B_2$
+  \RightLabel{\Intro{\land}}
+  \BinaryInf$\Gamma \fCenter \pair{N_1}{N_2} : !B_1 \land !B_2$
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInf$\Gamma \fCenter \proj{i}{\pair{N_1}{N_2}} : !B_i$
+  \DisplayProof
+  \quad\redone\quad
+  \bottomAlignProof
+  \AxiomC{}
+  \Deduce$\Gamma \fCenter N_i : !B_i$
+  \DisplayProof
+  \]⁩
+⁦$\Gamma \fCenter N_1 : !B_1$⁩
+⁦$\Gamma \fCenter N_2 : !B_2$⁩
+⁦$\Gamma \fCenter \pair{N_1}{N_2} : !B_1 \land !B_2$⁩
+⁦$\Gamma \fCenter \proj{i}{\pair{N_1}{N_2}} : !B_i$⁩
+⁦$\Gamma \fCenter N_i : !B_i$⁩
+⁦$\delta_1'$⁩
+⁦$N_i$⁩
+⁦$\beta$⁩
+⁦$\proj{i}{\pair{N_1}{N_2}}$⁩
+⁦$\delta_1$⁩
+⁦\begin{multline*}
+  \bottomAlignProof
+  \AxiomC{$\delta_2$}
+  \Deduce$x: !B_1, \Gamma \fCenter N : !B_2$
+  \RightLabel{\Intro{\lif}}
+  \UnaryInf$\Gamma \fCenter \lambd[\typeof{x}{!B_1}][N] : !B_1 \lif !B_2$
+  \AxiomC{}
+  \RightLabel{$\delta_3$}
+  \Deduce$\Gamma \fCenter M : !B_1$
+  \RightLabel{\Elim{\lif}}
+  \BinaryInf$\Gamma \fCenter (\lambd[\typeof{x}{!B_1}][N] M) : !B_2$
+  \DisplayProof
+  \quad\redone\\
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta_3$}
+  \Deduce$\Gamma \fCenter M : !B_1$
+  \RightLabel{$\Subst{\delta_2}{\delta_3}{x:!B_1}$}
+  \Deduce$\Gamma \fCenter \Subst{N}{M}{x} : !B_2$
+  \DisplayProof
+  \end{multline*}⁩
+⁦$\delta_2$⁩
+⁦$x: !B_1, \Gamma \fCenter N : !B_2$⁩
+⁦$\Gamma \fCenter \lambd[\typeof{x}{!B_1}][N] : !B_1 \lif !B_2$⁩
+⁦$\delta_3$⁩
+⁦$\Gamma \fCenter M : !B_1$⁩
+⁦$\Gamma \fCenter (\lambd[\typeof{x}{!B_1}][N] M) : !B_2$⁩
+⁦$\delta_3$⁩
+⁦$\Gamma \fCenter M : !B_1$⁩
+⁦$\Subst{\delta_2}{\delta_3}{x:!B_1}$⁩
+⁦$\Gamma \fCenter \Subst{N}{M}{x} : !B_2$⁩
+⁦$\beta$⁩
+⁦$\delta_2$⁩
+⁦$\Gamma' \Sequent x:!B_1$⁩
+⁦$\delta_2$⁩
+⁦$\delta_3$⁩
+⁦$\Gamma \Sequent M:!B_1$⁩
+⁦$\Subst{\delta_2}{\delta_3}{x:!B_1}$⁩
+⁦$\Gamma \Sequent
+  \Subst{N}{M}{x} : !B_2$⁩
+⁦$\lambd$⁩
+⁦$N$⁩
+⁦$\lambd$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$M$⁩
+⁦$\delta$⁩
+⁦$\Gamma \Sequent N : !A$⁩
+⁦$\Gamma'
+\Sequent M: !B$⁩
+⁦$N \redone
+N'$⁩
+⁦$M$⁩
+⁦$\delta$⁩
+⁦$\Gamma \Sequent
+N' : !A$⁩
+⁦$\lambd$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\lambd$⁩

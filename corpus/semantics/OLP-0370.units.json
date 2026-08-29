@@ -1,0 +1,2501 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0370",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+    "source_sha256": "635fa15a31a4f9ed77ee7c619860dc410d99f27663fba33f84dbadb4f602e041",
+    "source_bytes": 3019,
+    "manifest_source_lines": 79,
+    "numbered_source_span": "1-78; source has terminal CRLF and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+    "turkish_sha256": "d6e99416f2ea103db074c6e25f01972219c1e61a8c0f948530e3bf8a0119b48f",
+    "turkish_bytes": 2947,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0370-U01",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LAMBDA.BETA_REDUCTION"
+      ],
+      "semantic_core": "Open the beta-reduction Church--Rosser transfer section.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: lambda-calculus\r\n% Chapter: church-rosser\r\n% Section: beta-reduction\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{lam}{cr}{b}\r\n\r\n\\olsection{$\\beta$-reduction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{lam}{cr}{b}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "beta"
+                ]
+              },
+              "literal": "\\olsection{$\\beta$-reduction}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 11,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0370-U02",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:12-21",
+      "discourse_role": "one-step beta embeds in parallel beta",
+      "concepts": [
+        "LAMBDA.BETA_CONTRACTION",
+        "LAMBDA.PARALLEL_BETA_REDUCTION",
+        "LEMMA",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "State that one beta contraction is a parallel beta step, but record that the proof treats only a root redex and that the claim is false against the frozen imported parallel-abstraction rule.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-21",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:one-par}\r\n  If $M \\bredone M'$, then $M \\bredpar M'$.\r\n\\end{lem}\r\n\\begin{proof} If $M \\bredone M'$, then $M$ is\r\n    $(\\lambd[x][N])Q$, $M'$ is $\\Subst{N}{Q}{x}$, for some\r\n    $x$, $N$, and~$Q$. Since $N \\bredpar N$ and $Q \\bredpar Q$ by\r\n    \\olref[pb]{thm:refl}, we immediately have $(\\lambd[x][N])Q\r\n    \\bredpar \\Subst{N}{Q}{x}$ by \\olref[pb]{defn:bredpar}\\olref[pb]{defn:bredpar4}.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:one-par}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "bredone",
+                  "bredpar"
+                ]
+              },
+              "literal": "  If $M \\bredone M'$, then $M \\bredpar M'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "begin",
+                  "bredone"
+                ]
+              },
+              "literal": "\\begin{proof} If $M \\bredone M'$, then $M$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "lambd",
+                  "Subst"
+                ]
+              },
+              "literal": "    $(\\lambd[x][N])Q$, $M'$ is $\\Subst{N}{Q}{x}$, for some"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "bredpar"
+                ]
+              },
+              "literal": "    $x$, $N$, and~$Q$. Since $N \\bredpar N$ and $Q \\bredpar Q$ by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "olref",
+                  "lambd"
+                ]
+              },
+              "literal": "    \\olref[pb]{thm:refl}, we immediately have $(\\lambd[x][N])Q"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "bredpar",
+                  "Subst",
+                  "olref"
+                ]
+              },
+              "literal": "    \\bredpar \\Subst{N}{Q}{x}$ by \\olref[pb]{defn:bredpar}\\olref[pb]{defn:bredpar4}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bredone M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bredpar M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bredone M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][N])Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{N}{Q}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bredpar N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bredpar Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "19-20",
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][N])Q\r\n    \\bredpar \\Subst{N}{Q}{x}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U03",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:22-25",
+      "discourse_role": "parallel beta embeds in beta reduction",
+      "concepts": [
+        "LAMBDA.PARALLEL_BETA_REDUCTION",
+        "LAMBDA.BETA_REDUCTION",
+        "LEMMA"
+      ],
+      "semantic_core": "State that every parallel beta step is a multi-step beta reduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "22-25",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:par-red}\r\n  If $M \\bredpar M'$, then $M \\bred M'$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:par-red}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "bredpar",
+                  "bred"
+                ]
+              },
+              "literal": "  If $M \\bredpar M'$, then $M \\bred M'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bredpar M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bred M'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0370-U04",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:26-35",
+      "discourse_role": "embedding proof variable and abstraction cases",
+      "concepts": [
+        "PROOF.INDUCTION",
+        "LAMBDA.ABSTRACTION",
+        "LAMBDA.BETA_REDUCTION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Begin induction, handle variables, and lift body reduction under abstraction, while the frozen proof misstates the cited abstraction premise.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "26-35",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof} By induction on the !!{derivation} of $M \\bredpar M'$.\r\n  \\begin{enumerate}\r\n  \\item The last rule is \\olref[pb]{defn:bredpar1}: Then $M$ and $M'$\r\n    are just $x$, and $x \\bred x$.\r\n  \\item The last rule is \\olref[pb]{defn:bredpar2}: $M$ is \r\n    $\\lambd[x][N]$ and $M'$ is $\\lambd[x][N']$ for some $x$, $N$, $N'$, where\r\n    $N \\bredpar N'$. By induction hypothesis we have $N \\bred N'$. Then\r\n    $\\lambd[x][N] \\bred \\lambd[x][N']$ (by the same series of\r\n    $\\bredone$ contractions as $N \\bred N'$)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "begin",
+                  "bredpar"
+                ]
+              },
+              "literal": "\\begin{proof} By induction on the !!{derivation} of $M \\bredpar M'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "item",
+                  "olref"
+                ]
+              },
+              "literal": "  \\item The last rule is \\olref[pb]{defn:bredpar1}: Then $M$ and $M'$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "    are just $x$, and $x \\bred x$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "item",
+                  "olref"
+                ]
+              },
+              "literal": "  \\item The last rule is \\olref[pb]{defn:bredpar2}: $M$ is "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "    $\\lambd[x][N]$ and $M'$ is $\\lambd[x][N']$ for some $x$, $N$, $N'$, where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "bredpar",
+                  "bred"
+                ]
+              },
+              "literal": "    $N \\bredpar N'$. By induction hypothesis we have $N \\bred N'$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "lambd",
+                  "bred"
+                ]
+              },
+              "literal": "    $\\lambd[x][N] \\bred \\lambd[x][N']$ (by the same series of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "bredone",
+                  "bred"
+                ]
+              },
+              "literal": "    $\\bredone$ contractions as $N \\bred N'$)."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bredpar M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\bred x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][N]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][N']$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bredpar N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bred N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][N] \\bred \\lambd[x][N']$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bredone$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bred N'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U05",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:36-49",
+      "discourse_role": "embedding proof application and contraction cases",
+      "concepts": [
+        "PROOF.INDUCTION",
+        "LAMBDA.APPLICATION",
+        "LAMBDA.BETA_CONTRACTION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Sequentialize parallel reductions in both application components and finish a parallel root contraction with one beta contraction; isolate the duplicated metavariable.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-49",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "  \\item The last rule is \\olref[pb]{defn:bredpar3}: $M$ is \r\n    $PQ$ and $M'$ is $P'Q'$ for some $P$, $Q$, $P'$, $Q'$, where $P \\bredpar P'$\r\n    and $Q \\bredpar Q'$. By induction hypothesis we have $P \\bred P'$ and $Q \\bred\r\n    Q'$.  So $PQ \\bred P'Q'$ by the reduction sequence $P \\bred P'$ followed\r\n    by the reduction $Q \\bred Q'$.\r\n  \\item The last rule is \\olref[pb]{defn:bredpar4}: $M$ is\r\n    $(\\lambd[x][N])Q$ and $M'$ is  $\\Subst{N'}{Q'}{x}$ for some $x$,\r\n    $N$, $M'$, $Q$, $Q'$, where $N \\bredpar N'$ and $Q \\bredpar Q'$.\r\n    By induction hypothesis we get $Q \\bred Q'$ and $N \\bred N'$. So\r\n    $(\\lambd[x][N])Q \\bred \\Subst{N'}{Q'}{x}$ by $N \\bred N'$ followed\r\n    by $Q \\bred Q'$ and finally contraction of $(\\lambd[x][N'])Q'$ to\r\n    $\\Subst{N'}{Q'}{x}$.\r\n  \\end{enumerate}\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "item",
+                  "olref"
+                ]
+              },
+              "literal": "  \\item The last rule is \\olref[pb]{defn:bredpar3}: $M$ is "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "bredpar"
+                ]
+              },
+              "literal": "    $PQ$ and $M'$ is $P'Q'$ for some $P$, $Q$, $P'$, $Q'$, where $P \\bredpar P'$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "bredpar",
+                  "bred"
+                ]
+              },
+              "literal": "    and $Q \\bredpar Q'$. By induction hypothesis we have $P \\bred P'$ and $Q \\bred"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "    Q'$.  So $PQ \\bred P'Q'$ by the reduction sequence $P \\bred P'$ followed"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "    by the reduction $Q \\bred Q'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "item",
+                  "olref"
+                ]
+              },
+              "literal": "  \\item The last rule is \\olref[pb]{defn:bredpar4}: $M$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "lambd",
+                  "Subst"
+                ]
+              },
+              "literal": "    $(\\lambd[x][N])Q$ and $M'$ is  $\\Subst{N'}{Q'}{x}$ for some $x$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "bredpar"
+                ]
+              },
+              "literal": "    $N$, $M'$, $Q$, $Q'$, where $N \\bredpar N'$ and $Q \\bredpar Q'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "    By induction hypothesis we get $Q \\bred Q'$ and $N \\bred N'$. So"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "lambd",
+                  "bred",
+                  "Subst"
+                ]
+              },
+              "literal": "    $(\\lambd[x][N])Q \\bred \\Subst{N'}{Q'}{x}$ by $N \\bred N'$ followed"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "bred",
+                  "lambd"
+                ]
+              },
+              "literal": "    by $Q \\bred Q'$ and finally contraction of $(\\lambd[x][N'])Q'$ to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Subst"
+                ]
+              },
+              "literal": "    $\\Subst{N'}{Q'}{x}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$PQ$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$P'Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$P'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$P \\bredpar P'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bredpar Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$P \\bred P'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "38-39",
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bred\r\n    Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$PQ \\bred P'Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$P \\bred P'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bred Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][N])Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{N'}{Q'}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$Q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bredpar N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bredpar Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bred Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bred N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][N])Q \\bred \\Subst{N'}{Q'}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$N \\bred N'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$Q \\bred Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[x][N'])Q'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{N'}{Q'}{x}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U06",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:50-53",
+      "discourse_role": "closure characterization lemma",
+      "concepts": [
+        "RELATION.TRANSITIVE_CLOSURE",
+        "LAMBDA.BETA_REDUCTION",
+        "LEMMA"
+      ],
+      "semantic_core": "State that beta reduction is the least transitive relation containing parallel beta reduction under the intended repaired definition; against the frozen imported rule the converse containment fails.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "50-53",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:str}\r\n  $\\bred$ is the smallest transitive relation containing $\\bredpar$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:str}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "bred",
+                  "bredpar"
+                ]
+              },
+              "literal": "  $\\bred$ is the smallest transitive relation containing $\\bredpar$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bredpar$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "The characterization is valid only after repairing the imported parallel abstraction premise and then proving all contextual one-step embedding cases."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U07",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:54-63",
+      "discourse_role": "closure proof beta-to-transitive inclusion",
+      "concepts": [
+        "PROOF.SET_INCLUSION",
+        "RELATION.TRANSITIVE_CLOSURE",
+        "LAMBDA.BETA_REDUCTION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Attempt to replace each beta-contraction step by a parallel step for one containment, retaining a grammar error and the invalid dependence on the frozen one-step embedding claim.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-63",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  Let $\\xred$ be the smallest transitive relation containing\r\n  $\\bredpar$.\r\n\r\n  $\\bred \\subseteq \\xred$: Suppose $M \\bred M'$, i.e., $M \\ident M_1\r\n  \\bredone \\dots \\bredone M_k \\ident M'$. By \\olref{lem:one-par}, $M\r\n  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$. Since is $\\xred$\r\n  contains $\\bredpar$ and is transitive, $M \\xred M'$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "xred"
+                ]
+              },
+              "literal": "  Let $\\xred$ be the smallest transitive relation containing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "bredpar"
+                ]
+              },
+              "literal": "  $\\bredpar$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "bred",
+                  "subseteq",
+                  "xred",
+                  "ident"
+                ]
+              },
+              "literal": "  $\\bred \\subseteq \\xred$: Suppose $M \\bred M'$, i.e., $M \\ident M_1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "bredone",
+                  "dots",
+                  "ident",
+                  "olref"
+                ]
+              },
+              "literal": "  \\bredone \\dots \\bredone M_k \\ident M'$. By \\olref{lem:one-par}, $M"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "ident",
+                  "bredpar",
+                  "dots",
+                  "xred"
+                ]
+              },
+              "literal": "  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$. Since is $\\xred$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "bredpar",
+                  "xred"
+                ]
+              },
+              "literal": "  contains $\\bredpar$ and is transitive, $M \\xred M'$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\xred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bredpar$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bred \\subseteq \\xred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\bred M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": "59-60",
+                "delimiter": "inline"
+              },
+              "literal": "$M \\ident M_1\r\n  \\bredone \\dots \\bredone M_k \\ident M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": "60-61",
+                "delimiter": "inline"
+              },
+              "literal": "$M\r\n  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\xred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bredpar$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\xred M'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0370-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "The inclusion uses OLP0370-U02, which is false against the frozen imported parallel relation."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U08",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:64-68",
+      "discourse_role": "closure proof transitive-to-beta inclusion",
+      "concepts": [
+        "PROOF.SET_INCLUSION",
+        "RELATION.TRANSITIVE_CLOSURE",
+        "LAMBDA.BETA_REDUCTION"
+      ],
+      "semantic_core": "Replace parallel steps by beta reductions and use transitivity for the converse inclusion.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "64-68",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "  $\\xred \\subseteq \\bred$: Suppose $M \\xred M'$, i.e., $M\r\n  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$. By \\olref{lem:par-red}, $M \\ident M_1\r\n  \\bred \\dots \\bred M_k \\ident M'$. Since $\\bred$ is transitive, $M\r\n  \\bred M'$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "xred",
+                  "subseteq",
+                  "bred"
+                ]
+              },
+              "literal": "  $\\xred \\subseteq \\bred$: Suppose $M \\xred M'$, i.e., $M"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "ident",
+                  "bredpar",
+                  "dots",
+                  "olref"
+                ]
+              },
+              "literal": "  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$. By \\olref{lem:par-red}, $M \\ident M_1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "bred",
+                  "dots",
+                  "ident"
+                ]
+              },
+              "literal": "  \\bred \\dots \\bred M_k \\ident M'$. Since $\\bred$ is transitive, $M"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "  \\bred M'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\xred \\subseteq \\bred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$M \\xred M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": "64-65",
+                "delimiter": "inline"
+              },
+              "literal": "$M\r\n  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": "65-66",
+                "delimiter": "inline"
+              },
+              "literal": "$M \\ident M_1\r\n  \\bred \\dots \\bred M_k \\ident M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bred$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": "66-67",
+                "delimiter": "inline"
+              },
+              "literal": "$M\r\n  \\bred M'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0370-U09",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:69-76",
+      "discourse_role": "beta Church--Rosser theorem",
+      "concepts": [
+        "THEOREM.CHURCH_ROSSER",
+        "LAMBDA.BETA_REDUCTION",
+        "PROOF.COROLLARY"
+      ],
+      "semantic_core": "Transfer Church--Rosser from parallel beta reduction through the closure characterization under the intended repaired import; the frozen imported rule invalidates the cited proof chain.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-76",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\\ollabel{thm:cr}\r\n  $\\bred$ satisfies the Church--Rosser property.\r\n\\end{thm}\r\n\r\n\\begin{proof}\r\n  Immediate from \\olref[dap]{thm:str}, \\olref[pb]{thm:cr}, and \\olref{lem:str}.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{thm}\\ollabel{thm:cr}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "bred"
+                ]
+              },
+              "literal": "  $\\bred$ satisfies the Church--Rosser property."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Immediate from \\olref[dap]{thm:str}, \\olref[pb]{thm:cr}, and \\olref{lem:str}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0370.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\bred$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0370-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "The beta Church--Rosser theorem is standard, but this printed transfer proof depends on a closure characterization that fails against the frozen imported relation."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0370-U10",
+      "source_locator": "content/lambda-calculus/church-rosser/beta-reduction.tex:77-78",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the beta-reduction section.",
+      "segments": [
+        {
+          "segment_id": "OLP0370-U10-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0370.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "77-78",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0370.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 10 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-78",
+    "formula_replay": "84 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "61 ordered structural lines retain all source command-bearing lines; exact active environments, imports, labels, references, citations, comments, branch controls, assets, and document boundaries are inventoried",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "4 theorem/proof dispositions recorded without upgrading exercises, incomplete inductions, delegated proofs, or conditional corollaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1|enumerate:1|lem:3|proof:4|thm:1",
+      "import_count": 0,
+      "label_count": 4,
+      "reference_count": 12,
+      "citation_count": 0,
+      "math_segment_count": 84,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "lem",
+          "literal": "\\begin{lem}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 15,
+          "event": "end",
+          "name": "lem",
+          "literal": "\\end{lem}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 16,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 21,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 23,
+          "event": "begin",
+          "name": "lem",
+          "literal": "\\begin{lem}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 25,
+          "event": "end",
+          "name": "lem",
+          "literal": "\\end{lem}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 27,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 28,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 48,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 49,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 51,
+          "event": "begin",
+          "name": "lem",
+          "literal": "\\begin{lem}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 53,
+          "event": "end",
+          "name": "lem",
+          "literal": "\\end{lem}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 55,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 68,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 70,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 72,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 74,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 76,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 78,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 13,
+          "literal": "\\ollabel{lem:one-par}",
+          "line_literal": "\\begin{lem}\\ollabel{lem:one-par}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 23,
+          "literal": "\\ollabel{lem:par-red}",
+          "line_literal": "\\begin{lem}\\ollabel{lem:par-red}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 51,
+          "literal": "\\ollabel{lem:str}",
+          "line_literal": "\\begin{lem}\\ollabel{lem:str}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 70,
+          "literal": "\\ollabel{thm:cr}",
+          "line_literal": "\\begin{thm}\\ollabel{thm:cr}"
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 19,
+          "literal": "\\olref[pb]{thm:refl}",
+          "line_literal": "    \\olref[pb]{thm:refl}, we immediately have $(\\lambd[x][N])Q"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 20,
+          "literal": "\\olref[pb]{defn:bredpar}",
+          "line_literal": "    \\bredpar \\Subst{N}{Q}{x}$ by \\olref[pb]{defn:bredpar}\\olref[pb]{defn:bredpar4}."
+        },
+        {
+          "occurrence": 3,
+          "source_line": 20,
+          "literal": "\\olref[pb]{defn:bredpar4}",
+          "line_literal": "    \\bredpar \\Subst{N}{Q}{x}$ by \\olref[pb]{defn:bredpar}\\olref[pb]{defn:bredpar4}."
+        },
+        {
+          "occurrence": 4,
+          "source_line": 29,
+          "literal": "\\olref[pb]{defn:bredpar1}",
+          "line_literal": "  \\item The last rule is \\olref[pb]{defn:bredpar1}: Then $M$ and $M'$"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 31,
+          "literal": "\\olref[pb]{defn:bredpar2}",
+          "line_literal": "  \\item The last rule is \\olref[pb]{defn:bredpar2}: $M$ is "
+        },
+        {
+          "occurrence": 6,
+          "source_line": 36,
+          "literal": "\\olref[pb]{defn:bredpar3}",
+          "line_literal": "  \\item The last rule is \\olref[pb]{defn:bredpar3}: $M$ is "
+        },
+        {
+          "occurrence": 7,
+          "source_line": 41,
+          "literal": "\\olref[pb]{defn:bredpar4}",
+          "line_literal": "  \\item The last rule is \\olref[pb]{defn:bredpar4}: $M$ is"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 60,
+          "literal": "\\olref{lem:one-par}",
+          "line_literal": "  \\bredone \\dots \\bredone M_k \\ident M'$. By \\olref{lem:one-par}, $M"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 65,
+          "literal": "\\olref{lem:par-red}",
+          "line_literal": "  \\ident M_1 \\bredpar \\dots \\bredpar M_k \\ident M'$. By \\olref{lem:par-red}, $M \\ident M_1"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 75,
+          "literal": "\\olref[dap]{thm:str}",
+          "line_literal": "  Immediate from \\olref[dap]{thm:str}, \\olref[pb]{thm:cr}, and \\olref{lem:str}."
+        },
+        {
+          "occurrence": 11,
+          "source_line": 75,
+          "literal": "\\olref[pb]{thm:cr}",
+          "line_literal": "  Immediate from \\olref[dap]{thm:str}, \\olref[pb]{thm:cr}, and \\olref{lem:str}."
+        },
+        {
+          "occurrence": 12,
+          "source_line": 75,
+          "literal": "\\olref{lem:str}",
+          "line_literal": "  Immediate from \\olref[dap]{thm:str}, \\olref[pb]{thm:cr}, and \\olref{lem:str}."
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: lambda-calculus"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: church-rosser"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: beta-reduction"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 61,
+      "ordered_math_segment_count": 84
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0370-P01",
+      "claim": "Every beta contraction is a parallel beta step",
+      "status": "claim_false_against_frozen_import_and_proof_root_only",
+      "source_lines": "13-21",
+      "disposition": "The proof treats only the root-redex case; moreover, the frozen imported abstraction rule makes parallel reduction nonreflexive on abstractions, so some contextual beta contractions are not parallel steps until that import is repaired."
+    },
+    {
+      "claim_id": "OLP0370-P02",
+      "claim": "Every parallel beta step is a beta reduction",
+      "status": "proof_present_after_rule_repair",
+      "source_lines": "23-49",
+      "disposition": "The four structural cases sequentialize parallel work, but the proof assumes the intended repaired abstraction premise and contains one ledgered metavariable typo."
+    },
+    {
+      "claim_id": "OLP0370-P03",
+      "claim": "Beta reduction is the least transitive relation containing parallel beta reduction",
+      "status": "conditional_on_import_repair",
+      "source_lines": "51-68",
+      "disposition": "Both inclusions follow only after the imported parallel abstraction rule is repaired and the contextual embedding lemma is actually proved; against frozen bytes the characterization is false."
+    },
+    {
+      "claim_id": "OLP0370-P04",
+      "claim": "Beta reduction satisfies Church--Rosser",
+      "status": "conditional_corollary",
+      "source_lines": "70-76",
+      "disposition": "The cited transfer is valid only once the imported parallel relation, its confluence proof, and the closure characterization are repaired and established; the theorem is not proved by the frozen chain."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0370-SRC-01",
+      "status": "claim_false_against_frozen_import_and_proof_omits_contextual_cases",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "16-20"
+      },
+      "original": "If M bredone M', then M is (lambda x.N)Q and M' is Subst(N,Q,x).",
+      "rationale": "Earlier beta contraction is the compatible closure of the root rule, so a one-step contraction may occur inside an abstraction or application component. The proof treats only a root redex. Worse, the frozen imported parallel abstraction rule uses a one-step beta premise and makes parallel reduction nonreflexive on abstractions, so contextual beta contractions with an unchanged abstraction sibling need not be parallel steps.",
+      "independent_replay": "Turkish lines 16-20 retain the same root-only argument.",
+      "smallest_correction": "first repair OLP-0369 rule 2 to recurse on parallel reduction; then prove the lemma by induction on compatible beta contraction, using parallel abstraction and application rules for contextual cases and rule 4 at the root",
+      "semantic_effect": "Against the frozen imported relation the lemma is false, so the later closure characterization and transfer proof do not follow. Under the intended repaired relation the lemma is true but the printed root-only proof remains incomplete.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "16-20",
+        "status": "same_proof_gap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0370-SRC-02",
+      "status": "proof_misstates_cited_rule_premise",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "31-35"
+      },
+      "original": "The last rule is defn:bredpar2 ... where N bredpar N'.",
+      "rationale": "The frozen definition in OLP-0369 actually prints a one-step beta-arrow premise, whereas this induction case assumes the intended parallel premise.",
+      "independent_replay": "Turkish OLP-0369 lines 21-22 repairs the rule, and Turkish OLP-0370 lines 31-35 is consequently consistent.",
+      "smallest_correction": "repair OLP-0369 rule 2 to use N bredpar N'; then retain this induction case",
+      "semantic_effect": "The cross-file proof does not replay the frozen inductive definition as printed.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "31-35",
+        "status": "corrected_consistently_across_independent_translation"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0370-SRC-03",
+      "status": "metavariable_declaration_corruption",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "41-47"
+      },
+      "original": "for some $x$, $N$, $M'$, $Q$, $Q'$",
+      "rationale": "The case already uses M' as the reduct and subsequently requires N'; the list duplicates M' and omits N'.",
+      "independent_replay": "Turkish lines 40-46 independently quantify x,N,N',Q,Q'.",
+      "smallest_correction": "replace the listed M' by N'",
+      "semantic_effect": "The intended contraction case remains inferable, but one metavariable used in its premise and contractum is formally undeclared.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "40-46",
+        "status": "corrected_in_independent_translation"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0370-SRC-04",
+      "status": "copy_edit_corruption",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "59-62"
+      },
+      "original": "Since is $\\\\xred$ contains $\\\\bredpar$ and is transitive",
+      "rationale": "The phrase contains a misplaced copula.",
+      "independent_replay": "Turkish lines 57-61 state the inclusion and transitivity premise grammatically.",
+      "smallest_correction": "write Since $\\\\xred$ contains $\\\\bredpar$ and is transitive",
+      "semantic_effect": "Editorial corruption only; the inclusion argument is otherwise clear.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "57-61",
+        "status": "corrected_in_independent_translation"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0370-SRC-05",
+      "status": "closure_and_transfer_chain_depends_on_broken_import",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "50-76"
+      },
+      "original": "$\\bred$ is the smallest transitive relation containing $\\bredpar$.",
+      "rationale": "The frozen OLP-0369 abstraction rule makes parallel reduction nonreflexive on abstractions. Consequently not every compatible beta contraction is a parallel step, so beta reduction is not the transitive closure of that frozen relation and the cited Church--Rosser transfer chain is invalid as printed.",
+      "independent_replay": "The Turkish OLP-0369 witness repairs the abstraction premise, so its OLP-0370 closure argument follows the intended relation; it remains non-authoritative evidence.",
+      "smallest_correction": "repair OLP-0369 rule 2, prove the full contextual embedding lemma, and then retain the closure and Church--Rosser transfer arguments",
+      "semantic_effect": "The closure lemma is false against the frozen imported bytes, and the final theorem is not established by the cited proof even though beta Church--Rosser is independently standard.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/church-rosser/beta-reduction.tex",
+        "lines": "49-74",
+        "status": "proof_chain_uses_independently_repaired_import"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,1694 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0415",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex",
+    "source_sha256": "23df39bee4d4509f5b47252de718b4d838a2c05d92e7de008104b0bb5daa6a4f",
+    "source_bytes": 2992,
+    "manifest_source_lines": 79,
+    "numbered_source_span": "1-78; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/normal-modal-logic/syntax-and-semantics/modal-validity.tex",
+    "turkish_sha256": "581f38a0f1e16c354b295e7beaf0d8504c1fe7909d30aed8dd5758ecbbe8be66",
+    "turkish_bytes": 3195,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0415-U01",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "VALIDITY.MODAL"
+      ],
+      "semantic_core": "Open modal validity.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: normal-modal-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: modal-validity\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{nml}{syn}{val}\r\n\r\n\\olsection{Validity}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{nml}{syn}{val}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Validity}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U02",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:12-33",
+      "discourse_role": "validity motivation and frame relativity",
+      "concepts": [
+        "VALIDITY.MODAL",
+        "MODEL.CLASS",
+        "FRAME.REFLEXIVE",
+        "MODAL_SCHEMA"
+      ],
+      "semantic_core": "Motivate validity across all relational models and validity relative to a class of models, contrasting arbitrary and reflexive frames.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-33",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{explain}\r\n  !!^{formula}s that are true in all models, i.e., true at every world\r\n  in every model, are particularly interesting. They represent those\r\n  modal propositions which are true regardless of how $\\Box$ and\r\n  $\\Diamond$ are interpreted, as long as the interpretation is\r\n  ``normal'' in the sense that it is generated by some accessibility\r\n  relation on possible worlds. We call such !!{formula}s\r\n  \\emph{valid}. For instance, $\\Box(p \\land q) \\lif \\Box p$ is\r\n  valid. Some !!{formula}s one might expect to be valid on the basis\r\n  of the alethic interpretation of $\\Box$, such as $\\Box p \\lif p$,\r\n  are not valid, however.  Part of the interest of relational models\r\n  is that different interpretations of $\\Box$ and $\\Diamond$ can be\r\n  captured by different kinds of accessibility relations. This\r\n  suggests that we should define validity not just relative to\r\n  \\emph{all} models, but relative to all models \\emph{of a certain\r\n    kind}. It will turn out, e.g., that $\\Box p \\lif p$ is true in all\r\n  models where every world is accessible from itself, i.e., $R$ is\r\n  reflexive. Defining validity relative to classes of models enables\r\n  us to formulate this succinctly: $\\Box p \\lif p$ is valid in the\r\n  class of reflexive models.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Box"
+                ]
+              },
+              "literal": "  modal propositions which are true regardless of how $\\Box$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Diamond"
+                ]
+              },
+              "literal": "  $\\Diamond$ are interpreted, as long as the interpretation is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "emph",
+                  "Box",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "  \\emph{valid}. For instance, $\\Box(p \\land q) \\lif \\Box p$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Box",
+                  "lif"
+                ]
+              },
+              "literal": "  of the alethic interpretation of $\\Box$, such as $\\Box p \\lif p$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Box",
+                  "Diamond"
+                ]
+              },
+              "literal": "  is that different interpretations of $\\Box$ and $\\Diamond$ can be"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  \\emph{all} models, but relative to all models \\emph{of a certain"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "Box",
+                  "lif"
+                ]
+              },
+              "literal": "    kind}. It will turn out, e.g., that $\\Box p \\lif p$ is true in all"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Box",
+                  "lif"
+                ]
+              },
+              "literal": "  us to formulate this succinctly: $\\Box p \\lif p$ is valid in the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box(p \\land q) \\lif \\Box p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box p \\lif p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box p \\lif p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box p \\lif p$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U03",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:34-42",
+      "discourse_role": "validity definition",
+      "concepts": [
+        "VALIDITY.MODAL",
+        "MODEL.CLASS",
+        "ENTAILMENT"
+      ],
+      "semantic_core": "Define validity in a model class and introduce the class-relative and unrestricted entailment notations.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "34-42",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{defn}\r\n  !!^a{formula}~$!A$ is \\emph{valid} in a class $\\mClass{C}$ of\r\n  models if it is true in every model in~$\\mClass{C}$ (i.e., true at\r\n  every world in every model in~$\\mClass{C}$). If $!A$ is valid\r\n  in~$\\mClass{C}$, we write $\\mClass{C} \\Entails !A$, and we\r\n  write $\\Entails !A$ if $!A$ is valid in the class of\r\n  \\emph{all} models.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "emph",
+                  "mClass"
+                ]
+              },
+              "literal": "  !!^a{formula}~$!A$ is \\emph{valid} in a class $\\mClass{C}$ of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "mClass"
+                ]
+              },
+              "literal": "  models if it is true in every model in~$\\mClass{C}$ (i.e., true at"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "mClass"
+                ]
+              },
+              "literal": "  every world in every model in~$\\mClass{C}$). If $!A$ is valid"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "mClass",
+                  "Entails"
+                ]
+              },
+              "literal": "  in~$\\mClass{C}$, we write $\\mClass{C} \\Entails !A$, and we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Entails"
+                ]
+              },
+              "literal": "  write $\\Entails !A$ if $!A$ is valid in the class of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  \\emph{all} models."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C} \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U04",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:43-47",
+      "discourse_role": "subclass preservation proposition",
+      "concepts": [
+        "VALIDITY.MONOTONICITY",
+        "MODEL.SUBCLASS",
+        "PROPOSITION"
+      ],
+      "semantic_core": "State that validity in a model class is inherited by every subclass.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "43-47",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{prop}\\ollabel{prop:subset-class}\r\n  If $!A$ is valid in $\\mClass{C}$ it is also valid in each class\r\n  $\\mClass{C}' \\subseteq \\mClass{C}$.\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:subset-class}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "mClass"
+                ]
+              },
+              "literal": "  If $!A$ is valid in $\\mClass{C}$ it is also valid in each class"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "mClass",
+                  "subseteq"
+                ]
+              },
+              "literal": "  $\\mClass{C}' \\subseteq \\mClass{C}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}' \\subseteq \\mClass{C}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U05",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:48-59",
+      "discourse_role": "necessitation proposition and proof",
+      "concepts": [
+        "RULE.NECESSITATION",
+        "VALIDITY.MODAL",
+        "PROOF"
+      ],
+      "semantic_core": "Prove that validity of A entails validity of box A by arbitrary model, world, and accessible-world reasoning.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "48-59",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{prop}\\ollabel{prop:Nec-rule}\r\n  If $!A$ is valid, then so is $\\Box!A$. \r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  Assume $\\Entails !A$. To show $\\Entails \\Box!A$ let $\\mModel{M} =\r\n  \\tuple{W, R, V}$ be a model and $w \\in W$. If $Rww'$ then\r\n  $\\mSat{M}{!A}[w']$, since $!A$ is valid, and so also\r\n  $\\mSat{M}{\\Box!A}[w]$. Since $\\mModel{M}$ and $w$ were\r\n  arbitrary, $\\Entails \\Box!A$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:Nec-rule}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "Box"
+                ]
+              },
+              "literal": "  If $!A$ is valid, then so is $\\Box!A$. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Entails",
+                  "Box",
+                  "mModel"
+                ]
+              },
+              "literal": "  Assume $\\Entails !A$. To show $\\Entails \\Box!A$ let $\\mModel{M} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "tuple",
+                  "in"
+                ]
+              },
+              "literal": "  \\tuple{W, R, V}$ be a model and $w \\in W$. If $Rww'$ then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "mSat"
+                ]
+              },
+              "literal": "  $\\mSat{M}{!A}[w']$, since $!A$ is valid, and so also"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "mSat",
+                  "Box",
+                  "mModel"
+                ]
+              },
+              "literal": "  $\\mSat{M}{\\Box!A}[w]$. Since $\\mModel{M}$ and $w$ were"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Entails",
+                  "Box"
+                ]
+              },
+              "literal": "  arbitrary, $\\Entails \\Box!A$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails \\Box!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": "54-55",
+                "delimiter": "inline"
+              },
+              "literal": "$\\mModel{M} =\r\n  \\tuple{W, R, V}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$w \\in W$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$Rww'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mSat{M}{!A}[w']$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mSat{M}{\\Box!A}[w]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mModel{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails \\Box!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U06",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:60-68",
+      "discourse_role": "unrestricted-validity problem",
+      "concepts": [
+        "EXERCISE",
+        "VALIDITY.MODAL",
+        "MODAL_OPERATOR.BOX"
+      ],
+      "semantic_core": "Ask for validity proofs of three boxed propositional schemas.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "60-68",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Show that the following are valid:\r\n  \\begin{enumerate}\r\n  \\item $\\Box p \\lif \\Box (q \\lif p)$;\r\n  \\item $\\Box \\lnot \\lfalse$;\r\n  \\item $\\Box p \\lif (\\Box q \\lif \\Box p)$.\r\n  \\end{enumerate}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "item",
+                  "Box",
+                  "lif"
+                ]
+              },
+              "literal": "  \\item $\\Box p \\lif \\Box (q \\lif p)$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "item",
+                  "Box",
+                  "lnot",
+                  "lfalse"
+                ]
+              },
+              "literal": "  \\item $\\Box \\lnot \\lfalse$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "item",
+                  "Box",
+                  "lif"
+                ]
+              },
+              "literal": "  \\item $\\Box p \\lif (\\Box q \\lif \\Box p)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box p \\lif \\Box (q \\lif p)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box \\lnot \\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box p \\lif (\\Box q \\lif \\Box p)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U07",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:69-76",
+      "discourse_role": "restricted-class validity problem",
+      "concepts": [
+        "EXERCISE",
+        "VALIDITY.RELATIVE",
+        "FRAME.SINGLETON",
+        "FRAME.EMPTY_RELATION"
+      ],
+      "semantic_core": "Ask for formulas valid on singleton-world models and on models with an empty accessibility relation.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U07-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-76",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Show that $!A \\lif \\Box!A$ is valid in the class $\\mClass{C}$ of\r\n  models $\\mModel{M} = \\tuple{W, R, V}$ where $W = \\{w\\}$. Similarly,\r\n  show that $!B \\lif \\Box !A$ and $\\Diamond !A \\lif !B$ are valid in\r\n  the class of models $\\mModel{M} = \\tuple{W, R, V}$ where\r\n  $R = \\emptyset$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "lif",
+                  "Box",
+                  "mClass"
+                ]
+              },
+              "literal": "  Show that $!A \\lif \\Box!A$ is valid in the class $\\mClass{C}$ of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "mModel",
+                  "tuple",
+                  "{",
+                  "}"
+                ]
+              },
+              "literal": "  models $\\mModel{M} = \\tuple{W, R, V}$ where $W = \\{w\\}$. Similarly,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "lif",
+                  "Box",
+                  "Diamond"
+                ]
+              },
+              "literal": "  show that $!B \\lif \\Box !A$ and $\\Diamond !A \\lif !B$ are valid in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "mModel",
+                  "tuple"
+                ]
+              },
+              "literal": "  the class of models $\\mModel{M} = \\tuple{W, R, V}$ where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "emptyset"
+                ]
+              },
+              "literal": "  $R = \\emptyset$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\lif \\Box!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mClass{C}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mModel{M} = \\tuple{W, R, V}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$W = \\{w\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\lif \\Box !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond !A \\lif !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\mModel{M} = \\tuple{W, R, V}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0415.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$R = \\emptyset$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0415-U08",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/modal-validity.tex:77-78",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the validity section.",
+      "segments": [
+        {
+          "segment_id": "OLP0415-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0415.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "77-78",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0415.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-78",
+    "formula_replay": "46 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "51 ordered structural lines retain all source command-bearing lines; exact active environments, imports, labels, references, citations, comments, branch controls, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree command events retain rule-tree topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "2 proof, theorem, exercise, and semantic dispositions recorded without upgrading omitted arguments",
+    "mathematical_audit": "3 independent semantic and proof audits record exact verification scope and every detected mismatch",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defn:1|document:1|enumerate:1|explain:1|prob:2|proof:1|prop:2",
+      "import_count": 0,
+      "label_count": 2,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 46,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "explain",
+          "literal": "\\begin{explain}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 33,
+          "event": "end",
+          "name": "explain",
+          "literal": "\\end{explain}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 35,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 42,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 44,
+          "event": "begin",
+          "name": "prop",
+          "literal": "\\begin{prop}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 47,
+          "event": "end",
+          "name": "prop",
+          "literal": "\\end{prop}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 49,
+          "event": "begin",
+          "name": "prop",
+          "literal": "\\begin{prop}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 51,
+          "event": "end",
+          "name": "prop",
+          "literal": "\\end{prop}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 53,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 59,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 61,
+          "event": "begin",
+          "name": "prob",
+          "literal": "\\begin{prob}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 63,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 67,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 68,
+          "event": "end",
+          "name": "prob",
+          "literal": "\\end{prob}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 70,
+          "event": "begin",
+          "name": "prob",
+          "literal": "\\begin{prob}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 76,
+          "event": "end",
+          "name": "prob",
+          "literal": "\\end{prob}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 78,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 44,
+          "literal": "\\ollabel{prop:subset-class}",
+          "line_literal": "\\begin{prop}\\ollabel{prop:subset-class}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 49,
+          "literal": "\\ollabel{prop:Nec-rule}",
+          "line_literal": "\\begin{prop}\\ollabel{prop:Nec-rule}"
+        }
+      ],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: normal-modal-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: syntax-and-semantics"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: modal-validity"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 51,
+      "ordered_math_segment_count": 46
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0415-P01",
+      "claim": "Validity is inherited by subclasses of a model class",
+      "status": "stated_without_local_proof_but_definitionally_audited",
+      "source_lines": "44-47",
+      "disposition": "Universal quantification over a class entails universal quantification over any subclass."
+    },
+    {
+      "claim_id": "OLP0415-P02",
+      "claim": "Validity is closed under necessitation",
+      "status": "proved_from_arbitrary_model_world_and_successor",
+      "source_lines": "49-59",
+      "disposition": "Global validity supplies A at every accessible successor, including vacuous dead-end cases."
+    }
+  ],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0415-M01",
+      "source_lines": "35-47",
+      "subject": "Class-relative validity monotonicity",
+      "status": "verified_set_theoretically",
+      "method": "Restrict a universal quantifier from C to a subset C prime.",
+      "result": "Every formula valid throughout C remains valid throughout each subclass."
+    },
+    {
+      "audit_id": "OLP0415-M02",
+      "source_lines": "49-59",
+      "subject": "Necessitation preserves unrestricted validity",
+      "status": "verified_semantically",
+      "method": "Fix arbitrary M,w and check all R-successors using unrestricted validity of A.",
+      "result": "Box A is true at every world of every model, including dead ends."
+    },
+    {
+      "audit_id": "OLP0415-M03",
+      "source_lines": "70-75",
+      "subject": "Singleton and empty-relation exercise claims",
+      "status": "verified_by_frame enumeration",
+      "method": "Evaluate the three schemas on one-world frames and on frames with no arrows.",
+      "result": "A implies box A holds on every one-world frame: box is vacuous without a self-loop, and A transfers to the sole successor with a self-loop. B implies box A and diamond A implies B are valid when R is empty because box is vacuous and diamond is false."
+    }
+  ],
+  "source_defects": []
+}

@@ -1,0 +1,74 @@
+Bölim: Kvantor qa'de-lär-i
+
+1. FOL bölim kimligi
+Bu bölim yalnız ⁦FOL⁩ lane-ı-na aiddir ve exact file kimlik-i ⁦\olfileid{fol}{seq}{qrl}⁩-dır. Başlıq ‘Kvantor qa'de-lär-i’-dir; ilk alt-bölim ⁦$\lforall$⁩ bütünlük kvantor-ı qa'de-lär-i-ni aç-ar. Qaynaq-ta PL branch-i, import yaki asset yoxdur; draft bunları icad et-mes.
+
+2. Bütünlük kvantor-ı qa'de-lär-i ve eigen-sabit şert-i
+Sol bütünlük qa'de-si ⁦$\LeftR{\lforall}$⁩, ⁦$!A(t), \Gamma \Sequent \Delta$⁩ üst sekvent-i-dən ⁦$\lforall[x][!A(x)],\Gamma \Sequent \Delta$⁩ aşağı sekvent-i-ni çıqar-ar. Burada ⁦$t$⁩ qapalı termin-dir, yəni deñişken içer-mes.
+Sağ bütünlük qa'de-si ⁦$\RightR{\lforall}$⁩, ⁦$\Gamma \Sequent \Delta, !A(a)$⁩ üst sekvent-i-dən ⁦$\Gamma \Sequent \Delta, \lforall[x][!A(x)]$⁩ aşağı sekvent-i-ni çıqar-ar. Burada ⁦$a$⁩ bir sabit-dir ve aşağı sekvent-niñ hiçbir yer-i-də körün-memeli. Qaynaq tarih səbəb-i men bu sabit-i qa'de-niñ ‘eigenvariable’-ı, burada eigen-sabit dep atay-dı; footnote onun formal deñişken deyil, sabit ekenini açıq bildir-er.
+Frozen source bir dəfə exact ⁦\RightR{\forall}⁩ yaza-dı; bütün çevre qullanım-lar ve display qa'de-si project token-i ⁦\RightR{\lforall}⁩ qullan-ar. En kiçi bounded düzetiş bare ⁦\forall⁩-nı ⁦\lforall⁩ men əvəz et-mek-dir. Bu yalnız lokal macro düzetiş-i-dir; qa'de-niñ matematik məna-sı dəyiş-mes, exact source audit-te qal-ar, Türkçe ise witness-only kontrast-dır.
+
+3. Varlıq kvantor-ı qa'de-lär-i ve ortaq eigen şart-i
+Sol varlıq qa'de-si ⁦$\LeftR{\lexists}$⁩, ⁦$!A(a), \Gamma \Sequent \Delta$⁩ üst sekvent-i-dən ⁦$\lexists[x][!A(x)], \Gamma \Sequent \Delta$⁩ aşağı sekvent-i-ni çıqar-ar. ⁦$a$⁩ bir sabit-dir ve aşağı sekvent-də körün-memeli.
+Sağ varlıq qa'de-si ⁦$\RightR{\lexists}$⁩, ⁦$\Gamma \Sequent \Delta, !A(t)$⁩ üst sekvent-i-dən ⁦$\Gamma \Sequent \Delta, \lexists[x][!A(x)]$⁩ aşağı sekvent-i-ni çıqar-ar; ⁦$t$⁩ qapalı termin-dir. Sağ bütünlük ve sol varlıq qa'de-lär-i üçün eigen-deñişken şart-i eyni-dir: onların eigen-sabit-i aşağı sekvent-də hiçbir yerde körün-mes.
+
+4. Substitutsiya notatsiyası ve qismən occurrence əvəz-i
+⁦$!A$⁩ formula-sında ⁦$x$⁩ serbest bolsa, bunu ⁦$!A(x)$⁩ dep göstere-rik; aynı kontekst-də ⁦$!A(t)$⁩ qısqa-yazım-ı ⁦$\Subst{!A}{t}{x}$⁩ demek-dir. Buna görə sağ varlıq qa'de-si doğrudan ⁦$\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$⁩-dən ⁦$\Gamma \Sequent \Delta, \lexists[x][!A]$⁩-ga keçir dep yazıl-a bil-er.
+⁦$t$⁩, ⁦$!A$⁩-da əvvəl-dən də körün-e bil-er. Mesela ⁦$!A$⁩ ⁦$\Atom{\Obj P}{t,x}$⁩ bolsa, ⁦$\Gamma \Sequent \Delta, \Atom{\Obj P}{t,t}$⁩-dən ⁦$\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$⁩ çıqar-ıw doğru-dır: premisa-da-kı ⁦$t$⁩ occurrence-lar-ı-dan bir yaki bir-neçə-si bağlı ⁦$x$⁩ men əvəz edil-e bil-er; hamısı-nı əvəz et-mek mecburi deyil.
+Amma sağ bütünlük qa'de-si-niñ eigen-sabit-i ⁦$a$⁩, ⁦$!A$⁩-nıñ özünde de körün-e al-mas. Ona görə ⁦$\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$⁩-dan ⁦$\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$⁩ çıqar-ıw ⁦$\RightR{\lforall}$⁩ men doğru tətbiq deyil. Qaynaq-ta beril-gen düzgün ve yasaqlı nümunä-lär bu sıra-da saqlan-ar; başqa substitutsiya hal-ı qoşul-mas.
+
+5. Sağlamlıq səbəb-i ve red edil-gen eki ulduzlu ağaç
+⁦$\RightR{\lexists}$⁩ ve ⁦$\LeftR{\lforall}$⁩ üçün qapalı ⁦$t$⁩-ge əlavə eigen-freshness şart-i yoxdur. ⁦$\LeftR{\lexists}$⁩ ve ⁦$\RightR{\lforall}$⁩ üçün ise ⁦$a$⁩, üst sekvent-dəki principal ⁦$!A(a)$⁩ dışında hiçbir yerde körün-memeli. Bu şart yalnız keçerli sekvent-lär türet-il-üw-i üçün, yəni sistem-niñ sağlamlığı üçün kerek.
+Qaynaq şert götürül-se mümkün bol-a bil-ecek eki ulduzlu ağaç-nı qəbul edil-gen ispat olaraq deyil, qarşı-nümunə olaraq ber-er. Birinci ağaç ⁦$!A(a) \Sequent !A(a)$⁩-dan ulduzlu ⁦$*\LeftR{\lexists}$⁩ men ⁦$\lexists[x][!A(x)] \Sequent !A(a)$⁩-ga, sonra ⁦$\RightR{\lforall}$⁩ men ⁦$\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$⁩-ga keç-er. İkinci ağaç eyni ilk sekvent-dən ulduzlu ⁦$*\RightR{\lforall}$⁩ men ⁦$!A(a) \Sequent \lforall[x][!A(x)]$⁩-ga, sonra ⁦$\LeftR{\lexists}$⁩ men aynı son sekvent-ge keç-er. Eki ulduzlu addım da eigen şart-i men red edil-er; onların exact disposition-ı ⁦rejected_by_eigenvariable_condition⁩-dır.
+Son sekvent ⁦$\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$⁩ keçerli deyil. Buna görə bu eki ağaç tamamlan-ğan LK ispat-ı sayıl-mas ve draft onları upgrade et-mes. Qaynaq sonra exact ⁦\end{document}⁩ bilen document-i yap-ar.
+
+Tam formula qayta-yazım:
+⁦$\lforall$⁩
+⁦$ !A(t), \Gamma \fCenter \Delta$⁩
+⁦$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A(a) $⁩
+⁦$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$\lexists$⁩
+⁦$ !A(a), \Gamma \fCenter \Delta $⁩
+⁦$ \lexists[x][!A(x)], \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A(t) $⁩
+⁦$ \Gamma \fCenter \Delta, \lexists[x][!A(x)]$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$!A$⁩
+⁦$x$⁩
+⁦$!A(x)$⁩
+⁦$!A(t)$⁩
+⁦$\Subst{!A}{t}{x}$⁩
+⁦$\Gamma \fCenter \Delta, \Subst{!A}{t}{x}$⁩
+⁦$\Gamma \fCenter \Delta, \lexists[x][!A]$⁩
+⁦$t$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Atom{\Obj P}{t,x}$⁩
+⁦$\Gamma \Sequent \Delta,
+\lexists[x][\Atom{\Obj P}{t,x}]$⁩
+⁦$\Gamma \Sequent \Delta,
+\Atom{\Obj P}{t,t}$⁩
+⁦$t$⁩
+⁦$x$⁩
+⁦$a$⁩
+⁦$!A$⁩
+⁦$\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$⁩
+⁦$\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$!A(a)$⁩
+⁦$!A(a) \fCenter !A(a)$⁩
+⁦$\lexists[x][!A(x)] \fCenter !A(a)$⁩
+⁦$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$⁩
+⁦$!A(a) \fCenter !A(a)$⁩
+⁦$!A(a) \fCenter \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$⁩
+⁦$\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$⁩

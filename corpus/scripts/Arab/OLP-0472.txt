@@ -1,0 +1,170 @@
+⁧ئولپ-0472
+
+1. ك ئۈچۈن سەكۋەنت قاىدا-لار-ى بۆلۈم-ى-نى ئاچ.
+
+2. پروپوزىتسىيونال لك قاىدا-لار-ى مەن ئۆزدەشلىك سەكۋەنت-لەر-ى-نى تەمەل ھەساب ئولاراق ساقلا.
+
+3. ئەكى-پرىمىتىۋ ۋە تەك-پرىمىتىۋ تىل-لەر ئۈچۈن ئاكتىۋ قۇتۇ ۋە ئەلماس مودال سەكۋەنت قاىدا-لار-ى-نى بەر.
+
+4. ئىشلەك قۇتۇلان-غان ۋە/يا رومبلان-غان باغلام-لار-نى ئانىقلا؛ پروفىل-گە ئۆزگۈ تەك-فورمۇلا ۋە بوش-باغلام يان شەرت-لارى-ن بىلدۈر. دونمۇش ئەكى-پرىمىتىۋ قۇرۇل-ىش ئەكى ئۇيغۇن پارچا-نى ئات-ار، ئامما تەكىل ‘پارت ئىس ئەمپتي’ دەپ سايى ئۇيۇم-ى-ن بوز-ار.
+
+5. ھەر ئىشلەك قۇتۇ-ساغ ۋە/يا رومب-سول گۆستەرىم-ى-دە ئىختىيارى كۆپ تەمەل فورمۇلا-نى بىردەن موداللاشتىر-ۇۋ ك-دە كەچەرلى ئەمەس فورمۇلا-لار-نى چىقار-ۇشى-نى كۆرسەت. دونمۇش ئىزىن جۈملە-سى گرامماتىك قۈسۇر تاشىر؛ ئونى ساقلا.
+
+6. ھەر ئىشلەك قۇتۇ-ساغ ۋە/يا رومب-سول گۆستەرىم-ى-دە يان فورمۇلا-لار-نى ئۆزگەرت-مە-دەن يالنىز تەمەل فورمۇلا-نى موداللاشتىر-ۇۋ ك-دە كەچەرلى ئەمەس فورمۇلا-لار-نى چىقار-ۇشى-نى كۆرسەت.
+
+7. ك قاىدا-لار-ى بۆلۈم-ى-نى سونلاندىر.
+
+تام فورمۇلا قايتا-يازىم:
+⁦$\Log{LK}$⁩
+⁦$!A \Sequent !A$⁩
+⁦$\Box$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦\[
+  \iftag{prvBox}{\iftag{prvDiamond}{
+    \Axiom$\Gamma \fCenter \Delta, !A$
+    \RightLabel{$\Box$}
+    \UnaryInf$\Box\Gamma \fCenter \Diamond\Delta, \Box!A$
+    \DisplayProof  
+    \qquad
+    \Axiom$!A, \Gamma \fCenter \Delta$
+    \RightLabel{$\Diamond$}
+    \UnaryInf$\Diamond!A, \Box\Gamma \fCenter \Diamond\Delta$
+    \DisplayProof
+}{
+\Axiom$\Gamma \fCenter !A$
+\RightLabel{$\Box$}
+\UnaryInf$\Box\Gamma \fCenter \Box!A$
+\DisplayProof
+}}{
+  \Axiom$!A \fCenter \Delta$
+  \RightLabel{$\Diamond$}
+  \UnaryInf$\Diamond!A \fCenter \Diamond\Delta$
+  \DisplayProof
+}
+\]⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Box$⁩
+⁦$\Box\Gamma \fCenter \Diamond\Delta, \Box!A$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$\Diamond$⁩
+⁦$\Diamond!A, \Box\Gamma \fCenter \Diamond\Delta$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Box$⁩
+⁦$\Box\Gamma \fCenter \Box!A$⁩
+⁦$!A \fCenter \Delta$⁩
+⁦$\Diamond$⁩
+⁦$\Diamond!A \fCenter \Diamond\Delta$⁩
+⁦$\Box\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Box$⁩
+⁦$\Gamma$⁩
+⁦$\Diamond\Delta$⁩
+⁦$\Delta$⁩
+⁦$\Diamond$⁩
+⁦$\Delta$⁩
+⁦$\Box$⁩
+⁦$!A$⁩
+⁦$\Diamond$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Box\Gamma$⁩
+⁦$\Diamond\Delta$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦$!A$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦\[
+    \iftag{prvBox}{
+      \Axiom$!A \fCenter !A$
+      \RightLabel{\RightR{\lnot}}
+      \UnaryInf$\fCenter !A, \lnot !A$
+      \RightLabel{$\Box*$}
+      \UnaryInf$\fCenter \Box!A, \Box\lnot !A$
+      \doubleLine
+      \RightLabel{\RightR{\lor}}
+      \UnaryInf$\fCenter \Box!A \lor \Box \lnot !A$
+      \DisplayProof}{}
+    \iftag{notprvBox,notprvDiamond}{}{\qquad}
+    \iftag{prvDiamond}{
+      \Axiom$!A \fCenter !A$
+      \RightLabel{\LeftR{\lnot}}
+      \UnaryInf$\lnot !A, !A \fCenter$
+      \RightLabel{$\Diamond*$}
+      \UnaryInf$\Diamond\lnot !A,\Diamond!A \fCenter $
+      \RightLabel{\RightR{\lnot}}
+      \UnaryInf$\Diamond!A \fCenter \lnot\Diamond\lnot !A$
+      \RightLabel{\RightR{\lif}}
+      \UnaryInf$ \fCenter \Diamond!A \lif \lnot\Diamond\lnot !A$
+      \DisplayProof}{}
+  \]⁩
+⁦$!A \fCenter !A$⁩
+⁦$\fCenter !A, \lnot !A$⁩
+⁦$\Box*$⁩
+⁦$\fCenter \Box!A, \Box\lnot !A$⁩
+⁦$\fCenter \Box!A \lor \Box \lnot !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\lnot !A, !A \fCenter$⁩
+⁦$\Diamond*$⁩
+⁦$\Diamond\lnot !A,\Diamond!A \fCenter $⁩
+⁦$\Diamond!A \fCenter \lnot\Diamond\lnot !A$⁩
+⁦$ \fCenter \Diamond!A \lif \lnot\Diamond\lnot !A$⁩
+⁦$\Box!A \lor \Box \lnot !A$⁩
+⁦$\Diamond!A \lif \lnot\Diamond\lnot !A$⁩
+⁦$\Diamond!A \lif
+\lnot\Diamond\lnot !A$⁩
+⁦$\Log{K}$⁩
+⁦$!A$⁩
+⁦$\Box$⁩
+⁦$\Box$⁩
+⁦$!A$⁩
+⁦$\Diamond$⁩
+⁦$\Diamond$⁩
+⁦$!A$⁩
+⁦\[
+  \iftag{prvBox}{
+    \Axiom$!A \fCenter !A$
+    \RightLabel{\RightR{\lnot}}
+    \UnaryInf$\fCenter !A, \lnot !A$
+    \RightLabel{\RightR{\Exchange}}
+    \UnaryInf$\fCenter \lnot !A, !A$
+    \RightLabel{$\Box*$}
+    \UnaryInf$\fCenter \lnot!A, \Box !A$
+    \doubleLine
+    \RightLabel{\RightR{\lor}}
+    \UnaryInf$\fCenter \lnot!A \lor \Box !A$
+    \DisplayProof}{}
+  \iftag{notprvBox,notprvDiamond}{}{\qquad}
+  \iftag{prvDiamond}{
+    \Axiom$!A \fCenter !A$
+    \RightLabel{\LeftR{\lnot}}
+    \UnaryInf$\lnot !A, !A \fCenter$
+    \RightLabel{$\Diamond*$}
+    \UnaryInf$\Diamond\lnot !A, !A \fCenter $
+    \RightLabel{\RightR{\lnot}}
+    \UnaryInf$!A \fCenter \lnot\Diamond\lnot !A$
+    \RightLabel{\RightR{\lif}}
+    \UnaryInf$ \fCenter !A \lif \lnot\Diamond\lnot !A$
+    \DisplayProof}{}
+\]⁩
+⁦$!A \fCenter !A$⁩
+⁦$\fCenter !A, \lnot !A$⁩
+⁦$\fCenter \lnot !A, !A$⁩
+⁦$\Box*$⁩
+⁦$\fCenter \lnot!A, \Box !A$⁩
+⁦$\fCenter \lnot!A \lor \Box !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\lnot !A, !A \fCenter$⁩
+⁦$\Diamond*$⁩
+⁦$\Diamond\lnot !A, !A \fCenter $⁩
+⁦$!A \fCenter \lnot\Diamond\lnot !A$⁩
+⁦$ \fCenter !A \lif \lnot\Diamond\lnot !A$⁩
+⁦$\lnot!A \lor \Box !A$⁩
+⁦$!A
+\lif \Box!A$⁩
+⁦$!A \lif \lnot\Diamond\lnot !A$⁩
+⁦$!A \lif \lnot\Diamond\lnot !A$⁩
+⁦$\Log{K}$⁩
+⁩

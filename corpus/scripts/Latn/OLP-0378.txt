@@ -1,0 +1,153 @@
+OLP-0378
+
+1. Primitiv-rekursiv funksiya-lar-nıñ lambda menen anıqlan-a bilir eken-i haqqındaki isbat bölim-i-ni aç.
+
+2. Primitiv-rekursiv funksiya-lar sıfır, varis ve proyeksiya-lar-dan kompozisiya hem primitiv rekursiya arqalu doğ-ar dep esle.
+
+3. Sıfır, varis ve proyeksiya funksiya-ları lambda menen anıqlan-a bilir dep bildir.
+
+4. Sıfır, varis ve her proyeksiya üçün açıq lambda term-i ber.
+
+5. Lambda menen anıqlan-a bilir funksiya-lar kompozisiya astında kapalı-dır dep bildir. Donmuş lemma temsilçi-lar listesi-ne artıq G_k-ni qos-ar ve netice-de kompozisiya funksiya-sı ornı-na onu temsil et-gen term-ni ata-yar.
+
+6. Dış temsilçi-ni ortaq kir-iw-ler üstindeki iç temsilçi qiymat-ları-na qullan-gan kompozit term-ni qur ve tekser-iw-ni tapşırıq dep bıraq.
+
+7. Kodlan-gan kir-iw-ler üstindegi kompozit reduksiya isbat-ı-n tamamla.
+
+8. Kompozisiya kapalı-lıq-ı üçün primitiv-rekursiv-lik gerek degil; total lambda-anıqlan-a bilir funksiya-lar jet-erli dep qayd et.
+
+9. Lambda menen anıqlan-a bilir funksiya-lar genel primitiv rekursiya astında kapalı-dır dep bildir.
+
+10. Primitiv rekursiya teñleme-ler-i-ni ve iterator fikr-i-ni esle. Donmuş yazım adım funksiya-sı g kerek bol-gan teñleme-de ve izah-da h-ni qullan-ar, ayrıca iterator aldında yalış artikl-ni saqla-yar.
+
+11. Tek parametr x hal-i-ne sınırla; H-ni ve indeks–qiymat hal jüp-ler-i üstindegi öt-iw term-i D-ni anıqla ve saqlan-gan invariant-nı izahla. Donmuş isbat bu tek-parametr qurul-ıw-dan lemma-daki ihtiyari n parametr hal-i-ne keç-iw-ni ber-meydi.
+
+12. Hal-jüp invariant-ı-n bildir ve sıfır hal-i-ni temsilçi F ve rekursiya temel teñleme-si-nden tekser.
+
+13. Induksiya farz-ı-ndan keyin D-ni bir kez qullan, proyeksiya-lar ve varis-ni indir ve g adım funksiya-sı menen sonrakı hal jüp-i-ni al.
+
+14. Numeral kir-iw-ler-de H-ni aç, x-ge xas öt-iw-ni tanı, invariant-nı qullan ve kerek qiymat-nı proyeksiya et; donmuş alternativ noqtalı-abstraksiya yazım-ı-n exact formula bayt-ları-nda saqla.
+
+15. Temel funksiya-lar ve eki kapalı-lıq lemma-sı üstinde struktural induksiya menen bütün primitiv-rekursiv funksiya-lar lambda menen anıqlan-a bilir dep neticelendir.
+
+16. Primitiv rekursiya bölim-i-ni sonlandır ve donmuş son boş satır-nı saqla.
+
+Tam formula qayta-yazım:
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$\Proj{n}{i}$⁩
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$\Proj{n}{i}$⁩
+⁦\begin{align*}
+  \fn{Zero} & \ident \lambd[a][\lambd[fx][x]]\\
+  \fn{Succ} & \ident \lambd[a][\lambd[fx][f (a f x)]] \\
+  \fn{Proj}^n_i & \ident \lambd[x_0\dots x_{n-1}][x_i]
+\end{align*}⁩
+⁦$k$⁩
+⁦$f$⁩
+⁦$n$⁩
+⁦$g_0, \dots, g_{k-1}$⁩
+⁦$F$⁩
+⁦$G_0$⁩
+⁦$G_k$⁩
+⁦$h$⁩
+⁦$H$⁩
+⁦$h$⁩
+⁦\[
+  H \ident \lambd[x_0 \dots x_{n-1}][F\, (G_0 x_0 \dots
+    x_{n-1}) \dots (G_{k-1} x_0 \dots x_{n-1})]
+  \]⁩
+⁦$H\num{n_0}\dots\num{n_{n-1}} \red \num{h(n_0, \dots,
+    n_{n-1})}$⁩
+⁦$f$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$f$⁩
+⁦$n$⁩
+⁦$g$⁩
+⁦$n+2$⁩
+⁦$F$⁩
+⁦$G$⁩
+⁦$h$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦\begin{align*}
+    h(x_1, \dots, x_n, 0) &= f(x_1, \dots, x_n)\\
+    h(x_1, \dots, x_n, y+1) & = h(x_1, \dots, x_n, y, h(x_1, \dots, x_n, y)).
+  \end{align*}⁩
+⁦$h$⁩
+⁦$y$⁩
+⁦$f(x_1,
+  \dots, x_n)$⁩
+⁦$x$⁩
+⁦$h$⁩
+⁦\begin{align*}
+    H \ident & \lambd[x][\lambd[y][\fn{Snd} (y
+        D \tuple{\num{0}, F x})]]
+    \intertext{where }
+    D \ident & \lambd[p][\tuple{\fn{Succ} (\fn{Fst}\, p), (G x
+          (\fn{Fst}\, p) (\fn{Snd}\, p))}]
+  \end{align*}⁩
+⁦$y$⁩
+⁦$h$⁩
+⁦$y$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦$n$⁩
+⁦$m$⁩
+⁦$H\,\num{n}\,\num{m} \red
+  \num{h(n,m)}$⁩
+⁦$D_n \ident
+  \Subst{D}{\num{n}}{x}$⁩
+⁦$D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$⁩
+⁦$m$⁩
+⁦$m=0$⁩
+⁦$D_n^0 \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{0}, \num{h(n, 0)}}$⁩
+⁦$D_n^0 \tuple{\num{0}, F\,
+    \num{n}}$⁩
+⁦$\tuple{\num{0}, F\, \num{n}}$⁩
+⁦$F$⁩
+⁦$f$⁩
+⁦$\tuple{\num{0},
+    \num{f(n)}}$⁩
+⁦$f(n) = h(n, 0)$⁩
+⁦$\tuple{\num{0},
+    \num{h(n,0)}}$⁩
+⁦$D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$⁩
+⁦$D_n^{m+1} \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m+1}, \num{h(n, m+1)}}$⁩
+⁦\begin{align*}
+    D_n^{m+1} \tuple{\num{0}, F\, \num{n}}
+    & \ident D_n(D_n^{m} \tuple{\num{0}, F\, \num{n}})\\
+    & \red D_n\,\tuple{\num{m}, \num{h(n, m)}} \text{\qquad (by IH)}\\
+    & \ident (\lambd[p][
+      \tuple{
+        \fn{Succ} (\fn{Fst}\, p), (G \, \num{n} (\fn{Fst}\, p) (\fn{Snd}\, p))
+    }]) \tuple{\num{m}, \num{h(n,m)}}\\
+    & \redone
+    \tuple{\fn{Succ} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}),\\
+      & \qquad (G \, \num{n} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}) (\fn{Snd}\, \tuple{\num{m}, \num{h(n,m)}}))}\\
+    & \red 
+    \tuple{\fn{Succ}\, \num{m}, (G \, \num{n} \,\num{m} \, \num{h(n,m)})}\\
+    & \red \tuple{\num{m+1}, \num{g(n, m, h(n, m))}}
+  \end{align*}⁩
+⁦$g(n, m, h(n, m)) = h(n, m+1)$⁩
+⁦\begin{align*}
+    H\,\num n\,\num m &\ident \lambd[x][\lambd[y][\fn{Snd} (y
+        (\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
+          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]]\\
+    & \qquad\,\num n\, \num m\\
+    & \red \fn{Snd} (\num m \,
+    \underbrace{(\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,
+      (\fn{Fst}\, p) (\fn{Snd}\, p))})}_{D_n} \tuple{\num{0}, F \num n})\\
+    & \ident \fn{Snd} (\num m \, D_n\, \tuple{\num{0}, F \num n})\\
+    & \red \fn{Snd} \,(D_n^m  \tuple{\num{0}, F \num n})\\
+    & \red \fn{Snd} \,\tuple{\num{m}, \num{h(n, m)}} \\
+    & \red \num{h(n,m)}. 
+  \end{align*}⁩

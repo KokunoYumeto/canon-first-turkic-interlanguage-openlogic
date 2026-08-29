@@ -1,0 +1,88 @@
+Graf-lar
+
+1. Kiris
+
+Graf — dügün ya tepe dep atal-gan noqta-lar qırra-lar ile baylan-gan diagram. Graf-lar diskret matematika ve kompyuter ilim-de şebeke-lar-dan qarar-lar-nıñ mümkün netije-lar-ı-na qadar qatnas ve qurılım-lar-nı körset-üv üçün qollan-il-ir.
+
+Graf tür-lar-ı qırra yönlü ya yönsüz, etiket-li ya etiketsiz, öz-i-ne qayta-tın qırra-lı ya qırrasız, ve eki dügün arası-da bir ya köp qırra-lı ola al-ir. Yönlü graf-lar-nıñ qatnas-lar ile doğrudan baylanış-ı bar.
+
+2. Yönlü graf tarif-i
+
+Yönlü graf ⁦G=\tuple{V,E}⁩ — tepe-lar toplam-ı ⁦V⁩ ve yönlü qırra-lar toplam-ı ⁦E\subseteq V^2⁩-den qural-gan sıralı çift.
+
+3. Qatnas ve graf arası-da uyğunlıq
+
+⁦v_1⁩-den ⁦v_2⁩-ge ok çiz-il-ir eger ve yalñız eger ⁦\tuple{v_1,v_2}\in E⁩.
+
+Yalñız qatnas ile graf arası-da-ki farq şu: graf tepe-lar toplam-ı-nı açıq belgile-ir. Şunun üçün hiç qırra-ga qatnaş-ma-gan ayrıq tepe de graf-nıñ qısım-ı ola al-ir.
+
+Her ⁦X⁩ üstinde ⁦R⁩ qatnas-ı yönlü graf ⁦\tuple{X,R}⁩ retinde kör-il-e al-ir. Teskeri yönde, her ⁦\tuple{V,E}⁩ yönlü graf-ı ⁦V⁩ üstinde ⁦E\subseteq V^2⁩ qatnas-ı-nı ber-ir.
+
+4. Aynı qırra-lar, farqlı tepe toplam-lar-ı
+
+⁦V=\{1,2,3,4\}⁩ ve
+
+⁦E=\{\tuple{1,1},\tuple{1,2},\tuple{1,3},\tuple{2,3}\}⁩
+
+olsun. Bu graf-ta 1 üstinde bir döngü; 1-den 2-ge; 1-den 3-ge; 2-den 3-ge ok bar. Tepe 4 ayrıq.
+
+⁦V'=\{1,2,3\}⁩ ve aynı ⁦E⁩ ile ⁦\tuple{V',E}⁩ başqa graf. Qırra-lar ve ayrıq olmayan qurılım aynı, amma birinci graf-ta 4 tepe-si bar, ekinci-de yoq. Demek, ⁦\tuple{V,E}\neq\tuple{V',E}⁩.
+
+5. Mesele
+
+⁦\{1,2,3,4\}⁩ üstinde ⁦\le⁩ qatnas-ı-nı yönlü graf retinde al ve uyğun diagram-nı çiz. Manba diagram jawab-ı-nı bermey-ir; bu işçi tercüme de çözüm qos-may-ir.
+
+Tam formula qayta-yazım:
+⁦$G = \tuple{V, E}$⁩
+⁦$V$⁩
+⁦$E \subseteq V^2$⁩
+⁦$v_1$⁩
+⁦$v_2$⁩
+⁦$\tuple{v_1, v_2} \in E$⁩
+⁦$R$⁩
+⁦$X$⁩
+⁦$\tuple{X, R}$⁩
+⁦$\tuple{V, E}$⁩
+⁦$E \subseteq V^2$⁩
+⁦$V$⁩
+⁦$\tuple{V, E}$⁩
+⁦$V = \{1, 2, 3, 4\}$⁩
+⁦$E =
+\{\tuple{1,1}, \allowbreak \tuple{1, 2}, \allowbreak \tuple{1, 3},
+\allowbreak \tuple{2, 3}\}$⁩
+⁦\begin{align*}
+& \begin{tikzpicture}[->,node distance=2cm]
+  \node[draw,circle] (A) {$1$};
+  \node[draw,circle] (B) [right of=A] {$2$};
+  \node[draw,circle] (C) [below of=B] {$3$};
+  \node[draw,circle] (D) [right of=B] {$4$};
+  \draw (A) to [loop above]  (A);
+  \draw (A) to  (B);
+  \draw (A) to  (C);
+  \draw (B) to  (C);
+  \end{tikzpicture}
+\intertext{This is a different graph than $\tuple{V', E}$ with $V' =
+  \{1, 2, 3\}$, which looks like this:}
+& \begin{tikzpicture}[->,node distance=2cm]
+  \node[draw,circle] (A) {$1$};
+  \node[draw,circle] (B) [right of=A] {$2$};
+  \node[draw,circle] (C) [below of=B] {$3$};
+  \draw (A) to [loop above]  (A);
+  \draw (A) to  (B);
+  \draw (A) to  (C);
+  \draw (B) to  (C);
+  \end{tikzpicture}
+\end{align*}⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$3$⁩
+⁦$4$⁩
+⁦$\tuple{V', E}$⁩
+⁦$V' =
+  \{1, 2, 3\}$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$3$⁩
+⁦$\le$⁩
+⁦$\{1,
+  2, 3, 4\}$⁩

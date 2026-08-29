@@ -1,0 +1,544 @@
+ОЛП-0711
+
+1. Файл үст-билги-си Ингилиз оторите кимлик-ин сақла-ир.
+
+2. Алт-файл бағланыш-лар-ы бу бөлүм қурылым-ин белги-ле-ир.
+
+3. Окур ичерик бөлүг-и мында башла-ир.
+
+4. Секвент ереже ве испат файл кимлик-и.
+
+5. Ереже-лар ве Испат.
+
+6. Өнже секвент ереже-лар-ы ве испат ағач-лар-ы үчүн керек таным-лар берил-ир, сонра бүтүн бөлүм-де қолланылажақ терим-лар бир анлам-да сабитлен-ир.
+
+7. Г3ж-деки ики мисал ереже-де чизги үстүндеки секвент-лар өнжүл, чизги алтындаки секвент нәтиже-дир. Текрар ташынан формула-лар йан·бағлам формула-лар-ы, йени қурулан формула принжипал, онун қурыжы-лар-ы актиф·йардымжы формула-лар-дыр; сол·сағ йөн айнен қалыр.
+
+7.Ф1 ⁦$!A \land !B$⁩
+
+7.Ф2 ⁦$!A$⁩
+
+7.Ф3 ⁦$!B$⁩
+
+7.Ф4 ⁦\[
+\Axiom$ !A, !B, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$ !A \land !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\qquad
+\Axiom$\Gamma \fCenter \Delta, !A$
+\Axiom$ \Gamma \fCenter \Delta, !B$
+\RightLabel{\RightR{\land}}
+\BinaryInf$ \Gamma \fCenter \Delta, !A \land !B $
+\DisplayProof
+\]⁩
+
+7.Ф5 ⁦$ !A, !B, \Gamma \fCenter \Delta$⁩
+
+7.Ф6 ⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩
+
+7.Ф7 ⁦$\Gamma \fCenter \Delta, !A$⁩
+
+7.Ф8 ⁦$ \Gamma \fCenter \Delta, !B$⁩
+
+7.Ф9 ⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩
+
+7.Ф10 ⁦$\Gamma$⁩
+
+7.Ф11 ⁦$\Delta$⁩
+
+8. Г1ж универсал нижелик ереже-лар-ы ики айры кошул ташыр. Универсал-сол ереже-де принжипал формула ∀хА(х), актиф формула А(т)-дир ве т дейишкен-сиз қапалы терм болмалы-дыр; доғру бир ереже өрнеги үчүн бир А формула-сы, х дейишкен-и ве қапалы т булунуп актиф формула А ичинде х йерине т алмаштырылган бичим болмалы. Универсал-сағ ереже-де актиф формула А(а)-дыр ве а бир сабит, йани чыкарым-нын еиген-дейишкен-и-дир. Бу чыкарым йалныз а алт секвент-теки Γ, Δ йаки А-нын хеч биринде гечмесе доғру-дыр. Бу еигенкошул, универсал-сол-дакы қапалы-терм шарт-ындан айры тутул-ир.
+
+8.Ф1 ⁦$\lforall$⁩
+
+8.Ф2 ⁦\[\Axiom$ !A(t), \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lforall}}
+\UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
+\DisplayProof
+\qquad
+\Axiom$ \Gamma \fCenter \Delta, !A(a) $
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+
+8.Ф3 ⁦$ !A(t), \Gamma \fCenter \Delta$⁩
+
+8.Ф4 ⁦$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$⁩
+
+8.Ф5 ⁦$ \Gamma \fCenter \Delta, !A(a) $⁩
+
+8.Ф6 ⁦$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$⁩
+
+8.Ф7 ⁦$!A(t)$⁩
+
+8.Ф8 ⁦$t$⁩
+
+8.Ф9 ⁦$!A$⁩
+
+8.Ф10 ⁦$x$⁩
+
+8.Ф11 ⁦$t$⁩
+
+8.Ф12 ⁦$\lforall[x][!A]$⁩
+
+8.Ф13 ⁦$\Subst{!A}{t}{x}$⁩
+
+8.Ф14 ⁦$t$⁩
+
+8.Ф15 ⁦$\Subst{!A}{a}{x}$⁩
+
+8.Ф16 ⁦$a$⁩
+
+8.Ф17 ⁦$a$⁩
+
+8.Ф18 ⁦$a$⁩
+
+8.Ф19 ⁦$\Gamma$⁩
+
+8.Ф20 ⁦$\Delta$⁩
+
+8.Ф21 ⁦$!A$⁩
+
+9. Г1ж ве Г3ж киби секвент систем-и шематик нәтиже-ереже·чықарым-қайда-лар менен шематик аксиома секвент-лар жиын·топлам·күме-инден қурул-ир. Систем испат-ы, йапрақ-лар-ы аксиома ве ҳер ич дүғүм-и гечерли ереже өрнеги болган сонлу секвент ағач-ы-дыр.
+
+10. Индуктив таным: ҳер аксиома текбашына испат-дыр. П испат-ы бир-өнжүлли ереже өнжүл-инде битсе, онун алтына нәтиже-ни еклемек йени испат қур-ир. ⁦P₁⁩ ве ⁦P₂⁩ ики өнжүл-де битсе, икисини айны нәтиже алтында бирлештирив ики-өнжүлли испат қур-ир.
+
+10.Ф1 ⁦$\pi_1$⁩
+
+10.Ф2 ⁦$S_1$⁩
+
+10.Ф3 ⁦$S$⁩
+
+10.Ф4 ⁦$S_1$⁩
+
+10.Ф5 ⁦$R$⁩
+
+10.Ф6 ⁦\[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \DeduceC{$S_1$}
+  \RightLabel{$R$}
+  \UnaryInfC{$S$}
+  \DisplayProof
+  \]⁩
+
+10.Ф7 ⁦$\pi_1$⁩
+
+10.Ф8 ⁦$S_1$⁩
+
+10.Ф9 ⁦$R$⁩
+
+10.Ф10 ⁦$S$⁩
+
+10.Ф11 ⁦$\pi_1$⁩
+
+10.Ф12 ⁦$\pi_2$⁩
+
+10.Ф13 ⁦$S_1$⁩
+
+10.Ф14 ⁦$S_2$⁩
+
+10.Ф15 ⁦$S$⁩
+
+10.Ф16 ⁦$S_1$⁩
+
+10.Ф17 ⁦$S_2$⁩
+
+10.Ф18 ⁦$R$⁩
+
+10.Ф19 ⁦\[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \DeduceC{$S_1$}
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \DeduceC{$S_2$}
+  \RightLabel{$R$}
+  \BinaryInfC{$S$}
+  \DisplayProof
+  \]⁩
+
+10.Ф20 ⁦$\pi_1$⁩
+
+10.Ф21 ⁦$S_1$⁩
+
+10.Ф22 ⁦$\pi_2$⁩
+
+10.Ф23 ⁦$S_2$⁩
+
+10.Ф24 ⁦$R$⁩
+
+10.Ф25 ⁦$S$⁩
+
+11. Испат-лар йухары доғру өсен секвент ағач-лар-ы киби оқыл-ир. Ен үст йапрақ дүғүм-лар аксиома ве башлангыч-секвент, ен алт дүғүм сон-секвент деп атал-ир. П испат-ы С сон-секвент-инде битсе буну П үстүнде С йазысы менен; С-нин бир испат-ы бар болса систем ады да еклен-мүмкин испат-етилирлик ишарет-и менен белгиле-ириз. Башлангыч-эмес ҳер секвент бир Р чыкарым-ынын нәтиже-си-дир. Онун доғрудан үстүндеки бир йаки ики ата секвент ҳәмин чыкарым-нын өнжүл-лар-ы-дыр.
+
+11.Ф1 ⁦$\pi$⁩
+
+11.Ф2 ⁦$S$⁩
+
+11.Ф3 ⁦$\pi \Proves S$⁩
+
+11.Ф4 ⁦$S$⁩
+
+11.Ф5 ⁦$\Proves S$⁩
+
+11.Ф6 ⁦$\Proves$⁩
+
+11.Ф7 ⁦$\Log{G1c} \Proves !A, !B \Sequent !A \land
+!B$⁩
+
+11.Ф8 ⁦$R$⁩
+
+12. Бир испат-ны индуктив қурыв-да қолланылган испат-лар онун алт-испат-лар-ы-дыр. Бир чыкарым-нын өнжүл секвент-лар-ында битен алт-испат-лар о чыкарым-нын йахын·доғрудан алт-испат-лар-ы деп атал-ир; узак алт-ағач-лар бундан айрыл-ир.
+
+13. Испат кармашықлық-ы доғал сан менен өлчүл-ир. Дүғүм сан-ын саймақ мүмкүн, амма мында испат бой-ы даҳа йарарлы-дыр: сон-секвент-тен ҳер башлангыч-секвент-ге гиден йол-лар ичиндеки ен бүйүк секвент сан-ы алын-ир.
+
+14. Испат бой-ы рекурсив танымлан-ир. Тек аксиомалы испат табан бой-а ийе-дир. Бир-өнжүлли чыкарым-да бой йакын алт-испат бой-ына бир еклен-ир; ики-өнжүлли чыкарым-да ики бой-нын максимум-уна бир еклен-ир.
+
+14.Ф1 ⁦$\pheight{\pi}$⁩
+
+14.Ф2 ⁦$\pi$⁩
+
+14.Ф3 ⁦$\pi$⁩
+
+14.Ф4 ⁦$\pheight{\pi} = 0$⁩
+
+14.Ф5 ⁦$\pi$⁩
+
+14.Ф6 ⁦$\pi_1$⁩
+
+14.Ф7 ⁦$\pheight{\pi} = \pheight{\pi_1} + 1$⁩
+
+14.Ф8 ⁦$\pi$⁩
+
+14.Ф9 ⁦$\pi_1$⁩
+
+14.Ф10 ⁦$\pi_2$⁩
+
+14.Ф11 ⁦$\pheight{\pi} =
+  \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$⁩
+
+14.Ф12 ⁦$S$⁩
+
+14.Ф13 ⁦$\le n$⁩
+
+14.Ф14 ⁦$\Proves[n] S$⁩
+
+15. Г3ж-де А,Γ⇒Δ,А бичим-и, А атомдық болса аксиома-дыр. Гөстерилен ики атомдық жүмле сечилгенде ҳер уйғун текрар-секвент бу аксиома шема-сынын өрнеги-дир; йан бағлам-лар кейфи формула чок-жиын·топлам·күме-лар-ы бол-мүмкин.
+
+15.Ф1 ⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+
+15.Ф2 ⁦$!C$⁩
+
+15.Ф3 ⁦$!D$⁩
+
+15.Ф4 ⁦$!E$⁩
+
+15.Ф5 ⁦$!D, !E \Sequent !D$⁩
+
+15.Ф6 ⁦$!D, !E \Sequent !E$⁩
+
+15.Ф7 ⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+
+15.Ф8 ⁦$!C \ident !E$⁩
+
+15.Ф9 ⁦$\Gamma = \{!D\}$⁩
+
+15.Ф10 ⁦$\Delta = \emptyset$⁩
+
+15.Ф11 ⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+
+15.Ф12 ⁦$!D, !E
+\Sequent !E$⁩
+
+15.Ф13 ⁦$!D, !E \Sequent !E$⁩
+
+15.Ф14 ⁦$!E, !D \Sequent !D$⁩
+
+16. Д,Е⇒Д ве Д,Е⇒Е секвент-лар-ы Г3ж аксиома өрнеги олдуғу үчүн текбашына ⁦P₁⁩ ве ⁦P₂⁩ испат-лар-ы сайыл-ир. Бирлешме-сағ адлы ики-өнжүлли ереже онлары Д,Е⇒Д∧Е нәтиже-си алтында бирлештирип ⁦P₃-ni⁩ қур-ир. Сонра бирлешме-сол адлы тек-өнжүлли ереже ⁦P₃-den⁩ Д∧Е⇒Д∧Е сон-секвент-ли ⁦P₄-ni⁩ қур-ир. ⁦P₄-nin⁩ сон чыкарым-ындаки йакын алт-испат ⁦P₃⁩, бирлешме-сағ чыкарым-ынын йакын алт-испат-лар-ы ⁦P₁⁩ ве ⁦P₂-dir⁩; ⁦P₄-nin⁩ бүтүн алт-испат-лар-ы ⁦P₁⁩, ⁦P₂⁩, ⁦P₃⁩ ве ⁦P₄⁩ өз-и-дир. Бой-лар ⁦P₁=P₂=0⁩, ⁦P₃=1⁩, ⁦P₄=2-dir.⁩ Бөйлеже ҳер атомдық Д ве Е үчүн гөстерилен секвент-ин Г3ж испат-ы елде ет-ил-ир.
+
+16.Ф1 ⁦$!D, !E \Sequent !D$⁩
+
+16.Ф2 ⁦$!D, !E
+\Sequent !E$⁩
+
+16.Ф3 ⁦$\pi_1$⁩
+
+16.Ф4 ⁦$\pi_2$⁩
+
+16.Ф5 ⁦$\pi_3$⁩
+
+16.Ф6 ⁦$\RightR{\land}$⁩
+
+16.Ф7 ⁦\[
+\Axiom$!D, !E \fCenter !D$
+\Axiom$!D, !E \fCenter !E$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!D, !E  \fCenter !D \land !E $
+\DisplayProof
+\]⁩
+
+16.Ф8 ⁦$!D, !E \fCenter !D$⁩
+
+16.Ф9 ⁦$!D, !E \fCenter !E$⁩
+
+16.Ф10 ⁦$!D, !E  \fCenter !D \land !E $⁩
+
+16.Ф11 ⁦$\pi_3$⁩
+
+16.Ф12 ⁦$\pi_4$⁩
+
+16.Ф13 ⁦\[
+\Axiom$!D, !E \fCenter !D$
+\Axiom$!D, !E \fCenter !E$
+\RightLabel{\RightR{\land}}
+\insertBetweenHyps{\hspace{5ex}}
+\BinaryInf$!D, !E  \fCenter !D \land !E $
+\LeftSubproofLabel{$\pi_3$}
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!D \land !E  \fCenter !D \land !E$
+\RightSubproofLabel{$\pi_4$}
+\DisplayProof
+\]⁩
+
+16.Ф14 ⁦$!D, !E \fCenter !D$⁩
+
+16.Ф15 ⁦$!D, !E \fCenter !E$⁩
+
+16.Ф16 ⁦$!D, !E  \fCenter !D \land !E $⁩
+
+16.Ф17 ⁦$\pi_3$⁩
+
+16.Ф18 ⁦$!D \land !E  \fCenter !D \land !E$⁩
+
+16.Ф19 ⁦$\pi_4$⁩
+
+16.Ф20 ⁦$\LeftR{\land}$⁩
+
+16.Ф21 ⁦$\pi_4$⁩
+
+16.Ф22 ⁦$\pi_3$⁩
+
+16.Ф23 ⁦$\RightR{\land}$⁩
+
+16.Ф24 ⁦$\pi_1$⁩
+
+16.Ф25 ⁦$\pi_2$⁩
+
+16.Ф26 ⁦$\pi_4$⁩
+
+16.Ф27 ⁦$\pi_1$⁩
+
+16.Ф28 ⁦$\pi_2$⁩
+
+16.Ф29 ⁦$\pi_3$⁩
+
+16.Ф30 ⁦$\pi_4$⁩
+
+16.Ф31 ⁦$\pheight{\pi_1} =
+\pheight{\pi_2} = 0$⁩
+
+16.Ф32 ⁦$\pheight{\pi_3} = 1$⁩
+
+16.Ф33 ⁦$\pheight{\pi_4} = 2$⁩
+
+16.Ф34 ⁦$\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
+\land !E$⁩
+
+16.Ф35 ⁦$!D$⁩
+
+16.Ф36 ⁦$!E$⁩
+
+17. Окур ичерик бөлүг-и мында бит-ир.
+
+Там формула қайта-йазым:
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦\[
+\Axiom$ !A, !B, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$ !A \land !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\qquad
+\Axiom$\Gamma \fCenter \Delta, !A$
+\Axiom$ \Gamma \fCenter \Delta, !B$
+\RightLabel{\RightR{\land}}
+\BinaryInf$ \Gamma \fCenter \Delta, !A \land !B $
+\DisplayProof
+\]⁩
+⁦$ !A, !B, \Gamma \fCenter \Delta$⁩
+⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\lforall$⁩
+⁦\[\Axiom$ !A(t), \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lforall}}
+\UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
+\DisplayProof
+\qquad
+\Axiom$ \Gamma \fCenter \Delta, !A(a) $
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+⁦$ !A(t), \Gamma \fCenter \Delta$⁩
+⁦$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, !A(a) $⁩
+⁦$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$⁩
+⁦$!A(t)$⁩
+⁦$t$⁩
+⁦$!A$⁩
+⁦$x$⁩
+⁦$t$⁩
+⁦$\lforall[x][!A]$⁩
+⁦$\Subst{!A}{t}{x}$⁩
+⁦$t$⁩
+⁦$\Subst{!A}{a}{x}$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$!A$⁩
+⁦$\pi_1$⁩
+⁦$S_1$⁩
+⁦$S$⁩
+⁦$S_1$⁩
+⁦$R$⁩
+⁦\[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \DeduceC{$S_1$}
+  \RightLabel{$R$}
+  \UnaryInfC{$S$}
+  \DisplayProof
+  \]⁩
+⁦$\pi_1$⁩
+⁦$S_1$⁩
+⁦$R$⁩
+⁦$S$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$S_1$⁩
+⁦$S_2$⁩
+⁦$S$⁩
+⁦$S_1$⁩
+⁦$S_2$⁩
+⁦$R$⁩
+⁦\[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \DeduceC{$S_1$}
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \DeduceC{$S_2$}
+  \RightLabel{$R$}
+  \BinaryInfC{$S$}
+  \DisplayProof
+  \]⁩
+⁦$\pi_1$⁩
+⁦$S_1$⁩
+⁦$\pi_2$⁩
+⁦$S_2$⁩
+⁦$R$⁩
+⁦$S$⁩
+⁦$\pi$⁩
+⁦$S$⁩
+⁦$\pi \Proves S$⁩
+⁦$S$⁩
+⁦$\Proves S$⁩
+⁦$\Proves$⁩
+⁦$\Log{G1c} \Proves !A, !B \Sequent !A \land
+!B$⁩
+⁦$R$⁩
+⁦$\pheight{\pi}$⁩
+⁦$\pi$⁩
+⁦$\pi$⁩
+⁦$\pheight{\pi} = 0$⁩
+⁦$\pi$⁩
+⁦$\pi_1$⁩
+⁦$\pheight{\pi} = \pheight{\pi_1} + 1$⁩
+⁦$\pi$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$\pheight{\pi} =
+  \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$⁩
+⁦$S$⁩
+⁦$\le n$⁩
+⁦$\Proves[n] S$⁩
+⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+⁦$!C$⁩
+⁦$!D$⁩
+⁦$!E$⁩
+⁦$!D, !E \Sequent !D$⁩
+⁦$!D, !E \Sequent !E$⁩
+⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+⁦$!C \ident !E$⁩
+⁦$\Gamma = \{!D\}$⁩
+⁦$\Delta = \emptyset$⁩
+⁦$!C, \Gamma \Sequent \Delta, !C$⁩
+⁦$!D, !E
+\Sequent !E$⁩
+⁦$!D, !E \Sequent !E$⁩
+⁦$!E, !D \Sequent !D$⁩
+⁦$!D, !E \Sequent !D$⁩
+⁦$!D, !E
+\Sequent !E$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$\pi_3$⁩
+⁦$\RightR{\land}$⁩
+⁦\[
+\Axiom$!D, !E \fCenter !D$
+\Axiom$!D, !E \fCenter !E$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!D, !E  \fCenter !D \land !E $
+\DisplayProof
+\]⁩
+⁦$!D, !E \fCenter !D$⁩
+⁦$!D, !E \fCenter !E$⁩
+⁦$!D, !E  \fCenter !D \land !E $⁩
+⁦$\pi_3$⁩
+⁦$\pi_4$⁩
+⁦\[
+\Axiom$!D, !E \fCenter !D$
+\Axiom$!D, !E \fCenter !E$
+\RightLabel{\RightR{\land}}
+\insertBetweenHyps{\hspace{5ex}}
+\BinaryInf$!D, !E  \fCenter !D \land !E $
+\LeftSubproofLabel{$\pi_3$}
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!D \land !E  \fCenter !D \land !E$
+\RightSubproofLabel{$\pi_4$}
+\DisplayProof
+\]⁩
+⁦$!D, !E \fCenter !D$⁩
+⁦$!D, !E \fCenter !E$⁩
+⁦$!D, !E  \fCenter !D \land !E $⁩
+⁦$\pi_3$⁩
+⁦$!D \land !E  \fCenter !D \land !E$⁩
+⁦$\pi_4$⁩
+⁦$\LeftR{\land}$⁩
+⁦$\pi_4$⁩
+⁦$\pi_3$⁩
+⁦$\RightR{\land}$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$\pi_4$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$\pi_3$⁩
+⁦$\pi_4$⁩
+⁦$\pheight{\pi_1} =
+\pheight{\pi_2} = 0$⁩
+⁦$\pheight{\pi_3} = 1$⁩
+⁦$\pheight{\pi_4} = 2$⁩
+⁦$\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
+\land !E$⁩
+⁦$!D$⁩
+⁦$!E$⁩

@@ -1,0 +1,161 @@
+Bölim: Çözüm ağacları üçün isbat-kuramı anlayışları
+
+1. Ortaq bölim kimligi ve amaç
+Bu bölim ⁦FOL⁩ ve ⁦PL⁩ yolları üçün ortaqdır. ⁦FOL⁩ seçiləndə dəqiq kimlik ⁦\olfileid{fol}{tab}{ptn}⁩, ⁦PL⁩ seçiləndə isə ⁦\olfileid{pl}{tab}{ptn}⁩ olur. Mövzu, çözüm ağacları ilə teorem olma, türetilebilirlik ve tutarlıq anlayışlarını toplar.
+Bu anlayışlar cümlələrin yapılarda doğru olmasına doğrudan başvurmaqla deyil, bəlli qapalı çözüm ağaclarının varlığı ilə tanımlanır. Sağlamlıq ve tamlıq teoremləri isbat yönü ilə məna yönünün üst-üstə düşdüyünü göstərir. Bölmə bunu qabaqcadan xəbər verir; burada o iki böyük teoremin yeni isbatı verilmir.
+
+2. Teorem olma tanımı
+Bir ⁦$!A$⁩ cümləsi üçün kökü yanlış işaretli ⁦$\sFmla{\False}{!A}$⁩ olan qapalı çözüm ağacı varsa, ⁦$!A$⁩ teoremdir. Bunu ⁦$\Proves !A$⁩ yazımı ilə göstəririk. Belə ağac yoxsa ⁦$\Proves/ !A$⁩ yazılır.
+Bu tanımda heç bir öncül kümesi yoxdur: sınanan şey birbaşa ⁦$!A$⁩-nın teorem olub-olmamasıdır. Qapalılıq ağacın hər budağının zidd işaretli cümlələrlə bağlanmasını tələb edir.
+
+3. Sonlu dayaqlı türetilebilirlik
+⁦$!A$⁩ cümləsinin ⁦$\Gamma$⁩ kümesindən türetilməsi ⁦$\Gamma \Proves !A$⁩ ilə yazılır. Bunun üçün ⁦$\Gamma$⁩ içindən sonlu bir dayaq seçilməlidir: ⁦$\{!B_1, \dots, !B_n\} \subseteq \Gamma$⁩. Sonra aşağıdakı işaretli öncüllər üçün qapalı çözüm ağacı olmalıdır:
+⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩.
+Yəni netice yanlış işaretlə, seçilən bütün dayaq cümlələri doğru işaretlə ağaca girir. Heç bir belə sonlu dayaq və qapalı ağac yoxsa ⁦$\Gamma \Proves/ !A$⁩ yazılır. Sonsuz ⁦$\Gamma$⁩ bütünlüklə ağaca köçürülmür; yalnız onu içində olan sonlu dayaq istifadə edilir.
+
+4. Tutarlıq ve tutarsızlıq
+⁦$\Gamma$⁩ kümesi, içində sonlu ⁦$\{!B_1, \dots, !B_n\} \subseteq \Gamma$⁩ dayağı tapılıb yalnız doğru işaretli
+⁦$\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩
+öncülləri üçün qapalı çözüm ağacı qurula bilirsə tutarsızdır. Belə sonlu dayaq və qapalı ağac yoxsa ⁦$\Gamma$⁩ tutarlıdır.
+Teorem ve türetim tanımından fərqli olaraq burada ayrıca yanlış işaretli netice yoxdur. Qapanma, seçilən doğru işaretli cümlələrin birlikdə sürdürülemədiyini göstərir.
+
+5. Yansıma önerme-si ve iki düyünlü isbat
+⁦\ollabel{prop:reflexivity}⁩ etiketi belə deyir: ⁦$!A \in \Gamma$⁩ isə ⁦$\Gamma \Proves !A$⁩. Dayaq olaraq tək üzvlü ⁦$\{!A\} \subseteq \Gamma$⁩ seçilir.
+Qapalı ağac iki düyün saxlayır. Kök ⁦$\sFmla{\False}{\formula{A}}$⁩ və onun tək alt düyünü ⁦$\sFmla{\True}{\formula{A}}$⁩-dır; ikisi də ⁦\TAss⁩ fərziyyə işarəsi daşıyır. Eyni cümlə qarşıt işaretlərlə göründüyü üçün alt düyün ⁦close⁩ olur ve budaq dərhal bağlanır. Beləcə yansıma önerme-si qaynaq içində tam isbatlanır.
+
+6. Genişləmə altında qorunma
+⁦\ollabel{prop:monotonicity}⁩ etiketi altında verilən önerme budur: ⁦$\Gamma \subseteq \Delta$⁩ ve ⁦$\Gamma \Proves !A$⁩ isə ⁦$\Delta \Proves !A$⁩.
+Gerekçə qısadır, amma tamdır. ⁦$\Gamma$⁩ içində türetimi qapadan hər sonlu dayaq, ⁦$\Gamma \subseteq \Delta$⁩ olduğuna görə ⁦$\Delta$⁩ içində də sonlu dayaqdır. Eyni qapalı çözüm ağacı dəyişmədən işləyir; yeni cümlələr əlavə etmək köhnə türetimi pozmur.
+
+7. Keçişlilik, kəsim ve sonlu dayaq qüsur-u
+⁦\ollabel{prop:transitivity}⁩ belədir: ⁦$\Gamma \Proves !A$⁩ ve ⁦$\{!A\} \cup \Delta \Proves !B$⁩ isə ⁦$\Gamma \cup \Delta \Proves !B$⁩. İkinci türetim üçün ⁦$\Delta_0=\{!C_1,\dots,!C_n\}\subseteq\Delta$⁩, birinci türetim üçün isə ⁦$\{!D_1,\dots,!D_m\}\subseteq\Gamma$⁩ sonlu dayaqları seçilir.
+Yeni ağac ⁦$\sFmla{\False}{!B}$⁩, bütün ⁦$\sFmla{\True}{!C_i}$⁩ ve bütün ⁦$\sFmla{\True}{!D_j}$⁩ öncülləri ilə başlanır. ⁦$!A$⁩ üzərində ⁦\Cut{}⁩ tətbiqi iki budaq yaradır. ⁦$\sFmla{\True}{!A}$⁩ olan budağa ⁦$\Delta_0$⁩ ilə ⁦$!B$⁩ üçün qapalı ağac bağlanır; ⁦$\sFmla{\False}{!A}$⁩ olan budağa isə ⁦$\Gamma$⁩ dayağından ⁦$!A$⁩ üçün qapalı ağac bağlanır. Hər iki tərəf qapanır ve ⁦$\Gamma \cup \Delta \Proves !B$⁩ alınır.
+Dondurulmuş qaynaq burada ⁦$!D_1,\dots,!D_m \subseteq \Gamma$⁩ yazaraq ayrı cümlələri yanlış biçimdə alt-küme əlaqəsinə qoyur. ⁦OLP0105-SRC-01⁩ bu tip qüsurunu dəqiq saxlayır. Okuyucu qatı yalnız nəzərdə tutulan ⁦$\{!D_1,\dots,!D_m\}\subseteq\Gamma$⁩ sonlu dayağını açıq edir; qaynaq baytları dəyişmir ve Türkçe qarşılaşdırma şahidi düzetiş yetkisi daşımır.
+
+8. Keçişlilik neticələri ve açıq qalan məşq
+Keçişlilikdən iki faydalı netice çıxır. Birincisi, ⁦$\Gamma \Proves !A$⁩ ve ⁦$!A \Proves !B$⁩ isə ⁦$\Gamma \Proves !B$⁩. İkincisi, ⁦$!A_1,\dots,!A_n \Proves !B$⁩ ve hər ⁦$i$⁩ üçün ⁦$\Gamma \Proves !A_i$⁩ isə yenə ⁦$\Gamma \Proves !B$⁩.
+⁦\ollabel{prop:incons}⁩ etiketi altındakı önerme, ⁦$\Gamma$⁩ kümesinin ancaq ve ancaq hər ⁦$!A$⁩ cümləsini türetdikdə tutarsız olduğunu söyləyir. Qaynaq isbat yerinə yalnız «məşq» yazır. Buna görə bu vahid ⁦exercise_unproved⁩ qalır; taslaq isbatı tamamlamır ve heç bir addım uydurmur.
+İki ayrı soru eyni açıq işi öz yoluna bağlayır: ⁦FOL⁩ üçün ⁦\olref[fol][tab][ptn]{prop:incons}⁩, ⁦PL⁩ üçün ⁦\olref[pl][tab][ptn]{prop:incons}⁩. ⁦\tagprob{FOL}⁩ ve ⁦\tagprob{notFOL}⁩ qoruyucuları saxlanır; biri o birinin yerinə çözülmüş sayılmır.
+
+9. Isbat-kuramı yığcamlığı
+⁦\ollabel{prop:proves-compact}⁩ iki iddia verir. Birincisi, ⁦$\Gamma \Proves !A$⁩ isə sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ tapılır ve ⁦$\Gamma_0 \Proves !A$⁩ olur. İkincisi, ⁦$\Gamma$⁩ kümesinin hər sonlu alt-kümesi tutarlı isə ⁦$\Gamma$⁩ özü də tutarlıdır.
+Buradakı yığcamlıq yeni bir ağaç qurma üsulu deyil. Türetilebilirlik ve tutarsızlıq tanımlarında qapalı ağacın onsuz da sonlu dayaqla qurulduğunu açıq netice kimi çıxarır.
+
+10. Yığcamlıq isbatı ve eksik bağ
+Birinci iddia tanımdan gəlir. ⁦$\Gamma \Proves !A$⁩ üçün qapalı ağacın istifadə etdiyi sonlu dayaq ⁦$\Gamma_0=\{!B_1,\dots,!B_n\}\subseteq\Gamma$⁩ olsun. Eyni ağac
+⁦$\{\sFmla{\False}{!A},\sFmla{\True}{!B_1},\dots,\sFmla{\True}{!B_n}\}$⁩
+öncülləri ilə ⁦$\Gamma_0 \Proves !A$⁩ göstərir.
+Dondurulmuş isbat cümləsi ⁦$\Gamma_0=\{!B_1,\dots,!B_n\}$⁩ yazır, amma ⁦$\Gamma_0\subseteq\Gamma$⁩ bağını orada yenidən demir. ⁦OLP0105-SRC-02⁩ bu eksikliyi saxlayır. Okuyucu açıqlaması yalnız öncəki tanım ve önerme-də olan bağı geri göstərir; yeni dayaq, ağac yaki isbat addımı əlavə etmir.
+İkinci iddia üçün qarşıt yön alınır. ⁦$\Gamma$⁩ tutarsızdırsa, sonlu ⁦$\Gamma_0=\{!B_1,\dots,!B_n\}\subseteq\Gamma$⁩ seçilir ve ⁦$\{\sFmla{\True}{!B_1},\dots,\sFmla{\True}{!B_n}\}$⁩ üçün qapalı ağac vardır. Həmin ağac ⁦$\Gamma_0$⁩-ın özünün tutarsız olduğunu göstərir. Deməli hər sonlu alt-küme tutarlı olarsa bütün ⁦$\Gamma$⁩ tutarsız ola bilməz. İki yığcamlıq iddiası bu məhdud açıqlamalarla isbatlanmış qalır.
+
+11. Sənəd qapanış-ı
+Isbat-kuramı anlayışları bölməsi dəqiq ⁦\end{document}⁩ hadisəsi ilə qapanır. Bu vahid yeni tanım, önerme, ağac, məşq, soru, etiket, başvuru yaki düzetiş əlavə etmir; yalnız on bir vahidlik qaynaq sıra-sını tamamlayır.
+Türkçe mətn bağımsız qarşılaşdırma şahididir. O, okuyucu sözlərini seçmir, iki qüsuru təmir etmir, açıq məşqi çözmür ve heç bir qəbul, yoxlama yaki yayım qapısını açmır.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Proves/ !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\{!B_1, \dots, !B_n\} \subseteq \Gamma$⁩
+⁦\[
+\{
+  \sFmla{\False}{!A},
+  \sFmla{\True}{!B_1}, \dots,
+  \sFmla{\True}{!B_n}
+  \}.
+\]⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves/
+!A$⁩
+⁦$\Gamma$⁩
+⁦$\{!B_1, \dots, !B_n\} \subseteq \Gamma$⁩
+⁦\[
+\{
+  \sFmla{\True}{!B_1}, \dots,
+  \sFmla{\True}{!B_n}  
+  \}.
+\]⁩
+⁦$\Gamma$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\{!A\}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \subseteq \Delta$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Delta
+\Proves !A$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\{!A\} \cup
+\Delta \Proves !B$⁩
+⁦$\Gamma \cup \Delta \Proves !B$⁩
+⁦$\{!A\} \cup \Delta \Proves !B$⁩
+⁦$\Delta_0 =
+\{!C_1, \dots, !C_n\} \subseteq \Delta$⁩
+⁦\begin{align*}
+\{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
+\dots, \sFmla{\True}{!C_n}\}
+\intertext{has a closed !!{tableau}. If $\Gamma \Proves !A$ then there
+  are $!D_1$, \dots, $!D_m \subseteq \Gamma$ such that}
+\{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
+\dots, \sFmla{\True}{!D_m}\}
+\end{align*}⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!D_1$⁩
+⁦$!D_m \subseteq \Gamma$⁩
+⁦\[
+\sFmla{\False}{!B},
+\sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n},
+\sFmla{\True}{!D_1}, \dots, \sFmla{\True}{!D_m}.
+\]⁩
+⁦$!A$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦\[
+\{\sFmla{\False}{!B}, \sFmla{\True}{!A},
+\sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
+\]⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦\[
+\{\sFmla{\False}{!A}, \sFmla{\True}{!D_1}, \dots,
+\sFmla{\True}{!D_m}\}
+\]⁩
+⁦$\Gamma \cup \Delta \Proves !B$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A
+\Proves !B$⁩
+⁦$\Gamma \Proves !B$⁩
+⁦$!A_1,
+\dots, !A_n \Proves !B$⁩
+⁦$\Gamma \Proves !A_i$⁩
+⁦$i$⁩
+⁦$\Gamma \Proves !B$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0
+    \subseteq \Gamma$⁩
+⁦$\Gamma_0 \Proves !A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 = \{!B_1, \dots, !B_n\}$⁩
+⁦\[
+      \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+      \]⁩
+⁦$\Gamma_0 \Proves !A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 = \{!B_1, \dots, !B_n\}$⁩
+⁦\[
+      \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+      \]⁩
+⁦$\Gamma_0$⁩

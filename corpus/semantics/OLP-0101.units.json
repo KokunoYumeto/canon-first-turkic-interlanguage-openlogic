@@ -1,0 +1,1666 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0101",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/tableaux/quantifier-rules.tex",
+    "source_sha256": "800bfbb72d36d3e2c8f6d652146a797235f1cc785ad66457e2500919e2cc7a80",
+    "source_bytes": 3959,
+    "manifest_source_lines": 110,
+    "numbered_source_span": "1-109; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/tableaux/quantifier-rules.tex",
+    "turkish_sha256": "81ad796daf2cfd700694137a404acd910f5d7df849ea5808645bedea610c853f",
+    "turkish_bytes": 4068,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0101-U01",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:1-13",
+      "discourse_role": "FOL section identity and universal-rule heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "LOGIC.UNIVERSAL_QUANTIFIER"
+      ],
+      "semantic_core": "The FOL-only section is headed Quantifier Rules and opens the universal-quantifier subsection.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-13",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: tableaux\r\n% Section: quantifier-rules\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{tab}{qrl}\r\n\r\n\\olsection{Quantifier Rules}\r\n\r\n\\subsection{Rules for $\\lforall$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{tab}{qrl}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Quantifier Rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "subsection",
+                  "lforall"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lforall$}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U02",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:14-25",
+      "discourse_role": "signed universal rules",
+      "concepts": [
+        "LOGIC.UNIVERSAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE",
+        "TERM.CLOSED",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "True:∀xA(x) yields True:A(t) for a closed term t. False:∀xA(x) yields False:A(a) for a fresh eigenconstant a. The first English rule label alone uses bare \\forall rather than the project token \\lforall.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "14-25",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defish}\r\n\\AxiomC{\\sFmla{\\True}{\\lforall[x][!A(x)]}}\r\n\\RightLabel{\\TRule{\\True}{\\forall}}\r\n\\UnaryInfC{\\sFmla{\\True}{!A(t)}}\r\n\\DisplayProof\r\n\\hfill\r\n\\AxiomC{\\sFmla{\\False}{\\lforall[x][!A(x)]}}\r\n\\RightLabel{\\TRule{\\False}{\\lforall}}\r\n\\UnaryInfC{\\sFmla{\\False}{!A(a)}}\r\n\\DisplayProof\r\n\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "AxiomC",
+                  "sFmla",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "\\AxiomC{\\sFmla{\\True}{\\lforall[x][!A(x)]}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "RightLabel",
+                  "TRule",
+                  "True",
+                  "forall"
+                ]
+              },
+              "literal": "\\RightLabel{\\TRule{\\True}{\\forall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "UnaryInfC",
+                  "sFmla",
+                  "True"
+                ]
+              },
+              "literal": "\\UnaryInfC{\\sFmla{\\True}{!A(t)}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "AxiomC",
+                  "sFmla",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "\\AxiomC{\\sFmla{\\False}{\\lforall[x][!A(x)]}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "RightLabel",
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightLabel{\\TRule{\\False}{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "UnaryInfC",
+                  "sFmla",
+                  "False"
+                ]
+              },
+              "literal": "\\UnaryInfC{\\sFmla{\\False}{!A(a)}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0101-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0101-U03",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:26-34",
+      "discourse_role": "universal side conditions and eigenvariable naming",
+      "concepts": [
+        "TERM.CLOSED",
+        "PROOF.EIGENVARIABLE",
+        "PROOF.BRANCH"
+      ],
+      "semantic_core": "The true-universal term is closed. The false-universal eigenconstant must be absent everywhere above the inference on its branch; eigenvariable is retained as a historical name although the symbol is a constant. One English label again uses bare \\forall.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "26-34",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIn \\TRule{\\True}{\\lforall}, $t$ is a closed term (i.e., one without\r\nvariables). In \\TRule{\\False}{\\lforall}, $a$~is !!a{constant} which\r\nmust not occur anywhere in the branch above \\TRule{\\False}{\\lforall}\r\nrule. We call $a$ the \\emph{eigenvariable} of the\r\n\\TRule{\\False}{\\forall} inference.\\footnote{We use the term\r\n``eigenvariable'' even though $a$ in the above rule is !!a{constant}.\r\nThis has historical reasons.}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "In \\TRule{\\True}{\\lforall}, $t$ is a closed term (i.e., one without"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "variables). In \\TRule{\\False}{\\lforall}, $a$~is !!a{constant} which"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "must not occur anywhere in the branch above \\TRule{\\False}{\\lforall}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "rule. We call $a$ the \\emph{eigenvariable} of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "forall",
+                  "footnote"
+                ]
+              },
+              "literal": "\\TRule{\\False}{\\forall} inference.\\footnote{We use the term"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U04",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:35-47",
+      "discourse_role": "signed existential rules",
+      "concepts": [
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE",
+        "TERM.CLOSED"
+      ],
+      "semantic_core": "True:∃xA(x) yields True:A(a) for a fresh eigenconstant a. False:∃xA(x) yields False:A(t) for a closed term t.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "35-47",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}\r\n\r\n\\begin{defish}\r\n\\AxiomC{\\sFmla{\\True}{\\lexists[x][!A(x)]}}\r\n\\RightLabel{\\TRule{\\True}{\\lexists}}\r\n\\UnaryInfC{\\sFmla{\\True}{!A(a)}}\r\n\\DisplayProof\r\n\\hfill\r\n\\AxiomC{\\sFmla{\\False}{\\lexists[x][!A(x)]}}\r\n\\RightLabel{\\TRule{\\False}{\\lexists}}\r\n\\UnaryInfC{\\sFmla{\\False}{!A(t)}}\r\n\\DisplayProof\r\n\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "subsection",
+                  "lexists"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "AxiomC",
+                  "sFmla",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "\\AxiomC{\\sFmla{\\True}{\\lexists[x][!A(x)]}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "RightLabel",
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\TRule{\\True}{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "UnaryInfC",
+                  "sFmla",
+                  "True"
+                ]
+              },
+              "literal": "\\UnaryInfC{\\sFmla{\\True}{!A(a)}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "AxiomC",
+                  "sFmla",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "\\AxiomC{\\sFmla{\\False}{\\lexists[x][!A(x)]}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "RightLabel",
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\TRule{\\False}{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "UnaryInfC",
+                  "sFmla",
+                  "False"
+                ]
+              },
+              "literal": "\\UnaryInfC{\\sFmla{\\False}{!A(t)}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U05",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:48-56",
+      "discourse_role": "existential side conditions and general eigenvariable condition",
+      "concepts": [
+        "PROOF.EIGENVARIABLE",
+        "PROOF.SIDE_CONDITION",
+        "PROOF.BRANCH"
+      ],
+      "semantic_core": "The true-existential eigenconstant must not occur above its inference. Together with false-universal freshness, this branch-wide exclusion is the eigenvariable condition.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "48-56",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nAgain, $t$~is a closed term, and $a$~is !!a{constant} which does not\r\noccur in the branch above the~\\TRule{\\True}{\\lexists} rule. We call\r\n$a$ the \\emph{eigenvariable} of the \\TRule{\\True}{\\lexists} inference.\r\n\r\nThe condition that an eigenvariable not occur in the branch above the\r\n\\TRule{\\False}{\\lforall} or \\TRule{\\True}{\\lexists} inference is\r\ncalled the \\emph{eigenvariable condition}.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "occur in the branch above the~\\TRule{\\True}{\\lexists} rule. We call"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "emph",
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "$a$ the \\emph{eigenvariable} of the \\TRule{\\True}{\\lexists} inference."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "\\TRule{\\False}{\\lforall} or \\TRule{\\True}{\\lexists} inference is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "called the \\emph{eigenvariable condition}."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U06",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:57-77",
+      "discourse_role": "substitution convention and selective instantiation",
+      "concepts": [
+        "SYNTAX.SUBSTITUTION",
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE"
+      ],
+      "semantic_core": "A(t) abbreviates substitution of closed t for free x. False existential may substitute a term already occurring in A and need not replace all occurrences, while an eigenconstant cannot already occur in the branch formula; the displayed P examples contrast the legal and illegal cases.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "57-77",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\nRecall the convention that when $!A$ is !!a{formula} with the\r\n!!{variable}~$x$ free, we indicate this by writing~$!A(x)$. In the\r\nsame context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we\r\ncould also write the \\TRule{\\False}{\\lexists} rule as:\r\n\\begin{prooftree}\r\n  \\AxiomC{\\sFmla{\\False}{\\lexists[x][!A]}}\r\n  \\RightLabel{\\TRule{\\False}{\\lexists}}\r\n  \\UnaryInfC{\\sFmla{\\False}{\\Subst{!A}{t}{x}}}\r\n\\end{prooftree}\r\nNote that $t$ may already occur in~$!A$, e.g., $!A$~might\r\nbe~$\\Atom{\\Obj P}{t,x}$. Thus, inferring $\\sFmla{\\False}{\\Atom{\\Obj\r\nP}{t,t}}$ from~$ \\sFmla{\\False}{\\lexists[x][\\Atom{\\Obj P}{t,x}]}$ is\r\na correct application of~\\TRule{\\False}{\\lexists}. However, the\r\neigenvariable conditions in \\TRule{\\False}{\\lforall}\r\nand~\\TRule{\\True}{\\lexists} require that the !!{constant}~$a$ does\r\nnot occur in~$!A$. So, you cannot correctly infer\r\n$\\sFmla{\\False}{\\Atom{\\Obj P}{a,a}}$ from\r\n$\\sFmla{\\False}{\\lforall[x][\\Atom{\\Obj P}{a,x}]}$\r\nusing~$\\TRule{\\False}{\\lforall}$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Subst"
+                ]
+              },
+              "literal": "same context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "could also write the \\TRule{\\False}{\\lexists} rule as:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "AxiomC",
+                  "sFmla",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\AxiomC{\\sFmla{\\False}{\\lexists[x][!A]}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "RightLabel",
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\RightLabel{\\TRule{\\False}{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "UnaryInfC",
+                  "sFmla",
+                  "False",
+                  "Subst"
+                ]
+              },
+              "literal": "  \\UnaryInfC{\\sFmla{\\False}{\\Subst{!A}{t}{x}}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "sFmla",
+                  "False"
+                ]
+              },
+              "literal": "be~$\\Atom{\\Obj P}{t,x}$. Thus, inferring $\\sFmla{\\False}{\\Atom{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "P}{t,t}}$ from~$ \\sFmla{\\False}{\\lexists[x][\\Atom{\\Obj P}{t,x}]}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "a correct application of~\\TRule{\\False}{\\lexists}. However, the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "eigenvariable conditions in \\TRule{\\False}{\\lforall}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "and~\\TRule{\\True}{\\lexists} require that the !!{constant}~$a$ does"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "$\\sFmla{\\False}{\\Atom{\\Obj P}{a,a}}$ from"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "$\\sFmla{\\False}{\\lforall[x][\\Atom{\\Obj P}{a,x}]}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "using~$\\TRule{\\False}{\\lforall}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{t,x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "68-69",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\Atom{\\Obj\r\nP}{t,t}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\sFmla{\\False}{\\lexists[x][\\Atom{\\Obj P}{t,x}]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\Atom{\\Obj P}{a,a}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\lforall[x][\\Atom{\\Obj P}{a,x}]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\lforall}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U07",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:78-107",
+      "discourse_role": "soundness rationale and forbidden closed tableau",
+      "concepts": [
+        "PROOF.SOUNDNESS",
+        "PROOF.EIGENVARIABLE",
+        "SEMANTICS.INVALIDITY",
+        "PROOF.CLOSED_TABLEAU"
+      ],
+      "semantic_core": "True universal and false existential have no freshness restriction; true existential and false universal require a branch-fresh constant. Without freshness, the displayed tableau would falsely close the invalid implication ∃xA(x)→∀xA(x).",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "78-107",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nIn \\TRule{\\True}{\\lforall} and \\TRule{\\False}{\\lexists} there are no\r\nrestrictions on the term~$t$. On the other hand, in the\r\n\\TRule{\\True}{\\lexists} and \\TRule{\\False}{\\lforall} rules, the\r\neigenvariable condition requires that the !!{constant}~$a$ does not\r\noccur anywhere in the branches above the respective inference. It is\r\nnecessary to ensure that the system is sound. Without this condition,\r\nthe following would be a closed !!{tableau} for\r\n$\\lexists[x][\\formula{A}(x)] \\lif \\lforall[x][\\formula{A}(x)]$:\r\n\\begin{center}\r\n\\begin{tableau}{}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{A}(x)] \\lif \\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][\\formula{A}(x)]},\r\n      just={\\TRule{\\False}{\\lif}[1]}\r\n      [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]},\r\n        just={\\TRule{\\False}{\\lif}[1]}\r\n        [\\sFmla{\\True}{\\formula{A}(a)},\r\n          just={\\TRule{\\True}{\\lexists}[2]}\r\n          [\\sFmla{\\False}{\\formula{A}(a)},\r\n            just={\\TRule{\\False}{\\lforall}[3]}, close]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{tableau}\r\n\\end{center}\r\nHowever, $\\lexists[x][\\formula{A}(x)] \\lif\r\n\\lforall[x][\\formula{A}(x)]$ is not valid.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "In \\TRule{\\True}{\\lforall} and \\TRule{\\False}{\\lexists} there are no"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "\\TRule{\\True}{\\lexists} and \\TRule{\\False}{\\lforall} rules, the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\lexists[x][\\formula{A}(x)] \\lif \\lforall[x][\\formula{A}(x)]$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{center}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tableau}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "lif",
+                  "lforall",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{A}(x)] \\lif \\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "      just={\\TRule{\\False}{\\lif}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "      [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "        just={\\TRule{\\False}{\\lif}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\formula{A}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lexists}[2]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\formula{A}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "            just={\\TRule{\\False}{\\lforall}[3]}, close]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{center}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "However, $\\lexists[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "\\lforall[x][\\formula{A}(x)]$ is not valid."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\formula{A}(x)] \\lif \\lforall[x][\\formula{A}(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0101.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "105-106",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\formula{A}(x)] \\lif\r\n\\lforall[x][\\formula{A}(x)]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0101-U08",
+      "source_locator": "content/first-order-logic/tableaux/quantifier-rules.tex:108-109",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the quantifier-rules section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0101-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0101.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "108-109",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0101.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and tableau structures remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-109",
+    "formula_replay": "29 ordered active delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "75 ordered command-bearing source lines retained one-for-one with exact bytes",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0101-SRC-01",
+      "status": "universal_operator_macro_namespace_drift",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/tableaux/quantifier-rules.tex",
+        "lines": "17;31"
+      },
+      "original": "\\TRule{\\True}{\\forall} and \\TRule{\\False}{\\forall}",
+      "rationale": "The section's headings, formulas, and all other rule labels use the project token macro \\lforall; bare TeX \\forall changes the token-aware rule-label argument.",
+      "independent_replay": "The paired displayed false rule and surrounding conditions use \\lforall. Turkish lines 16-31 independently uses \\lforall in both affected labels.",
+      "smallest_correction": "replace both bare \\forall arguments with \\lforall",
+      "semantic_effect": "The intended rules remain recognizable, but exact operator-token styling and naming are inconsistent.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/tableaux/quantifier-rules.tex",
+        "lines": "16-31",
+        "status": "independently_corrected"
+      },
+      "confidence": "medium"
+    }
+  ]
+}

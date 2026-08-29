@@ -1,0 +1,68 @@
+{
+  "schema_version": "interturkic-script-profile-decisions-v1",
+  "profile_version": "v0.3",
+  "authority": {
+    "linguistic_source": "The canonical Inter-Turkic Latn prose, derived under six equal service canons.",
+    "service_canons": ["CANON-UZ", "CANON-KK", "CANON-KY", "CANON-AZ", "CANON-TK", "CANON-UG"],
+    "service_canon_weights": [1, 1, 1, 1, 1, 1],
+    "turkish_role": "witness_only_never_pivot_default_weight_or_tie_break",
+    "english_role": "sole_semantic_authority"
+  },
+  "selection_order": [
+    {
+      "step": 1,
+      "choice": "Preserve every existing bidi isolate and add an LTR isolate around each unisolated TeX, code, or subscript-bearing mathematical span.",
+      "motivation": "Variables, commands, operators, and formula literals must retain exact bytes and logical reading order in every script.",
+      "alternatives_rejected": ["Transliterate formula variables", "Depend only on a duplicate formula appendix"],
+      "uncertainty": "Heuristic formula detection can conservatively isolate a code-like token; this changes direction controls only, never visible bytes."
+    },
+    {
+      "step": 2,
+      "choice": "Apply every unambiguous Latn-to-target selection in LEXICON.tsv before character projection.",
+      "motivation": "The register tables contain canon-selected cue bundles and script-specific ordering that a character transliterator cannot recover.",
+      "alternatives_rejected": ["Treat a Turkish spelling as pivot", "Blindly transliterate all lexical cue bundles"],
+      "uncertainty": "The plain surface does not carry token IDs at every occurrence, so a Latn form with conflicting target rows is left for the reversible residual rule."
+    },
+    {
+      "step": 3,
+      "choice": "Apply explicit MORPHEMES.tsv projections, retaining visible hyphens.",
+      "motivation": "Productive grammar remains segmented and recoverable across scripts.",
+      "alternatives_rejected": ["Hide morphology inside a named-language spelling", "Delete segmentation hyphens"],
+      "uncertainty": "None for the selected v0.2 morpheme rows; their Latn keys have unique target forms."
+    },
+    {
+      "step": 4,
+      "choice": "Project residual Latin prose exhaustively, including ə/â/ý/ġ/ł/ň/ŋ/é; use c→ж/ج, ç→ч/چ, ş→ш/ش.",
+      "motivation": "The older projection left mixed-script prose and conflated c with ç or ş. Canon table examples such as kanca→канжа and bölgiç→бөлгич distinguish the three affricate/fricative values.",
+      "alternatives_rejected": ["Leave residual Latin letters", "Map c and ç to the same character", "Wait for human review"],
+      "uncertainty": "Residual projection is a controlled display fallback, not new named-language evidence; source Latn plus deterministic rules provide exact rollback."
+    },
+    {
+      "step": 5,
+      "choice": "Wrap each Arabic record in one RTL isolate and retain every formula as a nested LTR isolate.",
+      "motivation": "Arabic prose must shape and read RTL while formula order and bytes remain invariant.",
+      "alternatives_rejected": ["Reverse formula characters", "Render the entire page LTR", "Use unbalanced directional overrides"],
+      "uncertainty": "Rendering is validated with HarfBuzz, Poppler, text extraction, and isolate-balance checks."
+    }
+  ],
+  "known_lexical_ambiguities": [
+    {
+      "latn": "saqla",
+      "cyrl_candidates": ["сақла", "сақта"],
+      "cause": "LX.RETAIN and LX.PRESERVE share one Latn surface but have distinct selected Cyrillic forms.",
+      "resolution": "Do not guess from plain text; use reversible residual character projection сақла until token IDs permit concept-sensitive projection.",
+      "human_gate": false
+    }
+  ],
+  "publication_gate": {
+    "human_review_required": false,
+    "required_deterministic_checks": [
+      "NFC",
+      "balanced bidi isolates",
+      "byte-exact protected spans",
+      "zero unisolated Latin letters in Cyrillic and Arabic prose",
+      "all 722 records present",
+      "PDF shaping and visual render QA"
+    ]
+  }
+}

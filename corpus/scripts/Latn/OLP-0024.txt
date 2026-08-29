@@ -1,0 +1,244 @@
+Bölim: Funksiya-lar-nıñ ters-i
+
+1. Domen-ge bağlı terslik
+⁦$f(x)=x+1$⁩ tam san-lar üstinde ⁦$g(y)=y-1$⁩ ile terslen-er; ikisi de ⁦$\Int\to\Int$⁩ içinde qal-ar. Amma ⁦$\Nat\to\Nat$⁩ üçün predecessor funksiya emes, çünki ⁦$g(0)\notin\Nat$⁩. Demek, bir funksiya-nıñ terslenebilir ol-uw-ı domen ve kodomen-ge bağlı.
+
+2. Ters funksiya ta'rif-i
+⁦$f\colon A\to B$⁩ bol-sın. ⁦$g\colon B\to A$⁩, eger her ⁦$x\in A$⁩ ve ⁦$y\in B$⁩ üçün
+⁦$f(g(y))=y$⁩ ve ⁦$g(f(x))=x$⁩
+bol-sa, ⁦$f$⁩-niñ iki-taraflı ters-i-dir.
+
+3. Notasiya
+⁦$f$⁩-niñ ters-i bar bol-sa, ol funksiya çoğu kez ⁦$f^{-1}$⁩ yazıl-ar.
+
+4. Namzet ters ve bir-taraflı ters-lar
+Namzet qayda: ⁦$g(y)$⁩, ⁦$f(x)=y$⁩ şart-ın öde-gen «o» ⁦$x$⁩ bol-sın. Bu, iki şekilde bozul-a bil-er: bir ⁦$y$⁩ üçün birden çox ⁦$x$⁩ bar bol-sa injektivlik yoq; heç ⁦$x$⁩ yoq bol-sa surjektivlik yoq. İki-taraflı ters üçün ikisi de gerek.
+
+⁦$g\colon B\to A$⁩ her ⁦$x\in A$⁩ üçün ⁦$g(f(x))=x$⁩ bol-sa, ⁦$f$⁩-niñ sol ters-i. ⁦$h\colon B\to A$⁩ her ⁦$y\in B$⁩ üçün ⁦$f(h(y))=y$⁩ bol-sa, ⁦$f$⁩-niñ sağ ters-i.
+
+5. İnjektiv funksiya üçün sol ters — düzetil-gen teorem
+Donmuş İngiliz kaynak ⁦$f\colon A\to B$⁩ injektiv bol-sa daima sol ters bar dey-er. Bu, ⁦$A=\emptyset$⁩ ve ⁦$B\neq\emptyset$⁩ bol-gan-da yanlış: boş olmayan ⁦$B$⁩-den boş ⁦$A$⁩-ga funksiya yoq. Düzgün yeterli şart:
+⁦$A\neq\emptyset$⁩ ve ⁦$f\colon A\to B$⁩ injektiv bol-sa, ⁦$g\colon B\to A$⁩ sol ters-i bar.
+Özel ⁦$A=B=\emptyset$⁩ hal-ı ayrıca doğru qal-ar. Türkçe tanıq da ⁦$A\neq\emptyset$⁩ şart-ın qoş-ar, amma bu düzetme-nin authority-si qarşı-mısal ve İngiliz isbat-ınıñ öz default elemen-t seçim-i-dir.
+
+6. Sol ters quruluş-ı
+Her ⁦$y\in B$⁩ üçün iki hal bar. Eger ⁦$y\in\ran{f}$⁩, injektivlik biricik ⁦$x\in A$⁩ ber-er ve ⁦$f(x)=y$⁩; ⁦$g(y)=x$⁩ qoy. Eger ⁦$y\notin\ran{f}$⁩, əvvəl seçil-gen ⁦$a\in A$⁩ qoy: ⁦$g(y)=a$⁩. Yani
+⁦\[
+g(y)=\begin{cases}
+ x & \text{if $f(x)=y$}\\
+ a & \text{if $y\notin\ran{f}$.}
+\end{cases}
+\]⁩
+Bu, ⁦$B$⁩ üstinde tam funksiya-dır. ⁦$y=f(x)$⁩ bol-gan-da birinci hal işley-er ve ⁦$g(f(x))=x$⁩. Default ⁦$a$⁩ seçim-i ⁦$A\neq\emptyset$⁩ şart-ın ne üçün lazım ol-gan-ın açık göster-er.
+
+7. Problem
+⁦$f\colon A\to B$⁩-niñ bir sol ters-i ⁦$g$⁩ bar bol-sa, ⁦$f$⁩-niñ injektiv ol-gan-ın isbat et.
+
+8. Surjektiv funksiya üçün sağ ters
+⁦$f\colon A\to B$⁩ surjektiv bol-sa, Seçim Aksiyom-ı altında ⁦$h\colon B\to A$⁩ sağ ters-i bar; her ⁦$y\in B$⁩ üçün ⁦$f(h(y))=y$⁩.
+
+9. Seçim-ge bağlı isbat
+Her ⁦$y\in B$⁩ üçün lif ⁦$\Setabs{x}{f(x)=y}$⁩ boş emes. Her lif-den bir ⁦$x_y\in A$⁩ seç ve ⁦$h(y)=x_y$⁩ qoy. Onda ⁦$f(h(y))=y$⁩.
+
+Bu eyni anda seçim addım-ı Seçim Aksiyom-ı qullan-ar. Kaynak footnote iki şərtli reader qol-ı saxla-yır: eger uyğun bölüm etiketi bar-sa, məsələ-ni sonradan həmin bölümde yeniden qaral-mağa yönəld-er; yoq-sa, bunu burada gözden keçir-er. ⁦$A=\Nat$⁩, ⁦$A$⁩ sonlu, ya da ⁦$f$⁩ bijektiv bol-gan-da (her lif singleton), ümumi Seçim Aksiyom-ı lazım emes. Exact branch guard: ⁦\oliflabeldef{sth:choice::chap}{revisit in \olref[sth][choice][]{chap}}{gloss over}⁩.
+
+10. Problem
+⁦$f\colon A\to B$⁩-niñ sağ ters-i ⁦$h$⁩ bar bol-sa, ⁦$f$⁩-niñ surjektiv ol-gan-ın isbat et.
+
+11. Sentez
+Sol ters injektivlik-den, sağ ters surjektivlik-den kel-er. Bijektiv funksiya-da iki quruluş bir funksiya-da birleş-er.
+
+12. Bijeksiya-nıñ ters-i
+Her bijektiv ⁦$f\colon A\to B$⁩ üçün ⁦$f^{-1}\colon B\to A$⁩ bar ve
+⁦$f^{-1}(f(x))=x$⁩ her ⁦$x\in A$⁩ üçün,
+⁦$f(f^{-1}(y))=y$⁩ her ⁦$y\in B$⁩ üçün.
+
+13. Kaynak-da isbat
+Bu proposition-nıñ isbat gövde-si yalnız «Exercise» dey-er; burada uydırma isbat qoşul-madı.
+
+14. Problem
+⁦$f^{-1}$⁩-ni ta'rifle, bunun funksiya ol-gan-ın göster, sonra ⁦$f^{-1}(f(x))=x$⁩ ve ⁦$f(f^{-1}(y))=y$⁩ eşitlik-lar-in sırasıyla her ⁦$x\in A$⁩, ⁦$y\in B$⁩ üçün isbat et.
+
+15. Görüntü toplam-ı-na indüklen-gen bijeksiya
+Her ⁦$f\colon A\to B$⁩, aynı qiymet-lar bilen ⁦$f'\colon A\to\ran{f}$⁩ funksiya-sın indükle-er: ⁦$f'(x)=f(x)$⁩. Eger ⁦$f$⁩ injektiv bol-sa, ⁦$f'$⁩ bijektiv ve biricik ters-li-dir. Küçük notasiya sui-istifadəsi bilen ⁦$f'$⁩-niñ ters-i bazen ⁦$f$⁩-niñ ters-i deyil-er; domen/kodomen tür-i-ni unut-ma.
+
+16. Sol ve sağ ters eşit-dir — düzetil-gen bildirim
+Kaynak proposition içinde «Show that» emri-ni qoy-ar; bunu bildirim retinde oxı-yırmız: eger ⁦$g$⁩, ⁦$f\colon A\to B$⁩-niñ sol ters-i ve ⁦$h$⁩ sağ ters-i bol-sa, onda ⁦$h=g$⁩.
+
+17. Kaynak-da isbat
+İsbat açıkça exercise olaraq buraxıl-gan.
+
+18. Problem
+Aynı ⁦$f$⁩ funksiya-sı-nıñ her sol ters-i ile her sağ ters-i-nin eşit ol-gan-ın isbat et.
+
+19. Ters-niñ biricik-lik-i
+Her funksiya-nıñ en çox bir iki-taraflı ters-i bar.
+
+20. İsbat
+⁦$g$⁩ ve ⁦$h$⁩, ⁦$f$⁩-niñ iki ters-i bol-sın. Onda ⁦$g$⁩ özellikle sol ters, ⁦$h$⁩ özellikle sağ ters. 16-cı bildirim-den ⁦$g=h$⁩. Demek, iki-taraflı ters biricik.
+
+Tam formula qayta-yazım:
+⁦$f(x) = x + 1$⁩
+⁦$g(y) = y - 1$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$\Int \to \Int$⁩
+⁦$\Nat
+\to \Nat$⁩
+⁦$g(0) \notin \Nat$⁩
+⁦$g \colon B \to A$⁩
+⁦$f
+\colon A \to B$⁩
+⁦$f(g(y)) = y$⁩
+⁦$g(f(x)) = x$⁩
+⁦$x \in A$⁩
+⁦$y \in B$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$f^{-1}$⁩
+⁦$g$⁩
+⁦$f\colon A \to B$⁩
+⁦$g\colon B \to A$⁩
+⁦\[
+g(y) = \text{``the'' $x$ such that $f(x) = y$.}
+\]⁩
+⁦$x$⁩
+⁦$f(x) = y$⁩
+⁦$x$⁩
+⁦$f(x) =
+y$⁩
+⁦$g$⁩
+⁦$y \in B$⁩
+⁦$x_1$⁩
+⁦$x_2 \in
+A$⁩
+⁦$x_1 \neq x_2$⁩
+⁦$f(x_1) = f(x_2)$⁩
+⁦$g(y)$⁩
+⁦$y = f(x_1) = f(x_2)$⁩
+⁦$x$⁩
+⁦$f(x) = y$⁩
+⁦$g(y)$⁩
+⁦$g$⁩
+⁦$f$⁩
+⁦$f\colon A \to B$⁩
+⁦$g\colon B \to A$⁩
+⁦$g(f(x)) = x$⁩
+⁦$g$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$h\colon B \to A$⁩
+⁦$f(h(y)) = y$⁩
+⁦$h$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$h$⁩
+⁦$f\colon A \to B$⁩
+⁦$g\colon B \to A$⁩
+⁦$f$⁩
+⁦$g(f(x)) = x$⁩
+⁦$x
+\in A$⁩
+⁦$f\colon A \to B$⁩
+⁦$y \in B$⁩
+⁦$y \in \ran{f}$⁩
+⁦$x \in A$⁩
+⁦$f(x) = y$⁩
+⁦$f$⁩
+⁦$x \in A$⁩
+⁦$g(y) = x$⁩
+⁦$g(y)$⁩
+⁦$x \in A$⁩
+⁦$f(x)
+= y$⁩
+⁦$y \notin \ran{f}$⁩
+⁦$a \in A$⁩
+⁦$a \in A$⁩
+⁦$g\colon B \to A$⁩
+⁦\[
+g(y) = \begin{cases}
+    x & \text{if $f(x) = y$}\\
+    a & \text{if $y \notin \ran{f}$.}
+\end{cases}
+\]⁩
+⁦$f(x) = y$⁩
+⁦$y \notin \ran{f}$⁩
+⁦$y \in B$⁩
+⁦$y \in \ran{f}$⁩
+⁦$x \in A$⁩
+⁦$f(x) = y$⁩
+⁦$y = f(x)$⁩
+⁦$g(y) = x$⁩
+⁦$g(f(x)) = x$⁩
+⁦$f\colon A \to B$⁩
+⁦$g$⁩
+⁦$f$⁩
+⁦$f\colon A \to B$⁩
+⁦$h\colon B \to A$⁩
+⁦$f$⁩
+⁦$f(h(y)) =
+    y$⁩
+⁦$y \in B$⁩
+⁦$f\colon A \to B$⁩
+⁦$y \in
+B$⁩
+⁦$f$⁩
+⁦$x_y \in A$⁩
+⁦$f(x_y)
+= y$⁩
+⁦$h(y) = x_y$⁩
+⁦$y \in B$⁩
+⁦$x \in A$⁩
+⁦$f(x) = y$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$y \in B$⁩
+⁦$\Setabs{x}{f(x) = y}$⁩
+⁦$h$⁩
+⁦$x$⁩
+⁦$A = \Nat$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$y \in B$⁩
+⁦$\Setabs{x}{f(x) = y}$⁩
+⁦$x = h(y)$⁩
+⁦$f(x) = y$⁩
+⁦$y \in B$⁩
+⁦$f(h(y)) = y$⁩
+⁦$f\colon A \to B$⁩
+⁦$h$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$f\colon A \to B$⁩
+⁦$f^{-1}\colon B \to A$⁩
+⁦$x \in A$⁩
+⁦$f^{-1}(f(x)) = x$⁩
+⁦$y \in B$⁩
+⁦$f(f^{-1}(y)) = y$⁩
+⁦$f^{-1}$⁩
+⁦$f$⁩
+⁦$f^{-1}(f(x)) = x$⁩
+⁦$f(f^{-1}(y)) = y$⁩
+⁦$x \in A$⁩
+⁦$y \in B$⁩
+⁦$f$⁩
+⁦$f'
+\colon A \to \ran{f}$⁩
+⁦$f'(x) = f(x)$⁩
+⁦$x \in A$⁩
+⁦$f$⁩
+⁦$f'$⁩
+⁦$f'$⁩
+⁦$f$⁩
+⁦$f\colon A \to B$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$h = g$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$f$⁩
+⁦$h$⁩
+⁦$g = h$⁩

@@ -1,0 +1,2167 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0321",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/incompleteness-provability/tarski-thm.tex",
+    "source_sha256": "b83d5521afa3dd7e7c72318f242a6e78267addb406ccaa463c646b9cd5527dfd",
+    "source_bytes": 4452,
+    "manifest_source_lines": 118,
+    "numbered_source_span": "1-117; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/incompleteness-provability/tarski-thm.tex",
+    "turkish_sha256": "8a88f8ba775a7ad883f9fcfff8c79fcd20205600a70d668122d7c2e6c063e7ea",
+    "turkish_bytes": 4731,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent non-authoritative contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0321-U01",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.TARSKI",
+        "TRUTH.UNDEFINABILITY",
+        "SOURCE.METADATA",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Open the undefinability of truth section; preserve the stale inactive lob-thm section comment without treating it as an assertion.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: incompleteness-provability\r\n% Section: lob-thm\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{inp}{tar}\r\n\r\n\\olsection{The Undefinability of Truth}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olfileid{inc}{inp}{tar}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olsection{The Undefinability of Truth}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0321-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction and semantic effect are isolated in the root adverse ledger."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0321-U02",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:12-20",
+      "discourse_role": "standard-model truth setup",
+      "proof_disposition": "semantic_setup",
+      "concepts": [
+        "STRUCTURE.NATURAL_NUMBERS",
+        "SEMANTICS.SATISFACTION",
+        "TRUTH",
+        "ARITHMETIC"
+      ],
+      "semantic_core": "Fix the standard natural-number structure and use satisfaction in that structure as the intended truth relation for arithmetic sentences.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-20",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nThe notion of \\emph{definability} depends on having a formal semantics\r\nfor the language of arithmetic.  We have described a set of formulas\r\nand sentences in the language of arithmetic. The ``intended\r\ninterpretation'' is to read such sentences as making assertions about\r\nthe natural numbers, and such an assertion can be true or false. Let\r\n$\\Struct{N}$ be the !!{structure} with domain $\\Nat$ and the standard\r\ninterpretation for the symbols in the language of arithmetic.  Then\r\n$\\Sat{N}{!A}$ means ``$!A$ is true in the standard interpretation.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "The notion of \\emph{definability} depends on having a formal semantics"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Struct",
+                  "Nat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Struct{N}$ be the !!{structure} with domain $\\Nat$ and the standard"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Sat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Sat{N}{!A}$ means ``$!A$ is true in the standard interpretation.''"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 18,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 18,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 20,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 20,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U03",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:21-28",
+      "discourse_role": "definable relation definition",
+      "proof_disposition": "definition",
+      "concepts": [
+        "DEFINABILITY",
+        "RELATION",
+        "STRUCTURE.NATURAL_NUMBERS",
+        "SEMANTICS.SATISFACTION"
+      ],
+      "semantic_core": "Define a k-ary natural-number relation as arithmetically definable when one formula has exactly the same standard-model extension on all numeral tuples.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "21-28",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{defn}\r\nA relation $R(x_1,\\dots,x_k)$ of natural numbers is \\emph{definable}\r\nin $\\Struct{N}$ if and only if there is a formula $!A(x_1,\\dots,x_k)$\r\nin the language of arithmetic such that for every $n_1,\\dots,n_k$,\r\n$R(n_1,\\dots,n_k)$ if and only if $\\Sat{N}{!A(\\num n_1,\\dots,\\num\r\n  n_k)}$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "dots",
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "A relation $R(x_1,\\dots,x_k)$ of natural numbers is \\emph{definable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Struct",
+                  "dots"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in $\\Struct{N}$ if and only if there is a formula $!A(x_1,\\dots,x_k)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "dots"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in the language of arithmetic such that for every $n_1,\\dots,n_k$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "dots",
+                  "Sat",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$R(n_1,\\dots,n_k)$ if and only if $\\Sat{N}{!A(\\num n_1,\\dots,\\num"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 23,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$R(x_1,\\dots,x_k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 24,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 24,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A(x_1,\\dots,x_k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 25,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n_1,\\dots,n_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 26,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$R(n_1,\\dots,n_k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "26-27",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!A(\\num n_1,\\dots,\\num\r\n  n_k)}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U04",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:29-35",
+      "discourse_role": "definability and representability in true arithmetic",
+      "proof_disposition": "expository_equivalence",
+      "concepts": [
+        "DEFINABILITY",
+        "REPRESENTABILITY",
+        "THEORY.TRUE_ARITHMETIC",
+        "TRUTH"
+      ],
+      "semantic_core": "Equate standard-model definability with representability in true arithmetic, the theory of all true arithmetic sentences.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "29-35",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nPut differently, a relation is definable in $\\Struct{N}$ if and\r\nonly if it is representable in the theory $\\Th{TA}$, where $\\Th{TA} =\r\n\\Setabs{!A}{\\Sat{N}{!A}}$ is the set of true sentences of\r\narithmetic. (If this is not immediately clear to you, you should go\r\nback and check the definitions and convince yourself that this is the\r\ncase.)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Put differently, a relation is definable in $\\Struct{N}$ if and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "only if it is representable in the theory $\\Th{TA}$, where $\\Th{TA} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "Setabs",
+                  "Sat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Setabs{!A}{\\Sat{N}{!A}}$ is the set of true sentences of"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 30,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 31,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{TA}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "31-32",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{TA} =\r\n\\Setabs{!A}{\\Sat{N}{!A}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U05",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:36-44",
+      "discourse_role": "computable relations are definable",
+      "proof_disposition": "lemma_with_proof_complete",
+      "concepts": [
+        "LEMMA.COMPUTABLE_DEFINABLE",
+        "COMPUTABILITY",
+        "REPRESENTABILITY",
+        "THEORY.Q"
+      ],
+      "semantic_core": "State and prove that any computable relation is definable in the standard natural-number structure because its Q-representing formula has the same standard extension.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-44",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{lem}\r\nEvery computable relation is definable in~$\\Struct{N}$.\r\n\\end{lem}\r\n\r\n\\begin{proof}\r\nIt is easy to check that the formula representing a relation in\r\n$\\Th{Q}$ defines the same relation in $\\Struct{N}$. \r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Every computable relation is definable in~$\\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Th",
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{Q}$ defines the same relation in $\\Struct{N}$. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 38,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 43,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 43,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U06",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:45-52",
+      "discourse_role": "failure of the converse and halting lemma",
+      "proof_disposition": "lemma_statement",
+      "concepts": [
+        "DEFINABILITY",
+        "COMPUTABILITY",
+        "HALTING.RELATION"
+      ],
+      "semantic_core": "Reject the converse from definability to computability and state that the halting relation is definable.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "45-52",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nNow one can ask, is the converse also true?  That is, is every\r\nrelation definable in~$\\Struct{N}$ computable? The answer is no. For\r\nexample:\r\n\r\n\\begin{lem}\r\nThe halting relation is definable in $\\Struct{N}$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "relation definable in~$\\Struct{N}$ computable? The answer is no. For"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "The halting relation is definable in $\\Struct{N}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 47,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 51,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U07",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:53-71",
+      "discourse_role": "halting-relation definability proof",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "HALTING.RELATION",
+        "KLEENE.NORMAL_FORM",
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "DEFINABILITY"
+      ],
+      "semantic_core": "Use Kleene normal form and representability of the primitive-recursive computation predicate T to define the existential halting relation in the standard model.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "53-71",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nRecall that the Kleene normal form theorem states that every partial\r\ncomputable function~$f$ has an index~$e$ such that $f(x) =\r\nU(\\umin{s}{T(e,x,s)})$ for all $x \\in \\Nat$, where $U$ and $T$ are\r\nprimitive recursive and therefore total. Thus, $f(x)$ is defined\r\n(i.e., the computation halts) iff there is an~$s$ such that $T(e,x,s)$\r\nholds.\r\n\r\nNow let $H$ be the halting relation, i.e.,\r\n\\[\r\nH = \\Setabs{\\tuple{e,x}}{\\lexists[s][T(e, x, s)]}.\r\n\\]\r\nLet $!D_T$ define $T$ in $\\Struct{N}$. Then\r\n\\[\r\nH = \\Setabs{\\tuple{e,x}}{\\Sat{N}{\\lexists[s][!D_T(\\num e, \\num x, s)]}},\r\n\\]\r\nso $\\lexists[s][!D_T(z, x, s)]$ defines~$H$ in $\\Struct{N}$. \r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "umin",
+                  "in",
+                  "Nat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "U(\\umin{s}{T(e,x,s)})$ for all $x \\in \\Nat$, where $U$ and $T$ are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "Setabs",
+                  "tuple",
+                  "lexists"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "H = \\Setabs{\\tuple{e,x}}{\\lexists[s][T(e, x, s)]}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Let $!D_T$ define $T$ in $\\Struct{N}$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Setabs",
+                  "tuple",
+                  "Sat",
+                  "lexists",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "H = \\Setabs{\\tuple{e,x}}{\\Sat{N}{\\lexists[s][!D_T(\\num e, \\num x, s)]}},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "lexists",
+                  "Struct"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "so $\\lexists[s][!D_T(z, x, s)]$ defines~$H$ in $\\Struct{N}$. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 56,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 56,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "56-57",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$f(x) =\r\nU(\\umin{s}{T(e,x,s)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 57,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 57,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 57,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 58,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$f(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 59,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 59,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T(e,x,s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 62,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "63-65",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\nH = \\Setabs{\\tuple{e,x}}{\\lexists[s][T(e, x, s)]}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 66,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D_T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 66,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 66,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": "67-69",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\nH = \\Setabs{\\tuple{e,x}}{\\Sat{N}{\\lexists[s][!D_T(\\num e, \\num x, s)]}},\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[s][!D_T(z, x, s)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Struct{N}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U08",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:72-76",
+      "discourse_role": "Q-theorem-code definability problem",
+      "proof_disposition": "exercise_unproved",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "THEORY.Q",
+        "PROVABILITY.SET",
+        "DEFINABILITY"
+      ],
+      "semantic_core": "Ask for a proof that the set of Gödel numbers of Q-theorems is arithmetically definable.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U08-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "72-76",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that $Q(n) \\defiff n \\in \\Setabs{\\Gn{!A}}{\\Th{Q} \\Proves !A}$ is\r\n  definable in arithmetic.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "defiff",
+                  "in",
+                  "Setabs",
+                  "Gn",
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Show that $Q(n) \\defiff n \\in \\Setabs{\\Gn{!A}}{\\Th{Q} \\Proves !A}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 74,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$Q(n) \\defiff n \\in \\Setabs{\\Gn{!A}}{\\Th{Q} \\Proves !A}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U09",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:77-85",
+      "discourse_role": "Tarski theorem setup and statement",
+      "proof_disposition": "theorem_statement",
+      "concepts": [
+        "THEOREM.TARSKI",
+        "TRUTH.UNDEFINABILITY",
+        "THEORY.TRUE_ARITHMETIC"
+      ],
+      "semantic_core": "Ask whether true arithmetic itself is definable and state Tarski's theorem that the set of true arithmetic sentences is not arithmetically definable.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U09-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "77-85",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nWhat about $\\Th{TA}$ itself? Is it definable in arithmetic? That\r\nis: is the set $\\Setabs{\\Gn{!A}}{\\Sat{N}{!A}}$ definable in\r\narithmetic? Tarski's theorem answers this in the negative.\r\n\r\n\\begin{thm}\r\n\\ollabel{thm:tarski}\r\nThe set of true !!{sentence}s of arithmetic is not definable in arithmetic.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "What about $\\Th{TA}$ itself? Is it definable in arithmetic? That"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "Setabs",
+                  "Gn",
+                  "Sat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "is: is the set $\\Setabs{\\Gn{!A}}{\\Sat{N}{!A}}$ definable in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{thm:tarski}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 78,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{TA}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Setabs{\\Gn{!A}}{\\Sat{N}{!A}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U10",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:86-95",
+      "discourse_role": "Tarski theorem proof",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "THEOREM.TARSKI",
+        "PROOF.DIAGONAL",
+        "LEMMA.FIXED_POINT",
+        "LIAR.PARADOX"
+      ],
+      "semantic_core": "Assume a truth-defining formula D, apply the fixed-point lemma to a sentence equivalent to its own failure to satisfy D, and obtain a contradiction in the standard model.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U10-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "86-95",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof} \r\nSuppose $!D(x)$ defined it, i.e., $\\Sat{N}{!A}$ iff\r\n$\\Sat{N}{!D(\\gn{!A})}$. By the fixed-point lemma, there is a formula\r\n$!A$ such that $\\Th{Q} \\Proves !A \\liff \\lnot !D(\\gn{!A})$, and hence\r\n$\\Sat{N}{!A \\liff \\lnot !D(\\gn{!A})}$. But then $\\Sat{N}{!A}$ if and\r\nonly if $\\Sat{N}{\\lnot !D(\\gn{!A})}$, which contradicts the fact that\r\n$!D(y)$ is supposed to define the set of true statements of\r\narithmetic.  \r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Sat"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Suppose $!D(x)$ defined it, i.e., $\\Sat{N}{!A}$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "Sat",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Sat{N}{!D(\\gn{!A})}$. By the fixed-point lemma, there is a formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "liff",
+                  "lnot",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!A$ such that $\\Th{Q} \\Proves !A \\liff \\lnot !D(\\gn{!A})$, and hence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "Sat",
+                  "liff",
+                  "lnot",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Sat{N}{!A \\liff \\lnot !D(\\gn{!A})}$. But then $\\Sat{N}{!A}$ if and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "Sat",
+                  "lnot",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "only if $\\Sat{N}{\\lnot !D(\\gn{!A})}$, which contradicts the fact that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 88,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 88,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 89,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!D(\\gn{!A})}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 90,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 90,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves !A \\liff \\lnot !D(\\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 91,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!A \\liff \\lnot !D(\\gn{!A})}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 91,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 92,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Sat{N}{\\lnot !D(\\gn{!A})}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D(y)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U11",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:96-106",
+      "discourse_role": "T-schema and snow example",
+      "proof_disposition": "philosophical_exposition",
+      "concepts": [
+        "TARSKI.T_SCHEMA",
+        "TRUTH.PREDICATE",
+        "OBJECT_LANGUAGE",
+        "METALANGUAGE",
+        "EXAMPLE"
+      ],
+      "semantic_core": "Generalize to Tarski's adequacy schema for truth predicates and illustrate it with the snow-is-white instance.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U11-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "96-106",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nTarski applied this analysis to a more general philosophical notion of\r\ntruth. Given any language $L$, Tarski argued that an adequate notion\r\nof truth for $L$ would have to satisfy, for each sentence $X$,\r\n\\begin{quote}\r\n`$X$' is true if and only if $X$.\r\n\\end{quote}\r\nTarski's oft-quoted example, for English, is the sentence\r\n\\begin{quote}\r\n`Snow is white' is true if and only if snow is white.\r\n\\end{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{quote}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 98,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 99,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 99,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 101,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 101,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0321-U12",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:107-115",
+      "discourse_role": "diagonal limit on internal truth predicates",
+      "proof_disposition": "philosophical_consequence",
+      "concepts": [
+        "TRUTH.UNDEFINABILITY",
+        "DIAGONALIZATION",
+        "METALANGUAGE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Use diagonalization to explain why a sufficiently expressive language cannot define its own total truth predicate and must step outside itself; the frozen concluding sentence duplicates an article.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U12-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "107-115",
+                "ordinal": 12,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "However, for any language strong enough to represent the diagonal\r\nfunction, and any linguistic predicate $T(x)$, we can construct a\r\nsentence $X$ satisfying ``$X$ if and only if not $T(\\text{`$X$'})$.''\r\nGiven that we do not want a truth predicate to declare some sentences\r\nto be both true and false, Tarski concluded that one cannot specify a\r\ntruth predicate for all sentences in a language without, somehow,\r\nstepping outside the bounds of the language. In other words, a the\r\ntruth predicate for a language cannot be defined in the language\r\nitself."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "text"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "sentence $X$ satisfying ``$X$ if and only if not $T(\\text{`$X$'})$.''"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T(\\text{`$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0321.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$'})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0321-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction and semantic effect are isolated in the root adverse ledger."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0321-U13",
+      "source_locator": "content/incompleteness/incompleteness-provability/tarski-thm.tex:116-117",
+      "discourse_role": "document termination",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the undefinability of truth section.",
+      "segments": [
+        {
+          "segment_id": "OLP0321-U13-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0321.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "116-117",
+                "ordinal": 13,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0321.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 13 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-117; every unit carries an explicit proof disposition",
+    "formula_replay": "58 ordered active delimited source math segments retained one-for-one with exact bytes; math opening on comment-only lines is excluded from assertions but retained in reader blocks",
+    "structure_replay": "58 ordered command-bearing source lines retained with active/comment disposition; 58 are active; active topology is environments=11 imports=0 labels=1 references=0 citations=0",
+    "asset_replay": "0 frozen asset dependencies; the ordered dependency list remains bound by the frozen closure row",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0321-SRC-01",
+      "status": "stale_inactive_section_identifier",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/incompleteness/incompleteness-provability/tarski-thm.tex",
+        "lines": "3;9-11"
+      },
+      "original": "% Section: lob-thm versus \\olfileid{inc}{inp}{tar} and The Undefinability of Truth",
+      "rationale": "The inactive header identifies Löb's theorem, while the active file ID, title, filename, and content identify the Tarski section.",
+      "independent_replay": "Turkish lines 3 and 9-11 retain the same stale header beside the translated Tarski title.",
+      "smallest_correction": "replace the inactive section value lob-thm with tarski-thm",
+      "semantic_effect": "Inactive metadata can misroute source-aware tooling or readers, but it does not change active TeX semantics.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/incompleteness/incompleteness-provability/tarski-thm.tex",
+        "lines": "3;9-11",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0321-SRC-02",
+      "status": "duplicated_article_in_conclusion",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/incompleteness/incompleteness-provability/tarski-thm.tex",
+        "lines": "107-115"
+      },
+      "original": "a the truth predicate",
+      "rationale": "Two mutually exclusive English articles occur consecutively before one noun phrase.",
+      "independent_replay": "Turkish lines 104-111 independently states the conclusion with a single grammatical noun phrase.",
+      "smallest_correction": "delete a before the truth predicate",
+      "semantic_effect": "Reader-facing grammar defect in the philosophical conclusion.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/incompleteness/incompleteness-provability/tarski-thm.tex",
+        "lines": "104-111",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

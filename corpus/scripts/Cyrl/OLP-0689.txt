@@ -1,0 +1,257 @@
+ОЛП-0689
+
+1. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима дереккөз·манба бөлим·қысым, тарау·боб ве бөлим мета-бағланыс-и белгиле-ил-ир.
+
+2. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима ичин ашық-манба бөлим алт-файл қурылым-и жүкте-ил-ир.
+
+3. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима дереккөз·манба мәтин·метин-и башла-ил-ир.
+
+4. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима дереккөз·манба алт-файл кимлик-и бағла-ил-ир.
+
+5. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима бөлим-и ач-ил-ир.
+
+6. Н2и табиий нетижелев испат-и-ни тН2и-га чевирив ҳер секвент-нын сағ формула-сы йанына усы алт-испат-ни кодла-ған терм·атама йазыв-дан ибарет. Алынған секвент контекст, шаҳид терм ве нәтиже формула-сы-ни дашый-ир; терм усы контекст-те нәтиже-ге шаҳид бол-ир. Ҳанги терм қурыжы-сы-нын йазылажағы ҳер қадам-да қаршы тН2и қайда-сы мен бир-тек белгиле-ил-ир.
+
+6.Ф1 ⁦$\Gamma \Sequent M :
+!A$⁩
+
+6.Ф2 ⁦$M$⁩
+
+6.Ф3 ⁦$!A$⁩
+
+6.Ф4 ⁦$\Gamma$⁩
+
+7. Ҳер Н2и испат·делил-и-на каршы ейни контекст ве нәтиже-ни ташый-тын бир тН2и испат-и бар бол-ир. Енд-секвент-теги испат терм·атама-сы оригинал Н2и испат дараҳт-и ве онун фараз етикет-лар-и тарафындан бир-тек белгиле-ил-ир; ек сербест сечим булун-ма-ир.
+
+7.Ф1 ⁦$\delta$⁩
+
+7.Ф2 ⁦$\Gamma \Sequent !A$⁩
+
+7.Ф3 ⁦$\delta'$⁩
+
+7.Ф4 ⁦$\Gamma \Sequent N : !A$⁩
+
+7.Ф5 ⁦$N$⁩
+
+7.Ф6 ⁦$\delta$⁩
+
+8. Чеврив Н2и испат бииклик-и үстүне индуксия мен қурыл-ир. Кимлик аксиома-сы-да шаҳид терм сол контекст-теги ейни дейишкен бол-ир. Сон қадам бир қайда болса, индуксия ҳер өнжүл ич-ин тН2и алт-испат ве терм бер-ир; каршы тН2и қайда-сы усы терм-лар-ни герекли қурыжы, дағытыжы я бағлайыжы мен бирлештир-ип нәтиже терм-и-ни бир-тек үрет-ир.
+
+8.Ф1 ⁦$\delta$⁩
+
+8.Ф2 ⁦$\delta$⁩
+
+8.Ф3 ⁦$x:!A \Sequent !A$⁩
+
+8.Ф4 ⁦$\delta'$⁩
+
+8.Ф5 ⁦$x:!A \Sequent
+x:!A$⁩
+
+8.Ф6 ⁦$\delta$⁩
+
+9. Үлги испат-та аксиома терм-лар-и контекст дейишкен-лар-и бол-ир. Бағлам-жоқ-етүв қадам-лар-и биринжи ве екинжи пройексийа терм-лар-и-ни үрет-ир; бағлам-киргизив бунлар-ни жүбү терм-и-де бирлештир-ир. Сон шартты-киргизив фараз етикети дейишкен-и-ни ламбда-абстраксийа мен бағла-ир. Бөйлеже енд-терм оригинал испат-нын қадам сыра-сы ве фараз босатыв капсам-и-ни там кодла-ир.
+
+9.Ф1 ⁦$(!A \land !B)
+  \lif (!B \land !A)$⁩
+
+9.Ф2 ⁦\[
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[2]}
+  \UnaryInfC{$!B$}
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[1]}
+  \UnaryInfC{$!A$}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$!B \land !A$}
+  \DischargeRule{\Intro\lif}{x}
+  \UnaryInfC{$(!A \land !B) \lif (!B \land !A)$}
+  \DisplayProof
+  \]⁩
+
+9.Ф3 ⁦$\Discharge{!A\land !B}{x}$⁩
+
+9.Ф4 ⁦$!B$⁩
+
+9.Ф5 ⁦$\Discharge{!A\land !B}{x}$⁩
+
+9.Ф6 ⁦$!A$⁩
+
+9.Ф7 ⁦$!B \land !A$⁩
+
+9.Ф8 ⁦$(!A \land !B) \lif (!B \land !A)$⁩
+
+9.Ф9 ⁦\[
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter !B$
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+
+9.Ф10 ⁦$x : !A\land !B \fCenter !A\land !B$⁩
+
+9.Ф11 ⁦$x : !A\land !B \fCenter !B$⁩
+
+9.Ф12 ⁦$x : !A\land !B \fCenter !A\land !B$⁩
+
+9.Ф13 ⁦$x : !A\land !B \fCenter !A$⁩
+
+9.Ф14 ⁦$x : !A\land !B \fCenter !B \land !A$⁩
+
+9.Ф15 ⁦$\fCenter (!A \land !B) \lif (!B \land !A)$⁩
+
+9.Ф16 ⁦$x$⁩
+
+9.Ф17 ⁦$\Elim\land[i]$⁩
+
+9.Ф18 ⁦$\proj{2}{x}$⁩
+
+9.Ф19 ⁦$\proj{1}{x}$⁩
+
+9.Ф20 ⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+
+9.Ф21 ⁦$\lambd$⁩
+
+9.Ф22 ⁦$x$⁩
+
+9.Ф23 ⁦$x$⁩
+
+9.Ф24 ⁦$!A \land
+  !B$⁩
+
+9.Ф25 ⁦$\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$⁩
+
+9.Ф26 ⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+
+9.Ф27 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+9.Ф28 ⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+
+9.Ф29 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+9.Ф30 ⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+
+9.Ф31 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+
+9.Ф32 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩
+
+10. табиий шығарым·қорытылым·түретим-дан испат терм·атама-га таржима дереккөз·манба мәтин·метин-и сонла-ил-ир.
+
+Там формула қайта-йазым:
+⁦$\Gamma \Sequent M :
+!A$⁩
+⁦$M$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\delta$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$\delta'$⁩
+⁦$\Gamma \Sequent N : !A$⁩
+⁦$N$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$x:!A \Sequent !A$⁩
+⁦$\delta'$⁩
+⁦$x:!A \Sequent
+x:!A$⁩
+⁦$\delta$⁩
+⁦$(!A \land !B)
+  \lif (!B \land !A)$⁩
+⁦\[
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[2]}
+  \UnaryInfC{$!B$}
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[1]}
+  \UnaryInfC{$!A$}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$!B \land !A$}
+  \DischargeRule{\Intro\lif}{x}
+  \UnaryInfC{$(!A \land !B) \lif (!B \land !A)$}
+  \DisplayProof
+  \]⁩
+⁦$\Discharge{!A\land !B}{x}$⁩
+⁦$!B$⁩
+⁦$\Discharge{!A\land !B}{x}$⁩
+⁦$!A$⁩
+⁦$!B \land !A$⁩
+⁦$(!A \land !B) \lif (!B \land !A)$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter !B$
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter !A\land !B$⁩
+⁦$x : !A\land !B \fCenter !B$⁩
+⁦$x : !A\land !B \fCenter !A\land !B$⁩
+⁦$x : !A\land !B \fCenter !A$⁩
+⁦$x : !A\land !B \fCenter !B \land !A$⁩
+⁦$\fCenter (!A \land !B) \lif (!B \land !A)$⁩
+⁦$x$⁩
+⁦$\Elim\land[i]$⁩
+⁦$\proj{2}{x}$⁩
+⁦$\proj{1}{x}$⁩
+⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+⁦$\lambd$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$!A \land
+  !B$⁩
+⁦$\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩

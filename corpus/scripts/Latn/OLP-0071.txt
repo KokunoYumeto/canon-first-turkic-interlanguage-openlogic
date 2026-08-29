@@ -1,0 +1,45 @@
+Bölim: Propozitsional sekvent qa'de-lär-i
+
+1. Bölim kimlik-i ve negatsiya başlıq-ı
+Qaynaq sürücü-si exact ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ sänäd sinif-i men açıl-ar ve ⁦\begin{document}⁩ men başla-yar. Sonra ⁦\iftag{FOL}⁩ şert-i sınal-ar: ⁦FOL⁩ aktiv bolsa ⁦\olfileid{fol}{seq}{prl}⁩, aktiv emes bolsa ⁦\olfileid{pl}{seq}{prl}⁩ kimlik-i seçil-er. Eki budaq üçün ortaq reader başlıq-ı exact ⁦\olsection{Propositional Rules}⁩ qaynaq başlığı-nı ‘Propozitsional sekvent qa'de-lär-i’ dep ber-er. İlk alt-bölim negatsiya bağlağıç-ı ⁦$\lnot$⁩ üçün sol ve sağ giriş qa'de-lär-i-ni körsät-er. ⁦FOL⁩ ve ⁦PL⁩ kimlik-lär-i ayrı saqlan-ar; qaynaq-ta import yaki asset yoxdur.
+
+2. Negatsiya-nıñ sol ve sağ qa'de-lär-i
+Sol negatsiya qa'de-si ⁦\LeftR{\lnot}⁩ bir-premisalı-dır: exact premisa ⁦$ \Gamma \fCenter \Delta, !A $⁩-dan exact netice ⁦$ \lnot !A, \Gamma \fCenter \Delta$⁩ alın-ar. Yä'ni sağ taraf-dağı ⁦!A⁩ sol taraf-nıñ en başı-na ⁦\lnot !A⁩ olaraq keç-er; ⁦\Gamma⁩ ve ⁦\Delta⁩ bağlam-lar-ı saqlan-ar. Sağ negatsiya qa'de-si ⁦\RightR{\lnot}⁩ da bir-premisalı-dır: exact premisa ⁦$!A, \Gamma \fCenter \Delta$⁩-dan exact netice ⁦$ \Gamma \fCenter \Delta, \lnot !A $⁩ alın-ar. Burada sol taraf-nıñ en başı-dağı ⁦!A⁩ sağ taraf-ga negatsiya men keç-er. Eki yön ters-dir, amma här eki display-de yalnız bir premisa ve bir netice bar-dır; yeni ispat addım-ı qosıl-mas.
+
+3. Konjunksiya-nıñ sol variant-lar-ı ve sağ qa'de-si
+Konjunksiya alt-bölim-i bağlağıç-nı exact ⁦$\land$⁩ men atay-dı. Birinci sol variant ⁦\LeftR{\land}⁩ bir-premisalı-dır: ⁦$ !A, \Gamma \fCenter \Delta$⁩-dan ⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩ alın-ar. Eki-nci sol variant da ⁦\LeftR{\land}⁩ bir-premisalı-dır: ⁦$!B, \Gamma \fCenter \Delta$⁩-dan ⁦$!A \land !B, \Gamma \fCenter \Delta$⁩ alın-ar. Demek, sol-da konjunksiya qur-uw üçün qaynaq ayrı-ayrı ⁦!A⁩ yaki ⁦!B⁩ variant-ı-nı ber-er. Sağ konjunksiya qa'de-si ⁦\RightR{\land}⁩ eki-premisalı-dır ve bağlam-lar uyğun qal-ar: bir premisa ⁦$\Gamma \fCenter \Delta, !A$⁩, eki-nci premisa ⁦$ \Gamma \fCenter \Delta, !B$⁩, netice ise exact ⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩-dır. Eki premisa-nı bir premisa kimi oxu-w yaki bağlam-lar-nı däyişdir-iw olmaz.
+
+4. Dizjunksiya-nıñ sol qa'de-si ve sağ variant-lar-ı
+Dizjunksiya alt-bölim-i bağlağıç-nı exact ⁦$\lor$⁩ men atay-dı. Sol dizjunksiya qa'de-si ⁦\LeftR{\lor}⁩ eki-premisalı-dır: exact premisa-lar ⁦$!A, \Gamma \fCenter \Delta$⁩ ve ⁦$!B, \Gamma \fCenter \Delta$⁩, exact netice ise ⁦$!A \lor !B, \Gamma \fCenter \Delta$⁩-dır. Sağ taraf-da eki ayrı bir-premisalı variant bar-dır. Birinci ⁦\RightR{\lor}⁩, ⁦$\Gamma \fCenter \Delta, !A$⁩-dan ⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩ netice-si-ni ber-er. Eki-nci ⁦\RightR{\lor}⁩, ⁦$ \Gamma \fCenter \Delta, !B$⁩-dan ⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩ netice-si-ni ber-er. Sol qa'de eki premisa-nı birlik-te talap et-er; sağ qa'de ise ayrı ⁦!A⁩ ve ⁦!B⁩ variant-lar-ı-nı saqlay-ar.
+
+5. Şärtli bağlağıç qa'de-lär-i ve sänäd sonu
+Şärtli bağlağıç alt-bölim-i exact ⁦$\lif$⁩ işarä-si-ni qullan-ar. Sol qa'de ⁦\LeftR{\lif}⁩ eki-premisalı-dır: birinci premisa ⁦$ \Gamma \fCenter \Delta, !A$⁩, eki-nci premisa ⁦$ !B, \Pi \fCenter \Lambda$⁩-dır. Exact netice ⁦$ !A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩ bolup, ⁦!A \lif !B⁩ sol-da en baş-ta tur-ar; sol bağlam-lar ⁦\Gamma, \Pi⁩, sağ bağlam-lar ⁦\Delta, \Lambda⁩ sıra-sı men birik-er. Sağ qa'de ⁦\RightR{\lif}⁩ bir-premisalı-dır: exact premisa ⁦$ !A, \Gamma \fCenter \Delta, !B$⁩-dan exact netice ⁦$ \Gamma \fCenter \Delta, !A \lif !B $⁩ alın-ar. Burada sol-dağı ⁦!A⁩ ve sağ-dağı ⁦!B⁩ bir sağ şärtli formula-sı-na bağlan-ar. Bu display-lär qa'de şema-lar-ı-dır, tamam ispat iddia-sı emes. Sonunda exact ⁦\end{document}⁩ sänäd-ni qapat-ar.
+
+Tam formula qayta-yazım:
+⁦$\lnot$⁩
+⁦$ \Gamma \fCenter \Delta, !A $⁩
+⁦$ \lnot !A, \Gamma \fCenter \Delta$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, \lnot !A $⁩
+⁦$\land$⁩
+⁦$ !A, \Gamma \fCenter \Delta$⁩
+⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$!A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩
+⁦$\lor$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$!A \lor !B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$\lif$⁩
+⁦$ \Gamma \fCenter \Delta, !A$⁩
+⁦$ !B, \Pi \fCenter \Lambda$⁩
+⁦$ !A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$ !A, \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lif !B $⁩

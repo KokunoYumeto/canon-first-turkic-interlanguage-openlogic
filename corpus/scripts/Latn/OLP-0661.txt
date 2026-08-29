@@ -1,0 +1,702 @@
+OLP-0661
+
+1. orta-sekvent ve Herbrand teoremaları üçün manba qısım, bob ve bölim meta-bağlanısı belgilenir.
+
+2. orta-sekvent ve Herbrand teoremaları üçün açıq-manba alt-fayl qurılımı yüklenir.
+
+3. orta-sekvent ve Herbrand teoremaları içinde işlevsiz komment ya qurılım bloki aynı orında saqlanır.
+
+4. orta-sekvent ve Herbrand teoremaları üçün açıq-manba fayl kimligi belgilenir.
+
+5. Orta-sekvent Teoreması ve Herbrand Teoreması
+
+6. Kesim-qısqartıw teoreması-nıñ bir mühim netijesi orta-sekvent teoreması-dır. Eger F1-niñ F2-ispatı içre barlıq formula-lar preneks bolsa, onda F3-ispatı içre F4 sekventi bar; ol orta-sekvent dep atalır. F5 üstinde F6-dagi barlıq çıqarımlar önermelik, F7 astında F8-dagi barlıq çıqarımlar kvantorlıq boladı. F9 formula preneks, ya preneks biçimde, eger F10 biçiminde bolsa ve her F11 ya F12 bolsa. Orta-sekvent teoreması-nıñ başqa mühim netijesi Herbrand teoreması-dır. Onıñ umumiy halın bayanlaw biraz qıyın, amma negizgi söz şudur: birinci-tartip mantıqta ispatlanğan her F13 cümlesi üçün F14 önermelik tautologiya tabıladı; F15-den F16 türetiledi. Mında F17 biçimindegi, kvantorsız cümleler üçün hal beriledi.
+
+6.F1 ⁦$\pi$⁩
+
+6.F2 ⁦$\Gamma \Sequent \Delta$⁩
+
+6.F3 ⁦$\pi'$⁩
+
+6.F4 ⁦$S \ident \Pi \Sequent
+\Lambda$⁩
+
+6.F5 ⁦$S$⁩
+
+6.F6 ⁦$\pi'$⁩
+
+6.F7 ⁦$S$⁩
+
+6.F8 ⁦$!A$⁩
+
+6.F9 ⁦\[\mathsf{Q}_1x_1\dots\mathsf{Q}_nx_n\,!B(x_1,\dots,x_n)\]⁩
+
+6.F10 ⁦$\mathsf{Q}_i$⁩
+
+6.F11 ⁦$\lforall$⁩
+
+6.F12 ⁦$\lexists$⁩
+
+6.F13 ⁦$!A$⁩
+
+6.F14 ⁦$!A'$⁩
+
+6.F15 ⁦$!A$⁩
+
+6.F16 ⁦$\lexists[x][!B(x)]$⁩
+
+6.F17 ⁦$!B$⁩
+
+7. Teorema: faraz et, F1 kvantorsız bolsa ve F2 doğru bolsa. Onda tärtipli term-ler F3, F4, F5 bar; öyle-ki F5. Bu term-ler F2 şartın saqlap, F1-niñ Herbrand qurılımın beredi.
+
+7.F1 ⁦$!B(x)$⁩
+
+7.F2 ⁦$\Proves 
+\lexists[x][!B(x)]$⁩
+
+7.F3 ⁦$t_1$⁩
+
+7.F4 ⁦$t_n$⁩
+
+7.F5 ⁦$\Proves !B(t_1) \lor \dots \lor !B(t_n)$⁩
+
+8. F1 formula-sı F2-niñ Herbrand ayırması dep atalır. F2 kvantorsız bolğanı üçün bu ayırma da kvantorsız-dır. Eger ol ispatlanabilir bolsa, onda ol kesimsiz ispat bilen türetiledi; böyle ispatta yalnız önermelik çıqarımlar qullanıladı. Şu sebepten F3 tautologiya-dır.
+
+8.F1 ⁦$!B(t_1) \lor \dots \lor !B(t_n)$⁩
+
+8.F2 ⁦$\lexists[x][!B(x)]$⁩
+
+8.F3 ⁦$!B$⁩
+
+9. Herbrand teoreması-nıñ qıyın qısımı — ispatlanabilir her F1 formula-sı üçün Herbrand ayırması bar ekenin körsetiw. Ters yön oñay: eger F2-niñ Herbrand ayırması bar bolsa, F2 ispatlanabilir. Aslında F3, F4-ni mantıqiy netije etedi. Mısal olaraq, F5 halında F6-ispatı mında beriledi: F7, F8, F9, F10. Böylece ayırmadan başlanıp F4 formula-sına qaytıladı.
+
+9.F1 ⁦$\lexists[x][!B(x)]$⁩
+
+9.F2 ⁦$\lexists[x][!B(x)]$⁩
+
+9.F3 ⁦$\lexists[x][!B(x)]$⁩
+
+9.F4 ⁦$\Log{G3c}$⁩
+
+9.F5 ⁦$n=2$⁩
+
+9.F6 ⁦\[
+\Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_2)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)]$
+\DisplayProof
+\]⁩
+
+9.F7 ⁦$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+
+9.F8 ⁦$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+
+9.F9 ⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+
+9.F10 ⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_2)$⁩
+
+9.F11 ⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)]$⁩
+
+10. Herbrand ayırmasını F1-niñ F2-ispatınan alıw üçün, barlıq F3 çıqarımları kesimsiz F4-ispatınıñ soñında turğan halın qaraymız: F5, F6, F7, F8, F9, F10. Eger F11 işlevli turğan F12-dagi barlıq F3 çıqarımları osılar bolsa, F4 işinde başqa kvantor çıqarımı joq. Sebebi F12 işinde başqa kvantor joq, al soñğı sekventniñ sol jağında formula-lar joq. Demek F13 — F4-niñ orta-sekventi. Orta-sekvent üstinde kvantor çıqarımı bolmağanı üçün üsttegi barlıq sekventler F14-ni içiredi, biraq olar işlevli da, negizgi da emes. Olar F4-ispatınan alınıp taslanadı; nätijede F15-ispatı alınadı. Soñ F16-niñ F17 qollanımı bilen F18 Herbrand ayırmasına ispat qurıladı. F19, F20, F21, F22 osı retniñ formula izlerin saqlaydı.
+
+10.F1 ⁦$\pi$⁩
+
+10.F2 ⁦$\Sequent
+\lexists[x][!B(x)]$⁩
+
+10.F3 ⁦$\RightR{\lexists}$⁩
+
+10.F4 ⁦$\pi$⁩
+
+10.F5 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$ \fCenter \lexists[x][!B(x)], !B(t_1), \dots, !B(t_n)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$ \fCenter \lexists[x][!B(x)], !B(t_2), \dots, !B(t_n)$
+\RightLabel{$(n-1) \times \RightR{\lexists}$}
+\Deduce$ \fCenter \lexists[x][!B(x)]$
+\DisplayProof
+\]⁩
+
+10.F6 ⁦$\pi_1$⁩
+
+10.F7 ⁦$ \fCenter \lexists[x][!B(x)], !B(t_1), \dots, !B(t_n)$⁩
+
+10.F8 ⁦$ \fCenter \lexists[x][!B(x)], !B(t_2), \dots, !B(t_n)$⁩
+
+10.F9 ⁦$(n-1) \times \RightR{\lexists}$⁩
+
+10.F10 ⁦$ \fCenter \lexists[x][!B(x)]$⁩
+
+10.F11 ⁦$\RightR{\lexists}$⁩
+
+10.F12 ⁦$\pi$⁩
+
+10.F13 ⁦$\lexists[x][!B(x)]$⁩
+
+10.F14 ⁦$\pi_1'$⁩
+
+10.F15 ⁦$!B(x)$⁩
+
+10.F16 ⁦$ \fCenter \lexists[x][!B(x)], !B(t_1),
+\dots, !B(t_n)$⁩
+
+10.F17 ⁦$\pi$⁩
+
+10.F18 ⁦$\lexists[x][!B(x)]$⁩
+
+10.F19 ⁦$\pi_1$⁩
+
+10.F20 ⁦$\fCenter !B(t_1), \dots, !B(t_n)$⁩
+
+10.F21 ⁦$n-1$⁩
+
+10.F22 ⁦$\RightR{\lor}$⁩
+
+10.F23 ⁦$\Sequent !B(t_1) \lor \dots \lor !B(t_n)$⁩
+
+11. Qıyınlıq şunda: hatta kesimsiz F1-ispatı F2-degi barlıq çıqarımları soñında bir toparda dep faraz etiwge bolmaydı. Eki kvantor çıqarımı arasında, bir F3 formula-sı negizgi bolğan, başqa çıqarımlar turıwı mümkin. Sol sebepten orta-sekvent teoreması kerek.
+
+11.F1 ⁦$\Sequent \lexists[x][!B(x)]$⁩
+
+11.F2 ⁦$!B(t_i)$⁩
+
+12. Orta-sekvent teoreması: eger F1-niñ G3c-ispatı F2 sekventinen bolsa, F3 içregi barlıq formula-lar F4 ve F5 preneks bolsa, onda F6-ispatı işinde sekvent bar. Bul sekvent astındağı çıqarımlar kvantorlıq, üstindegi çıqarımlar önermelik boladı.
+
+12.F1 ⁦$\pi$⁩
+
+12.F2 ⁦$\Gamma \Sequent \Delta$⁩
+
+12.F3 ⁦$\Gamma$⁩
+
+12.F4 ⁦$\Delta$⁩
+
+12.F5 ⁦$\pi'$⁩
+
+12.F6 ⁦$\Pi \Sequent \Lambda$⁩
+
+13. F1-ispatta kvantor çıqarımınıñ tärtibin onıñ astındağı önermelik çıqarımlar sanı dep belgileymiz. F2 ispatınıñ tärtibi — barlıq kvantor çıqarımlarınıñ tärtibi qosındısı. Eger F3 bolsa, birde-bir kvantor çıqarımınıñ astında önermelik çıqarım joq. Şunda iş bitedi: her kvantor çıqarımınıñ bir alğı-şartı bar, demek eñ üstte bir kvantor çıqarımı turadı; onıñ alğı-şartı orta-sekvent boladı. F4 osı orta-sekventtiñ ornın belgileydi.
+
+13.F1 ⁦$\pi$⁩
+
+13.F2 ⁦$o(\pi)$⁩
+
+13.F3 ⁦$\pi$⁩
+
+13.F4 ⁦$o(\pi) = 0$⁩
+
+14. Eger F1 bolsa, tärtibi F2-den artıq bolğan eñ astı kvantor çıqarımın tañlaymız. Onıñ tärtibi F3 bolğanı üçün astında önermelik çıqarım bar. Bul eñ astı bolğanı sebepli onıñ netijesi başqa kvantor çıqarımına alğı-şart bola almaydı; äytpese tömendegi ekinshi kvantor çıqarımınıñ astında da önermelik çıqarım bolar edi. Endi kvantor çıqarımı türine ve astındağı önermelik çıqarımğa qaray köp haldı ayıramız. Soñğı sekvent tek preneks formula-lardan qurılğanı üçün kvantor çıqarımınıñ negizgi formula-sı keyingi önermelik çıqarımda işlevli bola almaydı. Bolğanında, önermelik bağlağıç astında kvantor qalğan bolardı. Alt-formula qağidası boyınşa bul formula soñğı sekventtegi formula-nıñ alt-formula-sı bolıwı kerek edi. Demek kvantor çıqarımınıñ negizgi formula-sı tömendegi önermelik çıqarım kontekstine kiredi.
+
+14.F1 ⁦$o(\pi) > 0$⁩
+
+14.F2 ⁦$>0$⁩
+
+14.F3 ⁦$>0$⁩
+
+15. Mında eki mısal beriledi.
+
+16. Birinşi, F1 çıqarımı F2-niñ oñ alğı-şartında ayaqlanadı dep faraz eteyik. Onda F3-niñ tiyisli alt-ispatı F4 alt-ispatında ayaqlanadı. Sızba retinde F5, F6, F7, F8, F9, F10, F11, F12, F13, F14 körsetiledi. F3 turaqlı dep faraz etemiz; sondıqtan öz-aynamalı F15 F4-tен tısqa şıqpaydı, aytayıq F16 ve F17 işinde körinbeydi. Endi F18-ispatın qaraymız: F19, F20, F21, F22, F23, F24. Mında F25, F26-den oñ jaqqa F27 älsiretiw arqalı alınadı. Bul älsiretiw jaña çıqarım qospaydı, tärtibke äser etetin kvantor çıqarımı da qospaydı. F28-degi birde-bir turaqlı öz-aynamalı retinde alınbağanı üçün öz-aynamalı şartı buzılmaydı. F29 çıqarımınıñ öz-aynamalı şartı da saqlanadı, sebebi F30 formula-sı onda kezdespeydi.
+
+16.F1 ⁦$\RightR{\lforall}$⁩
+
+16.F2 ⁦$\LeftR{\lif}$⁩
+
+16.F3 ⁦$\pi$⁩
+
+16.F4 ⁦$\pi_1$⁩
+
+16.F5 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!C, \Gamma' \fCenter \Delta', !A(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+
+16.F6 ⁦$\pi_2$⁩
+
+16.F7 ⁦$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !B$⁩
+
+16.F8 ⁦$\pi_3$⁩
+
+16.F9 ⁦$!C, \Gamma' \fCenter \Delta', !A(c)$⁩
+
+16.F10 ⁦$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$⁩
+
+16.F11 ⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$⁩
+
+16.F12 ⁦$\pi$⁩
+
+16.F13 ⁦$c$⁩
+
+16.F14 ⁦$\pi_3$⁩
+
+16.F15 ⁦$!B
+\lif !C$⁩
+
+16.F16 ⁦$\pi_2$⁩
+
+16.F17 ⁦$\pi_1'$⁩
+
+16.F18 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+
+16.F19 ⁦$\pi_2'$⁩
+
+16.F20 ⁦$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$⁩
+
+16.F21 ⁦$\pi_3$⁩
+
+16.F22 ⁦$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$⁩
+
+16.F23 ⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$⁩
+
+16.F24 ⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$⁩
+
+16.F25 ⁦$\pi_2'$⁩
+
+16.F26 ⁦$\pi_2$⁩
+
+16.F27 ⁦$!A(c)$⁩
+
+16.F28 ⁦$\pi_2$⁩
+
+16.F29 ⁦$!A(c)$⁩
+
+16.F30 ⁦$\pi_2$⁩
+
+16.F31 ⁦$c$⁩
+
+16.F32 ⁦$!B \lif !C$⁩
+
+17. F1 qısqartıwınıñ qabul etilebilirligin qollanıp, F2-niñ F3-ispatın alamız. F4 üçün F5 qısqartıwınıñ qabul etilebilirligi ispatı ve onda qollanılğan F6-niñ aynaldırıla bilirligi ispatı birde-bir çıqarım tärtibin özgertpeydi; olar köp bolsa, çıqarımlardı ğana alıp tastaydı. Sondıqtan F2-degi kvantor çıqarımları sanı F3-ten artıq emes. F2-degi är kvantor çıqarımınıñ astında F7-degidey önermelik çıqarım sanı bar, tek soñğı F8 istisna: F9 işinde onıñ astında çıqarım bar edi, biz onı F2 işinde üstke köşirdik. F3-ispatında F10 ornına F2-ni qoyamız. Nätijedegi ispat tärtibi tömen: F11 çıqarımınıñ tärtibi keminde F12-ge azaydı. Endi induktiv farazdı qollaymız. F13, F14, F15, F16 formula belgileri osı almas-tırıwdıñ retin saqlaydı.
+
+17.F1 ⁦$\pi_1''$⁩
+
+17.F2 ⁦$!B \lif !C, \Gamma' \fCenter \Delta',
+\lforall[x][!A(x)]$⁩
+
+17.F3 ⁦$\RightR{\Contraction}$⁩
+
+17.F4 ⁦$\lforall[x][!A(x)]$⁩
+
+17.F5 ⁦$\RightR{\lforall}$⁩
+
+17.F6 ⁦$\pi_1''$⁩
+
+17.F7 ⁦$\pi_1$⁩
+
+17.F8 ⁦$\pi_1''$⁩
+
+17.F9 ⁦$\pi_1$⁩
+
+17.F10 ⁦$\pi$⁩
+
+17.F11 ⁦$\pi_1''$⁩
+
+17.F12 ⁦$\pi_1$⁩
+
+17.F13 ⁦$\pi$⁩
+
+17.F14 ⁦$\pi_1''$⁩
+
+17.F15 ⁦$\RightR{\lforall}$⁩
+
+17.F16 ⁦$1$⁩
+
+18. Kvantor çıqarımı F1 bolğan haldar tağı oñayraq: qısqartıw kerek emes, öz-aynamalı şartın da tekseriw kerek emes. Mısal olaraq, F2 çıqarımı F3 çıqarımınan keyin keledi, bul jolda sol alğı-şart retinde. Tiyisli alt-ispat F4: F5, F6, F7, F8, F9, F10. F11 işinde F12 ornına F13-ti qoyamız; jaña ispat F14, F15, F16, F17, F18, F19 arqalı körsetiledi. Mında F20 F21-den oñ jaqqa älsiretiw bilen alınadı. Bul älsiretiw F22-niñ är sekventine F23-ti qosadı, sondıqtan kvantor çıqarımı tärtibi özgermeydi. F24-degi kvantor tärtibi F25-degidey, tek F26 men orın almasqan çıqarımnıñ tärtibi F1-ge kemigen. Sol sebepten induktiv faraz qollanıladı.
+
+18.F1 ⁦$\RightR{\lexists}$⁩
+
+18.F2 ⁦$\RightR{\land}$⁩
+
+18.F3 ⁦$\pi_1$⁩
+
+18.F4 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$
+\DisplayProof
+\]⁩
+
+18.F5 ⁦$\pi_2$⁩
+
+18.F6 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$⁩
+
+18.F7 ⁦$!\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B$⁩
+
+18.F8 ⁦$\pi_3$⁩
+
+18.F9 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !C$⁩
+
+18.F10 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$⁩
+
+18.F11 ⁦$\pi_1$⁩
+
+18.F12 ⁦$\pi$⁩
+
+18.F13 ⁦$\pi_1'$⁩
+
+18.F14 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B \land !C$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$
+\DisplayProof
+\]⁩
+
+18.F15 ⁦$\pi_2$⁩
+
+18.F16 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$⁩
+
+18.F17 ⁦$\pi_3'$⁩
+
+18.F18 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !C$⁩
+
+18.F19 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B \land !C$⁩
+
+18.F20 ⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$⁩
+
+18.F21 ⁦$\pi_3'$⁩
+
+18.F22 ⁦$\pi_3$⁩
+
+18.F23 ⁦$!A(t)$⁩
+
+18.F24 ⁦$!A(t)$⁩
+
+18.F25 ⁦$\pi_3$⁩
+
+18.F26 ⁦$\pi'$⁩
+
+18.F27 ⁦$\pi$⁩
+
+18.F28 ⁦$1$⁩
+
+19. Orta-sekvent ispatında kvantor çıqarımı F1-niñ alğı-şartında ayaqlanatın haldı ve başqa kvantor çıqarımı F2-niñ sol alğı-şartında ayaqlanatın haldı bayanla.
+
+20. F1-ispatı F2 sekventinde ayaqlanadı dep faraz eteyik. Orta-sekvent teoreması arqalı F1-ni F3 orta-sekventli F4-ispatına özgertemiz. F3 mına biçimde bolıwı kerek: F5, F6, F7, F8. F3 üstindegi barlıq çıqarımlar önermelik bolğanı üçün F2 ondağı çıqarımda negizgi bola almaydı. Ol atomlıq emes, sondıqtan aksiomada da negizgi bola almaydı. F2 F8-niñ turaqlı alt-formula-sı bola almaydı, sebebi F8 kvantorsız. Demek F2 F3 üstinde işlevli da emes. F2-ni F4-niñ F3-ke jetetin alt-ispatınan alıp tastasaq, F8 sekventine durıs ispat qaladı. Soñ F9, F10, F11, F12, F13, F14, F15, F16, F17, F18 çıqarımları arqalı ispat alamız.
+
+20.F1 ⁦$\pi$⁩
+
+20.F2 ⁦$\Sequent \lexists[x][!A(x)]$⁩
+
+20.F3 ⁦$\pi$⁩
+
+20.F4 ⁦$\pi'$⁩
+
+20.F5 ⁦$S$⁩
+
+20.F6 ⁦\[\Sequent
+\lexists[x][!A(x)], !A(t_1), \dots, !A(t_n).\]⁩
+
+20.F7 ⁦$S$⁩
+
+20.F8 ⁦$\lexists[x][!A(x)]$⁩
+
+20.F9 ⁦$S$⁩
+
+20.F10 ⁦$\lexists[x][!A(x)]$⁩
+
+20.F11 ⁦$!A(t_1)$⁩
+
+20.F12 ⁦$!A(x)$⁩
+
+20.F13 ⁦$S$⁩
+
+20.F14 ⁦$\lexists[x][!A(x)]$⁩
+
+20.F15 ⁦$S$⁩
+
+20.F16 ⁦$\Sequent !A(t_1), \dots, !A(t_n)$⁩
+
+20.F17 ⁦$\Sequent !A(t_1) \lor \dots \lor !A(t_n)$⁩
+
+20.F18 ⁦$n-1$⁩
+
+20.F19 ⁦$\RightR{\lor}$⁩
+
+21. orta-sekvent ve Herbrand teoremaları içinde işlevsiz komment ya qurılım bloki aynı orında saqlanır.
+
+22. orta-sekvent ve Herbrand teoremaları içinde işlevsiz komment ya qurılım bloki aynı orında saqlanır.
+
+Tam formula qayta-yazım:
+⁦$\pi$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\pi'$⁩
+⁦$S \ident \Pi \Sequent
+\Lambda$⁩
+⁦$S$⁩
+⁦$\pi'$⁩
+⁦$S$⁩
+⁦$!A$⁩
+⁦\[\mathsf{Q}_1x_1\dots\mathsf{Q}_nx_n\,!B(x_1,\dots,x_n)\]⁩
+⁦$\mathsf{Q}_i$⁩
+⁦$\lforall$⁩
+⁦$\lexists$⁩
+⁦$!A$⁩
+⁦$!A'$⁩
+⁦$!A$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$!B$⁩
+⁦$!B(x)$⁩
+⁦$\Proves 
+\lexists[x][!B(x)]$⁩
+⁦$t_1$⁩
+⁦$t_n$⁩
+⁦$\Proves !B(t_1) \lor \dots \lor !B(t_n)$⁩
+⁦$!B(t_1) \lor \dots \lor !B(t_n)$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$!B$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Log{G3c}$⁩
+⁦$n=2$⁩
+⁦\[
+\Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_2)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)]$
+\DisplayProof
+\]⁩
+⁦$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+⁦$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$⁩
+⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_2)$⁩
+⁦$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)]$⁩
+⁦$\pi$⁩
+⁦$\Sequent
+\lexists[x][!B(x)]$⁩
+⁦$\RightR{\lexists}$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$ \fCenter \lexists[x][!B(x)], !B(t_1), \dots, !B(t_n)$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$ \fCenter \lexists[x][!B(x)], !B(t_2), \dots, !B(t_n)$
+\RightLabel{$(n-1) \times \RightR{\lexists}$}
+\Deduce$ \fCenter \lexists[x][!B(x)]$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$ \fCenter \lexists[x][!B(x)], !B(t_1), \dots, !B(t_n)$⁩
+⁦$ \fCenter \lexists[x][!B(x)], !B(t_2), \dots, !B(t_n)$⁩
+⁦$(n-1) \times \RightR{\lexists}$⁩
+⁦$ \fCenter \lexists[x][!B(x)]$⁩
+⁦$\RightR{\lexists}$⁩
+⁦$\pi$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\pi_1'$⁩
+⁦$!B(x)$⁩
+⁦$ \fCenter \lexists[x][!B(x)], !B(t_1),
+\dots, !B(t_n)$⁩
+⁦$\pi$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\pi_1$⁩
+⁦$\fCenter !B(t_1), \dots, !B(t_n)$⁩
+⁦$n-1$⁩
+⁦$\RightR{\lor}$⁩
+⁦$\Sequent !B(t_1) \lor \dots \lor !B(t_n)$⁩
+⁦$\Sequent \lexists[x][!B(x)]$⁩
+⁦$!B(t_i)$⁩
+⁦$\pi$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\pi'$⁩
+⁦$\Pi \Sequent \Lambda$⁩
+⁦$\pi$⁩
+⁦$o(\pi)$⁩
+⁦$\pi$⁩
+⁦$o(\pi) = 0$⁩
+⁦$o(\pi) > 0$⁩
+⁦$>0$⁩
+⁦$>0$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$\LeftR{\lif}$⁩
+⁦$\pi$⁩
+⁦$\pi_1$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!C, \Gamma' \fCenter \Delta', !A(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+⁦$\pi_2$⁩
+⁦$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !B$⁩
+⁦$\pi_3$⁩
+⁦$!C, \Gamma' \fCenter \Delta', !A(c)$⁩
+⁦$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$⁩
+⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$⁩
+⁦$\pi$⁩
+⁦$c$⁩
+⁦$\pi_3$⁩
+⁦$!B
+\lif !C$⁩
+⁦$\pi_2$⁩
+⁦$\pi_1'$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$
+\DisplayProof
+\]⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$⁩
+⁦$\pi_3$⁩
+⁦$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$⁩
+⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$⁩
+⁦$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$⁩
+⁦$\pi_2'$⁩
+⁦$\pi_2$⁩
+⁦$!A(c)$⁩
+⁦$\pi_2$⁩
+⁦$!A(c)$⁩
+⁦$\pi_2$⁩
+⁦$c$⁩
+⁦$!B \lif !C$⁩
+⁦$\pi_1''$⁩
+⁦$!B \lif !C, \Gamma' \fCenter \Delta',
+\lforall[x][!A(x)]$⁩
+⁦$\RightR{\Contraction}$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$\pi_1''$⁩
+⁦$\pi_1$⁩
+⁦$\pi_1''$⁩
+⁦$\pi_1$⁩
+⁦$\pi$⁩
+⁦$\pi_1''$⁩
+⁦$\pi_1$⁩
+⁦$\pi$⁩
+⁦$\pi_1''$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$1$⁩
+⁦$\RightR{\lexists}$⁩
+⁦$\RightR{\land}$⁩
+⁦$\pi_1$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$!\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$
+\DisplayProof
+\]⁩
+⁦$\pi_2$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$⁩
+⁦$!\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B$⁩
+⁦$\pi_3$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !C$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$⁩
+⁦$\pi_1$⁩
+⁦$\pi$⁩
+⁦$\pi_1'$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B \land !C$
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$
+\DisplayProof
+\]⁩
+⁦$\pi_2$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B$⁩
+⁦$\pi_3'$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !C$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !A(t), !B \land !C$⁩
+⁦$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !B \land !C$⁩
+⁦$\pi_3'$⁩
+⁦$\pi_3$⁩
+⁦$!A(t)$⁩
+⁦$!A(t)$⁩
+⁦$\pi_3$⁩
+⁦$\pi'$⁩
+⁦$\pi$⁩
+⁦$1$⁩
+⁦$\pi$⁩
+⁦$\Sequent \lexists[x][!A(x)]$⁩
+⁦$\pi$⁩
+⁦$\pi'$⁩
+⁦$S$⁩
+⁦\[\Sequent
+\lexists[x][!A(x)], !A(t_1), \dots, !A(t_n).\]⁩
+⁦$S$⁩
+⁦$\lexists[x][!A(x)]$⁩
+⁦$S$⁩
+⁦$\lexists[x][!A(x)]$⁩
+⁦$!A(t_1)$⁩
+⁦$!A(x)$⁩
+⁦$S$⁩
+⁦$\lexists[x][!A(x)]$⁩
+⁦$S$⁩
+⁦$\Sequent !A(t_1), \dots, !A(t_n)$⁩
+⁦$\Sequent !A(t_1) \lor \dots \lor !A(t_n)$⁩
+⁦$n-1$⁩
+⁦$\RightR{\lor}$⁩

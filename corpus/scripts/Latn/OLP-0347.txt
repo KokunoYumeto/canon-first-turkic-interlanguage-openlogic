@@ -1,0 +1,73 @@
+OLP-0347
+
+1. Currying bölim-i-ni aç. Donmuş metadata ve fayl kimlik-ler-i temsil et-iw bab-ı-ndan köçürül-gen.
+
+2. Tek-argument-li lambda sintaksis-i-ne tuple qos-uw ornı-na çoq-argument-li funksiya-lar-nı currying menen qur-uwnı motivle. Donmuş izah-da bir artikl eksik.
+
+3. Eki-argument-li qos-uw-nı, her x-ge y-ge x qos-gan tek-argument-li funksiya-nı bağla-gan yüksek-däreje funksiya-ga döndür; netice-ni sıra menen x ve y-ge qullan.
+
+4. Eki-argument-li birinçi proyeksiya-nı iç-içe abstraksiya-lar menen temsil et ve eki argument-ge qullanım-ı-n birinçi argument-ge indir.
+
+5. n deyişken-li iç-içe abstraksiya-nı n argument-ge qullan ve tutul-uw-dan qorun-gan yer almaştırma-lar-nı bir-bir izahla. Donmuş zıncır bir reduksiya belgisi-ni qaytala-yar ve son-da bağlan-ma-gan beden belgisi-ni qullan-ar.
+
+6. Son zıncır-nı argument-ler-niñ bir waqıt-lı, sıra-lı yer almaştırıl-uw-ı dep yorumla ve dokument-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\lambd$⁩
+⁦$\lambd[x][M]$⁩
+⁦$\lambd$⁩
+⁦$\lambd[x][M]$⁩
+⁦$+$⁩
+⁦$\lambd$⁩
+⁦$2$⁩
+⁦$\lambd$⁩
+⁦$\lambd[(x,y)][(x+y)]$⁩
+⁦$f_x(y)$⁩
+⁦$\lambd[y][(x+y)]$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$g$⁩
+⁦$\lambd[x][f_x]$⁩
+⁦$x$⁩
+⁦$g(x)$⁩
+⁦$f_x$⁩
+⁦$g$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$(g(x))y = f_x(y) =
+x+y$⁩
+⁦$g$⁩
+⁦$\lambd$⁩
+⁦$f(x,y) = x$⁩
+⁦$\lambd[x][\lambd[y][x]]$⁩
+⁦$x$⁩
+⁦$\lambd[y][x]$⁩
+⁦$\lambd[y][x]$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$\lambd[x][\lambd[y][x]]$⁩
+⁦\begin{align*}
+  (\lambd[x][\lambd[y][x]])MN 
+  \bredone & (\lambd[y][M])N \\
+  \bredone & M
+\end{align*}⁩
+⁦$x_1$⁩
+⁦$x_n$⁩
+⁦$N$⁩
+⁦$\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]$⁩
+⁦$n$⁩
+⁦\begin{multline*}
+  (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n \bredone\\
+  \begin{aligned}
+  \bredone {} & (\Subst{(\lambd[x_2][\ldots\lambd[x_n][N]])}{M_1}{x_1}) M_2
+  \dots M_n\\
+   \eqs {} & (\lambd[x_2][\ldots\lambd[x_n][\Subst{N}{M_1}{x_1}]]) M_2
+            \dots M_n \\
+  \vdots & \\
+  \bredone {} &\Subst{\Subst{P}{M_1}{x_1}\ldots}{M_n}{x_n}
+  \end{aligned}
+\end{multline*}⁩
+⁦$M_i$⁩
+⁦$x_i$⁩

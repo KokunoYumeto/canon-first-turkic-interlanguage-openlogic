@@ -1,0 +1,218 @@
+Bölim: Reduksiya
+
+1. Başlıq ve redaksiya not-u
+Bu qısqa bölim sıra-lana-bil-mezlik-ni reduksiya bilen isbat et-er ve ⁦\olref[nen-alt]{sec}⁩-de-ki netice-ler-ge uyğun-dur. Bir az daha tafsil-li alternativ versiya ⁦\olref[nen]{sec}⁩-de-ki netice-ler-ge uyğun olaraq ⁦\olref[red]{sec}⁩-de ber-il-er.
+
+2. Reduksiya-nıñ sebeb-i ve yön-i
+Biz ⁦\(\Bin^\omega\)⁩-nıñ sıra-lana-bil-mez ol-gan-ın diagonalizasiya arqument-i bilen isbat et-dik. Oxşaş bir diagonalizasiya arqument-i ⁦\(\Pow{\Nat}\)⁩-nıñ da sıra-lana-bil-mez ol-gan-ın göster-di. İndi ikinçi isbat şu implikasiya-nı qur-ar:
+⁦\[
+\operatorname{Enumerable}(\Pow{\Nat})\Longrightarrow\operatorname{Enumerable}(\Bin^\omega).
+\]⁩
+⁦\(\Bin^\omega\)⁩ sıra-lana-bil-mez ol-ganı üçün, bu implikasiya-dan ⁦\(\Pow{\Nat}\)⁩-nıñ da sıra-lana-bil-mez ol-gan-ı çıq-ar.
+
+⁦\(B\)⁩-ni sıra-l-a-w problem-i-ni ⁦\(A\)⁩-nı sıra-l-a-w problem-i-ne reduksiya et-mek, ⁦\(A\)⁩-nıñ her enumerasiya-sın ⁦\(B\)⁩-niñ enumerasiya-sı-na çevir-ecek usul ber-mek demek. En asan usul bir süryektiv funksiya qur-maq-dır:
+⁦\[
+f\colon A\twoheadrightarrow B;\qquad
+(x_1,x_2,\ldots)\longmapsto(f(x_1),f(x_2),\ldots).
+\]⁩
+Eger ⁦\(x_1,x_2,\ldots\)⁩ ⁦\(A\)⁩-nı sıra-lar-sa, onda ⁦\(f(x_1),f(x_2),\ldots\)⁩ ⁦\(B\)⁩-ni sıra-lar. Bu hal-da biz-ge kerek eşleme:
+⁦\[
+f\colon\Pow{\Nat}\twoheadrightarrow\Bin^\omega.
+\]⁩
+
+3. Mesele: injeksiya bilen dual şekil
+⁦\(g\colon B\to A\)⁩ injektiv ve ⁦\(B\)⁩ sıra-lana-bil-mez bol-sa, ⁦\(A\)⁩-nıñ da sıra-lana-bil-mez ol-gan-ın göster. ⁦\(A\)⁩ üçün varsayıl-gan bir enumerasiya-nı ⁦\(g\)⁩ qullan-ıp ⁦\(B\)⁩ üçün enumerasiya-ya nasıl çevir-ecek-iñ-ni açıkla. Eşdeğer hedef:
+⁦\[
+g:B\hookrightarrow A\land\operatorname{Nonenumerable}(B)
+\Longrightarrow\operatorname{Nonenumerable}(A).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+4. İsbat: qüvvet toplam-ı-dan karakteristik dizim-ge
+⁦\(\olref[nen-alt]{thm:nonenum-pownat}\)⁩ üçün reduksiya isbat-ı. Ters-i-ni varsay:
+⁦\[
+\Pow{\Nat}=\{N_1,N_2,N_3,\ldots\}.
+\]⁩
+Her ⁦\(N\subseteq\Nat\)⁩ üçün onun karakteristik ikilik dizim-i ⁦\(s_N\)⁩-ni ta'rifle ve
+⁦\[
+f\colon\Pow{\Nat}\to\Bin^\omega,\qquad
+f(N)=s_N,\qquad s_N(n)=1\Longleftrightarrow n\in N
+\]⁩
+qoy; aks hal-da ⁦\(s_N(n)=0\)⁩. Bu funksiya iyi ta'rif edil-gen: her ⁦\(n\in\Nat\)⁩, ya ⁦\(N\)⁩-niñ elemen-t-i-dir ya da emes.
+
+Donmuş İngiliz kaynak bu yerde hiç ta'rif edil-me-gen ⁦\(k\)⁩ indeks-i bilen ⁦\(s_k\)⁩ yazar. Okur metn-i, ⁦\(N\)⁩-ge bağ-lı biricik karakteristik dizim-ni göster-en ⁦\(s_N\)⁩ şekli-ni qullan-ar. Bu, OLP0040-SRC-01-ge bağ-lı məhdud düzeltme-dir.
+
+Mısal-lar:
+⁦\[
+f(2\Nat)=1010101\ldots;\qquad
+f(\emptyset)=0000\ldots;\qquad
+f(\Nat)=1111\ldots.
+\]⁩
+Bu funksiya süryektiv-dir. Her ⁦\(s\in\Bin^\omega\)⁩ üçün
+⁦\[
+N=\Setabs{n\in\Nat}{s(n)=1}
+\]⁩
+qoy-sa-q, ⁦\(N\subseteq\Nat\)⁩ ve ⁦\(f(N)=s\)⁩ alın-ar. Başqa söz bilen, ⁦\(N\)⁩, ⁦\(s\)⁩-de bit değeri ⁦\(1\)⁩ bol-gan yerler-ge uyğun natural san-lar-dan qurul-ar. Donmuş kaynak-da-ki “a 1s” sayı-uyum xata-sı burada grammatik şekilde ber-il-di; bu OLP0040-SRC-02-ge bağ-lı, semantik tesir-i bol-ma-gan düzeltme-dir.
+
+İndi varsayıl-gan dizim-ge ⁦\(f\)⁩-ni elemen-t üzre uyğula:
+⁦\[
+f(N_1),f(N_2),f(N_3),\ldots.
+\]⁩
+⁦\(f\)⁩ süryektiv ol-ganı üçün ⁦\(\Bin^\omega\)⁩-nıñ her elemen-t-i bu dizim-de görün-er. Demek bu dizim ⁦\(\Bin^\omega\)⁩-nı sıra-lar. Amma ⁦\(\olref[nen-alt]{thm:nonenum-bin-omega}\)⁩ onun sıra-lana-bil-mez ol-gan-ın isbat et-er. Dolayısı-la
+⁦\[
+\neg\operatorname{Enumerable}(\Bin^\omega)
+\Longrightarrow
+\neg\operatorname{Enumerable}(\Pow{\Nat}).
+\]⁩
+İsbat tamam-dır.
+
+5. Donmuş kaynak kayıt-ı: aktiv bol-ma-gan uyarı
+Bu blok kaynak-da bütünü bilen kommentar işaret-i altında-dır ve kaynak okur-ı üçün metin üret-mez. Provisional okur körünüş-i onu ders paragraf-ı olaraq aktivleştir-mes; aşağı-da yalnız semantik kayıt-ı çevril-er.
+
+Kayıt edil-gen uyarı şudur: ⁦\(\Bin^\omega\)⁩-dan bir ⁦\(X\)⁩-ge süryeksiya bar ol-uw-ı ⁦\(X\)⁩-niñ sıra-lana-bil-mez ol-gan-ın göster-mes. Qarşı mısal:
+⁦\[
+g\colon\Bin^\omega\twoheadrightarrow\Bin,\qquad g(s)=s(1).
+\]⁩
+Bu eşleme süryektiv, amma ⁦\(\Bin=\{0,1\}\)⁩ sonlu-dur. Reduksiya-da-ki ⁦\(f\colon A\to B\)⁩ süryektiv bol-malı; yoxsa ⁦\(f(x_1),f(x_2),\ldots\)⁩ bazı ⁦\(B\)⁩ elemen-t-ler-i-ni burax-a bil-er.
+
+Donmuş kommentar-ın son mısal-ı ⁦\(h(n)\)⁩-ni yalnız ⁦\(n\)⁩ tane ⁦\(0\)⁩-dan ibaret sonlu sim olaraq yazar; bu, ⁦\(\Bin^\omega\)⁩-nıñ elemen-t-i emes. Eger blok qayta aktiv edil-se, en kiçik tür düzeltme-si sonsuz quyruq qos-ar:
+⁦\[
+h\colon\Nat\to\Bin^\omega,\qquad h(n)=0^n1^\omega.
+\]⁩
+Bu funksiya injektiv, amma süryektiv emes; ⁦\(\Nat\)⁩ ise sıra-lana-bilir. Bu şartlı düzeltme OLP0040-SRC-03-ge bağ-lı-dır ve aktiv okur metn-i-ne yeni iddia qos-mas.
+
+6. Mesele: natural-san endofunksiya-lar-ı
+[Sabit etiket: sfr:siz:red:prob:nat-nat]
+⁦\(X\)⁩, bütün ⁦\(f\colon\Nat\to\Nat\)⁩ funksiya-lar-ı toplam-ı bol-sın. ⁦\(X\)⁩-niñ sıra-lana-bil-mez ol-gan-ın reduksiya bilen göster. İpucu: ⁦\(X\)⁩-den ⁦\(\Bin^\omega\)⁩ üstine bir süryeksiya ber:
+⁦\[
+X=\Nat^\Nat;\qquad
+X\twoheadrightarrow\Bin^\omega
+\Longrightarrow\operatorname{Nonenumerable}(X).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+7. Mesele: natural-san cüt-ler-i-niñ alt-toplam-lar-ı
+Natural san cüt-ler-i-niñ bütün alt-toplam-lar-ı toplam-ı-nıñ reduksiya bilen sıra-lana-bil-mez ol-gan-ın isbat et:
+⁦\[
+\operatorname{Nonenumerable}(\Pow{\Nat\times\Nat}).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+8. Mesele: natural-san dizim-ler-i
+Natural san-lar-nıñ bütün sonsuz dizim-ler-i toplam-ı ⁦\(\Nat^\omega\)⁩-nıñ reduksiya bilen sıra-lana-bil-mez ol-gan-ın isbat et:
+⁦\[
+\operatorname{Nonenumerable}(\Nat^\omega).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+9. Donmuş kaynak kayıt-ı: aktiv bol-ma-gan mesele
+Bu mesele kaynak-da kommentar işaret-i altında-dır; buna göre okur-ğa aktiv tapşırıq olaraq ber-il-mes. Kayıt edil-gen mazmun: ⁦\(P\)⁩, ⁦\(\Nat\)⁩-dan ⁦\(\{0\}\)⁩-ge bütün total funksiya-lar toplam-ı; ⁦\(Q\)⁩ ise pozitiv tam san-lar-dan ⁦\(\{0\}\)⁩-ge qısmi funksiya-lar toplam-ı bol-sın. ⁦\(P\)⁩-niñ sıra-lana-bilir, ⁦\(Q\)⁩-nıñ sıra-lana-bil-mez ol-gan-ın göster. İpucu, ⁦\(\Bin^\omega\)⁩-nı sıra-l-a-w problem-i-ni ⁦\(Q\)⁩-nı sıra-l-a-w problem-i-ne reduksiya et:
+⁦\[
+P=\{f:\Nat\to\{0\}\};\qquad
+Q=\{f:\PosInt\rightharpoonup\{0\}\};\qquad
+P\text{ enumerable},\ Q\text{ nonenumerable}.
+\]⁩
+Donmuş mesele çözül-mey ve aktiv edil-mey saxlan-ar.
+
+10. Mesele: ikilik süryeksiya-lar
+⁦\(S\)⁩, bütün ⁦\(f\colon\Nat\to\Bin\)⁩ süryektiv funksiya-lar-ı toplam-ı bol-sın. ⁦\(S\)⁩-niñ sıra-lana-bil-mez ol-gan-ın göster:
+⁦\[
+S=\{f:\Nat\twoheadrightarrow\Bin\};\qquad
+\operatorname{Nonenumerable}(S).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+11. Mesele: real san-lar
+Bütün real san-lar toplam-ı ⁦\(\Real\)⁩-niñ sıra-lana-bil-mez ol-gan-ın göster:
+⁦\[
+\operatorname{Nonenumerable}(\Real).
+\]⁩
+Mesele çözül-mey saxlan-ar.
+
+Tam formula qayta-yazım:
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Bin^\omega$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$f\colon A \to B$⁩
+⁦$x_1$⁩
+⁦$x_2$⁩
+⁦$A$⁩
+⁦$f(x_1)$⁩
+⁦$f(x_2)$⁩
+⁦$B$⁩
+⁦$f\colon \Pow{\Nat}
+\to \Bin^\omega$⁩
+⁦$g\colon B \to A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$g$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$N_{1}$⁩
+⁦$N_{2}$⁩
+⁦$N_{3}$⁩
+⁦$f \colon \Pow{\Nat} \to \Bin^\omega$⁩
+⁦$f(N)$⁩
+⁦$s_{k}$⁩
+⁦$s_{k}(n) = 1$⁩
+⁦$n \in N$⁩
+⁦$s_k(n) = 0$⁩
+⁦$N \subseteq \Nat$⁩
+⁦$n \in \Nat$⁩
+⁦$N$⁩
+⁦$2\Nat = \Setabs{2n}{n \in \Nat} = \{0,2, 4, 6,
+\dots\}$⁩
+⁦$1010101\dots$⁩
+⁦$\emptyset$⁩
+⁦$0000\dots$⁩
+⁦$\Nat$⁩
+⁦$1111\dots$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$1$⁩
+⁦$s \in \Bin^\omega$⁩
+⁦$N
+\subseteq \Nat$⁩
+⁦\[
+N = \Setabs{n \in \Nat}{s(n) = 1}
+\]⁩
+⁦$f(N) = s$⁩
+⁦$f$⁩
+⁦\[
+f(N_1), f(N_2), f(N_3), \dots
+\]⁩
+⁦$f$⁩
+⁦$\Bin^\omega$⁩
+⁦$f$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat}$⁩
+⁦$X$⁩
+⁦$f\colon \Nat \to \Nat$⁩
+⁦$X$⁩
+⁦$\Bin^\omega$⁩
+⁦$\Pow{\Nat \times \Nat}$⁩
+⁦$\Nat^\omega$⁩
+⁦$S$⁩
+⁦$\Nat$⁩
+⁦$\{0,1\}$⁩
+⁦$S$⁩
+⁦$f \colon \Nat
+\to \Bin$⁩
+⁦$S$⁩
+⁦$\Real$⁩

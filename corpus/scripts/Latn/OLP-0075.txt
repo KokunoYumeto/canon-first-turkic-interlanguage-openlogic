@@ -1,0 +1,430 @@
+Bölim: Sekvent çıqarım örnek-lär-i
+
+1. Ortaq bölim kimlik-i
+Qaynaq sürücü-si exact ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ sänäd sinif-i men açıl-ar ve ⁦\begin{document}⁩ men başla-yar. ⁦\iftag{FOL}⁩ budağı ⁦FOL⁩ aktiv bolsa ⁦\olfileid{fol}{seq}{pro}⁩, başqa halda ⁦\olfileid{pl}{seq}{pro}⁩ kimlik-i-ni seç-er. Ortaq başlıq exact ⁦\olsection{Examples of \usetoken{P}{derivation}}⁩ qaynaq başlığı-nı ‘Sekvent çıqarım örnek-lär-i’ dep ber-er. Bu bölim tamam çıqarım-lar-nı, uğursuz axtarış budaq-lar-ı-nı ve ispatlan-mağan tapşırıq-lar-nı bir-biri-ne qarışdır-may-dı; Türkçe yalnız şahid-dir.
+
+2. Örnek 1: konjunksiya-dan proyeksiya
+Tapşırıq ⁦LK⁩ sistem-i-de ⁦A∧B ⇒ A⁩ sekvent-i üçün çıqarım qur-uw-dır. Axtarış ävväl istel-gen son sekvent-ni ağaç-nıñ alt-ı-na yazar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+Alt sekvent-deki tek mantıqi bağlağıç konjunksiya-dır ve antecedent-de tur-ar. Struktural qa'de mümkün olsa da, qaynaq ävväl mantıqi qa'de-ni sına-maq-nı seç-er; son addım sol konjunksiya qa'de-si ol-a bil-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+Bu qa'de-niñ üst sekvent-i üçün eki seçim bar-dır: ⁦A ⇒ A⁩ yaki ⁦B ⇒ A⁩. Birinci-si initial sekvent-dir; eki-nci-si ümumi halda çıqarıla-bil-en emes. Buna göre initial ⁦A ⇒ A⁩ seçil-ip tamam ağaç alın-ar:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+Qaynaq bu son ağaç-nı ⁦A∧B ⇒ A⁩ üçün tamam ⁦LK⁩ çıqarım-ı olaraq tanıtır; taslaq başqa premisa yaki addım qos-may-dı.
+Exact qaynaq prose-formula replay-i: ⁦$\Log{LK}$⁩  ⁦$!A \land !B \Sequent !A$⁩  ⁦$\land$⁩  ⁦$!A
+\Sequent !A$⁩  ⁦$!B \Sequent !A$⁩  ⁦$!A \Sequent !A$⁩  ⁦$!A
+\land !B \Sequent !A$⁩
+
+3. Örnek 2: dizjunksiya-dan şärtli-ge
+Hädäf ⁦¬A∨B ⇒ A→B⁩-dir. Ävväl boş son sekvent yazıl-ar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A \lor !B \fCenter !A \lif !B$
+\end{prooftree}⁩
+Son sekvent-de negatsiya, dizjunksiya ve şärtli bar-dır; ancaq son addım üçün baş operator-lar dizjunksiya ve şärtli-dir. Qaynaq eki mümkün qa'de arasından sağ şärtli qa'de-si-ni seç-er ki, budaqlan-ıw biraz gecik-sin:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}} \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+Dizjunksiya antecedent-niñ dış-ı-na alındıqdan sonra sol dizjunksiya qa'de-si eki üst sekvent ber-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\AxiomC{}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+Bu ve sonrakı üç frozen ağaç-ta antecedent formula-lar-ı yer däyiş-tir-gen halda label exact ⁦\RightLabel{\RightR{\Exchange}}⁩ dep sağ exchange yazar. Bu ⁦OLP0075-SRC-01⁩-dir; bounded reader düzetişi dört yerde ⁦\RightLabel{\LeftR{\Exchange}}⁩ ol-ar. Frozen label-lar ağaç-lar-da däyişdiril-mes, Türkçe düzetişi authority emes. Sağ ⁦B⁩ budağı initial ⁦B ⇒ B⁩-dan sol zäiflät-iw ve sol exchange men yapıl-ar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+Sol budaq-ta antecedent içindeki negatsiya sol negatsiya qa'de-si-ni talap et-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ !A \fCenter !B, !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+Son olaraq initial ⁦A ⇒ A⁩ üst-i-ne sağ zäiflät-iw ve sağ exchange qosıl-ar; iki budaq birleştir-il-ip source-intended tamam çıqarım alın-ar:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\RightR{\Weakening}}
+\UnaryInf$ !A \fCenter !A, !B$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A \fCenter !B, !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+Bu disposition proved olaraq qal-ar; dört yanlış-side label formulu yaki inference yönü-ni däyişdir-mes, ancaq adlandırıw defect-i olaraq açıq saqlan-ar.
+Exact qaynaq prose-formula replay-i: ⁦$\Log{LK}$⁩  ⁦$\lnot !A \lor !B
+\Sequent !A \lif !B$⁩  ⁦$\lnot$⁩  ⁦$\lor$⁩  ⁦$\lif$⁩  ⁦$\lnot !A \lor !B$⁩
+
+4. Örnek 3: De Morgan axtarış-ı ve geri dön-üw
+Hädäf ⁦¬A∨¬B ⇒ ¬(A∧B)⁩-dir. Ävväl son sekvent boş ağaç-ta yazıl-ar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $
+\end{prooftree}⁩
+Baş operator-lar sol dizjunksiya ve sağ negatsiya-dır. Qaynaq budaqlan-ıw-nı geciktir-mek üçün ävväl sağ negatsiya-nı seç-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+Sonra sol konjunksiya-nı ävväl işlät-iw sınaq-ı izah edil-er. Frozen prose candidate-lär-i negatsiya-nı yanlış tüşür-ip exact ⁦$!A, \lnot !A \lor !B \Sequent \quad$⁩ ve ⁦$!B, \lnot !A \lor !B \Sequent \quad$⁩ yazar; frozen line-break variant-lar exact math replay-de qal-ar. En kiçi, non-authoritative düzetiş-lär ⁦$!A, \lnot !A \lor \lnot !B \Sequent \quad$⁩ ve ⁦$!B, \lnot !A \lor \lnot !B \Sequent \quad$⁩-dir. Qaynaq-dakı exact ⁦with regards to⁩ idiom-ı ayrıca ⁦OLP0075-SRC-02⁩-dir; grammatical biçim ⁦with regard to⁩-dır. Eki prose düzetişi de authority emes. Qaynaq A-li variant-nı sına-yar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+Axtarış davam et-gen-de sağ üst budaq ⁦A ⇒ B⁩ yerinde qal-ar; question label-i onu tamamlan-mağan körsät-er:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$ \lnot !A, !A \fCenter$
+\AxiomC{}
+\RightLabel{?}
+\UnaryInf$!A \fCenter !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$ \lnot !B, !A \fCenter$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+Bu budaq initial sekvent-ge struktural addım-lar men da çatmaz. Ona göre bu ağaç proved emes; disposition failed_branch_then_backtracked-dir. Axtarış sol konjunksiya seçim-i-ni geri al-ar ve ävväl sol dizjunksiya-nı işlät-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \land !B \fCenter $
+
+\AxiomC{}
+\UnaryInf$\lnot !B, !A \land !B \fCenter $
+
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \land !B \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+Her budaq-da konjunksiya ve negatsiya uyğun sıra men işlät-il-ip tamam çıqarım alın-ar:
+⁦\begin{prooftree}
+\Axiom$ !A \fCenter!A$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B \fCenter !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \land !B \fCenter $
+
+\Axiom$ !B \fCenter !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B \fCenter !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !B, !A \land !B \fCenter $
+
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \land !B \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+Qaynaq konjunksiya qa'de-lär-i-ni negatsiya qa'de-lär-i-dän daha aşağı qoy-an başqa doğru sıra-nıñ da mümkün eken-i-ni qeyd et-er. Failed ağaç, geri dön-üw ve tamam ağaç ayrı qal-ar; heç biri gizli repair men äwäzlen-mes.
+Exact qaynaq prose-formula replay-i: ⁦$\Log{LK}$⁩  ⁦$\lnot !A \lor \lnot !B
+\Sequent \lnot (!A \land !B)$⁩  ⁦$\lor$⁩  ⁦$\lnot$⁩  ⁦$!A,
+\lnot !A \lor !B \Sequent \quad$⁩  ⁦$!B, \lnot !A
+\lor !B \Sequent \quad$⁩  ⁦$!A$⁩  ⁦$!B$⁩  ⁦$\land$⁩
+
+5. Örnek 4: üçüncü hal ve qısqart-ıw
+Hädäf üçüncü hal sekvent-i ⁦⇒ A∨¬A⁩-dır. Tek nusqa men geri axtarış-ta sağ dizjunksiya-nıñ her eki seçimi ayrı-ayrı tıxan-ar:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \fCenter !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\DisplayProof\qquad\bottomAlignProof
+\AxiomC{}
+\UnaryInf$!A \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$ \fCenter \lnot !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+Bu eki ağaç initial sekvent men bit-mes ve source disposition-i failed_branch_then_backtracked olaraq qal-ar. Hiylä sağ qısqart-ıw qa'de-si aşağı-dan yuxarı axtarış-ta ⁦A∨¬A⁩-nıñ eki nusqa-sı-nı saqla-mağa izin ber-gen-i-dir. Bir nusqa-dan sağ dizjunksiya işlät-il-er, sonra eki nusqa sağ qısqart-ıw men birleştir-il-er:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Contraction}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+Eki-nci sağ dizjunksiya seçimi ⁦¬A⁩-nı çıxar-ar. Initial ⁦A ⇒ A⁩-dan sağ negatsiya, sağ dizjunksiya, sağ exchange, yine sağ dizjunksiya ve sonda sağ qısqart-ıw men tamam çıqarım alın-ar:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\fCenter !A, \lnot !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$\fCenter !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Contraction}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+Yalnız bu son ağaç proved disposition-i al-ar; iki tek-nusqa ağaç hedef üçün ispat sayıl-mas.
+Exact qaynaq prose-formula replay-i: ⁦$\quad \Sequent !A \lor \lnot !A$⁩  ⁦$\RightR{\lor}$⁩  ⁦$!A \lor \lnot
+!A$⁩  ⁦$\lnot
+!A$⁩
+
+6. Dört temel çıqarım tapşırıq-ı
+Aşağı-dağı dört sekvent üçün çıqarım qur-uw istel-er. Onlar konjunksiya ve dizjunksiya assotsiativ sıra-sı, şärtli antecedent-lär-i-niñ permutatsiya-sı ve iki-qat negatsiya giriş-i-dir. Exact sıra ve formula-lar:
+⁦\begin{enumerate}
+\item $!A \land (!B \land !C) \Sequent (!A \land !B) \land !C$.
+\item $!A \lor (!B \lor !C) \Sequent (!A \lor !B) \lor !C$.
+\item $!A \lif (!B \lif !C) \Sequent !B \lif (!A \lif !C)$.
+\item $!A \Sequent \lnot\lnot !A$.
+\end{enumerate}⁩
+Bu dört madde yalnız exercise prompt-ı-dır; heç bir çözim yaki proof addım-ı qaynaq-ta beril-me-gen ve taslaq-ta icad et-il-mes.
+
+7. On eki qoşma propozitsional tapşırıq
+Sonrakı on eki sekvent distributiv biçim-lär, noncontradiction, kontrapozitsiya, Peirce-benzer formula-lar, negatsiyalı şärtli-lär, dizjunktiv sillogizm ve De Morgan yön-lär-i-ni sınay-ar. Exact sıra ve formula-lar:
+⁦\begin{enumerate}
+\item $(!A \lor !B) \lif !C \Sequent !A \lif !C$.
+\item $(!A \lif !C) \land (!B \lif !C) \Sequent (!A \lor !B) \lif !C$.
+\item $\Sequent \lnot(!A \land \lnot !A)$.
+\item $!B \lif !A \Sequent \lnot !A \lif \lnot !B$.
+\item $\Sequent (!A \lif \lnot !A) \lif \lnot !A$.
+\item $\Sequent \lnot(!A \lif !B) \lif \lnot !B$.
+\item $!A \lif !C \Sequent \lnot (!A \land \lnot !C)$.
+\item $!A \land \lnot !C \Sequent \lnot (!A \lif !C)$.
+\item $!A \lor !B, \lnot !B \Sequent !A$.
+\item $\lnot !A \lor \lnot !B \Sequent \lnot(!A \land !B)$.
+\item $\Sequent (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$.
+\item $\Sequent \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$.
+\end{enumerate}⁩
+Bütün on eki madde exercise_unproved olaraq qal-ar; list sıra-sı däyişdiril-mes ve heç biri tamam çıqarım kimi beril-mes.
+
+8. Qısqart-ıw talap et-en sekkiz tapşırıq
+Son sekkiz sekvent explicit sağ qısqart-ıw qa'de-si-ni talap et-er. Exact sıra ve formula-lar:
+⁦\begin{enumerate}
+\item $\lnot(!A \lif !B) \Sequent !A$.
+\item $\lnot(!A \land !B) \Sequent \lnot !A \lor \lnot !B$.
+\item $!A \lif !B \Sequent \lnot !A \lor !B$.
+\item $\Sequent \lnot \lnot !A \lif !A$.
+\item $!A \lif !B, \lnot !A \lif !B \Sequent !B$.
+\item $(!A \land !B) \lif !C \Sequent (!A \lif !C) \lor (!B \lif !C)$.
+\item $(!A \lif !B) \lif !A \Sequent !A$.
+\item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
+\end{enumerate}⁩
+Qaynaq-dakı talab exact ⁦$\RightR{\Contraction}$⁩-dır. Bu sekkiz madde de exercise_unproved olaraq qal-ar; taslaq çözim, ağaç yaki gizli ispat qos-may-dı. Sonunda exact ⁦\end{document}⁩ sänäd-ni qapat-ar.
+Exact qaynaq prose-formula replay-i: ⁦$\RightR{\Contraction}$⁩
+
+Tam formula qayta-yazım:
+⁦$\Log{LK}$⁩
+⁦$!A \land !B \Sequent !A$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$\land$⁩
+⁦$\land$⁩
+⁦$\land$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$!A
+\Sequent !A$⁩
+⁦$!B \Sequent !A$⁩
+⁦$!A \Sequent !A$⁩
+⁦$!B \Sequent !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$\Log{LK}$⁩
+⁦$!A
+\land !B \Sequent !A$⁩
+⁦$\Log{LK}$⁩
+⁦$\lnot !A \lor !B
+\Sequent !A \lif !B$⁩
+⁦$\lnot !A \lor !B \fCenter !A \lif !B$⁩
+⁦$\lnot$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\lnot$⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot !A \lor !B$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$ \lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot$⁩
+⁦$ !A \fCenter !B, !A$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$!A \fCenter !A$⁩
+⁦$ !A \fCenter !A, !B$⁩
+⁦$ !A \fCenter !B, !A$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\Log{LK}$⁩
+⁦$\lnot !A \lor \lnot !B
+\Sequent \lnot (!A \land !B)$⁩
+⁦$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $⁩
+⁦$\lor$⁩
+⁦$\lnot$⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$!A,
+\lnot !A \lor !B \Sequent \quad$⁩
+⁦$!B, \lnot !A
+\lor !B \Sequent \quad$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$!A \fCenter !A$⁩
+⁦$ \lnot !A, !A \fCenter$⁩
+⁦$!A \fCenter !B$⁩
+⁦$ \lnot !B, !A \fCenter$⁩
+⁦$\lnot !A \lor \lnot !B, !A \fCenter $⁩
+⁦$!A, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$\lnot !A, !A \land !B \fCenter $⁩
+⁦$\lnot !B, !A \land !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B, !A \land !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$ !A \fCenter!A$⁩
+⁦$!A \land !B \fCenter !A$⁩
+⁦$\lnot !A, !A \land !B \fCenter $⁩
+⁦$ !B \fCenter !B$⁩
+⁦$!A \land !B \fCenter !B$⁩
+⁦$\lnot !B, !A \land !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B, !A \land !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$\land$⁩
+⁦$\lnot$⁩
+⁦$\quad \Sequent !A \lor \lnot !A$⁩
+⁦$\RightR{\lor}$⁩
+⁦$ \fCenter !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \fCenter $⁩
+⁦$ \fCenter \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \lor \lnot
+!A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$\RightR{\lor}$⁩
+⁦$\lnot
+!A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\fCenter !A, \lnot !A$⁩
+⁦$\fCenter !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \land (!B \land !C) \Sequent (!A \land !B) \land !C$⁩
+⁦$!A \lor (!B \lor !C) \Sequent (!A \lor !B) \lor !C$⁩
+⁦$!A \lif (!B \lif !C) \Sequent !B \lif (!A \lif !C)$⁩
+⁦$!A \Sequent \lnot\lnot !A$⁩
+⁦$(!A \lor !B) \lif !C \Sequent !A \lif !C$⁩
+⁦$(!A \lif !C) \land (!B \lif !C) \Sequent (!A \lor !B) \lif !C$⁩
+⁦$\Sequent \lnot(!A \land \lnot !A)$⁩
+⁦$!B \lif !A \Sequent \lnot !A \lif \lnot !B$⁩
+⁦$\Sequent (!A \lif \lnot !A) \lif \lnot !A$⁩
+⁦$\Sequent \lnot(!A \lif !B) \lif \lnot !B$⁩
+⁦$!A \lif !C \Sequent \lnot (!A \land \lnot !C)$⁩
+⁦$!A \land \lnot !C \Sequent \lnot (!A \lif !C)$⁩
+⁦$!A \lor !B, \lnot !B \Sequent !A$⁩
+⁦$\lnot !A \lor \lnot !B \Sequent \lnot(!A \land !B)$⁩
+⁦$\Sequent (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$⁩
+⁦$\Sequent \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$⁩
+⁦$\lnot(!A \lif !B) \Sequent !A$⁩
+⁦$\lnot(!A \land !B) \Sequent \lnot !A \lor \lnot !B$⁩
+⁦$!A \lif !B \Sequent \lnot !A \lor !B$⁩
+⁦$\Sequent \lnot \lnot !A \lif !A$⁩
+⁦$!A \lif !B, \lnot !A \lif !B \Sequent !B$⁩
+⁦$(!A \land !B) \lif !C \Sequent (!A \lif !C) \lor (!B \lif !C)$⁩
+⁦$(!A \lif !B) \lif !A \Sequent !A$⁩
+⁦$\Sequent (!A \lif !B) \lor (!B \lif !C)$⁩
+⁦$\RightR{\Contraction}$⁩

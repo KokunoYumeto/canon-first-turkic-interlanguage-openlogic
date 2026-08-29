@@ -1,0 +1,665 @@
+ОЛП-0675
+
+1. сыра-авыстырыв конверсийа-лар-и дереккөз·манба бөлим·қысым, тарау·боб ве бөлим мета-бағланыс-и белгиле-ил-ир.
+
+2. сыра-авыстырыв конверсийа-лар-и ичин ашық-манба бөлим алт-файл қурылым-и жүкте-ил-ир.
+
+3. сыра-авыстырыв конверсийа-лар-и дереккөз·манба мәтин·метин-и башла-ил-ир.
+
+4. сыра-авыстырыв конверсийа-лар-и дереккөз·манба алт-файл кимлик-и бағла-ил-ир.
+
+5. сыра-авыстырыв конверсийа-лар-и бөлим-и ач-ил-ир.
+
+6. Н1и-да кесим-лар бир жоқ-ету-ереже·шығарма-қайдасы-нын ана-өнжүл-и-де бит-етин сегмент-лар бол-ир. Нормализатсийа-нын бир хал-и максимум кесим-лар-нын сегмент узунлуқ-и-ни, бунун мен испат·делил топлам кесим-узунлуқ-и-ни азайт-ир. Сон учраш айырыв я варлықсаллық жоқ-етүв нәтиже-си болса, онун ардыннан ҳансы жоқ-етүв кел-ген-и конверсийа бичим-и-ни белгиле-ир.
+
+6.Ф1 ⁦$>1$⁩
+
+6.Ф2 ⁦$!A$⁩
+
+7. Темсил үлги-де айырыв-жоқ-етүв қадам-и-дан кел-ген алт бағлам формула-сы бағлам-жоқ-етүв қадам-и-на ана-өнжүл бол-ир. Кесим-нин сон формула учраш-и айырыв-жоқ-етүв нәтиже-си, ондан өнжеки учраш исе усы қайда-нын йан-өнжүл-и бол-ир; бөйлеже жоқ-етүв-лар арасы сегмент ачык көрүн-ир.
+
+7.Ф1 ⁦$!A \ident !B \lor !C$⁩
+
+7.Ф2 ⁦$\delta_1$⁩
+
+7.Ф3 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+7.Ф4 ⁦$\delta_2$⁩
+
+7.Ф5 ⁦$!D \lor !E$⁩
+
+7.Ф6 ⁦$\Discharge{!D}{x}$⁩
+
+7.Ф7 ⁦$\delta_3$⁩
+
+7.Ф8 ⁦$!B \land !C$⁩
+
+7.Ф9 ⁦$\Discharge{!E}{y}$⁩
+
+7.Ф10 ⁦$\delta_4$⁩
+
+7.Ф11 ⁦$!B \land !C$⁩
+
+7.Ф12 ⁦$!B \land !C$⁩
+
+7.Ф13 ⁦$!B$⁩
+
+7.Ф14 ⁦$!A_n$⁩
+
+7.Ф15 ⁦$!B \land !C$⁩
+
+7.Ф16 ⁦$!A_{n-1}$⁩
+
+8. Кесим узунлуқ-и-ни азайтыв ич-ин бағлам-жоқ-етүв қадам-и айырыв-жоқ-етүв қадам-и-нын үстүне көчүр-ил-ир ве ҳер йан-алт-испат-та айры қоллан-ир. Ески ашағы бағлам-өнжүл-де биткен кесим-лар йени ики үст қадам-нын өнжүл-лар-и-де бит-ир; ҳер бир сегмент узунлуқ-и бир азай-ир, нәтиже ве ачық фараз-лар сақла-ил-ир.
+
+8.Ф1 ⁦$\delta_1$⁩
+
+8.Ф2 ⁦$\delta$⁩
+
+8.Ф3 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+8.Ф4 ⁦$\delta_2$⁩
+
+8.Ф5 ⁦$!D \lor !E$⁩
+
+8.Ф6 ⁦$\Discharge{!D}{x}$⁩
+
+8.Ф7 ⁦$\delta_3$⁩
+
+8.Ф8 ⁦$!B \land !C$⁩
+
+8.Ф9 ⁦$!B$⁩
+
+8.Ф10 ⁦$\Discharge{!E}{y}$⁩
+
+8.Ф11 ⁦$\delta_4$⁩
+
+8.Ф12 ⁦$!B \land !C$⁩
+
+8.Ф13 ⁦$!B$⁩
+
+8.Ф14 ⁦$!B$⁩
+
+8.Ф15 ⁦$1$⁩
+
+9. Деғиштир-ил-ген алт-испат дышы-да я онун билешен алт-испат-лар-и-нын бүтүнү ичинде қал-ған кесим-лар айны формула учраш-лар-и ве айны қайда-лар-дан кеч-ир; онларын дереже ве узунлуқ-и деғиш-ме-ир. Бу себепли йени испат-нын кесим-дереже-си арт-ма-ир, максимум кесим-лар топлам узунлуқ-и исе ески испат-тан аз бол-ир.
+
+9.Ф1 ⁦$\delta_2$⁩
+
+9.Ф2 ⁦$\delta_3$⁩
+
+9.Ф3 ⁦$\delta_4$⁩
+
+9.Ф4 ⁦$\delta_1$⁩
+
+9.Ф5 ⁦$\delta$⁩
+
+9.Ф6 ⁦$\delta$⁩
+
+10. Ҳер сыра-авыстырыв конверсийа-сы ен аз бир кесим сегмент-и-ни бир қадам қысқарт-ир. Айырыв-жоқ-етүв үстүнден көчүргенде еки сегмент қысқар-ган ич-ин топлам кесим-узунлуқ-и ен аз еки азай-ир. Алыштырма бир конверсийа даҳа бөйүк азайтыв бер-е-ал-а-ма-сы-ны ве кесим-дереже-си де төменле-е-ал-а-ма-сы-ны тексер-ир.
+
+10.Ф1 ⁦$1$⁩
+
+10.Ф2 ⁦$2$⁩
+
+10.Ф3 ⁦$2$⁩
+
+11. Бир жоқ-ету-ереже·шығарма-қайдасы-ны айырыв я варлықсаллық жоқ-етүв қадам-и-нын үстүне көчүрив сыра-авыстырыв конверсийа-сы деп ат-ил-ир. Темсил қайда жүбү-лар-и кесте-де бер-ил-ир; қалан уйғун жүбү-лар айны нәтиже, фараз капсам-и ве тазалық-шарты·өз-қошул-ни сақла-ған бичим-де қурыл-ир.
+
+12. Сыра-авыстырыв кесте-си бир жоқ-етүв қадам-и-ни айырыв я варлықсаллық жоқ-етүв қадам-и үстүне көчүр-ген ески ве йени алт-испат шема-лар-и-ни йанашы бер-ир; ҳер шема-да енд-формула ве ачық фараз-лар бирдей қал-ир, йалныз қадам сыра-сы деғиш-ир.
+
+13. Н1и сыра-авыстырыв кесте-си айырыв-жоқ-етүв ардыннан бағлам, шартты я барчалық жоқ-етүв кел-ген темсил хал-лар-ни гөстер-ир. Ашағы жоқ-етүв ҳер йан-өнжүл алт-испат-и-на көчүр-ил-ир; айырыв қадам-и йениден ашағы-да бирлештир-ир, нәтиже ве фараз-жап·болжам-босат капсам-и сақла-ил-ир.
+
+13.Ф1 ⁦$!D \lor !E$⁩
+
+13.Ф2 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф3 ⁦$!B \land !C$⁩
+
+13.Ф4 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф5 ⁦$!B \land !C$⁩
+
+13.Ф6 ⁦$!B \land !C$⁩
+
+13.Ф7 ⁦$!B$⁩
+
+13.Ф8 ⁦$\longrightarrow$⁩
+
+13.Ф9 ⁦$!D \lor !E$⁩
+
+13.Ф10 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф11 ⁦$!B \land !C$⁩
+
+13.Ф12 ⁦$!B$⁩
+
+13.Ф13 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф14 ⁦$!B \land !C$⁩
+
+13.Ф15 ⁦$!B$⁩
+
+13.Ф16 ⁦$!B$⁩
+
+13.Ф17 ⁦$!D \lor !E$⁩
+
+13.Ф18 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф19 ⁦$!B \lif !C$⁩
+
+13.Ф20 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф21 ⁦$!B \lif !C$⁩
+
+13.Ф22 ⁦$!B \lif !C$⁩
+
+13.Ф23 ⁦$!B$⁩
+
+13.Ф24 ⁦$!C$⁩
+
+13.Ф25 ⁦$\longrightarrow$⁩
+
+13.Ф26 ⁦$!D \lor !E$⁩
+
+13.Ф27 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф28 ⁦$!B \lif !C$⁩
+
+13.Ф29 ⁦$!B$⁩
+
+13.Ф30 ⁦$!C$⁩
+
+13.Ф31 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф32 ⁦$!B \lif !C$⁩
+
+13.Ф33 ⁦$!B$⁩
+
+13.Ф34 ⁦$!C$⁩
+
+13.Ф35 ⁦$!C$⁩
+
+13.Ф36 ⁦$!D \lor !E$⁩
+
+13.Ф37 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф38 ⁦$!B \lif !C$⁩
+
+13.Ф39 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф40 ⁦$!B \lif !C$⁩
+
+13.Ф41 ⁦$!B \lif !C$⁩
+
+13.Ф42 ⁦$!B$⁩
+
+13.Ф43 ⁦$!C$⁩
+
+13.Ф44 ⁦$\longrightarrow$⁩
+
+13.Ф45 ⁦$!D \lor !E$⁩
+
+13.Ф46 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф47 ⁦$!B \lif !C$⁩
+
+13.Ф48 ⁦$!B$⁩
+
+13.Ф49 ⁦$!C$⁩
+
+13.Ф50 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф51 ⁦$!B \lif !C$⁩
+
+13.Ф52 ⁦$!B$⁩
+
+13.Ф53 ⁦$!C$⁩
+
+13.Ф54 ⁦$!C$⁩
+
+13.Ф55 ⁦$!D \lor !E$⁩
+
+13.Ф56 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф57 ⁦$\lforall[x][!B(x)]$⁩
+
+13.Ф58 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф59 ⁦$\lforall[x][!B(x)]$⁩
+
+13.Ф60 ⁦$\lforall[x][!B(x)]$⁩
+
+13.Ф61 ⁦$!B(t)$⁩
+
+13.Ф62 ⁦$\longrightarrow$⁩
+
+13.Ф63 ⁦$!D \lor !E$⁩
+
+13.Ф64 ⁦$\Discharge{!D}{x}$⁩
+
+13.Ф65 ⁦$\lforall[x][!B(x)]$⁩
+
+13.Ф66 ⁦$!B(t)$⁩
+
+13.Ф67 ⁦$\Discharge{!E}{y}$⁩
+
+13.Ф68 ⁦$\lforall[x][!B(x)]$⁩
+
+13.Ф69 ⁦$!B(t)$⁩
+
+13.Ф70 ⁦$!B(t)$⁩
+
+14. Алыштырма айырыв-жоқ-етүв ардыннан айырыв-жоқ-етүв я терслев-жоқ-етүв кел-ген ики конверсийа-ны қур-мақ-ни талап-эт-ир. Ашағы қадам ҳер йан-алт-испат-га дағытыл-мак, сонра айырыв қадам-и мен айны нәтиже йениден бирлештир-ил-мек керек.
+
+15. Алыштырма варлықсаллық-жоқ-етүв ардыннан башқа бир варлықсаллық-жоқ-етүв кел-ген конверсийа-ны қур-мақ-ни ве йени сыра-да тазалық-шарты·өз-қошул бузыл-ма-ған-и-ни ачықлама-қ-ни талап-эт-ир. Ҳер өз-сабит тек өз йан-алт-испат капсам-и-де қал-мак керек.
+
+16. Варлықсаллық-жоқ-етүв қадам-и айырыв-жоқ-етүв үстүне көчүр-ил-генде өз-сабит ачық фараз-да учраш-а-бил-ген кими көрүн-ир. Ама дүзенли испат·делил шарт-и ҳер өз-сабит-ни тек бир қадам-га бағла-ир ве ону йалныз усы қадам-нын йан-өнжүл-и үстүнде қоллан-ир; буна гөре башқа йан-алт-испат-лар-да учра-ма-ир ве йени қадам-лар тазалық-шарты·өз-қошул-ни сақла-ир.
+
+16.Ф1 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+
+16.Ф2 ⁦$\delta_2$⁩
+
+16.Ф3 ⁦$!D \lor !E$⁩
+
+16.Ф4 ⁦$\Discharge{!D}{x}$⁩
+
+16.Ф5 ⁦$\delta_3$⁩
+
+16.Ф6 ⁦$\lexists[x][!B(x)]$⁩
+
+16.Ф7 ⁦$\Discharge{!E}{y}$⁩
+
+16.Ф8 ⁦$\delta_4$⁩
+
+16.Ф9 ⁦$\lexists[x][!B(x)]$⁩
+
+16.Ф10 ⁦$\lexists[x][!B(x)]$⁩
+
+16.Ф11 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.Ф12 ⁦$\delta_5$⁩
+
+16.Ф13 ⁦$!C$⁩
+
+16.Ф14 ⁦$!C$⁩
+
+16.Ф15 ⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+
+16.Ф16 ⁦$\delta_2$⁩
+
+16.Ф17 ⁦$!D \lor !E$⁩
+
+16.Ф18 ⁦$\Discharge{!D}{x}$⁩
+
+16.Ф19 ⁦$\delta_3$⁩
+
+16.Ф20 ⁦$\lexists[x][!B(x)]$⁩
+
+16.Ф21 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.Ф22 ⁦$\delta_5$⁩
+
+16.Ф23 ⁦$!C$⁩
+
+16.Ф24 ⁦$!C$⁩
+
+16.Ф25 ⁦$\Discharge{!E}{y}$⁩
+
+16.Ф26 ⁦$\delta_4$⁩
+
+16.Ф27 ⁦$\lexists[x][!B(x)]$⁩
+
+16.Ф28 ⁦$\Discharge{!B(c)}{z}$⁩
+
+16.Ф29 ⁦$\delta_5$⁩
+
+16.Ф30 ⁦$!C$⁩
+
+16.Ф31 ⁦$!C$⁩
+
+16.Ф32 ⁦$!C$⁩
+
+16.Ф33 ⁦$c$⁩
+
+16.Ф34 ⁦$!D$⁩
+
+16.Ф35 ⁦$!D$⁩
+
+16.Ф36 ⁦$\Elim{\lexists}$⁩
+
+16.Ф37 ⁦$!D$⁩
+
+16.Ф38 ⁦$c$⁩
+
+16.Ф39 ⁦$\delta_3$⁩
+
+16.Ф40 ⁦$\delta_4$⁩
+
+17. Конверсийа бир йан-алт-испат-ни еки кез копйала-е-бил-ир; онун ичинде максимум кесим болса топлам кесим-узунлуқ-и азай-ма-й-а-бил-ир. Бу қатер-ни жоқ-етүв ич-ин ен үст максимум кесим сеч-ил-ир: сечил-ген қадам үстүнде, я онун йан-алт-испат-лар-и ичинде, башқа максимум кесим булун-ма-ир. Бөйлеже копйалан-ған қысым максимум кесим ташымай-ир ве өлчев герчектен азай-ир.
+
+17.Ф1 ⁦$\delta_5$⁩
+
+17.Ф2 ⁦$\delta_5$⁩
+
+17.Ф3 ⁦$\delta_5$⁩
+
+17.Ф4 ⁦$\delta_1$⁩
+
+17.Ф5 ⁦$\delta_5$⁩
+
+17.Ф6 ⁦$\delta_2$⁩
+
+17.Ф7 ⁦$\delta_3$⁩
+
+17.Ф8 ⁦$\delta_4$⁩
+
+18. сыра-авыстырыв конверсийа-лар-и дереккөз·манба мәтин·метин-и сонла-ил-ир.
+
+Там формула қайта-йазым:
+⁦$>1$⁩
+⁦$!A$⁩
+⁦$!A \ident !B \lor !C$⁩
+⁦$\delta_1$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$!B \land !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$!B \land !C$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!A_n$⁩
+⁦$!B \land !C$⁩
+⁦$!A_{n-1}$⁩
+⁦$\delta_1$⁩
+⁦$\delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$!B \land !C$}
+\RightLabel{\Elim{\land}[1]}
+\UnaryInfC{$!B$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$1$⁩
+⁦$\delta_2$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩
+⁦$\delta_1$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \land !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \land !C$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \land !C$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$!B \lif !C$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$\longrightarrow$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\lforall[x][!B(x)]$⁩
+⁦$!B(t)$⁩
+⁦$!B(t)$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\delta_2$}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\RightLabel{$\delta_3$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\RightLabel{$\delta_4$}
+\DeduceC{$\lexists[x][!B(x)]$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{z}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\]⁩
+⁦$\delta_2$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!D}{x}$⁩
+⁦$\delta_3$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$\Discharge{!E}{y}$⁩
+⁦$\delta_4$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Discharge{!B(c)}{z}$⁩
+⁦$\delta_5$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$c$⁩
+⁦$!D$⁩
+⁦$!D$⁩
+⁦$\Elim{\lexists}$⁩
+⁦$!D$⁩
+⁦$c$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩
+⁦$\delta_5$⁩
+⁦$\delta_5$⁩
+⁦$\delta_5$⁩
+⁦$\delta_1$⁩
+⁦$\delta_5$⁩
+⁦$\delta_2$⁩
+⁦$\delta_3$⁩
+⁦$\delta_4$⁩

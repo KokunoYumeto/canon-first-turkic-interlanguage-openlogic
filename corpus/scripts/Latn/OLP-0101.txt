@@ -1,0 +1,75 @@
+Bölim: Nicelik qa'de-läri üçün işaretli çözüm ağaçları
+
+1. Bölim kimligi ve bütünleyici nicelik
+Bu yalnız ⁦FOL⁩ üçün olan bölmədir. Dəqiq fayl kimligi ⁦\olfileid{fol}{tab}{qrl}⁩, mövzu başlığı isə «Nicelik qa'de-läri»dir. İlk alt-bölim ⁦$\lforall$⁩ üçün qa'de-läri açır. Bu işarə bütün obyektlər üzərində qurulan niceliyi bildirir.
+Bu vahid yalnız sənəd yönünü qurur; hələ heç bir çıxarım işləmir. ⁦PL⁩ qolu, məşq, sitat, içə-alım yaki əlavə iddia yoxdur.
+
+2. İşaretli bütünleyici qa'de-lär
+Doğru işaretli ⁦$\sFmla{\True}{\lforall[x][!A(x)]}$⁩ düsturu-ndan doğru işaretli ⁦$\sFmla{\True}{!A(t)}$⁩ alınır; burada ⁦$t$⁩ qapalı terim olmalıdır. Yanlış işaretli ⁦$\sFmla{\False}{\lforall[x][!A(x)]}$⁩ düsturu-ndan isə yanlış işaretli ⁦$\sFmla{\False}{!A(a)}$⁩ alınır; burada ⁦$a$⁩ yeni sabit olmalıdır.
+Basılı iki bir-öncüllü çıxarım birlikdə səkkiz komanda saxlayır: iki ⁦\AxiomC⁩, iki ⁦\RightLabel⁩, iki ⁦\UnaryInfC⁩ ve iki ⁦\DisplayProof⁩. Öncül, etiket ve netice sıra-sı dəyişdirilməz.
+Dondurulmuş qaynağın ilk etiketi ⁦\TRule{\True}{\forall}⁩ yazır; bölümün öz işarə sistemi isə ⁦\TRule{\True}{\lforall}⁩ biçimini tələb edir. ⁦OLP0101-SRC-01⁩ bu yazım ayrılığını saxlayır. Okuyucu qatı niyyəti açıq göstərir, amma qaynaq baytını düzəltmir.
+
+3. Qapalı terim ve özdeyişken şərti
+Doğru bütünleyici qa'de-də ⁦$t$⁩ qapalı terimdir: onun içində deyişken yoxdur. Yanlış bütünleyici qa'de-də ⁦$a$⁩ yalnız ⁦$!A(x)$⁩ içində deyil, həmin çıxarımdan yuxarı bütün budaq boyunca görünməməlidir.
+Qaynaq bu yeni sabitə tarixi olaraq ⁦eigenvariable⁩ deyir; simvol əslində sabit olsa da ad saxlanır. Bu taslaq onu açıqlamaq üçün «özdeyişken» sözünü işlədir.
+İkinci basılı etiket də ⁦\TRule{\False}{\forall}⁩ yazır. Nəzərdə tutulan layihə işarəsi ⁦\TRule{\False}{\lforall}⁩-dir; bu da eyni ⁦OLP0101-SRC-01⁩ sərhədi içində yalnız okuyucu açıqlaması olaraq qalır.
+
+4. İşaretli varlıq qa'de-läri
+Bu alt-bölim ⁦$\lexists$⁩ işarəsi üçün iki qa'de verir. Doğru işaretli ⁦$\sFmla{\True}{\lexists[x][!A(x)]}$⁩ düsturu-ndan doğru işaretli ⁦$\sFmla{\True}{!A(a)}$⁩ alınır; ⁦$a$⁩ budaq üçün yeni sabitdir. Yanlış işaretli ⁦$\sFmla{\False}{\lexists[x][!A(x)]}$⁩ düsturu-ndan yanlış işaretli ⁦$\sFmla{\False}{!A(t)}$⁩ alınır; ⁦$t$⁩ qapalı terimdir.
+Bu iki bir-öncüllü çıxarım da iki ⁦\AxiomC⁩, iki ⁦\RightLabel⁩, iki ⁦\UnaryInfC⁩ ve iki ⁦\DisplayProof⁩ hadisə-si saxlayır. Etiketlər dəqiq ⁦\TRule{\True}{\lexists}⁩ ve ⁦\TRule{\False}{\lexists}⁩ biçimlərindədir; burada qaynaq qüsur-u yoxdur.
+
+5. Özdeyişken şərtinin ümumi biçimi
+Doğru varlıq qa'de-də ⁦$a$⁩ həmin çıxarımdan yuxarı budaqda görünməyən yeni sabit olmalıdır. Yanlış bütünleyici qa'de üçün də eyni budaq-boyu yenilik tələb edilir.
+Beləcə özdeyişken şərti iki qa'de-ni birlikdə bağlayır: ⁦\TRule{\True}{\lexists}⁩ ve ⁦\TRule{\False}{\lforall}⁩. Şərt yalnız son düstura baxmır; çıxarımın yuxarısında olan bütün budağı yoxlayır. ⁦$t$⁩ üçün olan qapalı-terim tələbi bu yenilik şərti ilə qarışdırılmamalıdır.
+
+6. Yerinə qoyma qaydası ve iki qarşılaşdırma
+⁦$!A$⁩ içində ⁦$x$⁩ sərbəst olduqda bunu ⁦$!A(x)$⁩ yazımı ilə göstəririk. Eyni bağlamda ⁦$!A(t)$⁩, dəqiq olaraq ⁦$\Subst{!A}{t}{x}$⁩ üçün qısa yazımdır. Buna görə yanlış varlıq qa'de-si ⁦$\sFmla{\False}{\lexists[x][!A]}$⁩ öncülünü ⁦$\sFmla{\False}{\Subst{!A}{t}{x}}$⁩ neticesinə aparır. Qaynaq bu yenidən yazımı bir ⁦\AxiomC⁩, bir ⁦\RightLabel⁩ ve bir ⁦\UnaryInfC⁩ ilə verir.
+⁦$t$⁩ daha əvvəl ⁦$!A$⁩ içində ola bilər. Məsələn, ⁦$!A$⁩ düsturu ⁦$\Atom{\Obj P}{t,x}$⁩ olsa, ⁦$\sFmla{\False}{\Atom{\Obj P}{t,t}}$⁩ neticesini ⁦$\sFmla{\False}{\lexists[x][\Atom{\Obj P}{t,x}]}$⁩ öncülündən almaq düzgündür. Neticədə görünən hər ⁦$t$⁩ yeni yerinə qoymadan gəlmiş sayılmır; birincisi başlanğıc düsturunda artıq vardı.
+Amma özdeyişken şərtində ⁦$a$⁩ başlanğıc budaqda görünə bilməz. Buna görə ⁦$\sFmla{\False}{\Atom{\Obj P}{a,a}}$⁩ neticesini ⁦$\sFmla{\False}{\lforall[x][\Atom{\Obj P}{a,x}]}$⁩ öncülündən ⁦\TRule{\False}{\lforall}⁩ ilə almaq düzgün deyil.
+
+7. Yenilik şərti niyə sağlamlıq üçün gərəkdir
+⁦\TRule{\True}{\lforall}⁩ ve ⁦\TRule{\False}{\lexists}⁩ qa'de-lərində ⁦$t$⁩ üçün ayrıca yenilik məhdudiyyəti yoxdur; ⁦$t$⁩ yenə qapalı terimdir. ⁦\TRule{\True}{\lexists}⁩ ve ⁦\TRule{\False}{\lforall}⁩ qa'de-lərində isə ⁦$a$⁩ yuxarı budaq boyunca yeni qalmalıdır.
+Bu şərt atılsa, qaynaq keçərsiz ⁦$\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$⁩ düsturu üçün yanlış biçimdə bağlanan beş düyünlü ağac göstərir:
+1) ⁦$\sFmla{\False}{\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]}$⁩ — ⁦\TAss⁩;
+2) ⁦$\sFmla{\True}{\lexists[x][\formula{A}(x)]}$⁩ — ⁦\TRule{\False}{\lif}[1]⁩;
+3) ⁦$\sFmla{\False}{\lforall[x][\formula{A}(x)]}$⁩ — yenə ⁦\TRule{\False}{\lif}[1]⁩;
+4) ⁦$\sFmla{\True}{\formula{A}(a)}$⁩ — ⁦\TRule{\True}{\lexists}[2]⁩;
+5) ⁦$\sFmla{\False}{\formula{A}(a)}$⁩ — ⁦\TRule{\False}{\lforall}[3]⁩ ve ⁦close⁩.
+Son iki düyün bir-birinə zidd olduğu üçün budaq bağlanır. Ancaq başlanğıc düsturu keçərli deyil. Deməli bu, qəbul edilmiş isbat ağacı yox, yenilik şərti silinəndə yaranan qadağan qarşı-örnəkdir; sağlamlıq sərhədi onu rədd edir.
+
+8. Sənəd qapanış-ı
+Nicelik qa'de-läri bölməsi burada bitir. Dəqiq ⁦\end{document}⁩ hadisə-si sənədi qapadır. Bu son vahid yeni qa'de, düstur, budaq, isbat, məşq, başvuru yaki qüsur əlavə etmir; yalnız səkkiz vahidlik qaynaq sıra-sını tamamlayır.
+Türkçe mətn yalnız bağımsız qarşılaşdırma şahididir. O, bu üç yazı görünüşünü seçmir, qaynaq qüsurunu düzəltmir ve heç bir qəbul yaki yayım qapısını açmır.
+
+Tam formula qayta-yazım:
+⁦$\lforall$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$\lexists$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$a$⁩
+⁦$!A$⁩
+⁦$x$⁩
+⁦$!A(x)$⁩
+⁦$!A(t)$⁩
+⁦$\Subst{!A}{t}{x}$⁩
+⁦$t$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Atom{\Obj P}{t,x}$⁩
+⁦$\sFmla{\False}{\Atom{\Obj
+P}{t,t}}$⁩
+⁦$ \sFmla{\False}{\lexists[x][\Atom{\Obj P}{t,x}]}$⁩
+⁦$a$⁩
+⁦$!A$⁩
+⁦$\sFmla{\False}{\Atom{\Obj P}{a,a}}$⁩
+⁦$\sFmla{\False}{\lforall[x][\Atom{\Obj P}{a,x}]}$⁩
+⁦$\TRule{\False}{\lforall}$⁩
+⁦$t$⁩
+⁦$a$⁩
+⁦$\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$⁩
+⁦$\lexists[x][\formula{A}(x)] \lif
+\lforall[x][\formula{A}(x)]$⁩

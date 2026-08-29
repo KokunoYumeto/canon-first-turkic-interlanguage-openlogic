@@ -1,0 +1,168 @@
+⁦OLP-0008⁩ — Birleşim, kesişim ve toplam ayırma-sı
+
+⁦OLP0008-U01⁩ — Birleşim-niñ qural-ıw-ı
+Toplam-nı özellik arqalı tarif et-işte ⁦\Setabs{x}{\phi(x)}⁩ görnüş-i qollan-il-ir. Burada ⁦φ⁩ aldın tarif etil-gen toplam-lar-nı ata-bil-ir.
+⁦A⁩ ve ⁦B⁩ toplam ise, ⁦\Setabs{x}{x \in A \lor x \in B}⁩ tam ⁦A⁩-da ya ⁦B⁩-de, ya eki-si-de bar obyekt-lar-nı seç-er.
+Birleşim diagram-ı-da boyal-ğan bölge eki toplam-nıñ barça element-lar-ı-nı birge göster-ir: ⁦A \cup B⁩. Bu amal köp qollan-il-ğan üçün öz ad ve işaret al-ir.
+
+⁦OLP0008-U02⁩ — Eki toplam-nıñ birleşim-i
+Tarif. ⁦A⁩ ve ⁦B⁩-niñ birleşim-i — ⁦A⁩-ga ya ⁦B⁩-ge, ya eki-si-ge iye barça obyekt-lar toplam-ı:
+⁦A \cup B = \Setabs{x}{x \in A \lor x \in B}⁩
+Burada ⁦∨⁩ — qamraw-lı “ya”: eki şart birdey ras bolsa da element birleşim-de bar.
+
+⁦OLP0008-U03⁩ — Birleşim misal-lar-ı
+Toplam-da bir element neçe kez kezdeş-se de, birleşim-de bir kez sanal-ir: ⁦\{a,b,c\} \cup \{a,0,1\} = \{a,b,c,0,1\}⁩.
+Toplam öz işki-toplam-ı men birleş-se, büyük toplam qal-ir: ⁦\{a,b,c\} \cup \{a\} = \{a,b,c\}⁩.
+Boş toplam men birleşim başlanğıç toplam-nı deñiştirmez: ⁦\{a,b,c\} \cup \emptyset = \{a,b,c\}⁩.
+
+⁦OLP0008-U04⁩ — Mesele: işki-toplam ve birleşim
+İsbatla: eger ⁦A⁩, ⁦B⁩-niñ işki-toplam-ı ise, onda birleşim ⁦B⁩-ge teñ:
+⁦A \subseteq B \Longrightarrow A \cup B = B⁩
+
+⁦OLP0008-U05⁩ — Kesişim ve ayrıq toplam-lar
+Birleşim-niñ ikili amal-ı — kesişim. Ol ⁦A⁩-da da, ⁦B⁩-de de bar obyekt-lar-nı jıy-ar. Diagram-da eki bölge-niñ ortaq boyal-ğan qısm-ı: ⁦A \cap B⁩.
+Tarif:
+⁦A \cap B = \Setabs{x}{x \in A \land x \in B}⁩
+Eki toplam ayrıq dep atal-ir, eger ortaq elementi yoq, yani kesişim-i boş toplam. Qısqa mantıq yazım-ı: ⁦\operatorname{AYRIQ}(A,B) \Longleftrightarrow A \cap B = \emptyset⁩.
+
+⁦OLP0008-U06⁩ — Kesişim misal-lar-ı
+Ortaq element yoq ise, kesişim boş: ⁦\{a,b,c\} \cap \{0,1\} = \emptyset⁩.
+Ortaq element-lar bar ise, kesişim tam olar-nı jıy-ar: ⁦\{a,b,c\} \cap \{a,b,d\} = \{a,b\}⁩.
+Toplam öz işki-toplam-ı men kesiş-se, kiçik toplam qal-ir: ⁦\{a,b,c\} \cap \{a,b\} = \{a,b\}⁩.
+Her toplam-nıñ boş toplam men kesişim-i boş: ⁦\{a,b,c\} \cap \emptyset = \emptyset⁩.
+
+⁦OLP0008-U07⁩ — Mesele: işki-toplam ve kesişim
+Qatı isbat ber: eger ⁦A⁩, ⁦B⁩-niñ işki-toplam-ı ise, onda kesişim ⁦A⁩-ga teñ:
+⁦A \subseteq B \Longrightarrow A \cap B = A⁩
+
+⁦OLP0008-U08⁩ — Köp toplam-nıñ uluğ birleşim-i
+Eki-den köp toplam men de birleşim ya kesişim qur-ıl-a-bil-ir. Qatnas-lı toplam-lar aldın bir ⁦A⁩ toplam-ı-na jıyıl-sa, uluğ birleşim ⁦A⁩-nıñ en az bir element-i-de bar obyekt-lar-nı al-ir; uluğ kesişim ise her element-i-de bar obyekt-lar-nı al-ir.
+Eger ⁦A⁩ — toplam-lar toplam-ı ise, uluğ birleşim-niñ tarif-i:
+⁦\bigcup A = \Setabs{x}{\exists B(B \in A \land x \in B)}⁩
+Üyelik oqılış-ı: ⁦x \in \bigcup A \Longleftrightarrow \exists B(B \in A \land x \in B)⁩.
+
+⁦OLP0008-U09⁩ — Köp toplam-nıñ uluğ kesişim-i
+Eger ⁦A⁩ — toplam-lar toplam-ı ise, uluğ kesişim ⁦A⁩-nıñ her element-i-ne ortaq obyekt-lar toplam-ı:
+⁦\bigcap A = \Setabs{x}{\forall B(B \in A \rightarrow x \in B)}⁩
+Üyelik oqılış-ı: ⁦x \in \bigcap A \Longleftrightarrow \forall B(B \in A \rightarrow x \in B)⁩.
+
+⁦OLP0008-U10⁩ — Uluğ amal-lar misal-i
+Üç toplam-dan qural-ğan bu ⁦A⁩ üçün uluğ birleşim ⁦a,b,d,e⁩ element-lar-ı-nı, uluğ kesişim yalñız ⁦a⁩ element-i-ni al-ir:
+⁦A=\{\{a,b\},\{a,d,e\},\{a,d\}\};\quad \bigcup A=\{a,b,d,e\};\quad \bigcap A=\{a\}⁩
+
+⁦OLP0008-U11⁩ — Mesele: element toplam-nıñ uluğ birleşim-i
+Göster: eger ⁦A⁩ bir toplam ve ⁦A ∈ B⁩ ise, ⁦A⁩-nıñ her elementi ⁦B⁩-niñ uluğ birleşim-i-de bar; demek:
+⁦A \in B \Longrightarrow A \subseteq \bigcup B⁩
+
+⁦OLP0008-U12⁩ — Sıra ve indeks boyınça amal-lar
+Toplam-lar sıra-sı ⁦A₁, A₂, …⁩ üçün indeks-li birleşim en az bir ⁦Aᵢ⁩-de bar obyekt-lar-nı, indeks-li kesişim her ⁦Aᵢ⁩-de bar obyekt-lar-nı seç-er:
+⁦\bigcup_i A_i = \Setabs{x}{\exists i(x \in A_i)}⁩; ⁦\bigcap_i A_i = \Setabs{x}{\forall i(x \in A_i)}⁩.
+İndeks-lar ⁦I⁩ toplam-ı men sınır-lan-sa, qısqartıl-ğan yazım uyğun görüntü toplam-ı-nıñ uluğ amal-ı-dır:
+⁦\bigcup_{i \in I} A_i = \bigcup \Setabs{A_i}{i \in I}⁩; ⁦\bigcap_{i \in I} A_i = \bigcap \Setabs{A_i}{i \in I}⁩.
+
+⁦OLP0008-U13⁩ — Toplam ayırma-sı
+Bazen ⁦A⁩-da bar, amma ⁦B⁩-de yoq obyekt-lar toplam-ı gerek. Diagram-da bu ayırıl-ğan bölge ⁦A \setminus B⁩ men göster-il-ir.
+Tarif. Toplam ayırma-sı:
+⁦A\setminus B = \Setabs{x}{x\in A \land x \notin B}⁩
+
+⁦OLP0008-U14⁩ — Mesele: qattı işki-toplam ayırma-sı
+İsbatla: eger ⁦A⁩, ⁦B⁩-niñ qattı işki-toplam-ı ise, ⁦B⁩-den ⁦A⁩-nı ayır-ğanda boş emes toplam qal-ir:
+⁦A \subsetneq B \Longrightarrow B \setminus A \neq \emptyset⁩
+
+Tam formula qayta-yazım:
+⁦$\Setabs{x}{\phi(x)}$⁩
+⁦$\phi$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$\Setabs{x}{x \in A \lor x \in B}$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \cup B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \cup B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦\[
+A \cup B = \Setabs{x}{x \in A \lor x \in B}
+\]⁩
+⁦$\{ a, b, c\} \cup \{ a, 0, 1\} = \{a, b, c, 0, 1\}$⁩
+⁦$\{a,
+b, c \} \cup \{a \} = \{a, b, c\}$⁩
+⁦$\{a,
+b, c \} \cup \emptyset = \{a, b, c \}$⁩
+⁦$A \subseteq B$⁩
+⁦$A \cup B = B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \cap B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \cap B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦\[
+A \cap B = \Setabs{x}{x \in A \land x \in B}
+\]⁩
+⁦$\{ a, b, c\} \cap \{ 0, 1\} = \emptyset$⁩
+⁦$\{a, b, c \} \cap \{a, b, d \} = \{a, b\}$⁩
+⁦$\{a, b, c\} \cap \{a, b\} = \{a, b\}$⁩
+⁦$\{a, b, c \}
+\cap \emptyset = \emptyset$⁩
+⁦$A \subseteq B$⁩
+⁦$A \cap B = A$⁩
+⁦$A$⁩
+⁦$\bigcup A$⁩
+⁦$A$⁩
+⁦\begin{align*}
+\bigcup A & = \Setabs{x}{x \text{ belongs to !!a{element} of } A},
+\text{ i.e.,}\\
+& = \Setabs{x}{\text{there is a } B \in A
+  \text{ so that } x \in B}
+\end{align*}⁩
+⁦$A$⁩
+⁦$\bigcap A$⁩
+⁦$A$⁩
+⁦\begin{align*}
+\bigcap A & = \Setabs{x}{x \text{ belongs to every !!{element} of } A},
+\text{ i.e.,}\\
+ & = \Setabs{x}{\text{for all } B \in A, x \in B}
+\end{align*}⁩
+⁦$A = \{ \{ a, b \}, \{ a, d, e \}, \{ a, d \} \}$⁩
+⁦$\bigcup A = \{ a, b, d, e \}$⁩
+⁦$\bigcap A = \{ a \}$⁩
+⁦$A$⁩
+⁦$A \in B$⁩
+⁦$A \subseteq \bigcup B$⁩
+⁦$A_1$⁩
+⁦$A_2$⁩
+⁦\begin{align*}
+\bigcup_i A_i & = \Setabs{x}{x \text{ belongs to one of the } A_i}\\
+\bigcap_i A_i & = \Setabs{x}{x \text{ belongs to every } A_i}.
+\end{align*}⁩
+⁦$I$⁩
+⁦$A_i$⁩
+⁦$i \in I$⁩
+⁦\begin{align*}
+	\bigcup_{i \in I} A_i & = \bigcup \Setabs{A_i }{i \in I}\\
+	\bigcap_{i \in I} A_i & = \bigcap\Setabs{A_i}{i \in I}
+\end{align*}⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \setminus B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A \setminus B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦\[
+A\setminus B = \Setabs{x}{x\in A \text{ and } x \notin B}.
+\]⁩
+⁦$A \subsetneq B$⁩
+⁦$B \setminus A \neq \emptyset$⁩

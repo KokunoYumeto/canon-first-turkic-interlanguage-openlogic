@@ -1,0 +1,67 @@
+OLP-0284
+
+1. Formula-lar-nı Kodlama bölim-i-ni aç ve formula tanı-w-nı primitiv-rekursiv terim tanı-w-ğa indir.
+
+2. Atom-nı atom formula-lar-nıñ Goedel san-ları üçün primitiv-rekursiv tanıyıcı dep bildir.
+
+3. Predikat uygulama-ları-nı, teñ-lik-lər-ni ve etiket-li doğru-luq sabit-lər-i-ni sınır-lı ayrıştırma menen tanı. Donmuş predikat-uygulama hal-i argument-kod dizim-i-niñ uzunlıq-ı n bol-uw-ı-n talap etme-yar ve artıq argument-lər-ni qabul et-e bilir.
+
+4. Frm-ni formula-lar-nıñ Goedel san-ları üçün primitiv-rekursiv tanıyıcı dep bildir.
+
+5. Formula qurul-ıw dizim-lər-i-ne dayan ve onların tam dizim kod-ı hedef formula kod-ı-ndan kiçik dep iddia et. Donmuş sınır ters-dir: son üzv zaten hedef kod x-dir ve asal-quvvet dizim kod-ı x-den böyük bol-ar.
+
+6. Terim tanı-w qurul-ıw-ı-na paralel ayrıntılı formula tanı-w isbat-ı-n tapşırıq et.
+
+7. FreeOcc-ni kodlan-gan formula-da serbest deyişken-simvol oluş-ı-n tanı-gan primitiv-rekursiv munasibet dep bildir ve isbat-ı-n tapşırıq qıl.
+
+8. Bir formula içindeki formula alt-dizim-i alt-formula-dır degen fakt-ni qullan-ıw-ğa izin berip FreeOcc isbat-ı-n iste.
+
+9. Sent-ni heç bir orun heç bir kodlan-gan deyişken terim-i-niñ serbest oluş-ı emes degen universal şart menen anıqla. Donmuş gösterim eki sınırlı kvantor-nıñ beden-i-ni boş qaldırıp şart-nı onların tış-ı-na at-ar; ayrıca x-niñ əvvəl formula kod-ı eken-i-ni talap et-gen Frm(x) birleşim-i-ni tüşür-er ve qeyri-formula-lar-nı boş-doğru yolla qabul et-er.
+
+10. Formula-lar-nı Kodlama dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\fn{Term}(x)$⁩
+⁦$\fn{Frm}(x)$⁩
+⁦$\fn{Atom}(x)$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$n$⁩
+⁦$j < x$⁩
+⁦$z < x$⁩
+⁦$i < n$⁩
+⁦$\fn{Term}((z)_i)$⁩
+⁦$x = $⁩
+⁦\[
+\Gn{\Obj P^n_j(} \concat \fn{flatten}(z) \concat \Gn{)}.
+\]⁩
+⁦$z_1, z_2 < x$⁩
+⁦$\fn{Term}(z_1)$⁩
+⁦$\fn{Term}(z_2)$⁩
+⁦$x = $⁩
+⁦\[
+\Gn{{\eq}(} \concat z_1 \concat \Gn{,} \concat z_2 \concat{\Gn{)}}.
+\]⁩
+⁦$x = \Gn{\lfalse}$⁩
+⁦$x = \Gn{\ltrue}$⁩
+⁦$\fn{Frm}(x)$⁩
+⁦$x$⁩
+⁦$s$⁩
+⁦$s_0$⁩
+⁦$s_{k-1} = s$⁩
+⁦$s$⁩
+⁦$s_i$⁩
+⁦$\tuple{s_0, \dots, s_{k-1}}$⁩
+⁦$x$⁩
+⁦$s$⁩
+⁦$\fn{FreeOcc}(x, z, i)$⁩
+⁦$i$⁩
+⁦$x$⁩
+⁦$z$⁩
+⁦$\fn{Sent}(x)$⁩
+⁦$x$⁩
+⁦$\fn{Sent}(x)$⁩
+⁦\begin{multline*}
+\bforall{i<\len{x}}{\bforall{z<x}{}}\\
+(\bexists{j<z}{z=\Gn{\Obj v_j}} \lif \lnot\fn{FreeOcc}(x,z,i)).
+\end{multline*}⁩

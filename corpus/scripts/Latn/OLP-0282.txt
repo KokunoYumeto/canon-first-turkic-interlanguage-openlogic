@@ -1,0 +1,116 @@
+OLP-0282
+
+1. Simvol-lar-nı Kodlama bölim-i-ni aç.
+
+2. Mantıqi ve sıra-lan-a bilir qeyri-mantıqi simvol-lar-nı tiz; simvol sınıf-ı ve arity-si hesablan-a bil-gen bire-bir sanlama-nı talap et ve asal-san quvvet-lər-i men dizim kodlama-sı-n hatırla.
+
+3. Mantıqi simvol, deyişken, sabit, funksiya ve predikat-lar-ğa kortej-prefiks-li kod-lar ata; lazım yerde arity ve indeks komponent-lər-i-ni qos.
+
+4. İkili teñ-lik daxil n-argument-li funksiya ve predikat simvol-ları-nıñ kod-ları primitiv-rekursiv munasibet-lər menen tanıl-ar dep bildir.
+
+5. Simvol dizim-i-niñ Goedel san-ı-n onun komponent simvol kod-ları-nıñ dizim kod-ı dep anıqla.
+
+6. Deyişken simvol-ı-nıñ kod-ı-n o deyişken-den qurul-gan bir-simvol-luq terim-niñ Goedel san-ı-ndan ayır ve v_5 üçün eki-si-ni də hesabla.
+
+7. Açıq v_0=c_0 teñ-lik-i-niñ Goedel san-ı-n her simvol kod-ı-n asal-quvvet dizim kod-ı-nda üs kibi geñeytip hesabla.
+
+8. Simvol-lar-nı Kodlama dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\Lang L$⁩
+⁦\[
+\lfalse \quad \lnot \quad \lor \quad \land \quad \lif \quad \lforall
+\quad \lexists \quad \eq \quad ( \quad ) \quad ,
+\]⁩
+⁦$\tuple{n_0, \dots, n_k}$⁩
+⁦$n_0$⁩
+⁦$n_k$⁩
+⁦$s$⁩
+⁦$\Lang L$⁩
+⁦$\scode s$⁩
+⁦$s$⁩
+⁦$\scode s$⁩
+⁦\[
+\begin{array}{cccccccccc}
+  \lfalse & \lnot & \lor & \land & \lif & \lforall \\
+\tuple{0, 0} & \tuple{0, 1} & \tuple{0, 2} & \tuple{0, 3} &
+\tuple{0, 4} & \tuple{0, 5} \\
+\lexists & \eq & ( & ) & ,\\
+\tuple{0, 6} & \tuple{0, 7} &
+\tuple{0, 8} & \tuple{0, 9} & \tuple{0, 10}
+\end{array}
+\]⁩
+⁦$s$⁩
+⁦$i$⁩
+⁦$\Obj v_i$⁩
+⁦$\scode s = \tuple{1, i}$⁩
+⁦$s$⁩
+⁦$i$⁩
+⁦$\Obj c_i$⁩
+⁦$\scode s = \tuple{2, i}$⁩
+⁦$s$⁩
+⁦$i$⁩
+⁦$n$⁩
+⁦$\Obj f_i^n$⁩
+⁦$\scode s = \tuple{3, n, i}$⁩
+⁦$s$⁩
+⁦$i$⁩
+⁦$n$⁩
+⁦$\Obj P_i^n$⁩
+⁦$\scode s = \tuple{4, n, i}$⁩
+⁦$\fn{Fn}(x, n)$⁩
+⁦$x$⁩
+⁦$\Obj f^n_i$⁩
+⁦$i$⁩
+⁦$x$⁩
+⁦$n$⁩
+⁦$\fn{Pred}(x, n)$⁩
+⁦$x$⁩
+⁦$\Obj P^n_i$⁩
+⁦$i$⁩
+⁦$x$⁩
+⁦$\eq$⁩
+⁦$n = 2$⁩
+⁦$x$⁩
+⁦$n$⁩
+⁦$s_0, \dots, s_{n-1}$⁩
+⁦$\tuple{\scode{s_0}, \dots, \scode{s_{n-1}}}$⁩
+⁦$\Obj v_5$⁩
+⁦$\scode{\Obj
+  v_5} = \tuple{1, 5} = 2^2\cdot 3^6$⁩
+⁦$\Obj v_5$⁩
+⁦$1$⁩
+⁦$\Gn{\Obj v_5}$⁩
+⁦$\Obj v_5$⁩
+⁦$\tuple{\scode{\Obj v_5}} = 2^{\scode{\Obj
+    v_5} + 1} = 2^{2^2\cdot 3^6 + 1}$⁩
+⁦$k_0$⁩
+⁦$k_{n-1}$⁩
+⁦$\tuple{k_0, \dots, k_{n-1}}$⁩
+⁦\[
+2^{k_0+1}\cdot3^{k_1+1}\cdot \dots \cdot p_{n-1}^{k_{n-1}+1},
+\]⁩
+⁦$p_i$⁩
+⁦$i$⁩
+⁦$p_0 = 2$⁩
+⁦$\eq[\Obj v_0][\Obj 0]$⁩
+⁦${\eq}(\Obj v_0,\Obj c_0)$⁩
+⁦\[
+\tuple{\scode{\eq},\scode{(},\scode{\Obj v_0},\scode{,}, \scode{\Obj
+    c_0},\scode{)}}.
+\]⁩
+⁦$\scode{\eq}$⁩
+⁦$\tuple{0,7} = 2^{0+1}\cdot
+3^{7+1}$⁩
+⁦$\scode{\Obj v_0}$⁩
+⁦$\tuple{1,0} = 2^{1+1}\cdot3^{0+1}$⁩
+⁦$\Gn{=(\Obj v_0,\Obj c_0)}$⁩
+⁦\begin{multline*}
+2^{\scode{=} + 1}\cdot 3^{\scode{(}+1}\cdot 5^{\scode{\Obj v_0}+1}
+\cdot 7^{\scode{,} + 1} \cdot 11^{\scode{\Obj c_0}+1} \cdot
+13^{\scode{)}+1} = \\
+2^{2^1\cdot 3^8 + 1}\cdot 3^{2^1\cdot 3^9+1}\cdot 5^{2^2\cdot 3^1+1}
+\cdot 7^{2^1\cdot 3^{11} + 1} \cdot 11^{2^3\cdot3^1+1} \cdot
+13^{2^1\cdot3^{10}+1} = \\
+2^{13\,123}\cdot 3^{39\,367}\cdot 5^{13}\cdot 7^{354\,295}\cdot11^{25}\cdot13^{118\,099}.
+\end{multline*}⁩

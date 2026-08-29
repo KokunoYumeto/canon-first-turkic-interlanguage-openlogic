@@ -1,0 +1,1273 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0334",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/second-order-logic/metatheory/compactness.tex",
+    "source_sha256": "3d6f37ee6ce0b5d5b37798be31a6d44ef95c5ca79a9660bdb4319e0a24d118db",
+    "source_bytes": 2477,
+    "manifest_source_lines": 72,
+    "numbered_source_span": "1-71; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/second-order-logic/metatheory/compactness.tex",
+    "turkish_sha256": "fd967ec15e167e00ab539741b01ec58b6410b2bad13ce80d4de0197c509c50c5",
+    "turkish_bytes": 2748,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0334-U01",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:1-12",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEORY.COMPACTNESS",
+        "LOGIC.SECOND_ORDER"
+      ],
+      "semantic_core": "Open failure of compactness in second-order logic.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: second-order-logic\r\n% Chapter: metatheory\r\n% Section: compactness\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sol}{met}{com}\r\n\r\n\\olsection{Second-order Logic is not Compact}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{sol}{met}{com}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Second-order Logic is not Compact}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0334-U02",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:13-30",
+      "discourse_role": "compactness definitions and contrast",
+      "concepts": [
+        "THEORY.COMPACTNESS",
+        "SEMANTICS.SATISFIABILITY",
+        "SEMANTICS.ENTAILMENT",
+        "PROOF.COMPLETENESS"
+      ],
+      "semantic_core": "Define finite satisfiability and both satisfiability and entailment forms of first-order compactness, derive the entailment form from completeness, and announce both failures for second-order logic.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-30",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\nCall a set of sentences~$\\Gamma$ \\emph{finitely satisfiable} if every\r\none of its finite subsets is satisfiable.  First-order logic has the\r\nproperty that if a set of !!{sentence}s~$\\Gamma$ is finitely\r\nsatisfiable, it is satisfiable.  This property is called\r\n\\emph{compactness}.  It has an equivalent version involving\r\nentailment: if $\\Gamma \\Entails !A$, then already $\\Gamma_0 \\Entails\r\n!A$ for some finite subset~$\\Gamma_0 \\subseteq \\Gamma$. In this\r\nversion it is an immediate corollary of the completeness theorem: for\r\nif $\\Gamma \\Entails !A$, by completeness $\\Gamma \\Proves !A$. But a\r\n!!{derivation} can only make use of finitely many !!{sentence}s\r\nof~$\\Gamma$.\r\n\r\nCompactness is not true for second-order logic. There are sets of\r\nsecond-order !!{sentence}s that are finitely satisfiable but not\r\nsatisfiable, and that entail some~$!A$ without a finite subset\r\nentailing~$!A$.  \r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Gamma",
+                  "emph"
+                ]
+              },
+              "literal": "Call a set of sentences~$\\Gamma$ \\emph{finitely satisfiable} if every"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "property that if a set of !!{sentence}s~$\\Gamma$ is finitely"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{compactness}.  It has an equivalent version involving"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Gamma",
+                  "Entails"
+                ]
+              },
+              "literal": "entailment: if $\\Gamma \\Entails !A$, then already $\\Gamma_0 \\Entails"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Gamma",
+                  "subseteq"
+                ]
+              },
+              "literal": "!A$ for some finite subset~$\\Gamma_0 \\subseteq \\Gamma$. In this"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Gamma",
+                  "Entails",
+                  "Proves"
+                ]
+              },
+              "literal": "if $\\Gamma \\Entails !A$, by completeness $\\Gamma \\Proves !A$. But a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "of~$\\Gamma$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "19-20",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma_0 \\Entails\r\n!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma_0 \\subseteq \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Proves !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0334-U03",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:31-37",
+      "discourse_role": "noncompactness theorem",
+      "concepts": [
+        "THEOREM.NONCOMPACTNESS",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "State that second-order logic is not compact, while retaining a theorem label duplicated from the preceding undecidability theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-37",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\begin{thm}\r\n\\ollabel{thm:sol-undecidable}\r\nSecond-order logic is not compact.\r\n\\end{thm}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{thm:sol-undecidable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0334-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0334-U04",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:38-50",
+      "discourse_role": "infinity and finite lower-bound sentences",
+      "concepts": [
+        "CARDINALITY.INFINITE",
+        "CARDINALITY.LOWER_BOUND",
+        "FORMULA.SECOND_ORDER"
+      ],
+      "semantic_core": "Recall the second-order infinity sentence and define first-order sentences asserting at least n domain elements.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "38-50",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{proof}\r\nRecall that \r\n\\[\r\n\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]\r\n      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])]\r\n\\]\r\nis satisfied in !!a{structure} iff its domain is infinite. Let\r\n$!A^{\\ge n}$ be a sentence that asserts that the domain has at least\r\n$n$ !!{element}s, e.g.,\r\n\\[\r\n!A^{\\ge n} \\ident \\lexists[x_1][\\dots\\lexists[x_n][(\\eq/[x_1][x_2]\r\n    \\land \\eq/[x_1][x_3] \\land \\dots \\land \\eq/[x_{n-1}][x_n])]].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lexists",
+                  "lforall",
+                  "eq"
+                ]
+              },
+              "literal": "\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "lif",
+                  "eq",
+                  "land",
+                  "lexists",
+                  "lforall"
+                ]
+              },
+              "literal": "      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "ge"
+                ]
+              },
+              "literal": "$!A^{\\ge n}$ be a sentence that asserts that the domain has at least"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "ge",
+                  "ident",
+                  "lexists",
+                  "dots",
+                  "eq"
+                ]
+              },
+              "literal": "!A^{\\ge n} \\ident \\lexists[x_1][\\dots\\lexists[x_n][(\\eq/[x_1][x_2]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "land",
+                  "eq",
+                  "dots"
+                ]
+              },
+              "literal": "    \\land \\eq/[x_1][x_3] \\land \\dots \\land \\eq/[x_{n-1}][x_n])]]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "40-43",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Inf} \\ident \\lexists[u][(\\lforall[x][\\lforall[y][(\\eq[u(x)][u(y)]\r\n      \\lif \\eq[x][y])]] \\land \\lexists[y][\\lforall[x][\\eq/[y][u(x)]]])]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$!A^{\\ge n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "47-50",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n!A^{\\ge n} \\ident \\lexists[x_1][\\dots\\lexists[x_n][(\\eq/[x_1][x_2]\r\n    \\land \\eq/[x_1][x_3] \\land \\dots \\land \\eq/[x_{n-1}][x_n])]].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0334-U05",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:51-62",
+      "discourse_role": "finitely satisfiable but unsatisfiable set",
+      "concepts": [
+        "THEORY.NONCOMPACTNESS",
+        "SEMANTICS.FINITE_SATISFIABILITY",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Combine not-Inf with every finite cardinal lower bound, prove finite satisfiability and global contradiction, while retaining the Gamma/Gamma-zero membership error and omitted no-bound finite-subset case.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-62",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "Consider the set of !!{sentence}s\r\n\\[\r\n\\Gamma = \\{\\lnot \\fn{Inf}, !A^{\\ge 1}, !A^{\\ge 2}, !A^{\\ge 3}, \\dots\\}.\r\n\\]\r\nIt is finitely satisfiable, since for any finite subset~$\\Gamma_0\r\n\\subseteq \\Gamma$\r\nthere is some $k$ so that $!A^{\\ge k} \\in \\Gamma$ but no $!A^{\\ge n}\r\n\\in \\Gamma$ for $n>k$. If $\\Domain{M}$ has $k$ !!{element}s,\r\n$\\Sat{M}{\\Gamma_0}$. But, $\\Gamma$ is not satisfiable: if\r\n$\\Sat{M}{\\lnot \\fn{Inf}}$, $\\Domain{M}$ must be finite, say, of\r\nsize~$k$. Then $\\Sat/{M}{!A^{\\ge k+1}}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "Gamma",
+                  "{",
+                  "lnot",
+                  "fn",
+                  "ge",
+                  "dots",
+                  "}"
+                ]
+              },
+              "literal": "\\Gamma = \\{\\lnot \\fn{Inf}, !A^{\\ge 1}, !A^{\\ge 2}, !A^{\\ge 3}, \\dots\\}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "It is finitely satisfiable, since for any finite subset~$\\Gamma_0"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "subseteq",
+                  "Gamma"
+                ]
+              },
+              "literal": "\\subseteq \\Gamma$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "ge",
+                  "in",
+                  "Gamma"
+                ]
+              },
+              "literal": "there is some $k$ so that $!A^{\\ge k} \\in \\Gamma$ but no $!A^{\\ge n}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "in",
+                  "Gamma",
+                  "Domain"
+                ]
+              },
+              "literal": "\\in \\Gamma$ for $n>k$. If $\\Domain{M}$ has $k$ !!{element}s,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Sat",
+                  "Gamma"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\Gamma_0}$. But, $\\Gamma$ is not satisfiable: if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Sat",
+                  "lnot",
+                  "fn",
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\lnot \\fn{Inf}}$, $\\Domain{M}$ must be finite, say, of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "Sat",
+                  "ge"
+                ]
+              },
+              "literal": "size~$k$. Then $\\Sat/{M}{!A^{\\ge k+1}}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": "52-54",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Gamma = \\{\\lnot \\fn{Inf}, !A^{\\ge 1}, !A^{\\ge 2}, !A^{\\ge 3}, \\dots\\}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": "55-56",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma_0\r\n\\subseteq \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$!A^{\\ge k} \\in \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "57-58",
+                "delimiter": "inline"
+              },
+              "literal": "$!A^{\\ge n}\r\n\\in \\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$n>k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\Gamma_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\lnot \\fn{Inf}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat/{M}{!A^{\\ge k+1}}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0334-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0334-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0334-U06",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:63-68",
+      "discourse_role": "entailment-form problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "SEMANTICS.ENTAILMENT",
+        "THEORY.NONCOMPACTNESS"
+      ],
+      "semantic_core": "Ask for a second-order entailment with no finite entailing subset.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "63-68",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nGive an example of a set~$\\Gamma$ and !!a{sentence}~$!A$ so that\r\n$\\Gamma \\Entails !A$ but for every finite subset~$\\Gamma_0 \\subseteq\r\n\\Gamma$, $\\Gamma_0 \\Entails/ !A$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "Give an example of a set~$\\Gamma$ and !!a{sentence}~$!A$ so that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "Gamma",
+                  "Entails",
+                  "subseteq"
+                ]
+              },
+              "literal": "$\\Gamma \\Entails !A$ but for every finite subset~$\\Gamma_0 \\subseteq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "Gamma",
+                  "Entails"
+                ]
+              },
+              "literal": "\\Gamma$, $\\Gamma_0 \\Entails/ !A$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "66-67",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma_0 \\subseteq\r\n\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0334.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma_0 \\Entails/ !A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0334-U07",
+      "source_locator": "content/second-order-logic/metatheory/compactness.tex:69-71",
+      "discourse_role": "section close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0334-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0334.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-71",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0334.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 7 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-71",
+    "formula_replay": "33 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "43 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0334-SRC-01",
+      "status": "duplicate_theorem_label_from_undecidability_section",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/metatheory/compactness.tex",
+        "lines": "33-36"
+      },
+      "original": "ollabel{thm:sol-undecidable} on the noncompactness theorem",
+      "rationale": "The same label is already attached to the undecidability theorem in OLP-0333, so this theorem creates a cross-file label collision and its name misstates the result.",
+      "independent_replay": "Turkish lines 33-36 retains the same duplicate label to preserve source references.",
+      "smallest_correction": "use a unique label such as thm:sol-noncompact",
+      "semantic_effect": "Cross-references can resolve multiply or point to the wrong theorem.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/metatheory/compactness.tex",
+        "lines": "33-36",
+        "status": "same_label_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0334-SRC-02",
+      "status": "maximum_lower_bound_membership_uses_Gamma_not_Gamma_zero",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/metatheory/compactness.tex",
+        "lines": "55-59"
+      },
+      "original": "A^{at least k} in Gamma but no A^{at least n} in Gamma for n greater than k",
+      "rationale": "Gamma contains every lower-bound sentence and therefore has no largest index k. The maximum exists only among those included in the finite subset Gamma_0.",
+      "independent_replay": "Turkish lines 53-59 independently uses Gamma_0 in both membership clauses.",
+      "smallest_correction": "replace both Gamma occurrences in the maximum-index sentence with Gamma_0",
+      "semantic_effect": "The written finite-satisfiability witness cannot be selected from the infinite set as claimed.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/metatheory/compactness.tex",
+        "lines": "53-59",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0334-SRC-03",
+      "status": "finite_subset_with_no_lower_bound_sentence_unhandled",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/metatheory/compactness.tex",
+        "lines": "55-59"
+      },
+      "original": "for any finite Gamma_0 there is some k so that A^{at least k} is in it",
+      "rationale": "A finite subset may be empty or may contain only not-Inf, so no such k need occur. Those cases are satisfiable in any nonempty finite domain and require a separate branch.",
+      "independent_replay": "Turkish lines 53-58 independently adds the case where no lower-bound sentence occurs and permits any positive index.",
+      "smallest_correction": "handle the no-lower-bound case separately before choosing a maximum k",
+      "semantic_effect": "The proof does not establish finite satisfiability for every finite subset as written.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/metatheory/compactness.tex",
+        "lines": "53-58",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+Bölim: Çözüm ağacı düzen-i-niñ sağlamlıq-ı
+
+1. Ortaq kimlik ve sağlamlıq gerek-i
+Bu sağlamlıq bölim-i ⁦FOL⁩ men ⁦PL⁩ üçün ortaq-dır. Dəqiq ⁦\iftag{FOL}⁩ seçimi ⁦FOL⁩ yolu-da ⁦\olfileid{fol}{tab}{sou}⁩, ⁦PL⁩ yolu-da ⁦\olfileid{pl}{tab}{sou}⁩ kimlik-i-ni aç-ar. Bir türetim düzen-i, gerçəkdə keçərli olma-yan şeyi türet-mes isə sağlam-dır. Buna görə üç güvence gerek-dir: fərz-siz türetil-en ⁦$!A$⁩ FOL-da keçərli, PL-də totoloji olmalı-dır; türetilme məna nəticə-ni qorumalı-dır; tutarsız cümle toplu-sı sağlan-maz olmalı-dır. Bu üçü qapalı çözüm ağac-lar-ı men tanımlan-dığı üçün əsas iş belə-dir: qapalı ağac-ıñ bütün fərz-lər-i-ni heç bir yapı yaki doğruluq mən-beriw-i birlik-də sağlaya bil-mes.
+
+2. İşaret-li formula ve toplu-nı sağlama
+FOL yapı-sı yaki PL doğruluq mən-beriw-i ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ üçün doğru işaret-li ⁦$\sFmla{\True}{!A}$⁩ tam o halda sağlan-ar ki ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩; yanlış işaret-li ⁦$\sFmla{\False}{!A}$⁩ tam o halda sağlan-ar ki ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩. Eyni yorum ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩, işaret-li toplu ⁦$\Gamma$⁩-nı o halda sağlay-ar ki hər ⁦$\sFmla{S}{!A} \in \Gamma$⁩ üzv-ü sağlan-sın. ⁦$\Gamma$⁩ üçün belə bir yorum var ise toplu sağlan-bilir, yox ise sağlan-maz-dır.
+
+3. Çözüm ağacı sağlamlıq teorem-i
+⁦thm:tableau-soundness⁩ teorem-i belə-dir: işaret-li fərz toplu-sı ⁦$\Gamma$⁩ üçün qapalı çözüm ağacı var ise, ⁦$\Gamma$⁩ sağlan-maz-dır. Teorem, qapanış yazım-ı-nı məna baxım-ı-ndan ortaq model imkansızlıq-ı-na bağla-yar.
+
+4. Bir-qayda genişletmə men sağlanabilir qol-u qoruma
+Bir qol, üzərində-ki işaret-li formula-lar birlik-də sağlan-a bil-er isə sağlanabilir-dir; bir çözüm ağacı ən az bir belə qol saqla-sa sağlanabilir-dir. Başlanğıc fərz-lər ⁦$\Gamma$⁩ sağlanabilir olsa, qa'de-lər men hər sonrakı ağac-da ən az bir sağlanabilir qol qalmalı-dır; bu halda qapalı ağac alına bil-mes. Çünkü qapalı ağac-da hər qol həm ⁦$\Gamma$⁩ daxilində ⁦$\sFmla{\True}{!A}$⁩, həm ⁦$\sFmla{\False}{!A}$⁩ saqla-yar və heç bir yorum ⁦$!A$⁩-nı həm doğru, həm yanlış edə bil-mes. Buna görə yalnız tətbiq edil-en sağlanabilir qol-u yoxlamaq yetər. O qol-uñ düyün toplu-sı ⁦$\Gamma$⁩, tətbiq yer-i ⁦$\sFmla{S}{!A} \in \Gamma$⁩ olsun. Bölünme-yən qa'de-də nəticə-lər əlavə edil-miş ⁦$\Gamma$⁩ sağlanabilir qalmalı; bölün-en qa'de-də isə eki yeni qol-dan ən az biri sağlanabilir olmalı-dır.
+
+5. Bölünme-yən önerme qa'de hallar-ı
+Qaynaq beş hal-ı sıra men nəzərə al-ar.
+1) Doğru inkar hal-ı-nıñ dondurul-muş formula sıra-sı: ⁦$\TRule{\True}{\lnot}$⁩ → ⁦$\sFmla{\True}{\lnot !B} \in \Gamma$⁩ → ⁦$\Gamma \cup \{\sFmla{\False}{!B}\}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!B}$⁩. İnkar doğru ise iç formula yanlış-dır; demek yanlış B-ni eyni qol-a qoşmaq modeli qoru-yar.
+2) Yanlış inkar hal-ı: ⁦$\TRule{\False}{\lnot}$⁩ → ⁦$\sFmla{\False}{\lnot !B} \in \Gamma$⁩. Qaynaq bunu məşq qoy-ar; ⁦exercise_unproved⁩ qal-ar.
+3) Doğru birleşim hal-ı: ⁦$\TRule{\True}{\land}$⁩ → ⁦$\sFmla{\True}{!B \land !C} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\True}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\True}{!C}$⁩. Birleşim-i sağlay-an yorum hər eki parçanı doğru etdiyi üçün doğru B men doğru C-ni eyni qol-a qoşmaq güvenli-dir.
+4) Yanlış ayrım hal-ı: ⁦$\TRule{\False}{\lor}$⁩ → ⁦$\sFmla{\False}{!B \lor !C} \in \Gamma$⁩. Bu da məşq-dir ve ⁦exercise_unproved⁩ qal-ar.
+5) Yanlış koşul hal-ı: ⁦$\TRule{\False}{\lif}$⁩ → ⁦$\sFmla{\False}{!B \lif !C} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩. Koşul yanlış ise ön-parça doğru, son-parça yanlış-dır; eki yeni işaret eyni yorum tərəfindən sağlan-ar.
+
+6. FOL nicelik hallar-ı ve B/A qüsur-u
+Bu vahid yalnız ⁦FOL⁩ qol-ı-da bölünme-yən nicelik qa'de-lər-i-ni yoxla-yar.
+1) Doğru tümel hal-ı-nıñ dondurul-muş formula sıra-sı: ⁦$\TRule{\True}{\lforall}$⁩ → ⁦$\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!A(t)}$⁩ → ⁦$\Sat{M}{\Gamma}$⁩ → ⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩ → ⁦$\Sat{M}{!A(t)}$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\sFmla{\True}{!A(t)}$⁩. Məna dəlil-i tümel doğru-luq-dan istənilən qapalı terim örnək-i-niñ doğru-luq-ı-na keç-er.
+2) Yanlış tümel hal-ı-nıñ başlanğıc sıra-sı: ⁦$\TRule{\False}{\lforall}$⁩ → ⁦$\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$⁩ → ⁦$\sFmla{\False}{!A(a)}$⁩ → ⁦$a$⁩ → ⁦$\Gamma$⁩ → ⁦$\Gamma$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\Sat{M}{\Gamma}$⁩ → ⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩ → ⁦$\Gamma \cup \{\sFmla{\False}{!A(a)}\}$⁩. Təzə sabit seçil-er və genişletil-miş fərz toplu-sı-nı sağlay-an yeni yapı qurıl-ar.
+Yeni yapı mərhələ-si: ⁦$\Struct{M'}$⁩ → ⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩ → ⁦$s$⁩ → ⁦$\Sat/{M}{!B(x)}[s]$⁩ → ⁦$\Struct{M'}$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\Assign{a}{M'} = s(x)$⁩ → ⁦$\sFmla{\True}{!C} \in \Gamma$⁩ → ⁦$\Sat{M'}{!C}$⁩ → ⁦$\sFmla{\False}{!C} \in \Gamma$⁩ → ⁦$\Sat/{M'}{!C}$⁩ → ⁦$a$⁩ → ⁦$\Gamma$⁩. Təzə sabit əvvəlki fərz-lər-də keçmə-digi üçün uzanım eyniligi onların doğruluq ve yanlışlıq işaret-lər-i-ni qoru-yar.
+Son yanlış örnək mərhələ-si: ⁦$\Sat/{M'}{!A(x)}[s]$⁩ → ⁦$\Sat/{M'}{!A(a)}[s]$⁩ → ⁦$!A(a)$⁩ → ⁦$\Sat/{M'}{!A(a)}$⁩ → ⁦$\Struct{M'}$⁩ → ⁦$\sFmla{\False}{!A(a)}$⁩. Beləce təzə sabit-li A örnək-i yanlış olur.
+Dondurul-muş qaynaq bu iki tümel fərz-də B yaz-ar, amma nəticə-lər ve məna dəlil-i A men ged-er. ⁦OLP0109-SRC-01⁩ bütün B/A bayt-lar-ı-nı saqla-yar. Tək qa'de örnək-i üçün en kiçi tutarlı okuyuş doğru fərz-də ⁦\sFmla{\True}{\lforall[x][!A(x)]}⁩, yanlış fərz-də ⁦\sFmla{\False}{\lforall[x][!A(x)]}⁩ və yanlışlıq təkrar-lar-ı-da A işlət-mək-dir; bu yalnız sınırlı oxucu açıklama-sı-dır.
+3) Doğru varlıq hal-ı ⁦$\TRule{\True}{\lexists}$⁩ → ⁦$\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$⁩ və 4) yanlış varlıq hal-ı ⁦$\TRule{\False}{\lexists}$⁩ → ⁦$\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$⁩ qaynaq-da məşq-dir; hər eki-si ⁦exercise_unproved⁩ qal-ar.
+
+7. Bölün-en qa'de-lər ve kəsme
+Qaynaq dörd bölün-en hal ver-er.
+1) Yanlış birleşim hal-ı: ⁦$\TRule{\False}{\land}$⁩ → ⁦$\sFmla{\False}{!B \land !C} \in \Gamma$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \land !C}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩. Birleşim yanlış ise B yaki C-dən ən az biri yanlış-dır; buna görə sol yaki sağ alt-qol-dan ən az biri əvvəlki modeli qoru-yar.
+2) Doğru ayrım hal-ı ⁦$\TRule{\True}{\lor}$⁩ → ⁦$\sFmla{\True}{!B \lor !C} \in \Gamma$⁩ və 3) doğru koşul hal-ı ⁦$\TRule{\True}{\lif}$⁩ → ⁦$\sFmla{\True}{!B \lif !C} \in \Gamma$⁩ məşq-dir; eki-si də ⁦exercise_unproved⁩ qal-ar.
+4) Kəsme hal-ı-nıñ formula sıra-sı: ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩. Hər yorum B-ni ya doğru, ya yanlış etdiyi üçün kəsme men yaran-an eki qol-dan ən az biri sağlanabilir qal-ar.
+
+8. Eki qol üçün isbat tamamla-ma məşq-lər-i
+Qaynaq ⁦\tagprob{FOL}⁩ altında ⁦\olref[fol][tab][sou]{thm:tableau-soundness}⁩ isbat-ı-nı, ⁦\tagprob{notFOL}⁩ altında isə ⁦\olref[pl][tab][sou]{thm:tableau-soundness}⁩ isbat-ı-nı tamamla-mağı iste-yər. Qol sərhəd-lər-i ayrı-dır ve heç biri o biri-si adına çözül-mes. Eki tapşırıq da ⁦exercise_unproved⁩ qal-ar.
+
+9. Zəif sağlamlıq nəticə-si
+⁦cor:weak-soundness⁩ nəticə-si belə-dir: ⁦$\Proves !A$⁩ ise, ⁦$!A$⁩ FOL-da keçərli, PL-də totoloji-dir. Bu, əsas teorem-i boş fərz-li qapalı ağac tanım-ı-na tətbiq edən birbaşa nəticə-dir.
+
+10. Məna nəticə-si üçün sağlamlıq
+⁦cor:entailment-soundness⁩ belə de-yər: ⁦$\Gamma \Proves !A$⁩ ise ⁦$\Gamma \Entails !A$⁩. İsbat-da əvvəl ⁦$\Gamma \Proves !A$⁩ fərz edil-er; bə'zi ⁦$!B_1$⁩ ilə ⁦$!B_n \in \Gamma$⁩ seçil-ip işaret-li toplu ⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩ üçün qapalı ağac alın-ar. Sağlamlıq teorem-i-ne görə hər ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ ya bir ⁦$!B_i$⁩-ni yanlış ed-er, ya ⁦$!A$⁩-nı doğru ed-er. Dolayısı men ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ sağlan-ar ise ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩ də sağlan-ar.
+
+11. Tutarlıq üçün sağlamlıq
+⁦cor:consistency-soundness⁩ hər sağlanabilir ⁦$\Gamma$⁩ toplu-sı-nıñ tutarlı olduğunu de-yər. Qarşıt-ters isbat üçün ⁦$\Gamma$⁩ tutarsız olsun. Onda bə'zi ⁦$!B_1$⁩-dən ⁦$!B_n \in \Gamma$⁩ seçil-er ve ⁦$\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩ üçün qapalı ağac var. Əsas teorem heç bir ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩-niñ bütün ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$⁩ şərt-lər-i-ni ⁦$i=1$⁩-dən ⁦$n$⁩-ə qədər sağlay-a bil-mə-dig-i-ni göstər-er. Belə bir model yox ise ⁦$\Gamma$⁩ sağlan-maz-dır; demek sağlanabilir hər toplu tutarlı-dır.
+
+12. Bölim son sərhəd-i
+Çözüm ağacı sağlamlıq bölim-i dəqiq ⁦\end{document}⁩ buyruq-u men qapan-ar. Bu son vahid yeni qa'de hal-ı, isbat addım-ı, məşq çözüm-i, qüsur düzetiş-i yaki nəticə əlavə et-mes; yalnız 1–240 nömrəli qaynaq sıra-sı-nı tamamla-yar.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{S}{!A} \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{S}{!A} \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦$\sFmla{\True}{\lnot !B} \in \Gamma$⁩
+⁦$\Gamma \cup
+  \{\sFmla{\False}{!B}\}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\TRule{\False}{\lnot}$⁩
+⁦$\sFmla{\False}{\lnot !B} \in \Gamma$⁩
+⁦$\TRule{\True}{\land}$⁩
+⁦$\sFmla{\True}{!B \land !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\True}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\True}{!C}$⁩
+⁦$\TRule{\False}{\lor}$⁩
+⁦$\sFmla{\False}{!B \lor !C} \in \Gamma$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$\sFmla{\False}{!B \lif !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\TRule{\True}{\lforall}$⁩
+⁦$\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$⁩
+⁦$\sFmla{\True}{!A(t)}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(t)}$⁩
+⁦$\Struct{M}$⁩
+⁦$\sFmla{\True}{!A(t)}$⁩
+⁦$\TRule{\False}{\lforall}$⁩
+⁦$\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$⁩
+⁦$\sFmla{\False}{!A(a)}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩
+⁦$\Gamma \cup \{\sFmla{\False}{!A(a)}\}$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩
+⁦$s$⁩
+⁦$\Sat/{M}{!B(x)}[s]$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Assign{a}{M'} = s(x)$⁩
+⁦$\sFmla{\True}{!C} \in \Gamma$⁩
+⁦$\Sat{M'}{!C}$⁩
+⁦$\sFmla{\False}{!C} \in \Gamma$⁩
+⁦$\Sat/{M'}{!C}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Sat/{M'}{!A(x)}[s]$⁩
+⁦$\Sat/{M'}{!A(a)}[s]$⁩
+⁦$!A(a)$⁩
+⁦$\Sat/{M'}{!A(a)}$⁩
+⁦$\Struct{M'}$⁩
+⁦$\sFmla{\False}{!A(a)}$⁩
+⁦$\TRule{\True}{\lexists}$⁩
+⁦$\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$⁩
+⁦$\TRule{\False}{\lexists}$⁩
+⁦$\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$⁩
+⁦$\TRule{\False}{\land}$⁩
+⁦$\sFmla{\False}{!B \land !C} \in \Gamma$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \land !C}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\TRule{\True}{\lor}$⁩
+⁦$\sFmla{\True}{!B \lor !C} \in \Gamma$⁩
+⁦$\TRule{\True}{\lif}$⁩
+⁦$\sFmla{\True}{!B \lif !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in
+  \Gamma$⁩
+⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots,
+  \sFmla{\True}{!B_n}\}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$!B_i$⁩
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in \Gamma$⁩
+⁦$\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$⁩
+⁦$i=1$⁩
+⁦$n$⁩
+⁦$\Gamma$⁩

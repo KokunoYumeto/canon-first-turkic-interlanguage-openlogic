@@ -1,0 +1,134 @@
+Bölim: Quruluş sıra-lar-ı
+
+1. Bölim başlıq-ı
+Bu bölim-niñ adı ‘Quruluş sıra-lar-ı’-dır. O, önerme mantiq-i sintaksis-i-də formula-lar-nı addım-addım qurmaq üsul-u-nu təqdim et-er.
+
+2. Aşağı-dan yuxarı quruluş
+Formula-lar-nı induktiv olaraq tä'rif et-mek ve onlar haqqı-da quruluş induksiya-sı bilen sübut aparmaq zarif ve sämäräli-dir. Bunun bilen birlik-də, quruluş-nı aşağı-dan yuxarı, addım-addım izlä-mek də faydalı-dır; quruluş sıra-sı bu sonlu addım görünüş-ü-nü ver-er.
+
+3. Formula üçün quruluş sıra-sı
+⁦$\Lang L_0$⁩ til-i-niñ simvol dizgə-lär-i-dän ibarət sonlu ⁦$\tuple{!A_0,\dotsc,!A_n}$⁩ sıra-sı, ⁦$!A\ident !A_n$⁩ olur-sa ve hər ⁦$i\leq n$⁩ üçün ⁦$!A_i$⁩ ya atomik formula, ya da ⁦$j,k<i$⁩ olan əvvəlki yer-lär-dän icazäli bir qurucu addım-dır-sa, ⁦$!A$⁩ üçün quruluş sıra-sı-dır. Beş tag-hal tam saxlan-ar: ⁦$!A_i\ident\lnot !A_j$⁩; ⁦$!A_i\ident(!A_j\land !A_k)$⁩; ⁦$!A_i\ident(!A_j\lor !A_k)$⁩; ⁦$!A_i\ident(!A_j\lif !A_k)$⁩; ⁦$!A_i\ident(!A_j\liff !A_k)$⁩. İnkar yalnız əvvəlki ⁦$j$⁩ yer-i-ni, binary qurucu-lar isə əvvəlki ⁦$j$⁩ ve ⁦$k$⁩ yer-lär-i-ni işlät-er.
+
+4. Eki örnək ve artıq addım-lar
+⁦$\tuple{\Obj p_0,\Obj p_1,(\Obj p_1\land\Obj p_0),\lnot(\Obj p_1\land\Obj p_0)}$⁩, ⁦$\lnot(\Obj p_1\land\Obj p_0)$⁩ üçün quruluş sıra-sı-dır. ⁦$\tuple{\Obj p_0,\Obj p_1,\Obj p_0,(\Obj p_1\land\Obj p_0),(\Obj p_0\lif\Obj p_1),\lnot(\Obj p_1\land\Obj p_0)}$⁩ də eyni hədəf üçün quruluş sıra-sı-dır. İkinci sıra ⁦$\Obj p_0$⁩-nı tekrar et-er ve hədəf-ə qatılmayan ⁦$(\Obj p_0\lif\Obj p_1)$⁩ formula-sı-nı saxla-yar. Demek hər addım icazäli ve son dizgə hədəf olduğu müddət-də artıq yaki faydasız ‘junk’ formula-lar mümkin-dir.
+
+5. Quruluş sıra-sı-nıñ varlıq önerme-si
+Hər ⁦$!A\in\Frm[L_0]$⁩ formula-sı-nıñ ən az bir quruluş sıra-sı var: ⁦$(\forall !A\in\Frm[L_0])\;\exists\vec S\;\operatorname{FormationSequence}(\vec S,!A)$⁩. Bu, aşağı-dan yuxarı üsul-u-nu induktiv formula tä'rif-i bilen bağla-yar.
+
+6. Formula induksiya-sı bilen qurma sübut-u
+Atomik ⁦$!A$⁩ üçün singleton ⁦$\tuple{!A}$⁩ quruluş sıra-sı-dır. ⁦$!B$⁩ ve ⁦$!C$⁩ üçün sırası bilen ⁦$\tuple{!B_0,\dotsc,!B_n}$⁩ ve ⁦$\tuple{!C_0,\dotsc,!C_m}$⁩ sıra-lar-ı verilsin. İnkar hal-ı-da birinci sıra-ya ⁦$\lnot !B_n$⁩ qoşul-ar. Eki yer-li hər qurucu-da iki premise sıra-sı birläşdiril-er ve son-a uyğun formula qoşul-ar: ⁦$(!B_n\land !C_m)$⁩, ⁦$(!B_n\lor !C_m)$⁩, ⁦$(!B_n\lif !C_m)$⁩ yaki ⁦$(!B_n\liff !C_m)$⁩. Hər hal-da son dizgə sırası bilen ⁦$\lnot !B$⁩, ⁦$(!B\land !C)$⁩, ⁦$(!B\lor !C)$⁩, ⁦$(!B\lif !C)$⁩ yaki ⁦$(!B\liff !C)$⁩-yə sintaktik eyni-dir. Formula-lar üstündə induksiya bundan hər formula üçün bir quruluş sıra-sı çıxar-ar.
+
+7. Tärs istiqamət proqram-ı
+İndi tärs istiqamət göstəril-məli-dir: quruluş sıra-sı olan dizgə-lär tam olaraq induktiv qayda-lar bilen yaranan formula-lar-dır. Beləliklə eki tä'rif eyni nəticə ver-er. Bu bərabərlik, quruluş sıra-sı-nıñ uzunluğ-u yaki son indeks-i üstündə adi induksiya-dan istifadə etmə-yə də imkan ver-er; aşağıda-kı source defect səbəb-i bilen bu eki ölçü qarışdırılmamalı-dır.
+
+8. Başlanğıç hissə lemma-sı
+Əgər ⁦$\tuple{!A_0,\dotsc,!A_n}$⁩, ⁦$!A_n$⁩ üçün quruluş sıra-sı ve ⁦$k\le n$⁩ ise, onun ⁦$k$⁩-da bit-en başlanğıç hissə-si ⁦$!A_k$⁩ üçün quruluş sıra-sı-dır. Dəqiq öhdəlik: ⁦$\operatorname{FSeq}(\tuple{!A_0,\dotsc,!A_n},!A_n)\land k\le n\Longrightarrow\operatorname{FSeq}(\tuple{!A_0,\dotsc,!A_k},!A_k)$⁩.
+
+9. Lemma sübut-u: çalışma
+Qaynaq proof mühit-i-də yalnız ‘Exercise.’ göstəriş-i-ni ver-er. Heç bir sübut addım-ı təqdim edil-mes. Bu draft çalışma-nı açıq saxla-yar, onu həll et-mes ve itkin sübut-u uydur-mas.
+
+10. Ekvivalentlik teorem-i
+⁦$\Frm[L_0]$⁩ tam olaraq ⁦$\Lang L_0$⁩ til-i-də quruluş sıra-sı olan bütün simvol dizgə-lär-i toplam-ı-dır: ⁦$\Frm[L_0]=\Setabs{s\in\operatorname{Strings}(\Lang L_0)}{\exists\vec S\;\operatorname{FSeq}(\vec S,s)}$⁩.
+
+11. Tärs sübut ve induksiya ölçü-si təmir-i
+⁦$F=\Setabs{s\in\operatorname{Strings}(\Lang L_0)}{\exists\vec S\;\operatorname{FSeq}(\vec S,s)}$⁩ qoy. Əvvəlki önerme ⁦$\Frm[L_0]\subseteq F$⁩ ver-er. Tärs daxilolma üçün ⁦$!A$⁩-nıñ ⁦$\tuple{!A_0,\dotsc,!A_n}$⁩ quruluş sıra-sı üstündə güclü induksiya aparıl-ar. Dondurulmuş İngiliz qaynaq hipotezi ‘uzunluq ⁦$m<n$⁩’ dep yaz-ar; amma ⁦$0$⁩-dan ⁦$n$⁩-ə indekslənən sıra-nıñ uzunluğ-u ⁦$n+1$⁩ olduğu üçün bu, son-u ⁦$n-1$⁩ olan prefix-i qamtı-mas. Exact yazı audit-də dəyişmədən qal-ar. Reader üçün ən kiçik təmir yalnız ölçü-nü son indeks et-mək-dir: son indeks-i ⁦$m<n$⁩ olan quruluş sıra-sı-nıñ hədəf-i ⁦$\Frm[L_0]$⁩ içində-dir.
+
+12. Son addım-nıñ beş ayrıq hal-ı
+Əgər ⁦$!A_n$⁩ atomik deyil-se, quruluş sıra-sı tä'rif-i ⁦$j,k<n$⁩ əvvəlki indeks-lär-i ve etkin tag-lar-a görə bir-birini dışlayan beş hal-dan bir-i-ni ver-er: ⁦$!A_n\ident\lnot !A_j$⁩; ⁦$!A_n\ident(!A_j\land !A_k)$⁩; ⁦$!A_n\ident(!A_j\lor !A_k)$⁩; ⁦$!A_n\ident(!A_j\lif !A_k)$⁩; yaki ⁦$!A_n\ident(!A_j\liff !A_k)$⁩. Şərt-lär, tag sıra-sı ve hal scope-lar-ı birläşdiril-mes.
+
+13. Atomik ve kon'yunksiya hal-lar-ı
+Atomik hal-da ⁦$!A_n\in\Frm[L_0]$⁩ birbaşa-dır. Kon'yunksiya hal-ı üçün dondurulmuş qaynaq proof-kritik sətir-də object-level ⁦$!A\equiv(!A_j\land !A_k)$⁩ yaz-ar; bu exact macro audit-də qal-ar, amma string eynilik-i-ni ifadə et-mes. Reader təmir-i yalnız ⁦$!A\ident(!A_j\land !A_k)$⁩-dir. Başlanğıç-hissə lemma-sı ⁦$\tuple{!A_0,\dotsc,!A_j}$⁩ ve ⁦$\tuple{!A_0,\dotsc,!A_k}$⁩-nı uyğun olaraq ⁦$!A_j$⁩ ve ⁦$!A_k$⁩ üçün quruluş sıra-lar-ı et-er. Onlarıñ son indeks-lär-i ⁦$j,k<n$⁩ olduğuna görə təmir edil-ən induksiya hipotezi ⁦$!A_j,!A_k\in\Frm[L_0]$⁩ ver-er; kon'yunksiya qayda-sı ⁦$(!A_j\land !A_k)\in\Frm[L_0]$⁩ nəticə-si-ni ver-er. Qaynaq qalan dörd qurucu hal-ı-nı paralel düşüncə-yə burax-ar; bu draft əlavə addım uydur-mas. Türkçə yalnız müstəqil, qeyri-authoritative şahid-dir ve eki təmir üçün wording authority-si deyil.
+
+Tam formula qayta-yazım:
+⁦$\tuple{!A_0,\dotsc,!A_n}$⁩
+⁦$\Lang L_0$⁩
+⁦$!A$⁩
+⁦$!A \ident !A_n$⁩
+⁦$i \leq n$⁩
+⁦$!A_i$⁩
+⁦$j,k < i$⁩
+⁦$!A_i \ident \lnot !A_j$⁩
+⁦$!A_i \ident (!A_j \land !A_k)$⁩
+⁦$!A_i \ident (!A_j \lor !A_k)$⁩
+⁦$!A_i \ident (!A_j \lif !A_k)$⁩
+⁦$!A_i \ident (!A_j \liff !A_k)$⁩
+⁦\[
+\tuple{
+    \Obj p_0,
+    \Obj p_1,
+    (\Obj p_1 \land \Obj p_0),
+    \lnot (\Obj p_1 \land \Obj p_0)
+}
+\]⁩
+⁦$\lnot (\Obj p_1 \land \Obj p_0)$⁩
+⁦\[
+\tuple{
+    \Obj p_0,
+    \Obj p_1,
+    \Obj p_0,
+    (\Obj p_1 \land \Obj p_0),
+    (\Obj p_0 \lif \Obj p_1),
+    \lnot (\Obj p_1 \land \Obj p_0)
+}.
+\]⁩
+⁦$!A$⁩
+⁦$\Frm[L_0]$⁩
+⁦$!A$⁩
+⁦$\tuple{!A}$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n}$⁩
+⁦$\tuple{!C_0,\dotsc,!C_m}$⁩
+⁦$!A \ident \lnot !B$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n,\lnot !B_n}$⁩
+⁦$!A$⁩
+⁦$!A \ident (!B \land !C)$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \land !C_m)}$⁩
+⁦$!A$⁩
+⁦$!A \ident (!B \lor !C)$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lor !C_m)}$⁩
+⁦$!A$⁩
+⁦$!A \ident (!B \lif !C)$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lif !C_m)}$⁩
+⁦$!A$⁩
+⁦$!A \ident (!B \liff !C)$⁩
+⁦$\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \liff !C_m)}$⁩
+⁦$!A$⁩
+⁦$\tuple{!A_0,\dotsc,!A_n}$⁩
+⁦$!A_n$⁩
+⁦$k \leq n$⁩
+⁦$\tuple{!A_0,\dotsc,!A_k}$⁩
+⁦$!A_k$⁩
+⁦$\Frm[L_0]$⁩
+⁦$\Lang L_0$⁩
+⁦$F$⁩
+⁦$\Lang L_0$⁩
+⁦$\Frm[L_0] \subseteq F$⁩
+⁦$!A$⁩
+⁦$\tuple{!A_0,\dotsc,!A_n}$⁩
+⁦$!A \in \Frm[L_0]$⁩
+⁦$n$⁩
+⁦$m < n$⁩
+⁦$\Frm[L_0]$⁩
+⁦$!A_n$⁩
+⁦$j,k < n$⁩
+⁦$!A_n \ident \lnot !A_j$⁩
+⁦$!A_n \ident (!A_j \land !A_k)$⁩
+⁦$!A_n \ident (!A_j \lor !A_k)$⁩
+⁦$!A_n \ident (!A_j \lif !A_k)$⁩
+⁦$!A_n \ident (!A_j \liff !A_k)$⁩
+⁦$!A_n$⁩
+⁦$!A_n \in \Frm[L_0]$⁩
+⁦$!A \equiv
+(!A_j \land !A_k)$⁩
+⁦$\tuple{!A_0,\dotsc,!A_j}$⁩
+⁦$\tuple{!A_0,\dotsc,!A_k}$⁩
+⁦$!A_j$⁩
+⁦$!A_k$⁩
+⁦$!A$⁩
+⁦$n$⁩
+⁦$!A_j$⁩
+⁦$!A_k$⁩
+⁦$\Frm[L_0]$⁩
+⁦$(!A_j \land !A_k)$⁩

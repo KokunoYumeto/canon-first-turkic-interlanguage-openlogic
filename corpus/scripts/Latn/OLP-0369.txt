@@ -1,0 +1,169 @@
+OLP-0369
+
+1. Parallel beta reduksiya bölim-i-ni aç.
+
+2. Parallel beta reduksiya-nı tanıt ve onun Church–Rosser xasiyet-i-ni isbatla-w hedef-i-ni bildir. Donmuş cümle köçürme xata-sı-n saqla-yar.
+
+3. Parallel beta reduksiya-nı deyişken, abstraksiya, qullanım ve beta qısqartma qa'de-ler-i menen induktiv ber. Donmuş abstraksiya qa'de-si-niñ farz-ı parallel munasibet ornı-na adiy reduksiya-nı xata-lı qullan-ar.
+
+4. Bir parallel adım ilk term-de bar bol-gan ihtiyari seçil-gen redex-ler-ni qısqart-a bilir, amma aynı adım yarat-qan yeni redex-ler-ni qısqart-ma-yar dep izahla.
+
+5. Parallel beta reduksiya refleksiv-dir dep bildir, amma donmuş abstraksiya qa'de-si bu iddia-nı lambda-abstraksiya-lar üçün yalğan qıl-ar; isbat-nı açıq tapşırıq hem mesele dep bıraq.
+
+6. Beta-tam gelişim-ni deyişken, abstraksiya, redex-olma-gan qullanım ve beta-redex hal-ları üstinde struktural rekursiya menen anıqla.
+
+7. Tam gelişim-ni ilk term-de bar bol-gan bütün redex-ler-ni qısqart-uw dep izahla ve motivasiya misal-i-ni hesapla.
+
+8. Lambda term-ler üstinde rekursiv anıqlama-lar henüz resmi tanıtıl-ma-gan eken-i haqqındaki donmuş editorial etiraf-nı saqla.
+
+9. Tutul-uw-dan qorun-gan yer almaştırma niyet etil-gen parallel beta reduksiya-nı hem beden term-i-nde hem almaştırıw term-i-nde saqla-yar dep bildir; donmuş abstraksiya qa'de-si altında bu iddia destek-len-meydi.
+
+10. Reduksiya çıqarım-ı üstinde induksiya başlat; deyişken hal-i-ni bıraq ve abstraksiya hal-i-ni hesapla. Isbat donmuş qeyri-parallel farz-nı sessiz-ce niyet etil-gen parallel farz menen almaştır-ar, bir prim belgisi-ni tüşir-er ve gerek tazelik şart-ları-n bildirmeydi.
+
+11. Qullanım hal-i-ni bıraq; beta qısqartma hal-i-ni yer almaştırma kompozisiya-sı menen hesapla. Bu hesap da bağlawçı-lar-nı alfa-taze qıl-uwnı talap et-er.
+
+12. Yer almaştırma uygun-lıq lemma-sı-nıñ eksik isbat-ı-n tamamla.
+
+13. Niyet etil-gen parallel munasibet altında M-niñ her redukt-ı M-niñ beta-tam gelişim-i-ne bir artıq parallel adım menen jet-er dep bildir; donmuş abstraksiya qa'de-si bu ortak-hedef iddia-sı-n destek-le-meydi.
+
+14. Çıqarım induksiya-sı-n başlat, deyişken hal-i-ni bıraq ve induksiya farz-ı-n abstraksiya altında köter; bu hal donmuş qeyri-parallel farz ornı-na niyet etil-gen parallel farz-nı sessiz-ce qullan-ar.
+
+15. Qullanım hal-i-ni operator abstraksiya bol-gan ya bolma-gan dep ayır; uygun halda beta qısqartma ya qullanım parallel qa'de-si-ni qullan.
+
+16. Kök beta qısqartma hal-i-ni, tam gelişim-ler üstinde yer almaştırma uygun-lıq-ı-n qullanıp isbatla.
+
+17. Tam-gelişim ortak-hedef lemma-sı-nıñ eksik isbat-ı-n tamamla.
+
+18. Niyet etil-gen parallel munasibet-te her redukt-niñ tam gelişim ortaq hedef-i-ne jet-iw-i-nden Church–Rosser xasiyet-i-ni çıqar; donmuş abstraksiya qa'de-si beril-gen isbat zıncır-ı-n boz-ar.
+
+19. Parallel beta reduksiya bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\bredpar$⁩
+⁦$\bredpar$⁩
+⁦$x \bredpar x$⁩
+⁦$N \xrightarrow{\beta} N'$⁩
+⁦$\lambd[x][N] \bredpar
+      \lambd[x][N']$⁩
+⁦$P \bredpar P'$⁩
+⁦$Q \bredpar Q'$⁩
+⁦$PQ \bredpar
+      P'Q'$⁩
+⁦$N \bredpar N'$⁩
+⁦$Q \bredpar Q'$⁩
+⁦$(\lambd[x][N])Q \bredpar \Subst{N'}{Q'}{x}$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$(\lambd[f][fx])(\lambd[y][y])$⁩
+⁦$\beta$⁩
+⁦$(\lambd[y][y])x$⁩
+⁦$x$⁩
+⁦$\beta$⁩
+⁦$x$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$x$⁩
+⁦$M \bredpar M$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\bcd{M}$⁩
+⁦$M$⁩
+⁦\begin{align}
+    \bcd{x} &= x \ollabel{defn:bcd1} \\
+    \bcd{(\lambd[x][N])} &= \lambd[x][\bcd{N}] \ollabel{defn:bcd2}\\
+    \bcd{(PQ)} &= \bcd{P}\bcd{Q} && \text{if $P$ is not a $\lambd$-abstract} 
+    \ollabel{defn:bcd3} \\
+    \bcd{((\lambd[x][N])Q)} &= \Subst{\bcd{N}}{\bcd{Q}}{x} \ollabel{defn:bcd4}
+  \end{align}⁩
+⁦$P$⁩
+⁦$\lambd$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$(\lambd[f][fx])(\lambd[y][y])$⁩
+⁦$(\lambd[y][y])x$⁩
+⁦$\lambd$⁩
+⁦$M \bredpar M'$⁩
+⁦$R \bredpar R'$⁩
+⁦$\Subst{M}{R}{y}
+  \bredpar \Subst{M'}{R'}{y}$⁩
+⁦$M \bredpar M'$⁩
+⁦$M$⁩
+⁦$\lambd[x][N]$⁩
+⁦$M'$⁩
+⁦$\lambd[x][N']$⁩
+⁦$N \bredpar N'$⁩
+⁦$\Subst{(\lambd[x][N])}{R}{y} \bredpar
+      \Subst{(\lambd[x][N'])}{R'}{y}$⁩
+⁦$\lambd[x][\Subst{N}{R}{y}] \bredpar
+      \lambd[x][\Subst{N'}{R}{y}]$⁩
+⁦$M$⁩
+⁦$(\lambd[x][N])Q$⁩
+⁦$M'$⁩
+⁦$\Subst{N'}{Q'}{x}$⁩
+⁦$\Subst{((\lambd[x][N])Q)}{R}{y} \bredpar
+      \Subst{\Subst{N'}{Q'}{x}}{R'}{y}$⁩
+⁦$(\lambd[x][\Subst{N}{R}{y}])\Subst{Q}{R}{y} \bredpar
+      \Subst{\Subst{N'}{R'}{y}}{\Subst{Q'}{R'}{y}}{x}$⁩
+⁦$M \bredpar M'$⁩
+⁦$M' \bredpar \bcd{M}$⁩
+⁦$M \bredpar M'$⁩
+⁦$M$⁩
+⁦$\lambd[x][N]$⁩
+⁦$M'$⁩
+⁦$\lambd[x][N']$⁩
+⁦$N \bredpar N'$⁩
+⁦$\lambd[x][N'] \bredpar
+      \bcd{(\lambd[x][N])}$⁩
+⁦$\lambd[x][N'] \bredpar
+      \lambd[x][\bcd{N}]$⁩
+⁦$M$⁩
+⁦$PQ$⁩
+⁦$M'$⁩
+⁦$P'Q'$⁩
+⁦$P$⁩
+⁦$Q$⁩
+⁦$P'$⁩
+⁦$Q'$⁩
+⁦$P \bredpar P'$⁩
+⁦$Q \bredpar Q'$⁩
+⁦$P'
+      \bredpar \bcd{P}$⁩
+⁦$Q' \bredpar \bcd{Q}$⁩
+⁦$P$⁩
+⁦$\lambd[x][N]$⁩
+⁦$x$⁩
+⁦$N$⁩
+⁦$P'$⁩
+⁦$\lambd[x][N']$⁩
+⁦$N'$⁩
+⁦$N \bredpar N'$⁩
+⁦$N' \bredpar \bcd{N}$⁩
+⁦$Q' \bredpar \bcd{Q}$⁩
+⁦$(\lambd[x][N'])Q' \bredpar
+          \Subst{\bcd{N}}{\bcd{Q}}{x}$⁩
+⁦$P$⁩
+⁦$\lambd$⁩
+⁦$P'Q' \bredpar
+          \bcd{P}\bcd{Q}$⁩
+⁦$\bcd{PQ}$⁩
+⁦$M$⁩
+⁦$(\lambd[x][N])Q$⁩
+⁦$M'$⁩
+⁦$\Subst{N'}{Q'}{x}$⁩
+⁦$x$⁩
+⁦$N$⁩
+⁦$Q$⁩
+⁦$N'$⁩
+⁦$Q'$⁩
+⁦$N \bredpar N'$⁩
+⁦$Q \bredpar
+      Q'$⁩
+⁦$N' \bredpar \bcd{N}$⁩
+⁦$Q' \bredpar \bcd{Q}$⁩
+⁦$\Subst{N'}{Q'}{x} \bredpar \Subst{\bcd{N}}{\bcd{Q}}{x}$⁩
+⁦$\bcd{((\lambd[x][N])Q)}$⁩
+⁦$\bredpar$⁩

@@ -1,0 +1,199 @@
+OLP-0249
+
+1. Toqta-w problem-i-ni indeks-li hesab qiymat-ları üçün at kibi qullanıl-gan kod çift-ler-i arqalu yeniden qur.
+
+2. İndeks-li bir hesab-nıñ at-ı-ndan onun anıqlan-gan olub-olma-gan-ı-n qərar et-gen hesablan-a bilir funksiya bar mı dep soraw qoy.
+
+3. Böyle qərar funksiya-sı bar dep faraz et; öz-i-ne qullanıl-gan hesab-nıñ toqta-ma-yacaq-ı-n qərar funksiya-sı ayt-sa tam o zaman toqta-gan qısmi funksiya qur ve onu öz indeks-i üstinde diagonal-laştırıp zıtlıq al.
+
+4. Umumiy öz-atıf-nı motivle ve sonrakı eki bildirim-ni bir sabit-noqta teorema-sı-nıñ qurucu olaraq bir-bir-i-nden çıqa-gan biçim-ler-i dep izahla.
+
+5. Eki-argument-li qısmi funksiya sabit-noqta bildirim-i-ni, her total hesablan-a bilir indeks dönüştürücü-nüñ ekstensional sabit indeks-i bar degen bildirim menen teñle.
+
+6. İndeks-dönüştürücü biçim-ni universal funksiya arqalu, eki-argument-li biçim-ni ise s-m-n özelleştirme-si arqalu çıqar. Donmuş qısmi sabit-noqta isbat-ı anıqlanma-gan giriş-ler-de doğru-luq qiymat-ı yoq olağan adi qiymat teñ-lik-ler-i-ni zencirle-yar.
+
+7. Birinçi bildirim-ni hesabla-gan funksiya-sı öz indeks-i-ne bağlı bol-a bilir proqram üret-gen qurul-ıw kibi yorumla.
+
+8. Her qısmi hesablan-a bilir eki-argument-li g üçün, her y-de öz bir-argument-li funksiya-sı g-niñ e ve y üstindeki qiymat-ı menen Kleene anlam-ı-nda razı bol-gan bir e indeks-i bar dep sabit-noqta teorema-sı-nı bildir.
+
+9. Eki-argument-li proqram indeks-i-ni, eyni indeks-ni birinçi argument kibi sabitle-gen bir-argument-li proqram indeks-i-ne gönder-gen hesablan-a bilir diag funksiya-sı-n qur.
+
+10. l-ni g-ni diag arqalu öz indeks-i-ne bağla-gan funksiya dep indeksle; e-ni l indeks-i-niñ diagonal özelleştirme-si kibi seç ve indeks-li Kleene teñ-lik-ler-i-ni izlep sabit-noqta-nı al.
+
+11. diag qurul-ıw-ı-n sitata-nı yerine qoy-ıw kibi izahla ve öz manba-sı-n bas-gan sxematik proqram təsvir-i-ni ber.
+
+12. Bas-ıw sxema-sı-n y giriş-i-ni alıp öz sitata-lan-gan proqram-ı ve y üstinde ihtiyari g-ni işlet-gen öz-atıf-lı proqram-ğa geñeyt; pedagojik izah-nı ve sonrakı tamamlanmaz-lıq atıf-ı-n saqla.
+
+13. Lambda etiketi altında Curry ve Turing sabit-noqta kombinator-ları-n qur; beta teñ-değer-lik-ni bir-addım-lı indirgeme davranış-ı-ndan ayır.
+
+14. Sabit-noqta teorema-sı dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\gn{\cfind{x}(y)}$⁩
+⁦$\tuple{x, y}$⁩
+⁦$\cfind{x}(y)$⁩
+⁦$h$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦\[
+h(\gn{\cfind{x}(y)}) =
+\begin{cases}
+1 & \text{if $\cfind{x}(y) \fdefined$} \\
+0 & \text{otherwise.}
+\end{cases}
+\]⁩
+⁦$\cfind{x}(y) \fdefined$⁩
+⁦\[
+g(x) \simeq
+\begin{cases}
+0 & \text{if $h(\gn{\cfind{x}(x)}) = 0$} \\
+\text{undefined} & \text{otherwise}
+\end{cases}
+\]⁩
+⁦$h(\gn{\cfind{x}(x)}) = 0$⁩
+⁦$e$⁩
+⁦\[
+\cfind{e}(e) \simeq
+\begin{cases}
+0 & \text{if $h(\gn{\cfind{e}(e)}) = 0$} \\
+\text{undefined} & \text{otherwise,}
+\end{cases}
+\]⁩
+⁦$h(\gn{\cfind{e}(e)}) = 0$⁩
+⁦$\cfind{e}(e)$⁩
+⁦$\cfind{e}$⁩
+⁦$\cfind{e}(e)$⁩
+⁦$\gn{\cfind{e}(e)}$⁩
+⁦$g(x,y)$⁩
+⁦$e$⁩
+⁦$y$⁩
+⁦\[
+\cfind{e}(y) \simeq g(e,y).
+\]⁩
+⁦$f(x)$⁩
+⁦$e$⁩
+⁦$y$⁩
+⁦\[
+\cfind{e}(y) \simeq \cfind{f(e)}(y).
+\]⁩
+⁦$(1) \Rightarrow (2)$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$g(x,y) \simeq
+\fn{Un}(f(x),y)$⁩
+⁦$e$⁩
+⁦$y$⁩
+⁦\begin{align*}
+\cfind{e}(y) & = \fn{Un}(f(e),y) \\
+& = \cfind{f(e)}(y).
+\end{align*}⁩
+⁦$(2) \Rightarrow (1)$⁩
+⁦$g$⁩
+⁦$s$⁩
+⁦$m$⁩
+⁦$n$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\cfind{f(x)}(y) \simeq g(x,y)$⁩
+⁦$e$⁩
+⁦\begin{align*}
+\cfind{e}(y) & = \cfind{f(e)}(y) \\
+& = g(e,y).
+\end{align*}⁩
+⁦$e$⁩
+⁦$g(x,y)$⁩
+⁦$e$⁩
+⁦$g_e(y) \simeq g(e,y)$⁩
+⁦$g(x,y)$⁩
+⁦$e$⁩
+⁦$y$⁩
+⁦\[
+\cfind{e}(y) \simeq g(e,y).
+\]⁩
+⁦$\fn{diag}(x)$⁩
+⁦$x$⁩
+⁦$f_x(y) \simeq \cfind{x}(x,y)$⁩
+⁦\[
+\cfind{\fn{diag}(x)}(y) \simeq \cfind{x}(x,y).
+\]⁩
+⁦$\fn{diag}$⁩
+⁦$\fn{diag}$⁩
+⁦$s$⁩
+⁦\[
+s(x,y) \simeq \fn{Un}^2(x,x,y),
+\]⁩
+⁦$\fn{Un}^2$⁩
+⁦$s$⁩
+⁦$m$⁩
+⁦$n$⁩
+⁦$\fn{diag}$⁩
+⁦\[
+\cfind{\fn{diag}(x)}(y) \simeq s(x,y).
+\]⁩
+⁦$l$⁩
+⁦\[
+l(x,y) \simeq g(\fn{diag}(x),y).
+\]⁩
+⁦$\gn{l}$⁩
+⁦$l$⁩
+⁦$e = \fn{diag}(\gn{l})$⁩
+⁦$y$⁩
+⁦\begin{align*}
+\cfind{e}(y) & \simeq \cfind{\fn{diag}(\gn{l})}(y) \\
+& \simeq \cfind{\gn{l}}(\gn{l}, y) \\
+& \simeq l(\gn{l}, y) \\
+& \simeq g(\fn{diag}(\gn{l}),y) \\
+& \simeq g(e, y),
+\end{align*}⁩
+⁦$\fn{diag}$⁩
+⁦$s$⁩
+⁦$\fn{diag}$⁩
+⁦$s$⁩
+⁦$\fn{print}(x,y)$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$\fn{getinput}$⁩
+⁦$\fn{print}$⁩
+⁦$\fn{diag}$⁩
+⁦$g(x,y)$⁩
+⁦$y$⁩
+⁦$g$⁩
+⁦$y$⁩
+⁦$g$⁩
+⁦$k$⁩
+⁦$k$⁩
+⁦$\beta$⁩
+⁦$gk$⁩
+⁦\[
+\fn{diag}(x) = xx
+\]⁩
+⁦\[
+l(x) = g(\fn{diag}(x))
+\]⁩
+⁦$l$⁩
+⁦$\lambd[x][g(xx)]$⁩
+⁦$k$⁩
+⁦$ll$⁩
+⁦\begin{align*}
+k & = (\lambd[x][g(xx)])(\lambd[x][g(xx)]) \\
+& \red  g((\lambd[x][g(xx)])(\lambd[x][g(xx)])) \\
+& = gk.
+\end{align*}⁩
+⁦\[
+Y = \lambd[g][((\lambd[x][g(xx)])(\lambd[x][g(xx)]))]
+\]⁩
+⁦$Yg$⁩
+⁦$g(Yg)$⁩
+⁦$Yg \equiv_\beta
+g(Yg)$⁩
+⁦\[
+Y = (\lambd[xg][g(xxg)])(\lambd[xg][g(xxg)])
+\]⁩
+⁦$Yg$⁩
+⁦$g(Yg)$⁩
+⁦$Y$⁩

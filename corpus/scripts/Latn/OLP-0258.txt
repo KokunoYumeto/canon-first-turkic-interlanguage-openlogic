@@ -1,0 +1,233 @@
+OLP-0258
+
+1. Doğal san-lar-nıñ birli temsil-i bölim-i-ni aç.
+
+2. Her doğal n-ni tam n çızıq simvol-ı-ndan qurul-gan blok menen temsil et; sıfır üçün boş dizim qullan.
+
+3. Turing maşina-sı k-argument-li total doğal-san funksiya-sı-n o zaman hesabla-yar ki, ayırıl-gan birli giriş blok-ları üstinde toqta-p funksiya qiymat-ı-nıñ birli kod-ı-n çıxış kibi ber-sin.
+
+4. Turing maşina-sı-nıñ doğal k-kortej-ler-den doğal m-kortej-ler-ge funksiya hesabla-w-ı ne demek eken-i-ni anıqla-uw-nı tapşırıq et.
+
+5. Birli toplaw üçün birinçi blok-nı tara, ayırıcı-nı çızıq menen almaştır, ekinçi blok-nı tara ve onun son çızıq-ı-n sil. Donmuş diaqram ve onun birinçi durum-daki çızıq kenar-ı-n aynen saqla; o kenar yanlış durum-ğa bar-ar ve adi boş-olma-gan giriş-lerde toplaw şart-ı-n bozar.
+
+6. Toplaw maşina-sı-n üç ve eki çift-i üstinde izlə, sonra eki sıfır giriş-i üstindeki davranış-ı-n anıqla.
+
+7. Aldınkı iki-qatlaştırıcı iki-qat blok-dan aldın boş simvol-lar bıraq-gan-ı üçün tek birli blok çıxış şart-ı-n qanaatlandırmaz ve doğal san-nı iki qatla-gan funksiya-nı bu konvensiya-da hesablamaz.
+
+8. Her giriş çızıq-ı-n geçici belgile, onun üçün bir çıxış çızıq-ı qos, sonda ayırıcı-nı doldur ve giriş uzun-luq-ı-nıñ eki qat-ı bol-gan tek bitişik blok bıraq-gan iki-qatlaştırıcı qur.
+
+9. Blok son-u-n belgile-gen, öndeki boş-lar üstinden çızıq blok-ı-n sola köçür-gen ve belgi-ni sil-gen yeniden qullanıl-a bilir maşina-nı təsvir et; onı özgün iki-qatlaştırıcı-ğa bağla. Birleşik qurul-ıw sıfır giriş-i-nde hâlâ başarı-sız-dır ve bu hal-ni düzeltme açıq məşq kibi bıraqıl-ar.
+
+10. Birleşik iki-qatlaştırıcı ve blok-köçürücü-ni boş giriş üstinde analiz et; bir durum ve bir ötüş qosıp sıfır çıxış-ı menen toqta-yacaq biçim-de düzelt-uw-ni tapşırıq et. Donmuş tapşırıq özgün iki-qatlaşdırıcı yerinə ayrıca aldın-dan düzelt-il-gen iki-qatlaşdırıcı diaqram-ı-na yanlış atıf ber-er; bu çapraz-atıf qüsur-u ayrı qeyd edil-er.
+
+11. Boş-olma-gan ve birinçi-si ekinçi-den böyük eki birli giriş üçün onların fərq-i-ni hesabla-gan Turing maşina-sı qur-uw-nı tapşırıq et.
+
+12. Eki pozitiv tam-say giriş-i teñ bolsa bir, başqa halda sıfır qaytar-gan birli maşina qur-uw-nı tapşırıq et.
+
+13. Boş simvol menen ayrıl-gan eki pozitiv birli giriş-niñ en kiçik-i-ni hesabla-gan, ehtiyac-da yardımçı elifba simvol-ları qullan-gan maşina qur-uw-nı tapşırıq et.
+
+14. Turing maşina-sı qısmi doğal funksiya-nı şöyle hesabla-yar: anıqlan-gan giriş-ler uyğun tek birli blok menen toqta-yar; anıqlanma-gan giriş-ler ya son-suz işlet-er, ya tek birli blok bolma-gan çıxış menen toqta-yar. Donmuş ikinci qol `çıxış menen toqta-yar` fiil-i-ni tüşürüp grammatik hem mantıqi bozuq qal-ar.
+
+15. Birli san-lar dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\TMstroke$⁩
+⁦$n \in \Nat$⁩
+⁦$\TMstroke^n$⁩
+⁦$n = 0$⁩
+⁦$n$⁩
+⁦$\TMstroke$⁩
+⁦$M$⁩
+⁦$f\colon \Nat^k \to \Nat$⁩
+⁦$M$⁩
+⁦\[
+\TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
+\]⁩
+⁦$\TMstroke^{f(n_1, \dots, n_k)}$⁩
+⁦$M$⁩
+⁦$f\colon \Nat^k \to \Nat^m$⁩
+⁦$f(n,m) = n + m$⁩
+⁦$\TMstroke$⁩
+⁦$n$⁩
+⁦$m$⁩
+⁦$n+m$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]         (A)              {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [right of=B] {$q_2$};
+
+  \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+        (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+            edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
+        (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$q_2$⁩
+⁦$f(x,y) = x+y$⁩
+⁦$\tuple{3,2}$⁩
+⁦$0+0$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$f(x) = 2x$⁩
+⁦$f(x) =
+2x$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state] (0)              {$q_0$};
+  \node[state]         (1) [above of=0] {$q_1$};
+  \node[state]         (2) [above of=1] {$q_2$};
+  \node[state]         (3) [right of=2] {$q_3$};
+  \node[state]         (4) [below of=3] {$q_4$};
+  \node[state]         (5) [below of=4] {$q_5$};
+  \node[state]         (6) [above right of=4] {$q_6$};
+  \node[state]         (7) [below of=6] {$q_7$};
+  \node[state]         (8) [below of=7] {$q_8$};
+
+  \path (0) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMright}} (1)
+
+    (1) edge [loop left] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (1)
+      edge node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (2)
+    (2) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (2)
+        edge node {\TMtrans{\TMblank}{\TMstroke}{\TMleft}} (3)
+    (3) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (3)
+        edge node[left] {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (4)
+    (4) edge        node[left] {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (5)
+    (5) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (5)
+        edge              node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (0)
+    (4) edge      node[sloped] {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (6)
+    (6) edge              node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (7)
+    (7) edge [loop right] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (7)
+        edge              node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (8)
+    (8) edge [loop right] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (8);
+    \end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$q_2$⁩
+⁦$q_3$⁩
+⁦$q_4$⁩
+⁦$q_5$⁩
+⁦$q_6$⁩
+⁦$q_7$⁩
+⁦$q_8$⁩
+⁦$f(x) = 2x$⁩
+⁦$f(x) = 2x$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMendtape$⁩
+⁦$q_6$⁩
+⁦$\delta(q_0,
+\TMblank) = \tuple{q_6,\TMblank,\TMstay}$⁩
+⁦$q_0$⁩
+⁦$q_6$⁩
+⁦$\TMtrans{\TMblank}{\TMblank}{\TMstay}$⁩
+⁦$x=0$⁩
+⁦\[
+  \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                      semithick]
+    \tikzstyle{every state}=[fill=none,draw=black,text=black]
+    \node[initial,state] (6)              {$q_6$};
+    \node[state]         (7) [right of=6] {$q_7$};
+    \node[state]         (8) [right of=7] {$q_8$};
+    \node[state]         (9) [below of=8] {$q_9$};
+    \node[state]         (10) [left of=9] {$q_{10}$};
+    \node[state]         (11) [left of=10]  {$q_{11}$};
+    \node[state]         (12) [below of=11]  {$q_{12}$};
+    \node[state]         (13) [right of=12] {$q_{13}$};
+    \node[state]         (14) [right of=13] {$q_{14}$};
+    \path
+    (6)  edge node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (7)
+    (7)  edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (7)
+         edge node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (8)
+    (8)  edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (8)
+         edge node {\TMtrans{\TMblank}{\TMendtape}{\TMleft}} (9)
+    (9)  edge [loop right] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (9)
+         edge node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (10)
+    (10) edge node[above] {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (11)
+    (11) edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (11)
+         edge node[left] {\begin{tabular}{@{}l@{}}
+          \TMtrans{\TMendtape}{\TMendtape}{\TMright}\\
+          \TMtrans{\TMstroke}{\TMstroke}{\TMright}
+         \end{tabular}} (12)
+    (12) edge node[] {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (13)
+    (13) edge [loop below] node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (13)
+         edge node[sloped] {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (11)
+    (13) edge node {\TMtrans{\TMendtape}{\TMblank}{\TMstay}} (14);
+  \end{tikzpicture}
+  \]⁩
+⁦$q_6$⁩
+⁦$q_7$⁩
+⁦$q_8$⁩
+⁦$q_9$⁩
+⁦$q_{10}$⁩
+⁦$q_{11}$⁩
+⁦$q_{12}$⁩
+⁦$q_{13}$⁩
+⁦$q_{14}$⁩
+⁦$\TMstroke$⁩
+⁦$x=0$⁩
+⁦$2x=0$⁩
+⁦$n$⁩
+⁦$m$⁩
+⁦$n >
+m$⁩
+⁦$f(n,m) = n - m$⁩
+⁦\[
+\fn{equality}(n,m) = 
+\begin{cases}
+  \text{1} & \text{if~$n = m$} \\
+  \text{0} & \text{if~$n \neq m$}
+\end{cases}
+\]⁩
+⁦$n = m$⁩
+⁦$n \neq m$⁩
+⁦$n$⁩
+⁦$m \in \PosInt$⁩
+⁦$\min(x,y)$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\min$⁩
+⁦$\min(3,5)=3$⁩
+⁦$\min(20,16)=16$⁩
+⁦$\min(4,4)=4$⁩
+⁦$M$⁩
+⁦$f\colon \Nat^k
+  \pto \Nat$⁩
+⁦$M$⁩
+⁦$\TMstroke^{n_1}\concat\TMblank\concat
+    \dots \concat\TMblank\concat\TMstroke^{n_k}$⁩
+⁦$\TMstroke^{m}$⁩
+⁦$f(n_1, \dots, n_k) = m$⁩
+⁦$M$⁩
+⁦$\TMstroke$⁩
+⁦$f(n_1, \dots, n_k)$⁩

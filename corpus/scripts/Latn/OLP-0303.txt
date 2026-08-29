@@ -1,0 +1,64 @@
+OLP-0303
+
+1. Q-nıñ hesaplana-bilän olaraq sayılabilän toplu-lar arasında tam oldıq-ı nəticä-si açıl-ar.
+
+2. Q hesaplana-bilän olaraq sayılabilän-dir, karar verilä-mez-dir ve hesaplana-bilän olaraq sayılabilän toplu-lar arasında endirim baxım-ı-ndan tam-dır.
+
+3. Q, bir Q-ispat-ı olan cümlä kod-lar-ı toplu-sı olaraq yazıl-ar. İspat predikat-ı ilkin-rekursiv oldıq-ı üçün bu toplu hesaplana-bilän olaraq sayılabilän-dir.
+
+4. Kleene T ilişki-si-ni Q-da temsil et ve diagonal giriş-də hesaplama-nıñ bit-mä-si-nden, onu temsil et-yän varlıq cümlä-si-niñ Q-da ispatlana-bilänlik-i-ne qadar irəli yön eşdeğerlik-lär-i-ni çıkar.
+
+5. Q aksiom-lar-ı-nıñ doğru oldıq-ı-nı ve T-niñ temsil xüsusiyyət-i-ni kullanıp saxtä bir durma tanıq-ı-nı rədd et; beläcə qarşı yön keçiş-i alın-ar.
+
+6. x-dän T-ni temsil et-yän varlıq cümlä-si-niñ kod-u-na hesaplana-bilän xəritä tanımlan-ar. Dondurul-muş son sätir-də temsil düstur-u A_T-dän tekrar meta-dil T predikat-ı-na keçiş qorun-ar ve bu säviyyä değişimi açıq qeyd edil-er. Endirim ispat-ı tamamlan-ar ve bölüm sənəd-i qapan-ar.
+
+Tam formula qayta-yazım:
+⁦$\Th{Q}$⁩
+⁦$\Th{Q}$⁩
+⁦$\Th{Q}$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\Th{Q}$⁩
+⁦\[
+Q = \Setabs{y}{\lexists[x][\Prf[\Th{Q}](x,y)]}.
+\]⁩
+⁦$\Prf[\Th{Q}](x,y)$⁩
+⁦$K
+\leq_m Q$⁩
+⁦$K = \Setabs{x}{!A_x(x) \downarrow}$⁩
+⁦$K$⁩
+⁦$\Th{Q}$⁩
+⁦$T(e,x,s)$⁩
+⁦$\Th{Q}$⁩
+⁦$!A_T$⁩
+⁦$x$⁩
+⁦\begin{align*}
+x \in K & \lif \lexists[s][T(x,x,s)] \\
+& \lif \lexists[s][(\Th{Q} \Proves !A_T(\num x,\num x, \num s))]
+  \\
+& \lif \Th{Q} \Proves \lexists[s][!A_T(\num x, \num x, s)].
+\end{align*}⁩
+⁦$\Th{Q} \Proves \lexists[s][!A_T(\num x, \num x, s)]$⁩
+⁦$n$⁩
+⁦$!A_T(\num x,
+\num x, \num n)$⁩
+⁦$T(x,x,n)$⁩
+⁦$\Th{Q}$⁩
+⁦$\lnot !A_T(\num x, \num x, \num n)$⁩
+⁦$!A_T$⁩
+⁦$T$⁩
+⁦$\Th{Q}$⁩
+⁦$T(x,x,n)$⁩
+⁦$!A_x(x) \downarrow$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$K$⁩
+⁦$\Th{Q}$⁩
+⁦$\lexists[s][T(\num x,\num x,s)]$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$\lexists[s][T(\num x,
+  \num x, s)]$⁩
+⁦$K$⁩
+⁦$\Th{Q}$⁩

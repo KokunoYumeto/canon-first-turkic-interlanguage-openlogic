@@ -1,0 +1,3229 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0220",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/sequences.tex",
+    "source_sha256": "8199ddcf003b44e0e6d5a050d32ddbb13322d6a62bfe998b075c493d8a905dee",
+    "source_bytes": 6799,
+    "manifest_source_lines": 204,
+    "numbered_source_span": "1-203; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+    "turkish_sha256": "c8611af4fdf52efd085280968890c1e71325004839df2d24c377223d2bbada89",
+    "turkish_bytes": 6722,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0220-U01",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "SEQUENCE.CODING",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Open the section on primitive-recursive coding and manipulation of finite sequences.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n% Section: sequences\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{rec}{seq}\r\n\\olsection{Sequences}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{rec}{seq}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Sequences}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U02",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:11-25",
+      "discourse_role": "prime-power coding of finite sequences",
+      "concepts": [
+        "SEQUENCE.CODING",
+        "NUMBER.PRIME_FACTORIZATION",
+        "SEQUENCE.EMPTY"
+      ],
+      "semantic_core": "Encode a finite natural-number sequence by consecutive prime powers with every entry shifted by one; distinguish trailing zeros, take both zero and one as codes of the empty sequence, and designate zero by the empty-sequence notation. The frozen motivation uses the wrong article in a adequate means.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-25",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe set of primitive recursive functions is remarkably robust. But we\r\nwill be able to do even more once we have developed a adequate means\r\nof handling \\emph{sequences}. We will identify finite sequences of\r\nnatural numbers with natural numbers in the following way: the\r\nsequence $\\langle a_0, a_1, a_2, \\dots, a_k \\rangle$ corresponds to\r\nthe number\r\n\\[\r\np_0^{a_0+1} \\cdot p_1^{a_1+1} \\cdot p_2^{a_2+1} \\cdot \\dots \\cdot\r\np_k^{a_k+1}.\r\n\\]\r\nWe add one to the exponents to guarantee that, for example, the\r\nsequences $\\langle 2, 7, 3\\rangle$ and $\\langle 2, 7, 3, 0, 0 \\rangle$\r\nhave distinct numeric codes. We can take both $0$ and~$1$ to code the\r\nempty sequence; for concreteness, let $\\emptyseq$ denote~$0$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "of handling \\emph{sequences}. We will identify finite sequences of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "langle",
+                  "dots",
+                  "rangle"
+                ]
+              },
+              "literal": "sequence $\\langle a_0, a_1, a_2, \\dots, a_k \\rangle$ corresponds to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "cdot",
+                  "dots"
+                ]
+              },
+              "literal": "p_0^{a_0+1} \\cdot p_1^{a_1+1} \\cdot p_2^{a_2+1} \\cdot \\dots \\cdot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "langle",
+                  "rangle"
+                ]
+              },
+              "literal": "sequences $\\langle 2, 7, 3\\rangle$ and $\\langle 2, 7, 3, 0, 0 \\rangle$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "emptyseq"
+                ]
+              },
+              "literal": "empty sequence; for concreteness, let $\\emptyseq$ denote~$0$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\langle a_0, a_1, a_2, \\dots, a_k \\rangle$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "18-21",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\np_0^{a_0+1} \\cdot p_1^{a_1+1} \\cdot p_2^{a_2+1} \\cdot \\dots \\cdot\r\np_k^{a_k+1}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\langle 2, 7, 3\\rangle$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\langle 2, 7, 3, 0, 0 \\rangle$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\emptyseq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0220-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0220-U03",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:26-41",
+      "discourse_role": "unique factorization and operation programme",
+      "concepts": [
+        "THEOREM.FUNDAMENTAL_ARITHMETIC",
+        "FUNCTION.INJECTIVE",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Unique prime factorization makes the sequence coding injective; announce primitive-recursive length, projection, append, and concatenation operations. The frozen injectivity gloss redundantly and ungrammatically combines only with at most.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "26-41",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe reason that this coding of sequences works is the so-called\r\nFundamental Theorem of Arithmetic: every natural number $n \\ge 2$ can\r\nbe written in one and only one way in the form\r\n\\[\r\nn = p_0^{a_0} \\cdot p_1^{a_1} \\cdot \\dots \\cdot p_k^{a_k}\r\n\\]\r\nwith $a_k \\ge 1$. This guarantees that the mapping $\\tuple{}(a_0,\r\n\\dots, a_k) = \\tuple{a_0, \\dots, a_k}$ is injective: different\r\nsequences are mapped to different numbers; to each number only at most\r\none sequence corresponds.\r\n\r\nWe'll now show that the operations of determining the length of a\r\nsequence, determining its $i$th element, appending an element to a\r\nsequence, and concatenating two sequences, are all primitive\r\nrecursive."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "ge"
+                ]
+              },
+              "literal": "Fundamental Theorem of Arithmetic: every natural number $n \\ge 2$ can"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "cdot",
+                  "dots"
+                ]
+              },
+              "literal": "n = p_0^{a_0} \\cdot p_1^{a_1} \\cdot \\dots \\cdot p_k^{a_k}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "ge",
+                  "tuple"
+                ]
+              },
+              "literal": "with $a_k \\ge 1$. This guarantees that the mapping $\\tuple{}(a_0,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "dots",
+                  "tuple"
+                ]
+              },
+              "literal": "\\dots, a_k) = \\tuple{a_0, \\dots, a_k}$ is injective: different"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\ge 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "30-32",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nn = p_0^{a_0} \\cdot p_1^{a_1} \\cdot \\dots \\cdot p_k^{a_k}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$a_k \\ge 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "33-34",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{}(a_0,\r\n\\dots, a_k) = \\tuple{a_0, \\dots, a_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0220-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0220-U04",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:42-72",
+      "discourse_role": "primitive-recursive length function",
+      "concepts": [
+        "SEQUENCE.LENGTH",
+        "SEARCH.BOUNDED_MINIMIZATION",
+        "PROOF.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Define a primitive-recursive divisibility relation locating the largest prime divisor and use bounded minimization, with zero and one treated as empty codes, to compute sequence length.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-72",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n  The function $\\len{s}$, which returns the length of the sequence\r\n  $s$, is primitive recursive.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  Let $R(i, s)$ be the relation defined by\r\n  \\[\r\n  R(i, s) \\text{ iff }\r\n  p_i \\mid s \\land p_{i+1} \\nmid s.\r\n  \\]\r\n  $R$ is clearly primitive recursive. Whenever $s$ is the code of a\r\n  non-empty sequence, i.e.,\r\n  \\[\r\n  s = p_0^{a_0+1} \\cdot \\dots \\cdot p_{k}^{a_{k}+1},\r\n  \\]\r\n  $R(i,s)$ holds if $p_i$ is the largest prime such that\r\n  $p_i \\mid s$, i.e., $i = k$. The length of $s$ thus is $i+1$ iff\r\n  $p_i$ is the largest prime that divides~$s$, so we can let\r\n  \\[\r\n  \\len{s} =\r\n  \\begin{cases}\r\n    0 & \\text{if $s = 0$ or $s = 1$} \\\\\r\n    1 + \\bmin{i < s}{R(i, s)} & \\text{otherwise}\r\n  \\end{cases}\r\n  \\]\r\n  We can use bounded minimization here, since there is only one $i$ that\r\n  satisfies $R(i,s)$ when $s$~is a code of a sequence, and if $i$\r\n  exists it is less than~$s$ itself.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "len"
+                ]
+              },
+              "literal": "  The function $\\len{s}$, which returns the length of the sequence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "  R(i, s) \\text{ iff }"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "mid",
+                  "land",
+                  "nmid"
+                ]
+              },
+              "literal": "  p_i \\mid s \\land p_{i+1} \\nmid s."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "cdot",
+                  "dots"
+                ]
+              },
+              "literal": "  s = p_0^{a_0+1} \\cdot \\dots \\cdot p_{k}^{a_{k}+1},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "  $p_i \\mid s$, i.e., $i = k$. The length of $s$ thus is $i+1$ iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "len"
+                ]
+              },
+              "literal": "  \\len{s} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "    0 & \\text{if $s = 0$ or $s = 1$} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "bmin",
+                  "text"
+                ]
+              },
+              "literal": "    1 + \\bmin{i < s}{R(i, s)} & \\text{otherwise}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$\\len{s}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$R(i, s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "50-53",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  R(i, s) \\text{ iff }\r\n  p_i \\mid s \\land p_{i+1} \\nmid s.\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "56-58",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  s = p_0^{a_0+1} \\cdot \\dots \\cdot p_{k}^{a_{k}+1},\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$R(i,s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i \\mid s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$i = k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$i+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "62-68",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  \\len{s} =\r\n  \\begin{cases}\r\n    0 & \\text{if $s = 0$ or $s = 1$} \\\\\r\n    1 + \\bmin{i < s}{R(i, s)} & \\text{otherwise}\r\n  \\end{cases}\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$s = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$s = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$R(i,s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U05",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:73-88",
+      "discourse_role": "primitive-recursive append function",
+      "concepts": [
+        "SEQUENCE.APPEND",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE",
+        "PROOF.CASES"
+      ],
+      "semantic_core": "Append an entry by returning its shifted power of two for an empty code and otherwise multiplying by the next prime power.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "73-88",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n  The function $\\fn{append}(s,a)$, which returns the result of appending $a$ to\r\n  the sequence $s$, is primitive recursive.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  $\\fn{append}$ can be defined by:\r\n  \\[\r\n  \\fn{append}(s,a) =\r\n  \\begin{cases}\r\n    2^{a+1} & \\text{if $s = 0$ or $s = 1$} \\\\\r\n    s \\cdot p_{\\len{s}}^{a+1} & \\text{otherwise.}\r\n  \\end{cases}\r\n  \\]\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  The function $\\fn{append}(s,a)$, which returns the result of appending $a$ to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  $\\fn{append}$ can be defined by:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  \\fn{append}(s,a) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "    2^{a+1} & \\text{if $s = 0$ or $s = 1$} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "cdot",
+                  "len",
+                  "text"
+                ]
+              },
+              "literal": "    s \\cdot p_{\\len{s}}^{a+1} & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{append}(s,a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{append}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "81-87",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  \\fn{append}(s,a) =\r\n  \\begin{cases}\r\n    2^{a+1} & \\text{if $s = 0$ or $s = 1$} \\\\\r\n    s \\cdot p_{\\len{s}}^{a+1} & \\text{otherwise.}\r\n  \\end{cases}\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$s = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$s = 1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U06",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:89-107",
+      "discourse_role": "primitive-recursive element function",
+      "concepts": [
+        "SEQUENCE.ELEMENT",
+        "NUMBER.DIVISIBILITY",
+        "SEARCH.BOUNDED_MINIMIZATION"
+      ],
+      "semantic_core": "Recover the indexed entry from the greatest power of the corresponding prime dividing the code, and return zero outside the sequence length.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "89-107",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n  The function $\\fn{element}(s,i)$, which returns the $i$th element of $s$\r\n  (where the initial element is called the $0$th), or $0$ if $i$ is\r\n  greater than or equal to the length of $s$, is primitive recursive.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\nNote that $a$ is the $i$th element of~$s$ iff $p_i^{a+1}$ is\r\nthe largest power of~$p_i$ that divides~$s$, i.e., $p_i^{a+1} \\mid s$\r\nbut $p_i^{a+2} \\nmid s$. So:\r\n  \\[\r\n  \\fn{element}(s,i) =\r\n  \\begin{cases}\r\n    0 & \\mbox{if $i \\geq \\len{s}$} \\\\\r\n    \\bmin{a < s}{(p_i^{a+2} \\nmid s)} & \\text{otherwise.}\r\n  \\end{cases}\r\n  \\]\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  The function $\\fn{element}(s,i)$, which returns the $i$th element of $s$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "the largest power of~$p_i$ that divides~$s$, i.e., $p_i^{a+1} \\mid s$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "nmid"
+                ]
+              },
+              "literal": "but $p_i^{a+2} \\nmid s$. So:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  \\fn{element}(s,i) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "mbox",
+                  "geq",
+                  "len",
+                  "\\"
+                ]
+              },
+              "literal": "    0 & \\mbox{if $i \\geq \\len{s}$} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "bmin",
+                  "nmid",
+                  "text"
+                ]
+              },
+              "literal": "    \\bmin{a < s}{(p_i^{a+2} \\nmid s)} & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{element}(s,i)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i^{a+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i^{a+1} \\mid s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i^{a+2} \\nmid s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": "100-106",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  \\fn{element}(s,i) =\r\n  \\begin{cases}\r\n    0 & \\mbox{if $i \\geq \\len{s}$} \\\\\r\n    \\bmin{a < s}{(p_i^{a+2} \\nmid s)} & \\text{otherwise.}\r\n  \\end{cases}\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$i \\geq \\len{s}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U07",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:108-118",
+      "discourse_role": "compact sequence notation",
+      "concepts": [
+        "SEQUENCE.NOTATION",
+        "SEQUENCE.INDEX",
+        "SEQUENCE.APPEND"
+      ],
+      "semantic_core": "Introduce indexed-element notation and nested append notation for explicitly coded sequences; a sequence of length k has indices zero through k minus one.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "108-118",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nInstead of using the official names for the functions defined above,\r\nwe introduce a more compact notation. We will use $(s)_i$ instead of\r\n$\\fn{element}(s,i)$, and $\\tuple{s_0, \\dots, s_k}$ to abbreviate\r\n\\[\r\n\\fn{append}(\\fn{append}(\\dots \\fn{append}(\\emptyseq,s_0)\r\n\\dots),s_k).\r\n\\]\r\nNote that if $s$ has length~$k$, the elements of $s$ are\r\n$(s)_0$, \\dots,~$(s)_{k-1}$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "fn",
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "$\\fn{element}(s,i)$, and $\\tuple{s_0, \\dots, s_k}$ to abbreviate"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "fn",
+                  "dots",
+                  "emptyseq"
+                ]
+              },
+              "literal": "\\fn{append}(\\fn{append}(\\dots \\fn{append}(\\emptyseq,s_0)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "\\dots),s_k)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "$(s)_0$, \\dots,~$(s)_{k-1}$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$(s)_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 111,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{element}(s,i)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 111,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{s_0, \\dots, s_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": "112-115",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{append}(\\fn{append}(\\dots \\fn{append}(\\emptyseq,s_0)\r\n\\dots),s_k).\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$(s)_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 117,
+                "delimiter": "inline"
+              },
+              "literal": "$(s)_{k-1}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U08",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:119-142",
+      "discourse_role": "primitive-recursive concatenation",
+      "concepts": [
+        "SEQUENCE.CONCATENATION",
+        "PROOF.PRIMITIVE_RECURSION",
+        "FUNCTION.HELPER"
+      ],
+      "semantic_core": "Define a helper by primitive recursion that appends the first n entries of the second sequence, obtain concatenation at its length, and introduce infix notation.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "119-142",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{prop}\r\nThe function $\\fn{concat}(s,t)$, which concatenates two\r\nsequences, is primitive recursive.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  We want a function $\\fn{concat}$ with the property that\r\n  \\[\r\n    \\fn{concat}(\\tuple{a_0, \\dots, a_k}, \\tuple{b_0, \\dots, b_l}) =\r\n    \\tuple{a_0, \\dots, a_k, b_0, \\dots, b_l}.\r\n  \\]\r\n  We'll use a ``helper'' function\r\n  $\\fn{hconcat}(s,t,n)$ which concatenates the first $n$ symbols of $t$\r\n  to~$s$. This function can be defined by primitive recursion as\r\n  follows:\r\n  \\begin{align*}\r\n    \\fn{hconcat}(s,t,0) & = s\\\\\r\n    \\fn{hconcat}(s,t,n+1) & = \\fn{append}(\\fn{hconcat}(s,t,n),(t)_n)\r\n    \\intertext{Then we can define $\\fn{concat}$ by}\r\n    \\fn{concat}(s,t) & = \\fn{hconcat}(s,t,\\len{t}).\r\n  \\end{align*}\r\n\\end{proof}\r\n\r\nWe will write $s \\concat t$ instead of $\\fn{concat}(s,t)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "The function $\\fn{concat}(s,t)$, which concatenates two"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  We want a function $\\fn{concat}$ with the property that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "fn",
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "    \\fn{concat}(\\tuple{a_0, \\dots, a_k}, \\tuple{b_0, \\dots, b_l}) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "    \\tuple{a_0, \\dots, a_k, b_0, \\dots, b_l}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  $\\fn{hconcat}(s,t,n)$ which concatenates the first $n$ symbols of $t$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "fn",
+                  "\\"
+                ]
+              },
+              "literal": "    \\fn{hconcat}(s,t,0) & = s\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "    \\fn{hconcat}(s,t,n+1) & = \\fn{append}(\\fn{hconcat}(s,t,n),(t)_n)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "intertext",
+                  "fn"
+                ]
+              },
+              "literal": "    \\intertext{Then we can define $\\fn{concat}$ by}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "fn",
+                  "len"
+                ]
+              },
+              "literal": "    \\fn{concat}(s,t) & = \\fn{hconcat}(s,t,\\len{t})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 142,
+                "commands": [
+                  "concat",
+                  "fn"
+                ]
+              },
+              "literal": "We will write $s \\concat t$ instead of $\\fn{concat}(s,t)$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 120,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{concat}(s,t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 125,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{concat}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": "126-129",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n    \\fn{concat}(\\tuple{a_0, \\dots, a_k}, \\tuple{b_0, \\dots, b_l}) =\r\n    \\tuple{a_0, \\dots, a_k, b_0, \\dots, b_l}.\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 131,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{hconcat}(s,t,n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 131,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 131,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 132,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": "134-139",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n    \\fn{hconcat}(s,t,0) & = s\\\\\r\n    \\fn{hconcat}(s,t,n+1) & = \\fn{append}(\\fn{hconcat}(s,t,n),(t)_n)\r\n    \\intertext{Then we can define $\\fn{concat}$ by}\r\n    \\fn{concat}(s,t) & = \\fn{hconcat}(s,t,\\len{t}).\r\n  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 137,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{concat}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 142,
+                "delimiter": "inline"
+              },
+              "literal": "$s \\concat t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 142,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{concat}(s,t)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U09",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:143-155",
+      "discourse_role": "numeric bound for sequence codes",
+      "concepts": [
+        "SEQUENCE.CODE_BOUND",
+        "NUMBER.PRIME",
+        "INEQUALITY.UPPER_BOUND",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Bound a length-k sequence whose entries are at most x by the k-fold prime-power estimate based on the largest possible prime and exponent. The frozen formula uses p_{k-1} without a zero-length case, so it is undefined for the empty sequence.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U09-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "143-155",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIt will be useful for us to be able to bound the numeric code of a\r\nsequence in terms of its length and its largest element. Suppose $s$\r\nis a sequence of length~$k$, each element of which is less than or equal\r\nto some number~$x$. Then $s$ has at most $k$ prime factors, each at\r\nmost~$p_{k-1}$, and each raised to at most $x+1$ in the prime\r\nfactorization of~$s$. In other words, if we define\r\n\\[\r\n\\fn{sequenceBound}(x,k) = p_{k-1}^{k \\cdot (x+1)},\r\n\\]\r\nthen the numeric code of the sequence~$s$ described above is at\r\nmost~$\\fn{sequenceBound}(x,k)$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "fn",
+                  "cdot"
+                ]
+              },
+              "literal": "\\fn{sequenceBound}(x,k) = p_{k-1}^{k \\cdot (x+1)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "most~$\\fn{sequenceBound}(x,k)$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 145,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 146,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 148,
+                "delimiter": "inline"
+              },
+              "literal": "$p_{k-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 148,
+                "delimiter": "inline"
+              },
+              "literal": "$x+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 149,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": "150-152",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{sequenceBound}(x,k) = p_{k-1}^{k \\cdot (x+1)},\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 153,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{sequenceBound}(x,k)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0220-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0220-U10",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:156-168",
+      "discourse_role": "bounded-search definition of concatenation",
+      "concepts": [
+        "SEQUENCE.CONCATENATION",
+        "SEARCH.BOUNDED_MINIMIZATION",
+        "SPECIFICATION",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Specify concatenation through its length and coordinate equations and search below a primitive-recursive code bound. The frozen search uses a strict bound even though the code may attain it, and nests the second-sequence coordinate condition inside the first-sequence universal, so an empty first sequence leaves the second sequence unconstrained.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U10-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "156-168",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "Having such a bound on sequences gives us a way of defining new\r\nfunctions using bounded search. For example, we can define\r\n$\\fn{concat}$ using bounded search. All we need to do is write down a\r\nprimitive recursive \\emph{specification} of the object (number of the\r\nconcatenated sequence) we are looking for, and a bound on how far to\r\nlook. The following works:\r\n\\begin{align*}\r\n  \\fn{concat}(s,t) = {} & \\bmin{v < \\fn{sequenceBound}(s+t,\\len{s} +\r\n    \\len{t})}{} \\\\\r\n  & \\quad(\\len{v} = \\len{s} + \\len{t} \\land {}\\\\\r\n    & \\qquad \\bforall{i < \\len{s}}{((v)_i = (s)_i) \\land {} \\\\\r\n      & \\qquad \\bforall{j < \\len{t}}{((v)_{\\len{s}+j} = (t)_j)})}\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{concat}$ using bounded search. All we need to do is write down a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 159,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "primitive recursive \\emph{specification} of the object (number of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "fn",
+                  "bmin",
+                  "len"
+                ]
+              },
+              "literal": "  \\fn{concat}(s,t) = {} & \\bmin{v < \\fn{sequenceBound}(s+t,\\len{s} +"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "len",
+                  "\\"
+                ]
+              },
+              "literal": "    \\len{t})}{} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "quad",
+                  "len",
+                  "land",
+                  "\\"
+                ]
+              },
+              "literal": "  & \\quad(\\len{v} = \\len{s} + \\len{t} \\land {}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "qquad",
+                  "bforall",
+                  "len",
+                  "land",
+                  "\\"
+                ]
+              },
+              "literal": "    & \\qquad \\bforall{i < \\len{s}}{((v)_i = (s)_i) \\land {} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 167,
+                "commands": [
+                  "qquad",
+                  "bforall",
+                  "len"
+                ]
+              },
+              "literal": "      & \\qquad \\bforall{j < \\len{t}}{((v)_{\\len{s}+j} = (t)_j)})}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 158,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{concat}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": "162-168",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\fn{concat}(s,t) = {} & \\bmin{v < \\fn{sequenceBound}(s+t,\\len{s} +\r\n    \\len{t})}{} \\\\\r\n  & \\quad(\\len{v} = \\len{s} + \\len{t} \\land {}\\\\\r\n    & \\qquad \\bforall{i < \\len{s}}{((v)_i = (s)_i) \\land {} \\\\\r\n      & \\qquad \\bforall{j < \\len{t}}{((v)_{\\len{s}+j} = (t)_j)})}\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0220-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0220-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0220-U11",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:169-176",
+      "discourse_role": "concatenation-fold problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "SEQUENCE.CONCATENATION",
+        "SEQUENCE.FLATTEN"
+      ],
+      "semantic_core": "Prove primitive recursiveness of concatenating every sequence coded inside a sequence.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U11-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "169-176",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that there is a primitive recursive function~$\\fn{sconcat}(s)$\r\nwith the property that\r\n\\[\r\n\\fn{sconcat}(\\tuple{s_0, \\dots, s_k}) = s_0 \\concat \\dots \\concat s_k.\r\n\\]\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 171,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "Show that there is a primitive recursive function~$\\fn{sconcat}(s)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 173,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 174,
+                "commands": [
+                  "fn",
+                  "tuple",
+                  "dots",
+                  "concat"
+                ]
+              },
+              "literal": "\\fn{sconcat}(\\tuple{s_0, \\dots, s_k}) = s_0 \\concat \\dots \\concat s_k."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{sconcat}(s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": "173-175",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{sconcat}(\\tuple{s_0, \\dots, s_k}) = s_0 \\concat \\dots \\concat s_k.\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U12",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:177-185",
+      "discourse_role": "tail problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "SEQUENCE.TAIL",
+        "SEQUENCE.EMPTY"
+      ],
+      "semantic_core": "Prove primitive recursiveness of deleting the first entry, with the empty sequence mapped to zero.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U12-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "177-185",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that there is a primitive recursive function~$\\fn{tail}(s)$\r\nwith the property that\r\n\\begin{align*}\r\n  \\fn{tail}(\\emptyseq) & = 0 \\text{ and}\\\\\r\n  \\fn{tail}(\\tuple{s_0, \\dots, s_{k}}) & = \\tuple{s_1, \\dots, s_{k}}.\r\n\\end{align*}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "Show that there is a primitive recursive function~$\\fn{tail}(s)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 181,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 182,
+                "commands": [
+                  "fn",
+                  "emptyseq",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  \\fn{tail}(\\emptyseq) & = 0 \\text{ and}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 183,
+                "commands": [
+                  "fn",
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "  \\fn{tail}(\\tuple{s_0, \\dots, s_{k}}) & = \\tuple{s_1, \\dots, s_{k}}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 184,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 179,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{tail}(s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": "181-184",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\fn{tail}(\\emptyseq) & = 0 \\text{ and}\\\\\r\n  \\fn{tail}(\\tuple{s_0, \\dots, s_{k}}) & = \\tuple{s_1, \\dots, s_{k}}.\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U13",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:186-196",
+      "discourse_role": "subsequence proposition with deferred proof",
+      "concepts": [
+        "SEQUENCE.SUBSEQUENCE",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE",
+        "PROOF.DEFERRED"
+      ],
+      "semantic_core": "State that extracting n entries beginning at index i is primitive recursive; the source leaves the proof as an exercise.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U13-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "186-196",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n  \\ollabel{prop:subseq}\r\n  The function $\\fn{subseq}(s, i, n)$ which returns the subsequence\r\n  of $s$ of length~$n$ beginning at the $i$th element, is primitive\r\n  recursive.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\n  Exercise.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "  \\ollabel{prop:subseq}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  The function $\\fn{subseq}(s, i, n)$ which returns the subsequence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{subseq}(s, i, n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0220.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0220-U14",
+      "source_locator": "content/computability/recursive-functions/sequences.tex:197-203",
+      "discourse_role": "subsequence proof problem and close",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "DOCUMENT.REFERENCE",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Assign the preceding subsequence proposition and close the document.",
+      "segments": [
+        {
+          "segment_id": "OLP0220-U14-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0220.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "197-203",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Prove \\olref[cmp][rec][seq]{prop:subseq}.\r\n\\end{prob}\r\n  \r\n\\end{document}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 198,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.122",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 199,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Prove \\olref[cmp][rec][seq]{prop:subseq}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.123",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 200,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0220.124",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 202,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 14 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-203",
+    "formula_replay": "101 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "124 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0220-SRC-01",
+      "status": "wrong_indefinite_article",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/sequences.tex",
+        "lines": "12-14"
+      },
+      "original": "a adequate means",
+      "rationale": "Adequate begins with a vowel sound and requires an rather than a.",
+      "independent_replay": "Turkish lines 12-14 independently renders the clause grammatically.",
+      "smallest_correction": "replace a adequate with an adequate",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+        "lines": "12-14",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0220-SRC-02",
+      "status": "doubled_cardinality_restriction",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/sequences.tex",
+        "lines": "33-36"
+      },
+      "original": "to each number only at most\none sequence corresponds.",
+      "rationale": "Only and at most both restrict the same cardinality claim and make the clause ungrammatical.",
+      "independent_replay": "Turkish lines 30-33 independently says that at most one sequence corresponds to each number.",
+      "smallest_correction": "delete only",
+      "semantic_effect": "Reader-facing grammar defect; injectivity remains recoverable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+        "lines": "30-33",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0220-SRC-03",
+      "status": "sequence_bound_undefined_at_zero_length",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/sequences.tex",
+        "lines": "143-154"
+      },
+      "original": "\\fn{sequenceBound}(x,k) = p_{k-1}^{k \\cdot (x+1)}",
+      "rationale": "For a sequence of length k=0 the displayed expression refers to p_{-1}. Empty sequence codes were explicitly admitted earlier, and the following concatenation construction calls the bound with length zero when both inputs are empty.",
+      "independent_replay": "Turkish lines 139-146 retains the same p_{k-1} formula without a zero-length case.",
+      "smallest_correction": "define sequenceBound(x,0)=1 and use the displayed prime-power formula only for k at least one",
+      "semantic_effect": "The claimed primitive-recursive bound is not defined on an admitted empty-sequence input.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+        "lines": "139-146",
+        "status": "same_zero_length_gap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0220-SRC-04",
+      "status": "strict_search_bound_excludes_attained_code_bound",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/sequences.tex",
+        "lines": "156-168"
+      },
+      "original": "\\bmin{v < \\fn{sequenceBound}(s+t,\\len{s} +\n    \\len{t})}{}",
+      "rationale": "The preceding paragraph proves only that a code is at most sequenceBound, while the minimization searches strictly below it. Equality is attained already by a length-one sequence whose entry equals the chosen element bound.",
+      "independent_replay": "Turkish lines 148-158 retains the same strict less-than search beneath an inclusive upper bound.",
+      "smallest_correction": "search v at most sequenceBound, equivalently v less than sequenceBound plus one",
+      "semantic_effect": "The bounded search can exclude the unique concatenation code when that code equals the stated bound.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+        "lines": "148-158",
+        "status": "same_strict_bound_mismatch_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0220-SRC-05",
+      "status": "second_coordinate_universal_nested_under_first",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/sequences.tex",
+        "lines": "162-168"
+      },
+      "original": "\\bforall{i < \\len{s}}{((v)_i = (s)_i) \\land {} \\\\\n      & \\qquad \\bforall{j < \\len{t}}{((v)_{\\len{s}+j} = (t)_j)})}",
+      "rationale": "The closing braces place the j-universal inside the body of the i-universal. When s is empty the outer universal is vacuously true, so no coordinate of t is constrained at all.",
+      "independent_replay": "Turkish lines 153-158 retains the same nested quantifier braces.",
+      "smallest_correction": "close the i-universal before the conjunction and place the j-universal beside it as a separate conjunct",
+      "semantic_effect": "For an empty first sequence, the displayed predicate does not characterize concatenation with the second sequence.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/sequences.tex",
+        "lines": "153-158",
+        "status": "same_quantifier_nesting_error_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

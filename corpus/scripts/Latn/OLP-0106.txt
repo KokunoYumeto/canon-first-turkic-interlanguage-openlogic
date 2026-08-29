@@ -1,0 +1,118 @@
+Tableau türetilebirligi ve tutarlılıq
+
+1. Türetilebirlik, tutarlılıq ve tamamlıq
+Bu ortaq bölim həm ⁦FOL⁩, həm ⁦PL⁩ yoluna aiddir. ⁦FOL⁩ qolunda ⁦\olfileid{fol}{tab}{prv}⁩, qarşı qolda isə ⁦\olfileid{pl}{tab}{prv}⁩ kimligi qullanılır. Burada tableau türetilebirlik bağıntısınıñ bir sıra özellikleri qurulur. Bu özellikler öz başına da önemlidir, amma hər biri tamamlıq teoreminiñ isbatında ayrıca iş görür.
+
+2. Türetme ile tutarsız uzantını birleşdirmek
+⁦prop:provability-contr⁩ deyir: əgər ⁦$\Gamma \Proves !A$⁩ ve ⁦$\Gamma \cup \{!A\}$⁩ tutarsızdırsa, onda ⁦$\Gamma$⁩ da tutarsızdır. Türetme üçün sonlu ⁦$\Gamma_0=\{!B_1,\dots,!B_n\}\subseteq\Gamma$⁩, uzantınıñ tutarsızlığı üçün isə sonlu ⁦$\Gamma_1=\{!C_1,\dots,!C_m\}\subseteq\Gamma$⁩ seçilir. Bir qapalı tableau mənfi ⁦$!A$⁩ ilə ⁦$\Gamma_0$⁩-ı, digəri müsbət ⁦$!A$⁩ ilə ⁦$\Gamma_1$⁩-i qullanır. ⁦$\Cut{}$⁩ qaydası onları ⁦$!A$⁩ üzerinde birleşdirir; alınan qapalı tableau ⁦$\Gamma_0\cup\Gamma_1\subseteq\Gamma$⁩ olduğunu ve beləliklə ⁦$\Gamma$⁩-nıñ tutarsızlığını göstərir. Qaynaq qeydi ⁦OLP0106-SRC-01⁩: dondurulmuş mətndə ilk alt-küme bağı eksikdir ve ikinci dizin yanlışlıqla ⁦$n$⁩ olur; oxucu yalnız yuxarıdakı dar düzeltmeni qullanır.
+
+3. Türetme ile inkar uzantısınıñ tutarsızlığı
+⁦prop:prov-incons⁩ equivalenti belədir: ⁦$\Gamma \Proves !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsızdır. İleri yönde, ⁦$!A$⁩ üçün qapalı türetme tableau-su içindəki ⁦$\sFmla{\False}{!A}$⁩ fərzi ⁦$\sFmla{\True}{\lnot !A}$⁩ ilə əvəz edilir; ⁦$\TRule{\True}{\lnot}$⁩ yenə mənfi ⁦$!A$⁩-nı verir ve qapanışı qoruyur. Geri yönde, müsbət inkar ve ondan çıxan düyünler silinir, yerinə ⁦$\sFmla{\False}{!A}$⁩ qoyulur. Əgər köhnə budaq müsbət ve mənfi ⁦$\lnot !A$⁩ qarşıdurması ilə qapanmışsa, ⁦$\TRule{\False}{\lnot}$⁩ mənfi inkardan müsbət ⁦$!A$⁩ çıxarır; bu düyün yeni mənfi ⁦$!A$⁩ fərzi ilə budağı yenidən qapatır.
+
+4. İkili tutarsızlıq məsələsi
+Məsələ. ⁦$\Gamma \Proves \lnot !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{!A\}$⁩ tutarsız olduğunu isbat edin. Bu oxucu nüsxəsi məsələni olduğu kimi saxlayır; çözüm, ipucu yaki tamamlıq iddiası əlavə etmir.
+
+5. Açıq inkar qarşısında tutarsızlıq
+⁦prop:explicit-inc⁩ deyir: ⁦$\Gamma \Proves !A$⁩ ve ⁦$\lnot !A \in \Gamma$⁩ isə, ⁦$\Gamma$⁩ tutarsızdır. Sonlu ⁦$!B_1,\dots,!B_n\in\Gamma$⁩ desteği ilə başlayan qapalı tableau-da ⁦$\sFmla{\False}{!A}$⁩ fərzi ⁦$\sFmla{\True}{\lnot !A}$⁩ ilə əvəz edilir. Sonra ⁦$\TRule{\True}{\lnot}$⁩ məhz bu müsbət inkar düyününe tətbiq edilir ve ⁦$\sFmla{\False}{!A}$⁩ yeni ⁦$n+2$⁩ xəttində geri alınır. Köhnə birinci xəttə baxan gerekçeler də ⁦$n+2$⁩-yə yöneldilir; beləliklə qapanış ve yalnız ⁦$\Gamma$⁩-dan gələn fərzler qorunur. ⁦OLP0106-SRC-02⁩ ve ⁦OLP0106-SRC-03⁩ dondurulmuş qaynaqdakı yanlış qayda-girişi ve ⁦$n+1$⁩ yöneltmesini qeyd edir; oxucu yalnız bu iki dar düzeltmeni göstərir.
+
+6. Müsbət ve inkar uzantıları birlikdə tutarsız olduqda
+⁦prop:provability-exhaustive⁩ deyir: həm ⁦$\Gamma\cup\{!A\}$⁩, həm də ⁦$\Gamma\cup\{\lnot !A\}$⁩ tutarsızdırsa, ⁦$\Gamma$⁩ tutarsızdır. İki qapalı tableau üçün sonlu ⁦$!B_1,\dots,!B_n\in\Gamma$⁩ ve ⁦$!C_1,\dots,!C_m\in\Gamma$⁩ destekleri alınır. Ortaq fərzlerden sonra ⁦$\Cut{}$⁩ qaydası ⁦$!A$⁩ üzerinde iki budaq açır. Müsbət ⁦$!A$⁩ budağına ilk tableau-nuñ qalan hissəsi qoşulur ve bütün budaqlar qapanır. Mənfi ⁦$!A$⁩ budağına ikinci tableau, müsbət inkarın çıxardığı düyünler olmadan qoşulur. Köhnə qapanış ⁦$\sFmla{\True}{\lnot !A}$⁩ ilə ⁦$\sFmla{\False}{\lnot !A}$⁩ qarşıdurmasına bağlı idisə, ⁦$\TRule{\False}{\lnot}$⁩ müsbət ⁦$!A$⁩ çıxarır ve kəsimdən gələn mənfi ⁦$!A$⁩ onu qapatır. Digər qapanışlar dəyişməz qalır. ⁦OLP0106-SRC-04⁩ yalnız dondurulmuş nəsrdəki təkrarlanmış söz ve feil uyumu xətasını saqla-yar.
+
+7. Sənəd sonu
+Türetilebirlik ve tutarlılıq bölimi dəqiq ⁦\end{document}⁩ işarəsi ilə qapanır. Bu son birim yeni önerme, isbat addımı yaki çözüm əlavə etmir.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 = \{!B_1, \dots, !B_n\}$⁩
+⁦$\Gamma_1
+  =\{!C_1, \dots, !C_n\} \subseteq \Gamma$⁩
+⁦\begin{align*}
+    \{\sFmla{\False}{!A}, &
+    \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \\
+    \{\sFmla{\True}{!A}, &
+    \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
+  \end{align*}⁩
+⁦$!A$⁩
+⁦$\Gamma_0
+  \cup \Gamma_1$⁩
+⁦$\Gamma_0
+  \subseteq \Gamma$⁩
+⁦$\Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma_0 \cup
+  \Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦\[
+\{\sFmla{\False}{!A},
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+\]⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦\[
+\{\sFmla{\True}{\lnot !A},
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
+\]⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\sFmla{\False}{\lnot
+  !A}$⁩
+⁦$\TRule{\False}{\lnot}$⁩
+⁦$\sFmla{\False}{\lnot !A}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\Gamma \Proves \lnot !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in \Gamma$⁩
+⁦\[
+  \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+  \]⁩
+⁦$1$⁩
+⁦$n+1$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in \Gamma$⁩
+⁦$!C_1$⁩
+⁦$!C_m \in \Gamma$⁩
+⁦\begin{align*}
+    \{\sFmla{\True}{!A}, &
+    \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \text{ and}\\
+    \{\sFmla{\True}{\lnot !A}, &
+    \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
+  \end{align*}⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{\True}{!B_1}$⁩
+⁦$\sFmla{\True}{!B_n}$⁩
+⁦$\sFmla{\True}{!C_1}$⁩
+⁦$\sFmla{\True}{!C_m}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩
+⁦$\sFmla{\False}{\lnot !A}$⁩
+⁦$\TRule{\False}{\lnot}$⁩
+⁦$\sFmla{\False}{\lnot !A}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot !A}$⁩

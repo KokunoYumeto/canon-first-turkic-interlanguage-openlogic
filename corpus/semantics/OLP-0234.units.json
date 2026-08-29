@@ -1,0 +1,835 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0234",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/computability-theory/no-universal-function.tex",
+    "source_sha256": "21cdbc8e03343aed5b966aa8df3cb1670e06ff46bc95d6f70a25a45d68edb8c0",
+    "source_bytes": 1832,
+    "manifest_source_lines": 53,
+    "numbered_source_span": "1-52; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/computability-theory/no-universal-function.tex",
+    "turkish_sha256": "ce31216a4519186c13745fdd1eeecc997967c722877ec9f780c0219b62f3d005",
+    "turkish_bytes": 1862,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0234-U01",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:1-14",
+      "discourse_role": "section heading and total-versus-partial contrast",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FUNCTION.UNIVERSAL",
+        "FUNCTION.TOTAL"
+      ],
+      "semantic_core": "Open the nonexistence result: a partial universal evaluator exists, but no total computable evaluator enumerates all total computable functions. The frozen contrast sentence says the partial evaluator is total for the partial computable functions where universal is required.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U01-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-14",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: computability-theory\r\n% Section: no-universal-function\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{thy}{nou}\r\n\\olsection{No Universal Computable Function}\r\n\r\nAlthough there is a partial computable function that is total for the\r\npartial computable functions, there is no total computable\r\nfunction that is universal for the total computable functions. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{thy}{nou}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{No Universal Computable Function}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0234-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0234-U02",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:15-22",
+      "discourse_role": "no universal total computable function theorem",
+      "concepts": [
+        "THEOREM.NO_UNIVERSAL_TOTAL",
+        "FUNCTION.COMPUTABLE",
+        "PROOF.DIAGONALIZATION"
+      ],
+      "semantic_core": "Any total evaluator containing every total computable unary function as a row is itself noncomputable.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "15-22",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\r\n\\ollabel{thm:no-univ}\r\nThere is no universal computable function. In other words, any\r\nfunction $\\fn{Un}'(k, x)$ which is such that if $f(x)$ is a total\r\ncomputable function, then there is a natural number~$k$ such that\r\n$f(x) = \\fn{Un}'(k,x)$ for every~$x$, is not computable.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{thm:no-univ}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "function $\\fn{Un}'(k, x)$ which is such that if $f(x)$ is a total"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$f(x) = \\fn{Un}'(k,x)$ for every~$x$, is not computable."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}'(k, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) = \\fn{Un}'(k,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0234-U03",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:23-33",
+      "discourse_role": "diagonal proof",
+      "concepts": [
+        "PROOF.DIAGONALIZATION",
+        "FUNCTION.TOTAL",
+        "FUNCTION.ENUMERATION"
+      ],
+      "semantic_core": "Diagonalize by adding one to row x at input x; the resulting total computable function differs from every indexed row at its own index.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "23-33",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nThe proof is a simple diagonalization: if $\\fn{Un}'(k,x)$ were total\r\nand computable, then\r\n\\[\r\nd(x) = \\fn{Un}'(x, x) + 1\r\n\\]\r\nwould also be total and computable. However, by definition, $d(k)$ is\r\nnot equal to $\\fn{Un}'(k,k)$. Hence, for every $k$, the values of\r\n$d(x)$ and~$\\fn{Un}'(k, x)$ differ for at least one~$x$, namely $x = k$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "The proof is a simple diagonalization: if $\\fn{Un}'(k,x)$ were total"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "d(x) = \\fn{Un}'(x, x) + 1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "not equal to $\\fn{Un}'(k,k)$. Hence, for every $k$, the values of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$d(x)$ and~$\\fn{Un}'(k, x)$ differ for at least one~$x$, namely $x = k$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}'(k,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "27-29",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nd(x) = \\fn{Un}'(x, x) + 1\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$d(k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}'(k,k)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$d(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}'(k, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$x = k$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0234-U04",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:34-41",
+      "discourse_role": "partiality as the escape",
+      "concepts": [
+        "FUNCTION.UNIVERSAL_PARTIAL",
+        "COMPUTATION.DIVERGENCE",
+        "PROOF.DIAGONIZATION"
+      ],
+      "semantic_core": "The universal partial function covers every total computable function but escapes the diagonal contradiction by not being total.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "34-41",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\n\\olref[uni]{thm:univ-comp} above shows that we can get around this\r\ndiagonalization argument, but only at the expense of allowing the\r\nuniversal function to be partial. That is, $\\fn{Un}$ is universal for\r\nthe total computable functions, it just isn't total. The\r\ndiagonalization argument doesn't work in the partial case. \r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "\\olref[uni]{thm:univ-comp} above shows that we can get around this"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "universal function to be partial. That is, $\\fn{Un}$ is universal for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0234-U05",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:42-49",
+      "discourse_role": "partial diagonal problem",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "FUNCTION.SELF_APPLICATION",
+        "EQUALITY.KLEENE"
+      ],
+      "semantic_core": "Analyze the partial diagonal f(x) approximately equal to Un(x,x)+1 at its own index.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U05-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-49",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  To understand why the diagonalization argument in the proof of\r\n  \\olref{thm:no-univ} does not work in the partial\r\n  case, consider the function $f(x) \\simeq \\fn{Un}(x,x)+1$. Is it\r\n  partial computable? If so, it has an index~$e$, i.e., $f(x) \\simeq\r\n  \\fn{Un}(e,x)$. What can you say about~$f(e)$?\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref{thm:no-univ} does not work in the partial"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "simeq",
+                  "fn"
+                ]
+              },
+              "literal": "  case, consider the function $f(x) \\simeq \\fn{Un}(x,x)+1$. Is it"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "simeq"
+                ]
+              },
+              "literal": "  partial computable? If so, it has an index~$e$, i.e., $f(x) \\simeq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  \\fn{Un}(e,x)$. What can you say about~$f(e)$?"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) \\simeq \\fn{Un}(x,x)+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "47-48",
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) \\simeq\r\n  \\fn{Un}(e,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0234.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$f(e)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0234-U06",
+      "source_locator": "content/computability/computability-theory/no-universal-function.tex:50-52",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the no-universal-total-function document.",
+      "segments": [
+        {
+          "segment_id": "OLP0234-U06-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0234.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "50-52",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0234.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 6 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-52",
+    "formula_replay": "19 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "28 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0234-SRC-01",
+      "status": "universal_mistyped_as_total",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/computability-theory/no-universal-function.tex",
+        "lines": "11-14"
+      },
+      "original": "a partial computable function that is total for all unary partial computable functions",
+      "rationale": "The intended relation is universality, not totality; the function is explicitly partial.",
+      "independent_replay": "Turkish independently says universal for all unary partial computable functions.",
+      "smallest_correction": "replace total with universal",
+      "semantic_effect": "The opening sentence contradicts the theorem it introduces.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/computability-theory/no-universal-function.tex",
+        "lines": "11-14",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

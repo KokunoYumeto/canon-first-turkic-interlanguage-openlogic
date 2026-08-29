@@ -1,0 +1,3053 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0292",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/representability-in-q/beta-function.tex",
+    "source_sha256": "4ba46568ec3fc0ac66b9769d4ecf30f4cfce1bf09e4b27bd99540bbfd9eff9ed",
+    "source_bytes": 6993,
+    "manifest_source_lines": 182,
+    "numbered_source_span": "1-181; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/representability-in-q/beta-function.tex",
+    "turkish_sha256": "5b0bfa8a2b581caafab85013d4821857e8165c71984fbf9f2c6c47b44ec468ff",
+    "turkish_bytes": 7253,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0292-U01",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:1-21",
+      "discourse_role": "section metadata and sequence-coding motivation",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FUNCTION.BETA",
+        "SEQUENCE.CODING",
+        "FUNCTION.PRIMITIVE_RECURSION"
+      ],
+      "semantic_core": "Open the beta-function lemma and motivate sequence-handling functions without primitive recursion: addition, multiplication, and the equality characteristic function are available, exponentiation would simplify the coding, and the aim is to realize primitive recursion using minimization.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-21",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: representability-in-q\r\n% Section: beta-function\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{req}{bet}\r\n\\olsection{The Beta Function Lemma}\r\n\r\n\r\nIn order to show that we can carry out primitive recursion if\r\naddition, multiplication, and $\\Char{=}$ are available, we need to\r\ndevelop functions that handle sequences. (If we had exponentiation as\r\nwell, our task would be easier.) When we had primitive recursion, we\r\ncould define things like the ``$n$-th prime,'' and pick a fairly\r\nstraightforward coding. But here we do not have primitive\r\nrecursion---in fact we want to show that we can do primitive recursion\r\nusing minimization---so we need to be more clever.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{inc}{req}{bet}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Beta Function Lemma}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Char"
+                ]
+              },
+              "literal": "addition, multiplication, and $\\Char{=}$ are available, we need to"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Char{=}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U02",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:22-28",
+      "discourse_role": "beta-function lemma",
+      "concepts": [
+        "LEMMA.BETA",
+        "SEQUENCE.DECODING",
+        "FUNCTION.COMPOSITION",
+        "FUNCTION.MINIMIZATION"
+      ],
+      "semantic_core": "State that one decoder beta can recover every entry of every finite sequence from some code d, and that beta is definable from the allowed basics using only composition and regular minimization.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "22-28",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{lem}\r\n\\ollabel{lem:beta}\r\nThere is a function $\\beta(d,i)$ such that for every sequence $a_0$,\r\n\\dots,~$a_n$ there is a number~$d$, such that for every $i \\le n$,\r\n$\\beta(d,i) = a_i$. Moreover, $\\beta$ can be defined from the basic\r\nfunctions using just composition and regular minimization.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{lem:beta}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "There is a function $\\beta(d,i)$ such that for every sequence $a_0$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "dots",
+                  "le"
+                ]
+              },
+              "literal": "\\dots,~$a_n$ there is a number~$d$, such that for every $i \\le n$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "$\\beta(d,i) = a_i$. Moreover, $\\beta$ can be defined from the basic"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta(d,i)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$a_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$d$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$i \\le n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta(d,i) = a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U03",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:29-47",
+      "discourse_role": "scope and number-theoretic strategy",
+      "concepts": [
+        "SEQUENCE.CODING",
+        "HISTORY.GODEL",
+        "THEOREM.CHINESE_REMAINDER"
+      ],
+      "semantic_core": "Clarify that this coding is not the familiar prime-power coding and that the lemma guarantees a decoder and existence of codes but neither concatenation or appending nor computation of the code from its entries by functions definable using composition and regular minimization; attribute beta notation to Goedel, and introduce Sunzi remainder coding using composition and minimization with addition, multiplication, and equality characteristic available.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "29-47",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThink of $d$ as coding the sequence $\\tuple{a_0, \\dots, a_n}$, and\r\n$\\beta(d,i)$ returning the $i$-th element. (Note that this ``coding''\r\ndoes \\emph{not} use the power-of-primes coding we're already familiar\r\nwith!). The lemma is fairly minimal; it doesn't say we can concatenate\r\nsequences or append elements, or even that we can \\emph{compute}~$d$\r\nfrom $a_0$, \\dots,~$a_n$ using functions definable by composition and\r\nregular minimization. All it says is that there is a ``decoding''\r\nfunction such that every sequence is ``coded.''\r\n\r\nThe use of the notation $\\beta$ is G\\\"odel's. To repeat, the hard part\r\nof proving the lemma is defining a suitable~$\\beta$ using the\r\nseemingly restricted resources, i.e., using just composition and\r\nminimization---however, we're allowed to use addition, multiplication,\r\nand~$\\Char{=}$. There are various ways to prove this lemma, but one of\r\nthe cleanest is still G\\\"odel's original method, which used a\r\nnumber-theoretic fact called Sunzi's Theorem\r\n(traditionally, the ``Chinese Remainder Theorem'').\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "Think of $d$ as coding the sequence $\\tuple{a_0, \\dots, a_n}$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "$\\beta(d,i)$ returning the $i$-th element. (Note that this ``coding''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "does \\emph{not} use the power-of-primes coding we're already familiar"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "sequences or append elements, or even that we can \\emph{compute}~$d$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "from $a_0$, \\dots,~$a_n$ using functions definable by composition and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "beta",
+                  "\""
+                ]
+              },
+              "literal": "The use of the notation $\\beta$ is G\\\"odel's. To repeat, the hard part"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "of proving the lemma is defining a suitable~$\\beta$ using the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Char"
+                ]
+              },
+              "literal": "and~$\\Char{=}$. There are various ways to prove this lemma, but one of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "\""
+                ]
+              },
+              "literal": "the cleanest is still G\\\"odel's original method, which used a"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$d$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{a_0, \\dots, a_n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta(d,i)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$d$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$a_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Char{=}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U04",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:48-58",
+      "discourse_role": "relative primality and congruence definitions",
+      "concepts": [
+        "NUMBER.RELATIVELY_PRIME",
+        "RELATION.CONGRUENCE",
+        "FUNCTION.GCD",
+        "FUNCTION.REMAINDER"
+      ],
+      "semantic_core": "Define relatively prime naturals by greatest common divisor one and congruence modulo c by divisibility of the difference, equivalently equal remainders.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "48-58",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{defn}\r\nTwo natural numbers $a$ and $b$ are \\emph{relatively prime} iff their\r\ngreatest common divisor is~$1$; in other words, they have no other\r\ndivisors in common.\r\n\\end{defn}\r\n\r\n\\begin{defn}\r\nNatural numbers $a$ and $b$ are \\emph{congruent modulo~$c$},\r\n$a \\equiv b \\mod c$, iff $c \\mid (a-b)$, i.e., $a$ and $b$ have the\r\nsame remainder when divided by~$c$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "Two natural numbers $a$ and $b$ are \\emph{relatively prime} iff their"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "Natural numbers $a$ and $b$ are \\emph{congruent modulo~$c$},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "equiv",
+                  "mod",
+                  "mid"
+                ]
+              },
+              "literal": "$a \\equiv b \\mod c$, iff $c \\mid (a-b)$, i.e., $a$ and $b$ have the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$c$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\equiv b \\mod c$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$c \\mid (a-b)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$c$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U05",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:59-70",
+      "discourse_role": "Sunzi theorem",
+      "concepts": [
+        "THEOREM.CHINESE_REMAINDER",
+        "RELATION.CONGRUENCE",
+        "NUMBER.RELATIVELY_PRIME"
+      ],
+      "semantic_core": "State simultaneous solvability of finitely many congruences with arbitrary residues and pairwise relatively prime moduli.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "59-70",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nHere is Sunzi's Theorem:\r\n\\begin{thm}\r\nSuppose $x_0$, \\dots,~$x_n$ are (pairwise) relatively prime. Let\r\n$y_0$, \\dots,~$y_n$ be any numbers. Then there is a number $z$ such that\r\n\\begin{align*}\r\nz & \\equiv y_0 \\mod x_0 \\\\\r\nz & \\equiv y_1 \\mod x_1 \\\\\r\n& \\vdots  \\\\\r\nz & \\equiv y_n \\mod x_n.\r\n\\end{align*}\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "Suppose $x_0$, \\dots,~$x_n$ are (pairwise) relatively prime. Let"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "$y_0$, \\dots,~$y_n$ be any numbers. Then there is a number $z$ such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "equiv",
+                  "mod",
+                  "\\"
+                ]
+              },
+              "literal": "z & \\equiv y_0 \\mod x_0 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "equiv",
+                  "mod",
+                  "\\"
+                ]
+              },
+              "literal": "z & \\equiv y_1 \\mod x_1 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "vdots",
+                  "\\"
+                ]
+              },
+              "literal": "& \\vdots  \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "equiv",
+                  "mod"
+                ]
+              },
+              "literal": "z & \\equiv y_n \\mod x_n."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$x_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$y_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$y_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": "64-69",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\nz & \\equiv y_0 \\mod x_0 \\\\\r\nz & \\equiv y_1 \\mod x_1 \\\\\r\n& \\vdots  \\\\\r\nz & \\equiv y_n \\mod x_n.\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U06",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:71-77",
+      "discourse_role": "remainder-sequence coding plan",
+      "concepts": [
+        "SEQUENCE.CODING",
+        "FUNCTION.REMAINDER",
+        "THEOREM.CHINESE_REMAINDER"
+      ],
+      "semantic_core": "Use moduli larger than their corresponding sequence entries so a common solution z encodes the sequence and remainder recovers each entry.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "71-77",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nHere is how we will use Sunzi's Theorem: if $x_0$,\r\n\\dots,~$x_n$ are bigger than $y_0$, \\dots,~$y_n$ respectively, then we\r\ncan take $z$ to code the sequence $\\tuple{y_0, \\dots,y_n}$. To\r\nrecover~$y_i$, we need only divide $z$ by~$x_i$ and take the\r\nremainder. To use this coding, we will need to find suitable values\r\nfor $x_0$, \\dots,~$x_n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "\\dots,~$x_n$ are bigger than $y_0$, \\dots,~$y_n$ respectively, then we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "tuple",
+                  "dots"
+                ]
+              },
+              "literal": "can take $z$ to code the sequence $\\tuple{y_0, \\dots,y_n}$. To"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "for $x_0$, \\dots,~$x_n$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$x_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$y_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$y_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{y_0, \\dots,y_n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$y_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$x_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$x_n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U07",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:78-97",
+      "discourse_role": "construction of suitable moduli",
+      "concepts": [
+        "FUNCTION.LCM",
+        "NUMBER.RELATIVELY_PRIME",
+        "PROOF.CONSTRUCTION"
+      ],
+      "semantic_core": "Choose j at least as large as the index bound n and strictly above every entry, let m be the least common multiple through j, and define x_i=1+(i+1)m; claim pairwise relative primality and entry bounds.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "78-97",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nA couple of observations will help us in this regard. Given\r\n$y_0$, \\dots,~$y_n$, let\r\n\\begin{align*}\r\nj &= \\max(n, y_0 + 1, \\dots, y_n + 1), \\\\\r\nm &= \\lcm(1,\\dots,j),\r\n\\end{align*}\r\nand let\r\n\\begin{align*}\r\nx_0 & = 1 + m \\\\\r\nx_1 & = 1 + 2 \\cdot m \\\\\r\nx_2 & = 1 + 3 \\cdot m \\\\\r\n& \\vdots  \\\\\r\nx_n & = 1 + (n+1) \\cdot m\r\n\\end{align*}\r\nThen two things are true:\r\n\\begin{enumerate}\r\n\\item\\ollabel{rel-prime} $x_0,\\dots,x_n$ are relatively prime.\r\n\\item\\ollabel{less} For each $i$, $y_i < x_i$.\r\n\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "$y_0$, \\dots,~$y_n$, let"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "max",
+                  "dots",
+                  "\\"
+                ]
+              },
+              "literal": "j &= \\max(n, y_0 + 1, \\dots, y_n + 1), \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "lcm",
+                  "dots"
+                ]
+              },
+              "literal": "m &= \\lcm(1,\\dots,j),"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "\\"
+                ]
+              },
+              "literal": "x_0 & = 1 + m \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "x_1 & = 1 + 2 \\cdot m \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "x_2 & = 1 + 3 \\cdot m \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "vdots",
+                  "\\"
+                ]
+              },
+              "literal": "& \\vdots  \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "x_n & = 1 + (n+1) \\cdot m"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "dots"
+                ]
+              },
+              "literal": "\\item\\ollabel{rel-prime} $x_0,\\dots,x_n$ are relatively prime."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "item",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\item\\ollabel{less} For each $i$, $y_i < x_i$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$y_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$y_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": "81-84",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\nj &= \\max(n, y_0 + 1, \\dots, y_n + 1), \\\\\r\nm &= \\lcm(1,\\dots,j),\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": "86-92",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\nx_0 & = 1 + m \\\\\r\nx_1 & = 1 + 2 \\cdot m \\\\\r\nx_2 & = 1 + 3 \\cdot m \\\\\r\n& \\vdots  \\\\\r\nx_n & = 1 + (n+1) \\cdot m\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0,\\dots,x_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$y_i < x_i$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U08",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:98-111",
+      "discourse_role": "proof of modulus properties",
+      "concepts": [
+        "PROOF.NUMBER_THEORY",
+        "DIVISIBILITY",
+        "FUNCTION.LCM"
+      ],
+      "semantic_core": "A common prime divisor p of distinct x_i and x_k divides (i-k)m; it cannot divide m because it divides 1+(i+1)m, so it divides i-k, but |i-k| is at most n and hence divides the least common multiple m, forcing p to divide m after all, a contradiction; the chosen inequalities also put every y_i below x_i.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "98-111",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "To see that \\olref{rel-prime} is true, note that if $p$ is a prime number\r\nand $p \\mid x_i$ and $p \\mid x_k$, then $p \\mid 1 + (i+1) m$ and\r\n$p \\mid 1 + (k+1) m$. But then $p$ divides their difference,\r\n\\[\r\n(1 + (i+1)m) - (1+ (k+1)m) = (i-k) m.\r\n\\]\r\nSince $p$ divides $1 + (i+1)m$, it can't divide $m$ as well\r\n(otherwise, the first division would leave a remainder of~$1$). So $p$\r\ndivides $i-k$, since $p$ divides $(i-k)m$. But $\\left|i-k\\right|$ is at\r\nmost~$n$, and we have chosen $j \\geq n$, so this implies that\r\n$p \\mid m$, again a contradiction. So there is no prime number dividing\r\nboth $x_i$ and $x_k$. Clause~\\olref{less} is easy:\r\nwe have $y_i < j \\leq m < x_i$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "To see that \\olref{rel-prime} is true, note that if $p$ is a prime number"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "and $p \\mid x_i$ and $p \\mid x_k$, then $p \\mid 1 + (i+1) m$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "$p \\mid 1 + (k+1) m$. But then $p$ divides their difference,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "left",
+                  "right"
+                ]
+              },
+              "literal": "divides $i-k$, since $p$ divides $(i-k)m$. But $\\left|i-k\\right|$ is at"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "geq"
+                ]
+              },
+              "literal": "most~$n$, and we have chosen $j \\geq n$, so this implies that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "$p \\mid m$, again a contradiction. So there is no prime number dividing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "both $x_i$ and $x_k$. Clause~\\olref{less} is easy:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "leq"
+                ]
+              },
+              "literal": "we have $y_i < j \\leq m < x_i$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\mid x_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\mid x_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\mid 1 + (i+1) m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\mid 1 + (k+1) m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": "101-103",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n(1 + (i+1)m) - (1+ (k+1)m) = (i-k) m.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$1 + (i+1)m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$i-k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$(i-k)m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 106,
+                "delimiter": "inline"
+              },
+              "literal": "$\\left|i-k\\right|$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$j \\geq n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\mid m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$x_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$x_k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$y_i < j \\leq m < x_i$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U09",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:112-123",
+      "discourse_role": "bounded-search closure tools",
+      "concepts": [
+        "FUNCTION.MINIMIZATION",
+        "QUANTIFIER.BOUNDED",
+        "RELATION.CHARACTERISTIC"
+      ],
+      "semantic_core": "Recall the allowed basic stock and closure under Boolean combinations and bounded quantification, and define negation, bounded minimization, and bounded existence using regular minimization.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U09-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "112-123",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "Now let us prove the $\\beta$ function lemma. Remember that we can use\r\n$0$, successor, plus, times, $\\Char{=}$, projections, and any function\r\ndefined from them using composition and minimization applied to\r\nregular functions. We can also use a relation if its characteristic\r\nfunction is so definable. As before we can show that these relations\r\nare closed under Boolean combinations and bounded quantification; for\r\nexample:\r\n\\begin{align*}\r\n\\fn{not}(x) & \\defis \\Char{=}(x,0)\\\\\r\n\\bmin{x \\leq z}{R(x,y)} & \\defis \\umin{x}{(R(x,y) \\lor x = z)}\\\\\r\n\\bexists{x \\leq z}{R(x,y)} & \\defiff R(\\bmin{x \\leq z}{R(x,y)}, y)\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "Now let us prove the $\\beta$ function lemma. Remember that we can use"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "Char"
+                ]
+              },
+              "literal": "$0$, successor, plus, times, $\\Char{=}$, projections, and any function"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "fn",
+                  "defis",
+                  "Char",
+                  "\\"
+                ]
+              },
+              "literal": "\\fn{not}(x) & \\defis \\Char{=}(x,0)\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "bmin",
+                  "leq",
+                  "defis",
+                  "umin",
+                  "lor",
+                  "\\"
+                ]
+              },
+              "literal": "\\bmin{x \\leq z}{R(x,y)} & \\defis \\umin{x}{(R(x,y) \\lor x = z)}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "bexists",
+                  "leq",
+                  "defiff",
+                  "bmin"
+                ]
+              },
+              "literal": "\\bexists{x \\leq z}{R(x,y)} & \\defiff R(\\bmin{x \\leq z}{R(x,y)}, y)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 112,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 113,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 113,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Char{=}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": "119-123",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\fn{not}(x) & \\defis \\Char{=}(x,0)\\\\\r\n\\bmin{x \\leq z}{R(x,y)} & \\defis \\umin{x}{(R(x,y) \\lor x = z)}\\\\\r\n\\bexists{x \\leq z}{R(x,y)} & \\defiff R(\\bmin{x \\leq z}{R(x,y)}, y)\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U10",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:124-149",
+      "discourse_role": "definable coding auxiliaries and beta",
+      "concepts": [
+        "FUNCTION.PAIRING",
+        "FUNCTION.PROJECTION",
+        "FUNCTION.REMAINDER",
+        "FUNCTION.BETA"
+      ],
+      "semantic_core": "List the pairing and projection functions, order and divisibility relations, and remainder as definable without primitive recursion, then define beta-star by remainder and beta by decoding a pair.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U10-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "124-149",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "We can then show that all of the following are also definable without\r\nprimitive recursion:\r\n\\begin{enumerate}\r\n\\item The pairing function, $J(x,y) = \\frac{1}{2}[(x+y)(x+y+1)] + x$;\r\n% maybe explain more what is going on here, a bit confusing.\r\n\\item the projection functions\r\n\\begin{align*}\r\nK(z) & = \\bmin{x \\leq z}{\\bexists{y \\leq z}{z = J(x,y)}},\\\\\r\nL(z) & = \\bmin{y \\leq z}{\\bexists{x \\leq z}{z = J(x,y)}};\r\n\\end{align*}\r\n\\item the less-than relation $x < y$;\r\n\\item the divisibility relation $x \\mid y$;\r\n% \\item $x \\tsub y$\r\n% \\item $\\fn{Prime}(x)$\r\n% \\item Assuming $p$ is prime, the relation ``$x$ is a power of $p$'':\r\n% \\[\r\n% \\bforall{y \\leq x}{(y \\mid x \\lif y = 1 \\lor y = x)}.\r\n% \\]\r\n\\item the function $\\fn{rem}(x,y)$ which returns the remainder when\r\n  $y$ is divided by~$x$.\r\n\\end{enumerate}\r\nNow define\r\n\\begin{align*}\r\n\\beta^*(d_0,d_1,i) & = \\fn{rem}(1+(i+1) d_1,d_0) \\text{ and}\\\\\r\n\\beta(d,i) & = \\beta^*(K(d),L(d),i).\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "item",
+                  "frac"
+                ]
+              },
+              "literal": "\\item The pairing function, $J(x,y) = \\frac{1}{2}[(x+y)(x+y+1)] + x$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item the projection functions"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "bmin",
+                  "leq",
+                  "bexists",
+                  "\\"
+                ]
+              },
+              "literal": "K(z) & = \\bmin{x \\leq z}{\\bexists{y \\leq z}{z = J(x,y)}},\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "bmin",
+                  "leq",
+                  "bexists"
+                ]
+              },
+              "literal": "L(z) & = \\bmin{y \\leq z}{\\bexists{x \\leq z}{z = J(x,y)}};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 133,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item the less-than relation $x < y$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "item",
+                  "mid"
+                ]
+              },
+              "literal": "\\item the divisibility relation $x \\mid y$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "item",
+                  "tsub"
+                ]
+              },
+              "literal": "% \\item $x \\tsub y$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "item",
+                  "fn"
+                ]
+              },
+              "literal": "% \\item $\\fn{Prime}(x)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "% \\item Assuming $p$ is prime, the relation ``$x$ is a power of $p$'':"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "% \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "bforall",
+                  "leq",
+                  "mid",
+                  "lif",
+                  "lor"
+                ]
+              },
+              "literal": "% \\bforall{y \\leq x}{(y \\mid x \\lif y = 1 \\lor y = x)}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "% \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 142,
+                "commands": [
+                  "item",
+                  "fn"
+                ]
+              },
+              "literal": "\\item the function $\\fn{rem}(x,y)$ which returns the remainder when"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 146,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 147,
+                "commands": [
+                  "beta",
+                  "fn",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "\\beta^*(d_0,d_1,i) & = \\fn{rem}(1+(i+1) d_1,d_0) \\text{ and}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "\\beta(d,i) & = \\beta^*(K(d),L(d),i)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 149,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 127,
+                "delimiter": "inline"
+              },
+              "literal": "$J(x,y) = \\frac{1}{2}[(x+y)(x+y+1)] + x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": "130-133",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\nK(z) & = \\bmin{x \\leq z}{\\bexists{y \\leq z}{z = J(x,y)}},\\\\\r\nL(z) & = \\bmin{y \\leq z}{\\bexists{x \\leq z}{z = J(x,y)}};\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 134,
+                "delimiter": "inline"
+              },
+              "literal": "$x < y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 142,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{rem}(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": "146-149",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\beta^*(d_0,d_1,i) & = \\fn{rem}(1+(i+1) d_1,d_0) \\text{ and}\\\\\r\n\\beta(d,i) & = \\beta^*(K(d),L(d),i).\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U11",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:150-173",
+      "discourse_role": "proof of the beta lemma",
+      "concepts": [
+        "LEMMA.BETA",
+        "THEOREM.CHINESE_REMAINDER",
+        "PAIR.CODING",
+        "PROOF.CALCULATION"
+      ],
+      "semantic_core": "For an arbitrary finite sequence choose the least-common-multiple parameter, obtain a simultaneous-remainder code by Sunzi, pair the two parameters, and calculate that beta returns every indexed entry.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U11-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "150-173",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "This is the function we want. Given $a_0,\\dots,a_n$ as above, let\r\n\\[\r\nj = \\max(n,a_0+1,\\dots,a_n+1),\r\n\\]\r\nand let $d_1 = \\lcm(1,\\dots,j)$. By \\olref{rel-prime} above,\r\nwe know that $1+d_1$, $1+2 d_1$, \\dots, $1+(n+1) d_1$ are relatively\r\nprime, and by~\\olref{less} that all are greater than $a_0,\\dots,a_n$.\r\nBy Sunzi's Theorem there is a value~$d_0$ such that for each~$i$,\r\n\\[\r\nd_0 \\equiv a_i \\mod (1+(i+1)d_1)\r\n\\]\r\nand so (because $d_1$ is greater than~$a_i$),\r\n\\[\r\na_i = \\fn{rem}(1+(i+1)d_1,d_0).\r\n\\]\r\nLet $d = J(d_0,d_1)$. Then for each $i \\le n$, we have\r\n\\begin{align*}\r\n\\beta(d,i) & =  \\beta^*(d_0,d_1,i) \\\\\r\n& =  \\fn{rem}(1+(i+1) d_1,d_0) \\\\\r\n& =  a_i\r\n\\end{align*}\r\nwhich is what we need. This completes the proof of the\r\n$\\beta$-function lemma.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "This is the function we want. Given $a_0,\\dots,a_n$ as above, let"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "max",
+                  "dots"
+                ]
+              },
+              "literal": "j = \\max(n,a_0+1,\\dots,a_n+1),"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "lcm",
+                  "dots",
+                  "olref"
+                ]
+              },
+              "literal": "and let $d_1 = \\lcm(1,\\dots,j)$. By \\olref{rel-prime} above,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "we know that $1+d_1$, $1+2 d_1$, \\dots, $1+(n+1) d_1$ are relatively"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "olref",
+                  "dots"
+                ]
+              },
+              "literal": "prime, and by~\\olref{less} that all are greater than $a_0,\\dots,a_n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 159,
+                "commands": [
+                  "equiv",
+                  "mod"
+                ]
+              },
+              "literal": "d_0 \\equiv a_i \\mod (1+(i+1)d_1)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "a_i = \\fn{rem}(1+(i+1)d_1,d_0)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "Let $d = J(d_0,d_1)$. Then for each $i \\le n$, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 167,
+                "commands": [
+                  "beta",
+                  "\\"
+                ]
+              },
+              "literal": "\\beta(d,i) & =  \\beta^*(d_0,d_1,i) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "fn",
+                  "\\"
+                ]
+              },
+              "literal": "& =  \\fn{rem}(1+(i+1) d_1,d_0) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 172,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "$\\beta$-function lemma."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 150,
+                "delimiter": "inline"
+              },
+              "literal": "$a_0,\\dots,a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": "151-153",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nj = \\max(n,a_0+1,\\dots,a_n+1),\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$d_1 = \\lcm(1,\\dots,j)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$1+d_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$1+2 d_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 155,
+                "delimiter": "inline"
+              },
+              "literal": "$1+(n+1) d_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 156,
+                "delimiter": "inline"
+              },
+              "literal": "$a_0,\\dots,a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$d_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": "158-160",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nd_0 \\equiv a_i \\mod (1+(i+1)d_1)\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 161,
+                "delimiter": "inline"
+              },
+              "literal": "$d_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 161,
+                "delimiter": "inline"
+              },
+              "literal": "$a_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": "162-164",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\na_i = \\fn{rem}(1+(i+1)d_1,d_0).\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$d = J(d_0,d_1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$i \\le n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": "166-170",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\beta(d,i) & =  \\beta^*(d_0,d_1,i) \\\\\r\n& =  \\fn{rem}(1+(i+1) d_1,d_0) \\\\\r\n& =  a_i\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0292-U12",
+      "source_locator": "content/incompleteness/representability-in-q/beta-function.tex:174-181",
+      "discourse_role": "definability exercise and close",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "FUNCTION.PRIMITIVE_RECURSION",
+        "FUNCTION.REMAINDER",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Ask the reader to define order, divisibility, and remainder without primitive recursion from the allowed stock, then close the document.",
+      "segments": [
+        {
+          "segment_id": "OLP0292-U12-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0292.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "174-181",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{prob}\r\n  Show that the relations $x < y$, $x \\mid y$, and the\r\n  function~$\\fn{rem}(x,y)$ can be defined without primitive recursion.\r\n  You may use $0$, successor, plus, times, $\\Char{=}$, projections,\r\n  and bounded minimization and quantification.\r\n\\end{prob}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 174,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "  Show that the relations $x < y$, $x \\mid y$, and the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  function~$\\fn{rem}(x,y)$ can be defined without primitive recursion."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "Char"
+                ]
+              },
+              "literal": "  You may use $0$, successor, plus, times, $\\Char{=}$, projections,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0292.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 181,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 175,
+                "delimiter": "inline"
+              },
+              "literal": "$x < y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 175,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{rem}(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0292.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Char{=}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 12 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-181",
+    "formula_replay": "110 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "119 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

@@ -1,0 +1,336 @@
+OLP-0683
+
+1. G3c isbat-izlew·kanıt-arama algoritm-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. G3c isbat-izlew·kanıt-arama algoritm-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. G3c isbat-izlew·kanıt-arama algoritm-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. G3c isbat-izlew·kanıt-arama algoritm-i manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. G3c isbat-izlew·kanıt-arama algoritm-i bölim-i aç-il-ir.
+
+6. G3c iç-in bir däqiq·aniq isbat-izlew·kanıt-arama algoritm-i ber-il-ir. En etkin variant bol-ma-sa da doğru: başlangıç sekvent ispat-lan-a-bil-se sonlu mərhələ-da toqta-ip ispat-ni tap-ir. Yanılmas·şaşmas da bol-ir: ispat tap-ma-dan toqta-sa ya heç toqta-ma-sa, başlangıç sekvent baştan geçerli emes.
+
+6.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+6.F2 ⁦$\Gamma
+\Sequent \Delta$⁩
+
+7. Algoritm adil bol-mak kerek: başlangıç sekvent-te ya arama sırasında yaral-ğan sekvent-teki her bileşik formula, qaysı tərəf-te tur-sa uyğun qayda ters qollanıp baş formula olaraq azaltıl-ir ve kvantor hal-lar-i-da gerektiği qadar tekrar işlen-ir. Heç formula sonsuz ertelen-me-ir.
+
+7.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+8. Arama mərhələ-lar men iş-et-ir. Her mərhələ netije-si indeksli sekvent-lar-dan turğan bir daraht·ağaç bol-ir. Sonrakı mərhələ-da aksioma bol-ma-ğan her en üst sekvent iç-in bir seçili bileşik formula uyğun ters qayda men azaltıl-ip bir ya eki yeni öncül sekvent qosıl-ir.
+
+9. Sıfırıncı mərhələ başlangıç sekvent-ni al-ir. Adillik iç-in sol-dan sağ-ga hər ayrı formula uçraş-i-na ayrı natural san indeks ber-il-ip üst-belgi kimi yazıl-ir. Bir sekvent-tegi en böyük üst-belgi onun maksimum indeks-i bol-ir; yeni formula-lar sonrakı boş indeks-lar-ni al-ir ve eski işlen-ecek formula yenilen-gen indeks men saqla-n-a-bil-ir.
+
+9.F1 ⁦$0$⁩
+
+9.F2 ⁦$\Gamma \Sequent \Delta$⁩
+
+9.F3 ⁦$\Gamma$⁩
+
+9.F4 ⁦$\Delta$⁩
+
+9.F5 ⁦$!A, !B \Sequent !C$⁩
+
+9.F6 ⁦$0$⁩
+
+9.F7 ⁦$!A^1, !B^2 \Sequent !C^3$⁩
+
+9.F8 ⁦$n$⁩
+
+9.F9 ⁦$3$⁩
+
+10. Kvantor azaltıw-i iç-in sabit·turaqlı sırası ve term·atama sırası önceden sabitlen-ir. Term-lar sayılabilir sabit-lar ve başlangıç sekvent-tegi funksiya belgi-lar-i-dan qurıl-ir. Her indeksli sekvent-ge onda uçraş-ğan sabit-lar toplami bağlan-ir; sıfır mərhələ-da hiç sabit yoq bolsa ilk sabit tek üzv olaraq alın-ir. Böylece taze sabit ve növbəti qollanılma-ğan term deterministik seç-il-ir.
+
+10.F1 ⁦$\lexists[x][!A(x)]$⁩
+
+10.F2 ⁦$\lforall[x][!A(x)]$⁩
+
+10.F3 ⁦$\Obj c_0$⁩
+
+10.F4 ⁦$\Obj c_1$⁩
+
+10.F5 ⁦$\Obj c_2$⁩
+
+10.F6 ⁦$\Gamma$⁩
+
+10.F7 ⁦$\Delta$⁩
+
+10.F8 ⁦$\Gamma \Sequent \Delta$⁩
+
+10.F9 ⁦$0$⁩
+
+10.F10 ⁦$\{\Obj c_0\}$⁩
+
+11. Mərhələ sonunda indeksli sekvent daraht-i ve her sekvent-ge bağlı sabit toplami hazır bolsa, növbəti mərhələ her en üst sekvent-ni ayrı iş-et-ir. Aksioma, atom dead-end ya bileşik formula hal-i aşağıdağı sıraya göre tekser-il-ir; qollanılacaq yeni öncül-lar eyni anda daraht-ga qosıl-ir.
+
+11.F1 ⁦$n$⁩
+
+11.F2 ⁦$n+1$⁩
+
+12. En üst sekvent-te bir formula hem sol, hem sağ tərəf-te uçraş-sa ya yalğanlıq sol tərəf-te bulun-sa, usı dügün G3c aksioma-sı bol-ir. Ona hiç yeni öncül qosıl-ma-ir; usı dal tamamlan-ğan sayıl-ir ve başka açıq en üst sekvent-lar işlenmeye davam-et-ir.
+
+12.F1 ⁦$!A$⁩
+
+12.F2 ⁦$\lfalse$⁩
+
+13. En üst sekvent aksioma emes ve içinde hech bileşik formula yoq bolsa, barça formula-lar atom bol-ir ama heç kimlik ya sol-yalğanlıq kapanıs-i yoq. Algoritm dərhal başarısız abort qil-ir; bu atom sekvent iç-in G3c ispat·delil-i bulun-ma-ir ve failure dal qurılım-i-na başlanğıç ber-ir.
+
+13.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+14. Aksioma emes sekvent-te bileşik formula bar bolsa, en kiçik indeksli olanı seç-il-ir; bu seçim adillik-ni təmin-et-ir. Seçili formula sol ya sağ tərəf-te tur-ir. Sekvent-nın o anğı maksimum indeks-i ve ona bağlı sabit·turaqlı toplami kayd-et-il-ir; yeni öncül indeks-lar-i usı bilgiler-den qurıl-ir.
+
+14.F1 ⁦$!A$⁩
+
+14.F2 ⁦$i$⁩
+
+14.F3 ⁦$!A^i, \Pi
+\Sequent \Lambda$⁩
+
+14.F4 ⁦$\Pi \Sequent \Lambda, !A^i$⁩
+
+14.F5 ⁦$k$⁩
+
+14.F6 ⁦$C$⁩
+
+15. Seçili formula azaltıl-ir: onun negizgi bağlağıç ya kvantor-i ve sekvent-te sol ya sağ tərəf-te tur-ma-sı bir-tek G3c netije-ereje·çıqarım-qaydası-ni belgile-ir. Qayda ters qollanıp netije sekvent-ten ispat-lanma-sı yeterli bir ya eki öncül sekvent yaral-ir.
+
+15.F1 ⁦$!A^i$⁩
+
+15.F2 ⁦$!A$⁩
+
+15.F3 ⁦$!A^i$⁩
+
+16. Bağlam formula sol tərəf-te bolsa, sol bağlam qayda-sı ters qollanıp iki bileşen aynı yeni öncül-nın sol tərəf-i-ne qosıl-ir. Bağlam sağ tərəf-te bolsa, sağ bağlam qayda-sı ters qollanıp biri birinci, biri ekinci öncül-nın sağ tərəf-i-ne qoyıl-ir. Yeni bileşen-lar taze indeks al-ir; bağlı sabit toplami değiş-me-ir.
+
+16.F1 ⁦$!A \ident !B \land !C$⁩
+
+16.F2 ⁦$(!B \land !C)^i, \Pi \Sequent \Lambda$⁩
+
+16.F3 ⁦\[
+  \Axiom$!B^k, !C^{k+1}, \Pi \fCenter \Lambda$
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$(!B \land !C)^i, \Pi \fCenter \Lambda$
+  \DisplayProof
+  \]⁩
+
+16.F4 ⁦$!B^k, !C^{k+1}, \Pi \fCenter \Lambda$⁩
+
+16.F5 ⁦$(!B \land !C)^i, \Pi \fCenter \Lambda$⁩
+
+16.F6 ⁦$C$⁩
+
+16.F7 ⁦$!A \ident !B \land !C$⁩
+
+16.F8 ⁦$\Pi \Sequent \Lambda, (!B \land !C)^i$⁩
+
+16.F9 ⁦\[
+  \Axiom$\Pi \fCenter \Lambda, !B^k$
+  \Axiom$\Pi \fCenter \Lambda, !C^k$
+  \RightLabel{\RightR{\land}}
+  \BinaryInf$\Pi \fCenter \Lambda, (!B \land !C)^i$
+  \DisplayProof
+  \]⁩
+
+16.F10 ⁦$\Pi \fCenter \Lambda, !B^k$⁩
+
+16.F11 ⁦$\Pi \fCenter \Lambda, !C^k$⁩
+
+16.F12 ⁦$\Pi \fCenter \Lambda, (!B \land !C)^i$⁩
+
+16.F13 ⁦$C$⁩
+
+17. Terslew, ayırıw ve şartlı bağlağıç-lar iç-in de sol ya sağ taraf uyğun G3c qayda-sı ters qollan-ir. Dallan-ğan qayda-lar eki öncül, dallan-ma-ğan-lar bir öncül ber-ir; bileşen-lar taze indeks al-ir, qalan kontekst ve sabit toplami saqla-il-ir. Bu şema-lar alıştırma olaraq tamamlan-ir.
+
+17.F1 ⁦$!A \ident \lnot !B$⁩
+
+17.F2 ⁦$!A \ident !B \lor !C$⁩
+
+17.F3 ⁦$!A \ident !B \lif !C$⁩
+
+18. Varlıqsallıq formula sol-da bolsa, sol qayda taze·jaña·yeni sabit örnek-i men bir öncül ber-ir ve usı sabit bağlı toplam-ga qosıl-ir. Varlıqsallıq sağ-da bolsa, sabit toplam-i-dan qurıl-ğan, bu formula iç-in avval qollanıl-ma-ğan ilk term örnek-i seç-il-ir; barça term-lar bit-se ilk term yeniden qollan-ir. Formula yeni indeks men qal-ir ki adillik tekrar azaltıw-ni təmin-et-sin. Barçalıq hal-lar-i dual qurıl-ir.
+
+18.F1 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+18.F2 ⁦$\lexists[x][!B(x)]^i, \Pi \Sequent \Lambda$⁩
+
+18.F3 ⁦\[
+  \Axiom$!B(c)^k, \Pi \fCenter \Lambda$
+  \RightLabel{\LeftR{\lexists}}
+  \UnaryInf$\lexists[x][!B(x)]^i, \Pi \fCenter \Lambda$
+  \DisplayProof
+  \]⁩
+
+18.F4 ⁦$!B(c)^k, \Pi \fCenter \Lambda$⁩
+
+18.F5 ⁦$\lexists[x][!B(x)]^i, \Pi \fCenter \Lambda$⁩
+
+18.F6 ⁦$c$⁩
+
+18.F7 ⁦$C$⁩
+
+18.F8 ⁦$C \cup \{c\}$⁩
+
+18.F9 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+18.F10 ⁦$\Pi \Sequent \Lambda, \lexists[x][!B(x)]$⁩
+
+18.F11 ⁦\[
+  \Axiom$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^k, !B(t)^{k+1}$
+  \RightLabel{\LeftR{\lexists}}
+  \UnaryInf$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^i$
+  \DisplayProof
+  \]⁩
+
+18.F12 ⁦$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^k, !B(t)^{k+1}$⁩
+
+18.F13 ⁦$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^i$⁩
+
+18.F14 ⁦$t$⁩
+
+18.F15 ⁦$C$⁩
+
+18.F16 ⁦$\lexists[x][!B(x)]$⁩
+
+18.F17 ⁦$\Obj c_0$⁩
+
+18.F18 ⁦$C$⁩
+
+18.F19 ⁦$!A \ident \lforall[x][!B(x)]$⁩
+
+19. Bir mərhələ-da heç en üst sekvent-ge yeni öncül qosıl-ma-sa arama başarı men toqta-ir. İndeks-lar silin-gende daraht başlangıç sekvent-nın G3c ispat-i bol-ir: barça yapraq-lar kimlik ya sol-yalğanlıq aksioma-sı, her iç dügün doğru G3c qadam-i. Sabit toplami her sekvent-te uçraş-ğan sabit-lar-ni içer-gen iç-in taze sabit qollan-ğan sol varlıqsallıq ve sağ barçalıq qadam-lar-i tazelik-şartı·öz-koşul-ni saqla-ir.
+
+19.F1 ⁦$n+1$⁩
+
+19.F2 ⁦$\Gamma \Sequent \Delta$⁩
+
+19.F3 ⁦$n+1$⁩
+
+19.F4 ⁦$!A, \Pi \Sequent \Lambda, !A$⁩
+
+19.F5 ⁦$\lfalse, \Pi
+\Sequent \Lambda$⁩
+
+19.F6 ⁦$C$⁩
+
+19.F7 ⁦$c$⁩
+
+19.F8 ⁦$C$⁩
+
+19.F9 ⁦$c$⁩
+
+20. G3c arama algoritm-i doğru: eger yeni sekvent qosıl-ma-ğan bir mərhələ-da başarı men toqta-sa, mərhələ daraht-i-nın indeks-lar-i silin-ip başlangıç sekvent-ge barğan sonlu G3c ispat·delil-i alın-ir. Aksioma yapraq-lar, qayda yön-i ve kvantor tazelik şart-lar-i barça tekseril-gen bol-ir.
+
+20.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+21. G3c isbat-izlew·kanıt-arama algoritm-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma
+\Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$0$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$!A, !B \Sequent !C$⁩
+⁦$0$⁩
+⁦$!A^1, !B^2 \Sequent !C^3$⁩
+⁦$n$⁩
+⁦$3$⁩
+⁦$\lexists[x][!A(x)]$⁩
+⁦$\lforall[x][!A(x)]$⁩
+⁦$\Obj c_0$⁩
+⁦$\Obj c_1$⁩
+⁦$\Obj c_2$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$0$⁩
+⁦$\{\Obj c_0\}$⁩
+⁦$n$⁩
+⁦$n+1$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!A$⁩
+⁦$i$⁩
+⁦$!A^i, \Pi
+\Sequent \Lambda$⁩
+⁦$\Pi \Sequent \Lambda, !A^i$⁩
+⁦$k$⁩
+⁦$C$⁩
+⁦$!A^i$⁩
+⁦$!A$⁩
+⁦$!A^i$⁩
+⁦$!A \ident !B \land !C$⁩
+⁦$(!B \land !C)^i, \Pi \Sequent \Lambda$⁩
+⁦\[
+  \Axiom$!B^k, !C^{k+1}, \Pi \fCenter \Lambda$
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$(!B \land !C)^i, \Pi \fCenter \Lambda$
+  \DisplayProof
+  \]⁩
+⁦$!B^k, !C^{k+1}, \Pi \fCenter \Lambda$⁩
+⁦$(!B \land !C)^i, \Pi \fCenter \Lambda$⁩
+⁦$C$⁩
+⁦$!A \ident !B \land !C$⁩
+⁦$\Pi \Sequent \Lambda, (!B \land !C)^i$⁩
+⁦\[
+  \Axiom$\Pi \fCenter \Lambda, !B^k$
+  \Axiom$\Pi \fCenter \Lambda, !C^k$
+  \RightLabel{\RightR{\land}}
+  \BinaryInf$\Pi \fCenter \Lambda, (!B \land !C)^i$
+  \DisplayProof
+  \]⁩
+⁦$\Pi \fCenter \Lambda, !B^k$⁩
+⁦$\Pi \fCenter \Lambda, !C^k$⁩
+⁦$\Pi \fCenter \Lambda, (!B \land !C)^i$⁩
+⁦$C$⁩
+⁦$!A \ident \lnot !B$⁩
+⁦$!A \ident !B \lor !C$⁩
+⁦$!A \ident !B \lif !C$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]^i, \Pi \Sequent \Lambda$⁩
+⁦\[
+  \Axiom$!B(c)^k, \Pi \fCenter \Lambda$
+  \RightLabel{\LeftR{\lexists}}
+  \UnaryInf$\lexists[x][!B(x)]^i, \Pi \fCenter \Lambda$
+  \DisplayProof
+  \]⁩
+⁦$!B(c)^k, \Pi \fCenter \Lambda$⁩
+⁦$\lexists[x][!B(x)]^i, \Pi \fCenter \Lambda$⁩
+⁦$c$⁩
+⁦$C$⁩
+⁦$C \cup \{c\}$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$\Pi \Sequent \Lambda, \lexists[x][!B(x)]$⁩
+⁦\[
+  \Axiom$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^k, !B(t)^{k+1}$
+  \RightLabel{\LeftR{\lexists}}
+  \UnaryInf$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^i$
+  \DisplayProof
+  \]⁩
+⁦$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^k, !B(t)^{k+1}$⁩
+⁦$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^i$⁩
+⁦$t$⁩
+⁦$C$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Obj c_0$⁩
+⁦$C$⁩
+⁦$!A \ident \lforall[x][!B(x)]$⁩
+⁦$n+1$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$n+1$⁩
+⁦$!A, \Pi \Sequent \Lambda, !A$⁩
+⁦$\lfalse, \Pi
+\Sequent \Lambda$⁩
+⁦$C$⁩
+⁦$c$⁩
+⁦$C$⁩
+⁦$c$⁩
+⁦$\Gamma \Sequent \Delta$⁩

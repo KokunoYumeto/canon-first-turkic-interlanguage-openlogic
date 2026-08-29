@@ -1,0 +1,128 @@
+Bölim: Funksiya esas-lar-ı
+
+1. Funksiya ne?
+Funksiya — berilgen giriş toplam-ı-nıñ her elemen-t-in berilgen bir çıqış toplam-ı-da bir däqiq elemen-t-ge jiber-gen eşleme. Mısal olaraq, 1 qoş-uw her ⁦$n$⁩ san-ın ⁦$n+1$⁩ san-ı-na jiber-er. Qoş-uw ve köbey-tiw iki san alıp üçünci san qaytar-gan funksiya-lar-dır. Giriş bir elemen-t emes, bir cüt, üç-lü ya da başqa tuple da ola bil-er. Abstrakt funksiya «qara qutu» retinde qaral-ar: çıqış-ı qanday hesablan-gan-ı emes, qaysı giriş-ge qaysı çıqış bağlan-gan-ı esas.
+
+2. Ta'rif
+Funksiya ⁦$f \colon A \to B$⁩, ⁦$A$⁩ toplam-ı-nıñ her elemen-t-in ⁦$B$⁩ toplam-ı-nıñ bir elemen-t-i-ne eşle-er. ⁦$A$⁩ — domen (giriş sahası), ⁦$B$⁩ — kodomen (çıqış sahası). ⁦$A$⁩-nıñ elemen-t-lar-ı giriş ya da argument; ⁦$x$⁩ argument-i-ne bağlan-gan ⁦$B$⁩ elemen-t-i ⁦$f$⁩-niñ ⁦$x$⁩-deki qiymet-i-dir ve ⁦$f(x)$⁩ yazıl-ar. Görüntü toplam-ı ⁦$\ran{f}$⁩, gerçekten alın-gan qiymet-lar-dan ibaret kodomen alt-toplam-ı-dır:
+⁦$\ran{f} = \Setabs{f(x)}{x \in A}$⁩.
+
+3. Diagram
+Funksiya diagram-ı-da sol ellips domen-ni, sağ ellips kodomen-ni göster-er. Her argument-den ona uyğun qiymet-ge bir oq bar-ar. Diagram kaynağı: ⁦\olasset{assets/diagrams/function.tikz}⁩.
+
+4. Köbey-tiw mısal-ı
+Köbey-tiw natural san cüt-ler-in natural san-lar-ga eşle-er. Domen ⁦$\Nat \times \Nat$⁩, kodomen ⁦$\Nat$⁩ ve görüntü toplam-ı da ⁦$\Nat$⁩-dır; çünki her ⁦$n \in \Nat$⁩ üçün ⁦$n = n \times 1$⁩.
+
+5. Funksiya ve funksiya emes qatnas
+Köbey-tiw funksiya-dır: her natural san cüt-i-ne tek bir hasil bağlan-ar, ⁦$\times \colon \Nat^2 \to \Nat$⁩. Amma natural ⁦$n$⁩ san-ın ⁦$x^2=n$⁩ şart-ın öde-gen her real ⁦$x$⁩-e bağla-w funksiya emes; her pozitif ⁦$n$⁩ üçün iki kök bar: ⁦$\sqrt{n}$⁩ ve ⁦$-\sqrt{n}$⁩. Yalñız pozitif kök seçil-se, ⁦$\sqrt{\phantom{X}} \colon \Nat \to \Real$⁩ funksiya-sı alın-ar.
+
+6. Gündelik mısal-lar
+Bir sınıf-da her student-ni final qiymet-i-ne bağla-w funksiya-dır: bir student aynı sınıf-da iki ayrı final qiymet al-mas. Student-ni ata-ana-lar-ı-na bağla-w ise funksiya emes; student-niñ sıfır, iki ya da daha çox ata-ana-sı ola bil-er.
+
+7. Funksiya-nı qanday belgilä-w mumkin?
+Her mümkün argument üçün tek bir qiymet däqiq beril-meli. Bunu formula ber-ip, hesabla-w usul-ın tasvirle-ip, ya da bütün argument-qiymet cüt-ler-in tablo-da tiz-ip yap-maq mümkün. Usul ne ol-sa da, her argument däqiq bir hal-da ve yalnız bir qiymet al-malı.
+
+8. Ardıl funksiya
+⁦$f \colon \Nat \to \Nat$⁩ ve ⁦$f(x)=x+1$⁩ bol-sın. Bu funksiya ⁦$x$⁩-ni ardıl-ı ⁦$x+1$⁩-ge jiber-er. Kodomen ⁦$\Nat$⁩, amma görüntü toplam-ı bütün ⁦$\Nat$⁩ emes: ⁦$0$⁩ heç bir natural san-nıñ ardıl-ı emes. Görüntü toplam-ı pozitif tam san-lar, ⁦$\Int^{+}$⁩.
+
+9. Başqa ta'rif, aynı funksiya
+⁦$g \colon \Nat \to \Nat$⁩ ve ⁦$g(x)=x+2-1$⁩ bol-sın. Demek, ⁦$g(x)=x+1$⁩. Kaynak izah cümle-si argument-ni bir yerde ⁦$n$⁩, sonra ⁦$x$⁩ yaz-ar; bu draft aynı argument üçün ⁦$x$⁩-ni tutarlı qullan-ar.
+
+10. Funksiya ekstensiyallik-i
+⁦$f$⁩ ve ⁦$g$⁩ ayrı denklemler bilen ta'riflen-se de, her natural giriş-de aynı qiymet-ni ber-er:
+⁦$f(n)=n+1=n+2-1=g(n)$⁩.
+Aynı domen ve kodomen-li iki funksiya nöqtävi olaraq uyğun kel-se, olar aynı funksiya-dır:
+⁦\[
+  \text{if }\forall x\, f(x)=g(x)\text{, then }f=g
+\]⁩
+
+11. Hal-lar boýunça ta'rif
+⁦$h \colon \Nat \to \Nat$⁩ bu şekilde beril-sin:
+⁦\[
+h(x)=
+\begin{cases}
+  \frac{x}{2} & \text{if $x$ is even} \\
+  \frac{x+1}{2} & \text{if $x$ is odd.}
+\end{cases}
+\]⁩
+Her natural san ya cüt, ya tek bolğan-ı üçün çıqış daima natural-dır. Hal-lar boýunça ta'rif-de her mümkün giriş däqiq bir hal-ga düş-meli: hal-lar tam ve qarşılıqlı istisna ol-malı. Bunu bazen ayrıca isbat etmek gerek.
+
+Tam formula qayta-yazım:
+⁦$1$⁩
+⁦$n$⁩
+⁦$n+1$⁩
+⁦$f \colon A \to B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$f$⁩
+⁦$B$⁩
+⁦$f$⁩
+⁦$A$⁩
+⁦$f$⁩
+⁦$B$⁩
+⁦$x$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$f(x)$⁩
+⁦$\ran{f}$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$\ran{f} =
+\Setabs{f(x)}{x \in A}$⁩
+⁦$\Nat \times \Nat$⁩
+⁦$\Nat$⁩
+⁦$\Nat$⁩
+⁦$n \in \Nat$⁩
+⁦$n \times 1$⁩
+⁦$\times \colon \Nat^2 \to
+\Nat$⁩
+⁦$n$⁩
+⁦$x$⁩
+⁦$x^2 = n$⁩
+⁦$n$⁩
+⁦$\sqrt{n}$⁩
+⁦$-\sqrt{n}$⁩
+⁦$\sqrt{\phantom{X}} \colon
+\Nat \to \Real$⁩
+⁦$f \colon \Nat \to \Nat$⁩
+⁦$f(x) = x+1$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$f$⁩
+⁦$x+1$⁩
+⁦$\Nat$⁩
+⁦$f$⁩
+⁦$0$⁩
+⁦$f$⁩
+⁦$\Int^{+}$⁩
+⁦$g \colon \Nat \to \Nat$⁩
+⁦$g(x) = x+2-1$⁩
+⁦$g$⁩
+⁦$n$⁩
+⁦$g$⁩
+⁦$x$⁩
+⁦$x+1$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$n$⁩
+⁦$f(n) = n+1 = n+2-1 =
+g(n)$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦\[
+  \text{if }\forall x\, f(x) = g(x)\text{, then }f = g
+\]⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$h \colon \Nat \to \Nat$⁩
+⁦\[
+h(x) =
+\begin{cases}
+  \frac{x}{2} & \text{if $x$ is even} \\
+  \frac{x+1}{2} & \text{if $x$ is odd.}
+\end{cases}
+\]⁩
+⁦$x$⁩
+⁦$x$⁩

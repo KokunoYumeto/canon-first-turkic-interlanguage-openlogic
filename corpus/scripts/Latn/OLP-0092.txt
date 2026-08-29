@@ -1,0 +1,115 @@
+Bölim: Türetile-bilirlik ve tutarlıq
+
+1. Ortaq FOL/PL kimlik-i ve tamamlıq maqsad-ı
+Bu ortaq bölim-də ⁦\iftag{FOL}⁩ qol-u etkin ise dəqiq ⁦\olfileid{fol}{ntd}{prv}⁩, deyil-se dəqiq ⁦\olfileid{pl}{ntd}{prv}⁩ sənəd kimlik-i seçil-er. Başlıq türetile-bilirlik ve tutarlıq haqqındadır. İndi təbii türetim-niñ türetile-bilirlik ilişki-si üçün bir sıra xüsusiyyət qurul-ar. Bunlar öz başı-na maraqlı-dır ve hər biri sonra-kı tamamlıq teorem-i-niñ isbat-ı-da işlən-er. Qaynaq başqa mətn, bağ, alıntı yaki varlıq çağır-mas; tək qol yalnız ⁦FOL⁩/⁦PL⁩ sənəd kimlik-i-ni ayır-ar.
+
+2. Türetil-en cümle-ni tutarsızlıq türetim-i-ne qoymaq
+⁦\ollabel{prop:provability-contr}⁩ önerme-si belə-dir: eger ⁦$\Gamma \Proves !A$⁩ ve ⁦$\Gamma \cup \{!A\}$⁩ tutarsız ise, onda ⁦$\Gamma$⁩ tutarsız-dır.
+İsbat-da ⁦$\delta_1$⁩, ⁦$\Gamma$⁩-dan ⁦$!A$⁩-nı türet-en ağaç; ⁦$\delta_2$⁩ ise ⁦$\Gamma \cup \{!A\}$⁩-dan ⁦$\lfalse$⁩ türet-en ağaç olsun. Əvvəl ⁦$\Gamma, \Discharge{!A}{1}$⁩ açıq fərz-lär-i altında ⁦$\delta_2$⁩ men ⁦$\lfalse$⁩ alın-ar. ⁦\DischargeRule{\Intro{\lnot}}{1}⁩ işaret-li ⁦$!A$⁩ fərz-i-ni boşalt-ip ⁦$\lnot !A$⁩ ber-er. Ayrı qol-da ⁦$\Gamma$⁩-dan ⁦$\delta_1$⁩ men ⁦$!A$⁩ alın-ar. Son ⁦\Elim{\lnot}⁩ addım-ı ⁦$\lnot !A$⁩ ve ⁦$!A$⁩-dan ⁦$\lfalse$⁩ çıxar-ar. Yeni türetim-də ⁦$!A$⁩ boşaltıl-dığı üçün bütün boşaltıl-mağan fərz-lär ⁦$\Gamma$⁩ içində-dir; demek ⁦$\Gamma$⁩ tutarsız-dır. Bu tam türetim ⁦OLP0092-P01⁩ içində-ki isbatlan-an nəticə-lär-dən biri olaraq qal-ar.
+
+3. İsbatlana-bilirlik ile inkar uzantı-sı-nıñ tutarsızlığı
+⁦\ollabel{prop:prov-incons}⁩ önerme-si eki yön-lü-dür: ⁦$\Gamma \Proves !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsız-dır.
+Birinci yön. ⁦$\delta_0$⁩, boşaltıl-mağan ⁦$\Gamma$⁩ fərz-lär-i-nden ⁦$!A$⁩ türet-sin. Uzantı-da-ki ⁦$\lnot !A$⁩ fərz-i ve ⁦$\delta_0$⁩-ın ⁦$!A$⁩ nəticə-si ⁦\Elim{\lnot}⁩ men birleştir-il-ip ⁦$\lfalse$⁩ al-ar. Buna görə ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsız-dır.
+Ters yön. Uzantı tutarsız ise, ⁦$\delta_1$⁩ boşaltıl-mağan ⁦$\Gamma \cup \{\lnot !A\}$⁩ fərz-lär-i-nden ⁦$\lfalse$⁩ türet-er. Ağaç ⁦$\Gamma, \Discharge{\lnot !A}{1}$⁩ altında bu ⁦$\lfalse$⁩-a ged-er; ⁦\DischargeRule{\FalseCl}{1}⁩ ⁦$\lnot !A$⁩ fərz-i-ni boşalt-ip ⁦$!A$⁩ al-ar. Açıq fərz-lär yalnız ⁦$\Gamma$⁩-da qaldığı üçün ⁦$\Gamma \Proves !A$⁩.
+Qaynaq işaretleme qüsur-ı gizlen-mes: dondurulmuş ağaç-da ⁦\RightLabel{\FalseCl}⁩ sətr-i-ni dərhal ⁦\DischargeRule{\FalseCl}{1}⁩ izlə-yər. İkinci komanda həm qa'de işaret-i-ni, həm boşaltma nömrə-si-ni özü ber-diyi üçün birinci işaret təkrar-dır. ⁦OLP0092-SRC-01⁩ altında qaynaq bayt-lar-ı dəyişme-den qal-ar; qeyd-də bağlan-an düzetiş yalnız artıq ⁦\RightLabel{\FalseCl}⁩ sətr-i-ni oxucu ağaç-ı-dan çıxar-ar. Türetim məna-sı dəyiş-mes. Buna görə ⁦OLP0092-P01⁩ dəqiq status-ı ⁦proved_after_one_ledgered_annotation_repair⁩ olaraq saqlan-ar. Türkçe-de təkrar-ıñ olmama-sı yalnız tanıq-dır, düzetiş səlahiyyət-i deyil.
+
+4. Çözül-me-gen dual tutarsızlıq çalışma-sı
+Məsələ aşağı-da-kı dual denklik-ni isbat et-məyi istəy-er: ⁦$\Gamma \Proves \lnot !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{!A\}$⁩ tutarsız-dır. Qaynaq yalnız məsələ mətni-ni ber-er; heç bir türetim, ipucu yaki cavab ber-mes. Buna görə ⁦OLP0092-P02⁩ status-ı ⁦exercise_unproved⁩ olaraq qal-ar. Bu taslaq U04-ü çöz-mes ve əvvəlki önerme-niñ yön-lər-i-ni gizlice dual isbat-a çevirmes.
+
+5. Açıq ziddiyet tutarsızlıq ber-er
+⁦\ollabel{prop:explicit-inc}⁩ önerme-si: eger ⁦$\Gamma \Proves !A$⁩ ve ⁦$\lnot !A \in \Gamma$⁩ ise, onda ⁦$\Gamma$⁩ tutarsız-dır. ⁦$\delta$⁩, ⁦$\Gamma$⁩-dan ⁦$!A$⁩ türet-en ağaç olsun. ⁦$\Gamma$⁩ içində olduğu bilin-en ⁦$\lnot !A$⁩ fərz-i bir qol-da, ⁦$\delta$⁩-nıñ ⁦$!A$⁩ nəticə-si o biri qol-da dur-ar. ⁦\Elim{\lnot}⁩ bunlar-dan ⁦$\lfalse$⁩ çıxar-ar. Bütün boşaltıl-mağan fərz-lär ⁦$\Gamma$⁩ içində olduğu üçün bu ağaç ⁦$\Gamma \Proves \lfalse$⁩ göstər-er; demek ⁦$\Gamma$⁩ tutarsız-dır. Bu önerme də ⁦OLP0092-P01⁩ içində tamam isbatlan-mış olaraq qal-ar.
+
+6. Eki qarşı uzantı tutarsız ise temel toplam tutarsız-dır
+⁦\ollabel{prop:provability-exhaustive}⁩ önerme-si belə-dir: hem ⁦$\Gamma \cup \{!A\}$⁩, hem ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsız ise, onda ⁦$\Gamma$⁩ tutarsız-dır.
+⁦$\delta_1$⁩, ⁦$\Gamma \cup \{ !A \}$⁩-dan; ⁦$\delta_2$⁩ ise ⁦$\Gamma \cup \{ \lnot !A \}$⁩-dan ⁦$\lfalse$⁩ türet-sin. Birinci ağaç qol-ı ⁦$\Gamma, \Discharge{\lnot !A}{2}$⁩ altında ⁦$\delta_2$⁩ men ⁦$\lfalse$⁩ al-ar ve ⁦\DischargeRule{\Intro{\lnot}}{2}⁩ men ⁦$\lnot \lnot !A$⁩ çıxar-ar. Ekinci qol ⁦$\Gamma, \Discharge{!A}{1}$⁩ altında ⁦$\delta_1$⁩ men ⁦$\lfalse$⁩ al-ar ve ⁦\DischargeRule{\Intro{\lnot}}{1}⁩ men ⁦$\lnot !A$⁩ çıxar-ar. Son ⁦\Elim{\lnot}⁩ addım-ı ⁦$\lnot \lnot !A$⁩ ve ⁦$\lnot !A$⁩-dan ⁦$\lfalse$⁩ ber-er. Hem ⁦$!A$⁩, hem ⁦$\lnot !A$⁩ işaret-li fərz-lär-i boşaltıl-dığı üçün yalnız ⁦$\Gamma$⁩ fərz-lär-i açıq qal-ar. Beləce ⁦$\Gamma$⁩ tutarsız-dır. Bu dördüncü tamam nəticə də ⁦OLP0092-P01⁩ altında ⁦proved_after_one_ledgered_annotation_repair⁩ qal-ar; işaretleme düzetiş-i bu ağaç-a aid deyil.
+
+7. Sənəd son-ı
+Türetile-bilirlik ve tutarlıq bölim-i dört isbatlan-mış önerme ve bir çözül-me-gen çalışma-dan sonra bit-er. Qaynaq sənəd-i dəqiq ⁦\end{document}⁩ işaret-i men bağla-yar. Bu son vahid yeni önerme, isbat yaki çözüm əlavə et-mes ve başqa mətn, bağ yaki varlıq çağır-mas.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\delta_2$⁩
+⁦$\Gamma, \Discharge{!A}{1}$⁩
+⁦$\delta_2$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\delta_0$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\lnot !A$⁩
+⁦$\Gamma$⁩
+⁦$\delta_0$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\FalseCl$⁩
+⁦$\Gamma, \Discharge{\lnot !A}{1}$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves \lnot !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Elim{\lnot}$⁩
+⁦$\lnot !A$⁩
+⁦$\Gamma$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves \lfalse$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma$⁩
+⁦$\delta_1$⁩
+⁦$\delta_2$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{ !A \}$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma \cup \{ \lnot !A
+  \}$⁩
+⁦$\Gamma, \Discharge{\lnot !A}{2}$⁩
+⁦$\delta_2$⁩
+⁦$\lfalse$⁩
+⁦$\lnot \lnot !A$⁩
+⁦$\Gamma, \Discharge{!A}{1}$⁩
+⁦$\delta_1$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$\lfalse$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩

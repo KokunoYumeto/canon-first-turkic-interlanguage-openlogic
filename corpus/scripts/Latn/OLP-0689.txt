@@ -1,0 +1,257 @@
+OLP-0689
+
+1. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima bölim-i aç-il-ir.
+
+6. N2i tabiiy netijelew ispat-i-ni tN2i-ga çeviriw her sekvent-nın sağ formula-sı yanına usı alt-ispat-ni kodla-ğan term·atama yazıw-dan ibaret. Alınğan sekvent kontekst, şahid term ve netije formula-sı-ni daşıy-ir; term usı kontekst-te netije-ge şahid bol-ir. Hangi term qurıcı-sı-nın yazılacağı her qadam-da qarşı tN2i qayda-sı men bir-tek belgile-il-ir.
+
+6.F1 ⁦$\Gamma \Sequent M :
+!A$⁩
+
+6.F2 ⁦$M$⁩
+
+6.F3 ⁦$!A$⁩
+
+6.F4 ⁦$\Gamma$⁩
+
+7. Her N2i ispat·delil-i-na karşı eyni kontekst ve netije-ni taşıy-tın bir tN2i ispat-i bar bol-ir. End-sekvent-tegi ispat term·atama-sı original N2i ispat daraht-i ve onun faraz etiket-lar-i tarafından bir-tek belgile-il-ir; ek serbest seçim bulun-ma-ir.
+
+7.F1 ⁦$\delta$⁩
+
+7.F2 ⁦$\Gamma \Sequent !A$⁩
+
+7.F3 ⁦$\delta'$⁩
+
+7.F4 ⁦$\Gamma \Sequent N : !A$⁩
+
+7.F5 ⁦$N$⁩
+
+7.F6 ⁦$\delta$⁩
+
+8. Çevriw N2i ispat biiklik-i üstüne induksiya men qurıl-ir. Kimlik aksioma-sı-da şahid term sol kontekst-tegi eyni deyişken bol-ir. Son qadam bir qayda bolsa, induksiya her öncül iç-in tN2i alt-ispat ve term ber-ir; karşı tN2i qayda-sı usı term-lar-ni gerekli qurıcı, dağıtıcı ya bağlayıcı men birleştir-ip netije term-i-ni bir-tek üret-ir.
+
+8.F1 ⁦$\delta$⁩
+
+8.F2 ⁦$\delta$⁩
+
+8.F3 ⁦$x:!A \Sequent !A$⁩
+
+8.F4 ⁦$\delta'$⁩
+
+8.F5 ⁦$x:!A \Sequent
+x:!A$⁩
+
+8.F6 ⁦$\delta$⁩
+
+9. Ülgi ispat-ta aksioma term-lar-i kontekst deyişken-lar-i bol-ir. Bağlam-joq-etüw qadam-lar-i birinci ve ekinci proyeksiya term-lar-i-ni üret-ir; bağlam-kirgiziw bunlar-ni jübü term-i-de birleştir-ir. Son şartlı-kirgiziw faraz etiketi deyişken-i-ni lambda-abstraksiya men bağla-ir. Böylece end-term original ispat-nın qadam sıra-sı ve faraz bosatıw kapsam-i-ni tam kodla-ir.
+
+9.F1 ⁦$(!A \land !B)
+  \lif (!B \land !A)$⁩
+
+9.F2 ⁦\[
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[2]}
+  \UnaryInfC{$!B$}
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[1]}
+  \UnaryInfC{$!A$}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$!B \land !A$}
+  \DischargeRule{\Intro\lif}{x}
+  \UnaryInfC{$(!A \land !B) \lif (!B \land !A)$}
+  \DisplayProof
+  \]⁩
+
+9.F3 ⁦$\Discharge{!A\land !B}{x}$⁩
+
+9.F4 ⁦$!B$⁩
+
+9.F5 ⁦$\Discharge{!A\land !B}{x}$⁩
+
+9.F6 ⁦$!A$⁩
+
+9.F7 ⁦$!B \land !A$⁩
+
+9.F8 ⁦$(!A \land !B) \lif (!B \land !A)$⁩
+
+9.F9 ⁦\[
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter !B$
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+
+9.F10 ⁦$x : !A\land !B \fCenter !A\land !B$⁩
+
+9.F11 ⁦$x : !A\land !B \fCenter !B$⁩
+
+9.F12 ⁦$x : !A\land !B \fCenter !A\land !B$⁩
+
+9.F13 ⁦$x : !A\land !B \fCenter !A$⁩
+
+9.F14 ⁦$x : !A\land !B \fCenter !B \land !A$⁩
+
+9.F15 ⁦$\fCenter (!A \land !B) \lif (!B \land !A)$⁩
+
+9.F16 ⁦$x$⁩
+
+9.F17 ⁦$\Elim\land[i]$⁩
+
+9.F18 ⁦$\proj{2}{x}$⁩
+
+9.F19 ⁦$\proj{1}{x}$⁩
+
+9.F20 ⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+
+9.F21 ⁦$\lambd$⁩
+
+9.F22 ⁦$x$⁩
+
+9.F23 ⁦$x$⁩
+
+9.F24 ⁦$!A \land
+  !B$⁩
+
+9.F25 ⁦$\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$⁩
+
+9.F26 ⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+
+9.F27 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+9.F28 ⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+
+9.F29 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+9.F30 ⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+
+9.F31 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+
+9.F32 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩
+
+10. tabiiy çıqarım·qorıtım·türetim-dan ispat term·atama-ga tarjima manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Sequent M :
+!A$⁩
+⁦$M$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\delta$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$\delta'$⁩
+⁦$\Gamma \Sequent N : !A$⁩
+⁦$N$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$x:!A \Sequent !A$⁩
+⁦$\delta'$⁩
+⁦$x:!A \Sequent
+x:!A$⁩
+⁦$\delta$⁩
+⁦$(!A \land !B)
+  \lif (!B \land !A)$⁩
+⁦\[
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[2]}
+  \UnaryInfC{$!B$}
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[1]}
+  \UnaryInfC{$!A$}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$!B \land !A$}
+  \DischargeRule{\Intro\lif}{x}
+  \UnaryInfC{$(!A \land !B) \lif (!B \land !A)$}
+  \DisplayProof
+  \]⁩
+⁦$\Discharge{!A\land !B}{x}$⁩
+⁦$!B$⁩
+⁦$\Discharge{!A\land !B}{x}$⁩
+⁦$!A$⁩
+⁦$!B \land !A$⁩
+⁦$(!A \land !B) \lif (!B \land !A)$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter !B$
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter !A\land !B$⁩
+⁦$x : !A\land !B \fCenter !B$⁩
+⁦$x : !A\land !B \fCenter !A\land !B$⁩
+⁦$x : !A\land !B \fCenter !A$⁩
+⁦$x : !A\land !B \fCenter !B \land !A$⁩
+⁦$\fCenter (!A \land !B) \lif (!B \land !A)$⁩
+⁦$x$⁩
+⁦$\Elim\land[i]$⁩
+⁦$\proj{2}{x}$⁩
+⁦$\proj{1}{x}$⁩
+⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+⁦$\lambd$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$!A \land
+  !B$⁩
+⁦$\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩

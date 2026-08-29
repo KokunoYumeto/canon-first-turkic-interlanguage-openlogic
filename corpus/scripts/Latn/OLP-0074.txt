@@ -1,0 +1,96 @@
+Bölim: Sekvent türetim-lär-i
+
+1. Ortaq bölim kimligi ve induktiv quruluş
+Bu ortaq bölim exact FOL branch-i men eki file kimlik-i-ni saqla-yar:
+⁦\iftag{FOL}
+      {\olfileid{fol}{seq}{der}}
+      {\olfileid{pl}{seq}{der}}⁩
+⁦FOL⁩ aktiv bolsa ⁦fol/seq/der⁩, başqa halda ⁦pl/seq/der⁩ seçil-er. Eki lane-da da mövzu sekvent türetim-lär-i-dir. İlkin sekvent-lär ve çıqarım qa'de-lär-i beril-genden sonra LK türetim-lär-i induktiv qurul-ar: her türetim ya tek başına bir ilkin sekvent-dir, ya da bir yaki eki əvvəlki türetim-dən sonra gəl-en bir inference-dən ibaret-dir.
+
+2. Formal LK türetim ta'rif-i
+Bir ⁦$S$⁩ sekvent-i-niñ ⁦$\Log{LK}$⁩ türetim-i üç şart-i öde-yen sonlu sekvent ağaç-ı-dır. Birinci, ağaç-nıñ en üst sekvent-lär-i ilkin sekvent-lär-dir. İkinci, en aşağı sekvent ⁦$S$⁩-dir. Üçüncü, ağaç-ta-kı ⁦$S$⁩-dən başqa her sekvent doğru tətbiq edil-gen bir çıqarım qa'de-si-niñ premisa-sı-dır ve o qa'de-niñ sonucu doğrudan bu premisa-nıñ altında tur-ar. Buna görä ⁦$S$⁩, türetim-niñ son-sekvent-i-dir ve ⁦$\Log{LK}$⁩-da türetile-bil-en-dir. Bu üç şart sıralı ve birlik-te qorun-ar; heç biri yalnız informal ağaç görünüş-i men əvəz edil-mes.
+
+3. Sol zayıflat-uw qa'de-si-ni nümunäle-üw
+Her ilkin sekvent, mesela ⁦$!C \Sequent !C$⁩, öz başına bir türetim-dir. Sol zayıflat-uw sxema-sı ⁦$\LeftR{\Weakening}$⁩, ⁦$\Gamma \Sequent \Delta$⁩-dan ⁦$!A, \Gamma \Sequent \Delta$⁩-ga keç-er. Sxema ümumi-dir: ⁦$!A$⁩ ornı-na ixtiyari cümle qoy-ul-a bil-er.
+Premisa ⁦$!C \Sequent !C$⁩ men eşleş-sin deyə ⁦$\Gamma$⁩ ve ⁦$\Delta$⁩ bir-element-li ⁦$!C$⁩ sıra-lar-ı, ⁦$!A$⁩ ise ⁦$!D$⁩ seçil-er. Nəticə ⁦$!D, !C \Sequent !C$⁩-dir. Qaynaq-ta-kı iki-düyün-lü proof tree ⁦$!C \Sequent !C$⁩ ilkin sekvent-i-dən bu nəticə-ge tek ⁦$\LeftR{\Weakening}$⁩ addım-ı men çat-ar; bu tamam bir türetim-dir.
+
+4. Sol mübadilə ve paralel türetim branch-i
+Sol mübadilə qa'de-si ⁦$\LeftR{\Exchange}$⁩ sol taraf-da yan-yana eki cümle-niñ sıra-sı-nı dəyiş-er. Buna görə əvvəlki ⁦$!D, !C \Sequent !C$⁩ sonucu-dan ⁦$!C, !D \Sequent !C$⁩ alın-ar. Ümumi sxema ⁦$\Gamma, !A, !B, \Pi \Sequent \Delta$⁩-dan ⁦$\Gamma, !B, !A, \Pi \Sequent \Delta$⁩-ga keçir. Bu instansiya-da ⁦$\Gamma$⁩ ve ⁦$\Pi$⁩ boş, ⁦$\Delta$⁩ — ⁦$!C$⁩, ⁦$!A$⁩ — ⁦$!D$⁩, ⁦$!B$⁩ — ⁦$!C$⁩-dir.
+Buna paralel olaraq ilkin ⁦$!D \Sequent !D$⁩ sekvent-i-ne ⁦$\LeftR{\Weakening}$⁩ tətbiq edil-ip ⁦$!C, !D \Sequent !D$⁩ türetim-i alın-ar. Beləliklə iki ayrı branch-in son sekvent-lär-i ⁦$!C, !D \Sequent !C$⁩ ve ⁦$!C, !D \Sequent !D$⁩-dir.
+
+5. Branch-lär-ni sağ konjunksiya men birleştir-üw
+Sağ konjunksiya qa'de-si ⁦$\RightR{\land}$⁩ eki premisa al-ar: ⁦$\Gamma \Sequent \Delta, !A$⁩ ve ⁦$\Gamma \Sequent \Delta, !B$⁩. Onun sonucu ⁦$\Gamma \Sequent \Delta, !A \land !B$⁩-dir. Bu nümunä-də ⁦$\Gamma$⁩ — ⁦$!C, !D$⁩, ⁦$\Delta$⁩ boş, ⁦$!A$⁩ — ⁦$!C$⁩, ⁦$!B$⁩ — ⁦$!D$⁩.
+Sol branch ⁦$!C \Sequent !C$⁩-dən zayıflat-uw men ⁦$!D, !C \Sequent !C$⁩-ga, sonra mübadilə men ⁦$!C, !D \Sequent !C$⁩-ga çat-ar. Sağ branch ⁦$!D \Sequent !D$⁩-dən zayıflat-uw men ⁦$!C, !D \Sequent !D$⁩-ga çat-ar. ⁦$\RightR{\land}$⁩ bu iki son sekvent-i birleştir-ip ⁦$!C, !D \Sequent !C \land !D$⁩-ni ber-er. Qaynaq-ta-kı ağaç tam LK türetim-i-dir ve proof-disposition ⁦proved⁩ olaraq saqlan-ar.
+
+6. Konjunksiya premisa-lar-ı-nı ters sıra-da birleştir-üw
+Sağ konjunksiya-nıñ eki premisa-sı ters sıra-da qoy-ul-sa, sxema-da ⁦$!A$⁩ rol-ı-nı ⁦$!D$⁩, ⁦$!B$⁩ rol-ı-nı ⁦$!C$⁩ al-ar. Birinci branch ⁦$!D \Sequent !D$⁩-dən zayıflat-uw men ⁦$!C, !D \Sequent !D$⁩-ga çat-ar. İkinci branch ⁦$!C \Sequent !C$⁩-dən zayıflat-uw men ⁦$!D, !C \Sequent !C$⁩-ga, sonra mübadilə men ⁦$!C, !D \Sequent !C$⁩-ga çat-ar. ⁦$\RightR{\land}$⁩ onları bu sıra-da birleştir-ip ⁦$!C, !D \Sequent !D \land !C$⁩-ni ber-er.
+Bu da source tarafından tam türetim olaraq beril-er. Eki final ağaç yalnız sağ konjunksiya premisa-lar-ı-nıñ sıra-sı ve buna bağlı konjunkt sıra-sı men fərqlən-er; draft addım qos-may-dı yaki onları başqa teorem-ge genişlet-mes. Qaynaq sonda exact ⁦\end{document}⁩ bilen document-i yap-ar.
+
+Tam formula qayta-yazım:
+⁦$\Log{LK}$⁩
+⁦$\Log{LK}$⁩
+⁦$S$⁩
+⁦$S$⁩
+⁦$S$⁩
+⁦$S$⁩
+⁦$S$⁩
+⁦$\Log{LK}$⁩
+⁦$\Log{LK}$⁩
+⁦$!C \Sequent !C$⁩
+⁦$\LeftR{\Weakening}$⁩
+⁦$ \Gamma \fCenter \Delta $⁩
+⁦$ !A, \Gamma \fCenter \Delta$⁩
+⁦$!A$⁩
+⁦$!D$⁩
+⁦$!C \Sequent !C$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$!C$⁩
+⁦$!D, !C \Sequent !C$⁩
+⁦$ !C \fCenter !C $⁩
+⁦$ !D, !C \fCenter !C$⁩
+⁦$\LeftR{\Exchange}$⁩
+⁦$ !C \fCenter !C $⁩
+⁦$ !D, !C \fCenter !C$⁩
+⁦$ !C, !D \fCenter !C$⁩
+⁦$ \Gamma, !A, !B, \Pi \fCenter \Delta $⁩
+⁦$ \Gamma, !B, !A, \Pi \fCenter \Delta,$⁩
+⁦$\Gamma$⁩
+⁦$\Pi$⁩
+⁦$\Delta$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!D$⁩
+⁦$!C$⁩
+⁦$ !D \fCenter !D $⁩
+⁦$ !C, !D \fCenter !D$⁩
+⁦$\RightR{\land}$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩
+⁦$\Gamma$⁩
+⁦$!C, !D$⁩
+⁦$\Delta$⁩
+⁦$!A$⁩
+⁦$!C$⁩
+⁦$!B$⁩
+⁦$!D$⁩
+⁦$!C, !D \Sequent !C
+\land !D$⁩
+⁦$ !C \fCenter !C $⁩
+⁦$ !D, !C \fCenter !C$⁩
+⁦$ !C, !D \fCenter !C$⁩
+⁦$ !D \fCenter !D $⁩
+⁦$ !C, !D \fCenter !D$⁩
+⁦$ !C, !D \fCenter !C \land !D $⁩
+⁦$!A$⁩
+⁦$!D$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$ !D \fCenter !D $⁩
+⁦$ !C, !D \fCenter !D$⁩
+⁦$ !C \fCenter !C $⁩
+⁦$ !D, !C \fCenter !C$⁩
+⁦$ !C, !D \fCenter !C$⁩
+⁦$ !C, !D \fCenter !D \land !C $⁩

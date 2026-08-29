@@ -1,0 +1,79 @@
+Eynilikli birinci-dərəcə tableau-ları
+
+1. Eynilik qaydalarına giriş
+Bu bölim yalnız ⁦FOL⁩ üçündür ve ⁦\olfileid{fol}{tab}{ide}⁩ kimligini daşıyır. Eynilikli tableau-lar adi qaydalara əlavə çıxarım qaydaları tələb edir. Aşağıdakı şemalarda ⁦$t$⁩, ⁦$t_1$⁩ ve ⁦$t_2$⁩ yalnız qapalı terimlerdir; beləliklə yerinə-qoyma sərbəst dəyişən gətirmir.
+
+2. Refleksivlik ve işarəni qoruyan yerinə-qoyma
+Refleksivlik qaydası öncül olmadan ⁦$\sFmla{\True}{\eq[t][t]}$⁩ əlavə edir. Yerinə-qoyma üçün eyni budaqda həm ⁦$\sFmla{\True}{\eq[t_1][t_2]}$⁩, həm də işarəli ⁦$!A(t_1)$⁩ bulunmalıdır. Əgər ikinci öncül müsbətdirsə ⁦$\TRule{\True}{\eq}$⁩ müsbət ⁦$!A(t_2)$⁩, mənfidirsə ⁦$\TRule{\False}{\eq}$⁩ mənfi ⁦$!A(t_2)$⁩ çıxarır. Başqa tableau qaydalarından fərqli olaraq bu iki eynilik qaydası bir deyil, iki hazır işarəli öncül tələb edir; nəticəniñ işarəsi dəyişmir.
+
+3. Eyniləriñ yerinə-qoyulması
+Qapalı ⁦$s$⁩ ve ⁦$t$⁩ terimleri üçün ⁦$\eq[s][t], !A(s) \Proves !A(t)$⁩. Tableau mənfi ⁦$!A(t)$⁩ maqsadı ilə başlanır; müsbət ⁦$s=t$⁩ ve müsbət ⁦$A(s)$⁩ fərzlərindən ⁦$\TRule{\True}{\eq}$⁩ müsbət ⁦$A(t)$⁩ çıxarır. Bu düyün mənfi maqsadla qarşılaşaraq budağı qapatır. Nəticə eyniləriñ yerinə-qoyulması prinsipi, yəni Leybnits qanunudur.
+
+4. Eynilik simmetrikdir
+⁦$\eq[s_1][s_2] \Proves \eq[s_2][s_1]$⁩ tableau-su əvvəl mənfi ⁦$s_2=s_1$⁩, sonra müsbət ⁦$s_1=s_2$⁩ fərzini alır. Refleksivlik müsbət ⁦$s_1=s_1$⁩ əlavə edir. Burada ⁦$!A(x)$⁩ şeması ⁦$\eq[x][s_1]$⁩ olaraq seçilir: ikinci xətt ilk eynilik öncülüdür, üçüncü xətt isə məhz ⁦$!A(s_1)=\eq[s_1][s_1]$⁩ olan ikinci öncüldür. Yerinə-qoyma ⁦$!A(s_2)=\eq[s_2][s_1]$⁩ çıxarır ve budaq qapanır. Qaynaq qeydi ⁦OLP0110-SRC-01⁩ üçüncü xətti yanlışlıqla nəticə biçimi ⁦$A(s_2)$⁩ adlandırır; oxucu onu yalnız doğru öncül ⁦$A(s_1)$⁩ olaraq göstərir.
+
+5. Eynilik keçişlidir
+⁦$\eq[s_1][s_2], \eq[s_2][s_3] \Proves \eq[s_1][s_3]$⁩. Bu tableau-da üçüncü xətt ⁦$s_2=s_3$⁩ yerinə-qoymanıñ ilk eynilik öncülüdür: ⁦$s_2$⁩ burada ⁦$t_1$⁩, ⁦$s_3$⁩ isə ⁦$t_2$⁩ rolundadır. ⁦$!A(x)$⁩ şeması ⁦$\eq[s_1][x]$⁩ seçilir; ikinci xətt məhz ⁦$!A(s_2)=\eq[s_1][s_2]$⁩ olan ikinci öncüldür. Nəticə ⁦$!A(s_3)=\eq[s_1][s_3]$⁩ olur ve mənfi maqsadla qapanır. Qaynaq qeydi ⁦OLP0110-SRC-02⁩ ikinci xətti yanlış ümumi şema ilə əvəz edir; oxucu yalnız konkret ⁦$\eq[s_1][s_2]$⁩ öncülünü saxlayır.
+
+6. Eynilik tableau-ları üçün iki məsələ
+İki qapalı tableau qurun. Birinci məsələ evrensel yerinə-qoymanı sınayır: ⁦$\sFmla{\False}{\lforall[x][\lforall[y][((x = y \land !A(x)) \lif !A(y))]]}$⁩. İkinci məsələ bir ⁦$A$⁩ şahidiniñ varlığını ve hər iki ⁦$A$⁩ şahidiniñ eyni olduğunu verərək tək bir ⁦$A$⁩ şahidiniñ varlığını tələb edir. Bu nüsxə hər iki məsələni çözülməmiş saxlayır; tableau, ipucu yaki sonuç əlavə etmir.
+
+7. Sənəd sonu
+Eynilikli tableau bölimi dəqiq ⁦\end{document}⁩ işarəsi ilə qapanır. Bu son birim yeni qayda, eynilik iddiası, tableau yaki məsələ çözümü əlavə etmir.
+
+Tam formula qayta-yazım:
+⁦$\eq$⁩
+⁦$t$⁩
+⁦$t_1$⁩
+⁦$t_2$⁩
+⁦$\eq$⁩
+⁦$\TRule{\True}{\eq}$⁩
+⁦$\TRule{\False}{\eq}$⁩
+⁦$\TRule{\True}{\eq}$⁩
+⁦$\TRule{\False}{\eq}$⁩
+⁦$\sFmla{\True}{\eq[t_1][t_2]}$⁩
+⁦$\sFmla{S}{!A(t_1)}$⁩
+⁦$s$⁩
+⁦$t$⁩
+⁦$\eq[s][t], !A(s)
+\Proves !A(t)$⁩
+⁦$\eq$⁩
+⁦$\eq[s_1][s_2]
+\Proves \eq[s_2][s_1]$⁩
+⁦$\eq$⁩
+⁦$2$⁩
+⁦$\sFmla{\True}{\eq[s_1][s_2]}$⁩
+⁦$\TRule{\True}{\eq}$⁩
+⁦$3$⁩
+⁦$\sFmla{\True}{!A(s_2)}$⁩
+⁦$!A(x)$⁩
+⁦$\eq[x][s_1]$⁩
+⁦$!A(s_1)$⁩
+⁦$\eq[s_1][s_1]$⁩
+⁦$!A(s_2)$⁩
+⁦$\eq[s_2][s_1]$⁩
+⁦$\eq$⁩
+⁦$\eq[s_1][s_2],
+\eq[s_2][s_3] \Proves \eq[s_1][s_3]$⁩
+⁦$\TRule{\True}{\eq}$⁩
+⁦$3$⁩
+⁦$\sFmla{\True}{\eq[s_2][s_3]}$⁩
+⁦$s_2$⁩
+⁦$t_1$⁩
+⁦$s_3$⁩
+⁦$t_2$⁩
+⁦$\sFmla{\True}{!A(s_2)}$⁩
+⁦$2$⁩
+⁦$!A(x)$⁩
+⁦$\eq[s_1][x]$⁩
+⁦$!A(s_2)$⁩
+⁦$\eq[t_1][t_2]$⁩
+⁦$2$⁩
+⁦$!A(s_3)$⁩
+⁦$\eq[s_1][s_3]$⁩
+⁦$\sFmla{\False}{\lforall[x][\lforall[y][((x = y \land !A(x))
+      \lif !A(y))]]}$⁩
+⁦$\sFmla{\False}{\lexists[x][(!A(x) \land
+    \lforall[y][(!A(y) \lif y = x)])]}$⁩
+⁦$\sFmla{\True}{\lexists[x][!A(x)] \land
+    \lforall[y][\lforall[z][((!A(y) \land !A(z)) \lif y = z)]]}$⁩

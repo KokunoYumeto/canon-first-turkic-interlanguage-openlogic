@@ -1,0 +1,102 @@
+OLP-0226
+
+1. İndeks-län-miş hesab-lar üçün dayanma problema-sı bölüm-i açıl-ar.
+
+2. Proqram tasvir-i ve giriş veril-əndə hesab-nıñ dayanıp-dayanma-dıq-ı sorul-ar; barça hal-lar-ı qərar-laştır-an heç bir hesablana-bilän Boolean funksiya yoq olduğu iddia edil-er.
+
+3. Qısmi rekursiv funksiya-lar üçün Kleene indeks-lär-i qullanıl-ar, indeks-län-miş qısmi funksiya tanımlan-ar ve h, e-indeks-li hesab-nıñ x giriş-i-də tanımlı olub-olma-dıq-ı-nı bildir-än funksiya olaraq veril-er. Dondurul-muş metin e natural san-lar-ı-nıñ hər biri üçün normal-biçim men indeks-län-miş funksiya tanımla-yar, amma bəzi natural san-lar heç qısmi rekursiv funksiya indeks-i emes dep də izin ver-er; geçersiz indeks davranış-ı buna görə qeyri-müəyyən qal-ar.
+
+4. Dayanma funksiya-sı-nıñ qısmi rekursiv olmadığı iddia edil-er.
+
+5. h qısmi rekursiv fərz edil-er; d, h-ni eyni y-ni həm indeks həm giriş olaraq qullanıp dayanma-yan dep bildir-dik-i-də bir qaytar-ar, başqa halda ayrıl-ar. Bundan tamamlayıcı tanımlı-lıq bənd-lär-i çıxarıl-ar.
+
+6. d-gä e-d indeks-i veril-er; mümkün dayanma qiymat-lär-i-niñ hər biri d-niñ diagonal tanım-ı men qayşılaş-ar. Beləliklə fərz edil-än indeks-ä, dolayısı men h-niñ fərz edil-än hesablana-bilmälik-i-ne qayşılıq alın-ar.
+
+7. Dayanma problema-sı belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$e$⁩
+⁦$n$⁩
+⁦$n$⁩
+⁦\[
+h(e, n) =
+\begin{cases}
+1 & \text{if computation $e$ halts on input $n$}\\
+0 & \text{otherwise,}
+\end{cases}
+\]⁩
+⁦$e$⁩
+⁦$n$⁩
+⁦$e$⁩
+⁦$f$⁩
+⁦$e$⁩
+⁦$f$⁩
+⁦$e$⁩
+⁦\[
+\cfind{e}(x) \simeq U(\mu s \; T(e, x, s))
+\]⁩
+⁦$f\colon \Nat
+\to \Nat$⁩
+⁦$e \in \Nat$⁩
+⁦$\cfind{e}(x) \simeq
+f(x)$⁩
+⁦$x \in \Nat$⁩
+⁦$f$⁩
+⁦$e$⁩
+⁦$h$⁩
+⁦\[
+h(e, x) =
+\begin{cases}
+1 & \text{if $\cfind{e}(x) \fdefined$}\\
+0 & \text{otherwise.}
+\end{cases}
+\]⁩
+⁦$\cfind{e}(x) \fdefined$⁩
+⁦$h(e, x) = 0$⁩
+⁦$\cfind{e}(x) \fundefined$⁩
+⁦$e$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦\[
+d(y) =
+\begin{cases}
+1 & \text{if $h(y, y) = 0$}\\
+\umin{x}{x \neq x} & \text{otherwise.}
+\end{cases}
+\]⁩
+⁦$h(y, y) = 0$⁩
+⁦$x$⁩
+⁦$x \neq x$⁩
+⁦$\umin{x}{x \neq
+x}$⁩
+⁦$d(y) \fundefined$⁩
+⁦$h(y,y) \neq 0$⁩
+⁦$d(y) \fdefined$⁩
+⁦$\cfind{y}(y) \fundefined$⁩
+⁦$y$⁩
+⁦$d(y) \fundefined$⁩
+⁦$\cfind{y}(y) \fdefined$⁩
+⁦$h$⁩
+⁦$d$⁩
+⁦$e_d$⁩
+⁦$h(e_d, e_d)$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$h(e_d, e_d) = 1$⁩
+⁦$\cfind{e_d}(e_d) \fdefined$⁩
+⁦$\cfind{e_d} \simeq d$⁩
+⁦$d(e_d)$⁩
+⁦$h(e_d, e_d) = 0$⁩
+⁦$h(e_d, e_d) \neq 1$⁩
+⁦$h(e_d, e_d) = 0$⁩
+⁦$e_d$⁩
+⁦$\cfind{e_d}(e_d)
+  \fundefined$⁩
+⁦$\cfind{e_d} \simeq d$⁩
+⁦$d(e_d)$⁩
+⁦$\cfind{e_d}(e_d) \fdefined$⁩
+⁦$e_d$⁩
+⁦$h$⁩
+⁦$d$⁩
+⁦$e_d$⁩
+⁦$h$⁩

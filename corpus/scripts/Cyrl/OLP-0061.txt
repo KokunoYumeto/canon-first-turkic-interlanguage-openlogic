@@ -1,0 +1,214 @@
+Бөлим: Мән-берив ве қанаатландырыв
+
+1. Бөлим башлығы
+Бу бөлим-ниң аты ‘Мән-берив ве қанаатландырыв’-дыр; мән-берив атамасы қайнақта П термин токен-и мен берил-ер.
+
+2. Доғрулуқ қиймат-лары ве мән-берив
+Доғрулуқ қиймат-ларының күмеси ⁦$\{\True,\False\}$⁩-дыр; бунлар ‘доғру’ ве ‘йалған’ деп оқыл-ар. ⁦$\Lang{L_0}$⁩ үчүн бир мән-берив ⁦$\pAssign{v}$⁩ ҳер пропозиционал дейишкен-ге бу еки қиймат-тан бирини бер-ен там функция-дыр: ⁦$\pAssign{v}:\PVar\to\{\True,\False\}$⁩.
+
+3. Индуктив баҳалав функсийасы
+Берилген ⁦$\pAssign{v}$⁩ мән-берив-ден формула-лар үстүнде ⁦$\pValue{v}:\Frm[L_0]\to\{\True,\False\}$⁩ баҳалав функсийасы индуктив та'риф ет-ил-ер. ⁦prvFalse⁩ актив болса ⁦$\pValue{v}(\lfalse)=\False$⁩; ⁦prvTrue⁩ актив болса ⁦$\pValue{v}(\ltrue)=\True$⁩; ҳер дейишкен үчүн ⁦$\pValue{v}(\Obj p_n)=\pAssign{v}(\Obj p_n)$⁩. ⁦prvNot⁩ бәнд-и ⁦$\pValue{v}(\lnot !A)=\begin{cases}\True&\pValue{v}(!A)=\False\\\False&\text{otherwise}\end{cases}$⁩ деп берил-ер. ⁦prvAnd⁩ бәнд-и ве-бағлағыч-ны йалныз еки парча да доғру икен доғру қыл-ар: ⁦$\pValue{v}(!A\land !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\True\land\pValue{v}(!B)=\True)$⁩. ⁦prvOr⁩ бәнд-и ⁦$\pValue{v}(!A\lor !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\True\lor\pValue{v}(!B)=\True)$⁩; ⁦prvIf⁩ бәнд-и ⁦$\pValue{v}(!A\lif !B)=\True\Longleftrightarrow(\pValue{v}(!A)=\False\lor\pValue{v}(!B)=\True)$⁩; ⁦prvIff⁩ бәнд-и исе ⁦$\pValue{v}(!A\liff !B)=\True\Longleftrightarrow\pValue{v}(!A)=\pValue{v}(!B)$⁩. Ҳер бағлағыч бәнд-и өз таг-и актив болған ҳалда қана кир-ер; қайнақта берилген йалған хал-лар да бу доғру хал-ларның қаршы хал-лары сыпатында сақлан-ар.
+
+4. Доғрулуқ таблолары
+Баҳалав бәнд-лары шу таг-говернед таблолар мен қайта көрсәтил-ер. ⁦prvNot⁩ үчүн ⁦$\lnot:[\True\mapsto\False,\False\mapsto\True]$⁩. Еки-орынлы таблолар ⁦TT,TF,FT,FF⁩ сырасы мен берил-ер: ⁦prvAnd⁩ үчүн ⁦$\land:[TT\mapsto T,TF\mapsto F,FT\mapsto F,FF\mapsto F]$⁩; ⁦prvOr⁩ үчүн ⁦$\lor:[TT\mapsto T,TF\mapsto T,FT\mapsto T,FF\mapsto F]$⁩; ⁦prvIf⁩ үчүн ⁦$\lif:[TT\mapsto T,TF\mapsto F,FT\mapsto T,FF\mapsto T]$⁩; ⁦prvIff⁩ үчүн ⁦$\liff:[TT\mapsto T,TF\mapsto F,FT\mapsto F,FF\mapsto T]$⁩. ⁦notprvNot,notprvAnd,notprvOr,notprvIf⁩ манфий таг бутағы йалныз вертикал аралық қос-ар; мантық қиймат бәнд-и қос-май-ды.
+
+5. Үч-орынлы бағлағыч чалышмасы
+Проблем ⁦$\Lang{L_0}$⁩ тил-ине ⁦$\diamondsuit(!A,!B,!C)$⁩ үч-орынлы бағлағычыны қос-ув-ны өнер-ер. Оның берилген баҳалавы шудур: ⁦$\pValue{v}(\diamondsuit(!A,!B,!C))=\begin{cases}\pValue{v}(!B)&\pValue{v}(!A)=\True\\\pValue{v}(!C)&\pValue{v}(!A)=\False\end{cases}$⁩. Оқувшыдан ⁦$\operatorname{TruthTable}(\diamondsuit)$⁩ яз-ув сорал-ар. Бу драфт соравны сақлай-ды, амма доғрулуқ таблосыны қурып бермей-ди; чалышма чөзүм бу бөлүм-де берил-ме-ир.
+
+6. Йерлик анықлав теоремасы
+⁦thm:LocalDetermination⁩ теоремасы сабит ⁦$!A$⁩ формула-сында көрүн-ен ҳер ⁦$\Obj p_n$⁩ үчүн еки мән-берив бир-дей болса, я'ни ⁦$(\forall\Obj p_n\in\operatorname{Var}(!A))\;\pAssign{v_1}(\Obj p_n)=\pAssign{v_2}(\Obj p_n)$⁩ болса, онда олар-ның баҳалав-лары да бу формула үстүнде бир-дей бол-ар: ⁦$\pValue{v_1}(!A)=\pValue{v_2}(!A)$⁩. Қайнақ дефежт-и гизлен-мей-ди: ехажт глосс ⁦some formula~!A⁩ деп йаза-ды; ен кичи реадер дүзетиши ⁦the formula~!A⁩, я да ‘⁦p_n occurs in !A⁩’ деп оқыв-дыр. Бу дүзетиш фрозен қайнақ орны-на кеч-мей-ди ве соурже аутҳоритй эмес. Түркче шаҳид сабит формула оқылышыны айрыжа айдынлат-ар, амма йалныз витнесс-онлй контраст-дыр.
+
+7. Йерлик анықлав үчүн берилген испат
+Қайнақ испаты йалныз ‘⁦By induction on $!A$.⁩’ деп бер-ер. Оқув метни буни ⁦$\text{structural induction on }!A$⁩ деп изаҳ ет-ер, амма башланғыч я бағлағыч хал-ларыны уйдур-май-ды ве толықтыр-май-ды.
+
+8. Қанаатландырыв-ның индуктив та'рифи
+⁦defn:satisfaction⁩ та'рифи ⁦$\pSat{v}{!A}$⁩ ни ‘⁦$\pAssign{v}$⁩ мән-берив-и ⁦$!A$⁩ формула-сыны қанаатландыр-ар’ деп оқыр; айры ⁦$\pSat/{v}{!A}$⁩ макросы қанаатландырмаслық-ны билдир-ер. ⁦prvFalse⁩ актив болса ⁦$\pSat/{v}{\lfalse}$⁩, ⁦prvTrue⁩ актив болса ⁦$\pSat{v}{\ltrue}$⁩. Дейишкен бәнд-и ⁦$\pSat{v}{\Obj p_i}\Longleftrightarrow\pAssign{v}(\Obj p_i)=\True$⁩. ⁦prvNot⁩ үчүн ⁦$\pSat{v}{\lnot !B}\Longleftrightarrow\pSat/{v}{!B}$⁩; ⁦prvAnd⁩ үчүн ⁦$\pSat{v}{!B\land !C}\Longleftrightarrow(\pSat{v}{!B}\land\pSat{v}{!C})$⁩; ⁦prvOr⁩ үчүн ⁦$\pSat{v}{!B\lor !C}\Longleftrightarrow(\pSat{v}{!B}\lor\pSat{v}{!C})$⁩; ⁦prvIf⁩ үчүн ⁦$\pSat{v}{!B\lif !C}\Longleftrightarrow(\pSat/{v}{!B}\lor\pSat{v}{!C})$⁩; ⁦prvIff⁩ үчүн ⁦$\pSat{v}{!B\liff !C}\Longleftrightarrow((\pSat{v}{!B}\land\pSat{v}{!C})\lor(\pSat/{v}{!B}\land\pSat/{v}{!C}))$⁩. Формула күмеси үчүн бәнд ⁦$\pSat{v}{\Gamma}\Longleftrightarrow(\forall !A\in\Gamma)\,\pSat{v}{!A}$⁩ деп ҳер үзв-ни талаб ет-ер.
+
+9. Қанаатландырыв мен доғру баҳалав ешдегерлиги
+⁦prop:sat-value⁩ өнермеси қанаатландырыв-ны баҳалав мен бағлай-ды: ⁦$\pSat{v}{!A}\Longleftrightarrow\pValue{v}(!A)=\True$⁩. Бу бижондитионал бир йөндеги йетерлилик деп қысқартыл-май-ды.
+
+10. Ешдегерлик үчүн берилген испат
+Қайнақ йине йалныз ‘⁦By induction on~$!A$.⁩’ деп йаза-ды. Бу драфт оны ⁦$\text{structural induction on }!A$⁩ усулы сыпатында сақлай-ды; йазылмаған индуксия хал-ларыны я ара нетижелер-ни ижад ет-мей-ди.
+
+11. Испат чалышмасы
+Сон проблем оқувшыдан ⁦\olref[pl][syn][val]{prop:sat-value}⁩ өнермесини испат ет-үв-ни сорай-ды. Бу икинжи проблем де чөзүм бу бөлүм-де берил-ме-ир; драфт референс-ни сақлай-ды ве испат чөзүмү-ни бермей-ди.
+
+Там формула қайта-йазым:
+⁦$\{\True, \False\}$⁩
+⁦$\Lang{L_0}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\pAssign{v} \colon
+\PVar \to \{\True, \False \}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$⁩
+⁦\begin{align*}
+    \iftag{prvFalse}{\pValue{v}(\lfalse) & = \False; \\}{}
+    \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
+    \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
+    \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
+        \True & \text{if } \pValue{v}(!A) = \False;\\
+        \False & \text{otherwise.}
+      \end{cases} \\ }{}
+    \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \True$ and $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \False$ or $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \True$ or $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \False$ and $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \False$ or $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) = \True$ and $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
+        \True &
+        \text{if $\pValue{v}(!A) = \pValue{v}(!B)$;}\\
+        \False &
+        \text{if $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+      \end{cases}}{}
+\end{align*}⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \False$⁩
+⁦$\pValue{v}(!B) = \True$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!B) = \False$⁩
+⁦$\pValue{v}(!A) = \pValue{v}(!B)$⁩
+⁦$\pValue{v}(!A) \neq \pValue{v}(!B)$⁩
+⁦$!A$⁩
+⁦$ \lnot !A$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lor !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \liff !B$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\False$⁩
+⁦$\True$⁩
+⁦$\Lang{L_0}$⁩
+⁦$\diamondsuit$⁩
+⁦\begin{gather*}
+  \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
+    \pValue{v}( !B ) &
+    \text{if $\pValue{v}(!A) = \True$;}\\
+    \pValue{v}( !C ) &
+    \text{if $\pValue{v}(!A) = \False $}.
+  \end{cases}
+\end{gather*}⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pValue{v}(!A) = \False $⁩
+⁦$\pAssign{v_1}$⁩
+⁦$\pAssign{v_2}$⁩
+⁦$!A$⁩
+⁦$\pAssign{v_1}(\Obj p_n) =
+\pAssign{v_2}(\Obj p_n)$⁩
+⁦$\Obj p_n$⁩
+⁦$!A$⁩
+⁦$\pValue{v_1}$⁩
+⁦$\pValue{v_2}$⁩
+⁦$!A$⁩
+⁦$\pValue{v_1}(!A) = \pValue{v_2}(!A)$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pSat/{v}{!A}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pSat/{v}{\indfrm}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pAssign{v}(\Obj p_i) = \True$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat/{v}{!B}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat/{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{\indfrm}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\pSat{v}{!B}$⁩
+⁦$\pSat{v}{!C}$⁩
+⁦$\Gamma$⁩
+⁦$\pSat{v}{\Gamma}$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$!A$⁩

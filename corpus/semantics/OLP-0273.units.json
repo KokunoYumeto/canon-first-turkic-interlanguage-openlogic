@@ -1,0 +1,4607 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0273",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+    "source_sha256": "d0ab9328c29faabbc06e98c43cd4610a497b45d84b86ac33fbddd1abafac7665",
+    "source_bytes": 11251,
+    "manifest_source_lines": 261,
+    "numbered_source_span": "1-260; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+    "turkish_sha256": "c5b4696012cfdea2d3f6c9ec534d7e0862793f597b1060a5250bb9730f668ca6",
+    "turkish_bytes": 11912,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0273-U01",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.TRAKHTENBROT",
+        "MODEL.FINITE"
+      ],
+      "semantic_core": "Open Trakhtenbrot theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: turing-machines\r\n% Chapter: undecidability\r\n% Section: trakhtenbrot\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{tur}{und}{tra}\r\n\\olsection{Trakhtenbrot's Theorem}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{tur}{und}{tra}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Trakhtenbrot's Theorem}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0273-U02",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:12-27",
+      "discourse_role": "finite satisfiability question",
+      "concepts": [
+        "SEMANTICS.FINITE_SATISFIABILITY",
+        "LOGIC.DECISION_PROBLEM",
+        "PROOF.ADAPTATION"
+      ],
+      "semantic_core": "The ordinary validity reduction ranges over finite and infinite structures; ask whether restricting satisfiability or validity to finite structures restores decidability. The frozen opening treats the cited halting-validity equivalence as established although its imported proof has a halting-time gap and a broken positive-square left-transition frame.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-27",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\n  In \\olref[rep]{sec} we defined !!{sentence}s $!T(M,w)$ and~$!E(M,w)$\r\n  for a Turing machine~$M$ and input string~$w$. Then we showed in\r\n  \\olref[ver]{lem:valid-if-halt} and \\olref[ver]{lem:halt-if-valid}\r\n  that $!T(M,w) \\lif !E(M,w)$ is valid iff $M$, started on input~$w$,\r\n  eventually halts. Since the Halting Problem is undecidable, this\r\n  implies that validity and satisfiability of !!{sentence}s of\r\n  first-order logic is undecidable\r\n  (\\cref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).\r\n\r\n  But validity and satisfiability of sentences is defined for\r\n  arbitrary !!{structure}s, finite or infinite. You might suspect that\r\n  it is easier to decide if !!a{sentence} is satisfiable in a finite\r\n  !!{structure} (or valid in all finite !!{structure}s). We can adapt\r\n  the proof of the unsolvability of the decision problem so that it\r\n  shows this is not the case."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  In \\olref[rep]{sec} we defined !!{sentence}s $!T(M,w)$ and~$!E(M,w)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[ver]{lem:valid-if-halt} and \\olref[ver]{lem:halt-if-valid}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "  that $!T(M,w) \\lif !E(M,w)$ is valid iff $M$, started on input~$w$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "cref"
+                ]
+              },
+              "literal": "  (\\cref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat})."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$!E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w) \\lif !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-09",
+          "status": "source_defect_ledgered",
+          "resolution": "Repair and replay the imported representation and verification lemmas before treating their halting-validity equivalence as an available reduction invariant."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U03",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:28-51",
+      "discourse_role": "finite model from a halting run",
+      "concepts": [
+        "MODEL.FINITE",
+        "MODEL.RUN_STRUCTURE",
+        "MACHINE.HALT"
+      ],
+      "semantic_core": "When M halts after k steps, the source truncates the actual-run model to a finite domain, caps successor at its maximum, and modifies order at the cap to claim a finite model of T and E. The bound can omit square k+1, and the frozen positive-square left-transition frame means that the actual-run interpretation need not satisfy T.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "28-51",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n  First, if you go back to the proof of\r\n  \\olref[ver]{lem:halt-if-valid}, you'll see that what we did there is\r\n  produce a model~$\\Struct M$ of~$!T(M,w)$ which describes exactly\r\n  what machine~$M$ does when started on input~$w$.  The domain of that\r\n  model was~$\\Nat$, i.e., infinite. But if $M$ actually halts on\r\n  input~$w$, we can build a finite model~$\\Struct M'$ in the same way.\r\n  Suppose $M$ started on input~$w$ halts after~$k$ steps. Take as\r\n  domain~$\\Domain{M'}$ the set $\\{0, \\dots, n\\}$, where $n$ is the\r\n  larger of~$k$ and the length of~$w$, and let\r\n  \\[\r\n    \\Assign{\\prime}{M'}(x) = \r\n    \\begin{cases}\r\n      x + 1 &\\text{if $x < n$}\\\\\r\n      n &\\text{otherwise,}\r\n    \\end{cases}\r\n  \\]\r\n  and $\\tuple{x,y} \\in \\Assign{<}{M'}$ iff $x < y$ or $x = y = n$.\r\n  Otherwise $\\Struct{M'}$ is defined just like~$\\Struct{M}$. By the\r\n  definition of~$\\Struct{M'}$, just like in the proof of\r\n  \\olref[ver]{lem:halt-if-valid}, $\\Sat{M'}{!T(M,w)}$.  And since we\r\n  assumed that $M$ halts on input~$w$, $\\Sat{M'}{!E(M,w)}$. So,\r\n  $\\Struct{M'}$ is a finite model of~$!T(M,w) \\land !E(M,w)$ (note\r\n  that we've replaced $\\lif$ with~$\\land$)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[ver]{lem:halt-if-valid}, you'll see that what we did there is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  produce a model~$\\Struct M$ of~$!T(M,w)$ which describes exactly"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "Nat"
+                ]
+              },
+              "literal": "  model was~$\\Nat$, i.e., infinite. But if $M$ actually halts on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  input~$w$, we can build a finite model~$\\Struct M'$ in the same way."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "Domain",
+                  "{",
+                  "dots",
+                  "}"
+                ]
+              },
+              "literal": "  domain~$\\Domain{M'}$ the set $\\{0, \\dots, n\\}$, where $n$ is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "    \\Assign{\\prime}{M'}(x) = "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "    \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "      x + 1 &\\text{if $x < n$}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "      n &\\text{otherwise,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "    \\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "tuple",
+                  "in",
+                  "Assign"
+                ]
+              },
+              "literal": "  and $\\tuple{x,y} \\in \\Assign{<}{M'}$ iff $x < y$ or $x = y = n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Otherwise $\\Struct{M'}$ is defined just like~$\\Struct{M}$. By the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  definition of~$\\Struct{M'}$, just like in the proof of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "olref",
+                  "Sat"
+                ]
+              },
+              "literal": "  \\olref[ver]{lem:halt-if-valid}, $\\Sat{M'}{!T(M,w)}$.  And since we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "  assumed that $M$ halts on input~$w$, $\\Sat{M'}{!E(M,w)}$. So,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "Struct",
+                  "land"
+                ]
+              },
+              "literal": "  $\\Struct{M'}$ is a finite model of~$!T(M,w) \\land !E(M,w)$ (note"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "lif",
+                  "land"
+                ]
+              },
+              "literal": "  that we've replaced $\\lif$ with~$\\land$)."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{0, \\dots, n\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": "38-44",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n    \\Assign{\\prime}{M'}(x) = \r\n    \\begin{cases}\r\n      x + 1 &\\text{if $x < n$}\\\\\r\n      n &\\text{otherwise,}\r\n    \\end{cases}\r\n  \\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$x < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{x,y} \\in \\Assign{<}{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$x < y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$x = y = n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M'}{!T(M,w)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M'}{!E(M,w)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\land$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-09",
+          "status": "source_defect_ledgered",
+          "resolution": "The finite actual-run model claim requires the imported positive-left frame to exempt the rewritten square rather than the new head square."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U04",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:52-67",
+      "discourse_role": "failure of the naive converse",
+      "concepts": [
+        "MODEL.NONSTANDARD",
+        "COMPUTATION.LOOP",
+        "PROOF.COUNTEREXAMPLE"
+      ],
+      "semantic_core": "A nonhalting stationary loop can still admit a finite nonstandard model of T and E; leave construction of that model as an exercise, then require the computation theory to force distinct successive moments.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "52-67",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "  \r\n  We are halfway to a proof: we've shown that if $M$ halts on\r\n  input~$w$, then $!T(M,w) \\land !E(M,w)$ has a finite model.\r\n  Unfortunately, the converse of this does not hold, i.e., there are\r\n  Turing machines that don't halt on some input~$w$, but $!T(M,w)\r\n  \\land !E(M,w)$ still has a finite model. For instance, consider the\r\n  machine~$M$ with the single state $q_0$ and instruction\r\n  $\\delta(q_0,\\TMblank) = \\tuple{q_0,\\TMblank,\\TMstay}$. Started on\r\n  empty input~$w = \\emptyseq$, this machine never halts: it is in an\r\n  infinite loop, but does not change the tape or move the head. All\r\n  configurations are the same (same state, same head position, same\r\n  tape contents). We can define a finite !!{structure}~$\\Struct{M''}$\r\n  that satisfies $!T(M,\\emptyseq) \\land !E(M,\\emptyseq)$ (exercise).\r\n  We can, however, change~$!T(M,w)$ in a suitable way so that such\r\n  !!{structure}s are ruled out.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  input~$w$, then $!T(M,w) \\land !E(M,w)$ has a finite model."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  \\land !E(M,w)$ still has a finite model. For instance, consider the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "delta",
+                  "TMblank",
+                  "tuple",
+                  "TMstay"
+                ]
+              },
+              "literal": "  $\\delta(q_0,\\TMblank) = \\tuple{q_0,\\TMblank,\\TMstay}$. Started on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "emptyseq"
+                ]
+              },
+              "literal": "  empty input~$w = \\emptyseq$, this machine never halts: it is in an"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  tape contents). We can define a finite !!{structure}~$\\Struct{M''}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "emptyseq",
+                  "land"
+                ]
+              },
+              "literal": "  that satisfies $!T(M,\\emptyseq) \\land !E(M,\\emptyseq)$ (exercise)."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": "56-57",
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)\r\n  \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_0,\\TMblank) = \\tuple{q_0,\\TMblank,\\TMstay}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$w = \\emptyseq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M''}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,\\emptyseq) \\land !E(M,\\emptyseq)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0273-U05",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:68-87",
+      "discourse_role": "finite cyclic-model exercise",
+      "concepts": [
+        "EXERCISE.MODEL_CONSTRUCTION",
+        "MODEL.FINITE",
+        "FUNCTION.SUCCESSOR"
+      ],
+      "semantic_core": "Complete a three-element structure that makes both the stationary-loop computation theory and its halting sentence true, exploiting collapsed successor values.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U05-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "68-87",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "  \\begin{prob}\r\n    Let $M$ be a Turing machine with the single state $q_0$ and single\r\n    instruction $\\delta(q_0,\\TMblank) = \\tuple{q,\\TMblank,\\TMstay}$.\r\n    Let $\\Domain{M''} = \\{0, 1, 2\\}$, $\\Assign{\\prime}{M''}(0) =\r\n    \\Assign{\\prime}{M'}(1) = 1$ and $\\Assign{\\prime}{M''}(2) = 2$, and\r\n    $\\Assign{<}{M''} = \\{\\tuple{0,1}, \\tuple{1,1}, \\tuple{2,2}\\}$.\r\n    Define $\\Assign{\\Obj Q_{q_0}}{M''}$, $\\Assign{\\Obj\r\n    S_{\\TMblank}}{M''}$, and $\\Assign{\\Obj S_{\\TMendtape}}{M''}$ so\r\n    that $!T(M,\\emptyseq)$ and $!E(M,\\emptyseq)$ become true and\r\n    explain why they are. Hint: Observe that $\\delta(q_0, \\TMendtape)$\r\n    is undefined. Ensure that\r\n    \\begin{align*}\r\n    & \\Obj Q_{q_0}(\\num{1}, \\num{n}) \\land \\Obj S_{\\TMendtape}(\\num{0}, \\num{n})\r\n      \\land \r\n      \\lforall[x][(\\num{0} < x \\lif \\Obj S_\\TMblank(x, \\num{n}))] \\text{\\quad for all $n \\in \\Nat$}\\\\\r\n    & \\lexists[y][(\\Obj Q_{q_0}(\\num{0}, y) \\land \\Obj S_{\\TMendtape}(\\num{0}, y))]\r\n    \\end{align*}\r\n    are both true in~$\\Struct{M''}$.\r\n  \\end{prob}\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "delta",
+                  "TMblank",
+                  "tuple",
+                  "TMstay"
+                ]
+              },
+              "literal": "    instruction $\\delta(q_0,\\TMblank) = \\tuple{q,\\TMblank,\\TMstay}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Domain",
+                  "{",
+                  "}",
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "    Let $\\Domain{M''} = \\{0, 1, 2\\}$, $\\Assign{\\prime}{M''}(0) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "    \\Assign{\\prime}{M'}(1) = 1$ and $\\Assign{\\prime}{M''}(2) = 2$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Assign",
+                  "{",
+                  "tuple",
+                  "}"
+                ]
+              },
+              "literal": "    $\\Assign{<}{M''} = \\{\\tuple{0,1}, \\tuple{1,1}, \\tuple{2,2}\\}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "Assign",
+                  "Obj"
+                ]
+              },
+              "literal": "    Define $\\Assign{\\Obj Q_{q_0}}{M''}$, $\\Assign{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "TMblank",
+                  "Assign",
+                  "Obj",
+                  "TMendtape"
+                ]
+              },
+              "literal": "    S_{\\TMblank}}{M''}$, and $\\Assign{\\Obj S_{\\TMendtape}}{M''}$ so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "emptyseq"
+                ]
+              },
+              "literal": "    that $!T(M,\\emptyseq)$ and $!E(M,\\emptyseq)$ become true and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "delta",
+                  "TMendtape"
+                ]
+              },
+              "literal": "    explain why they are. Hint: Observe that $\\delta(q_0, \\TMendtape)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "    \\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "Obj",
+                  "num",
+                  "land",
+                  "TMendtape"
+                ]
+              },
+              "literal": "    & \\Obj Q_{q_0}(\\num{1}, \\num{n}) \\land \\Obj S_{\\TMendtape}(\\num{0}, \\num{n})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "      \\land "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "lforall",
+                  "num",
+                  "lif",
+                  "Obj",
+                  "TMblank",
+                  "text",
+                  "quad",
+                  "in",
+                  "Nat",
+                  "\\"
+                ]
+              },
+              "literal": "      \\lforall[x][(\\num{0} < x \\lif \\Obj S_\\TMblank(x, \\num{n}))] \\text{\\quad for all $n \\in \\Nat$}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "lexists",
+                  "Obj",
+                  "num",
+                  "land",
+                  "TMendtape"
+                ]
+              },
+              "literal": "    & \\lexists[y][(\\Obj Q_{q_0}(\\num{0}, y) \\land \\Obj S_{\\TMendtape}(\\num{0}, y))]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "    \\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "    are both true in~$\\Struct{M''}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_0,\\TMblank) = \\tuple{q,\\TMblank,\\TMstay}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M''} = \\{0, 1, 2\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": "71-72",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M''}(0) =\r\n    \\Assign{\\prime}{M'}(1) = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\prime}{M''}(2) = 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{<}{M''} = \\{\\tuple{0,1}, \\tuple{1,1}, \\tuple{2,2}\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\Obj Q_{q_0}}{M''}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": "74-75",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\Obj\r\n    S_{\\TMblank}}{M''}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Assign{\\Obj S_{\\TMendtape}}{M''}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,\\emptyseq)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$!E(M,\\emptyseq)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_0, \\TMendtape)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": "79-84",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n    & \\Obj Q_{q_0}(\\num{1}, \\num{n}) \\land \\Obj S_{\\TMendtape}(\\num{0}, \\num{n})\r\n      \\land \r\n      \\lforall[x][(\\num{0} < x \\lif \\Obj S_\\TMblank(x, \\num{n}))] \\text{\\quad for all $n \\in \\Nat$}\\\\\r\n    & \\lexists[y][(\\Obj Q_{q_0}(\\num{0}, y) \\land \\Obj S_{\\TMendtape}(\\num{0}, y))]\r\n    \\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M''}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U06",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:88-103",
+      "discourse_role": "strengthened theory and freshness formula",
+      "concepts": [
+        "THEORY.COMPUTATION_PRIME",
+        "FORMULA.FRESHNESS",
+        "RELATION.ORDER"
+      ],
+      "semantic_core": "Retain the number and input axioms and define B(y) to require every predecessor of y to be distinct from y.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "88-103",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nConsider the !!{sentence}s describing the operation of the Turing\r\nmachine~$M$ on input $w = \\sigma_{i_1}\\dots\\sigma_{i_k}$:\r\n\\begin{enumerate}\r\n\\item Axioms describing numbers and~$<$ (just like in the definition\r\nof~$!T(M,w)$ in \\olref[rep]{sec}).\r\n\\item Axioms describing the input configuration: just like in the definition\r\nof~$!T(M,w)$.\r\n\\item Axioms describing the transition from one configuration to\r\n  the next:\r\n\r\nFor the following, let $!A(x, y)$ be as before, and let\r\n\\[\r\n  !B(y) \\ident \\lforall[x][(x < y \\lif \\eq/[x][y])].\r\n\\]\r\n\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "sigma",
+                  "dots"
+                ]
+              },
+              "literal": "machine~$M$ on input $w = \\sigma_{i_1}\\dots\\sigma_{i_k}$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Axioms describing numbers and~$<$ (just like in the definition"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "of~$!T(M,w)$ in \\olref[rep]{sec})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Axioms describing the input configuration: just like in the definition"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item Axioms describing the transition from one configuration to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "ident",
+                  "lforall",
+                  "lif",
+                  "eq"
+                ]
+              },
+              "literal": "  !B(y) \\ident \\lforall[x][(x < y \\lif \\eq/[x][y])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$w = \\sigma_{i_1}\\dots\\sigma_{i_k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": "100-102",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  !B(y) \\ident \\lforall[x][(x < y \\lif \\eq/[x][y])].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0273-U07",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:104-132",
+      "discourse_role": "freshness-strengthened transition axioms",
+      "concepts": [
+        "AXIOM.TRANSITION",
+        "FORMULA.FRESHNESS",
+        "MACHINE.CONFIGURATION"
+      ],
+      "semantic_core": "Add B(y-prime) to every right, left, boundary-left, and stay transition consequent so each next configuration receives a fresh time value.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U07-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "104-132",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\\item \\ollabel{rep-right} For every instruction $\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMright}$, the !!{sentence}:\r\n\\begin{align*}\r\n& \\lforall[x][\\lforall[y][(\r\n   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\\r\n&\\qquad   (\\Obj Q_{q_j}(x', y') \\land \\Obj S_{\\sigma'}(x, y') \\land\r\n!A(x, y) \\land !B(y')))\r\n\\end{align*}\r\n\\item \\ollabel{rep-left} For every instruction $\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMleft}$, the !!{sentence}\r\n\\begin{align*}\r\n& \\lforall[x][\\lforall[y][\r\n    ((\\Obj Q_{q_i}(x', y) \\land \\Obj S_{\\sigma}(x', y)) \\lif {}]]\\\\\r\n& \\qquad   (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x', y') \\land\r\n!A(x, y))) \\land {}\\\\\r\n& \\lforall[y][((\\Obj Q_{q_i}(\\num{0}, y) \\land \\Obj S_{\\sigma}(\\num{0},\r\n    y)) \\lif {}]\\\\\r\n& \\qquad (\\Obj Q_{q_j}(\\num{0}, y') \\land \\Obj S_{\\sigma'}(\\num{0},\r\n  y') \\land !A(\\num{0}, y) \\land !B(y')))\r\n\\end{align*}\r\n\\item \\ollabel{rep-stay} For every instruction $\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMstay}$, the !!{sentence}:\r\n\\begin{align*}\r\n& \\lforall[x][\\lforall[y][(\r\n   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\\r\n&\\qquad (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x, y') \\land\r\n!A(x, y) \\land !B(y')))\r\n\\end{align*}\r\n\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "delta",
+                  "sigma"
+                ]
+              },
+              "literal": "\\item \\ollabel{rep-right} For every instruction $\\delta(q_i, \\sigma) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "tuple",
+                  "sigma",
+                  "TMright"
+                ]
+              },
+              "literal": "  \\tuple{q_j, \\sigma', \\TMright}$, the !!{sentence}:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][("
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "Obj",
+                  "land",
+                  "sigma",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "qquad",
+                  "Obj",
+                  "land",
+                  "sigma"
+                ]
+              },
+              "literal": "&\\qquad   (\\Obj Q_{q_j}(x', y') \\land \\Obj S_{\\sigma'}(x, y') \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "!A(x, y) \\land !B(y')))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "delta",
+                  "sigma"
+                ]
+              },
+              "literal": "\\item \\ollabel{rep-left} For every instruction $\\delta(q_i, \\sigma) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "tuple",
+                  "sigma",
+                  "TMleft"
+                ]
+              },
+              "literal": "  \\tuple{q_j, \\sigma', \\TMleft}$, the !!{sentence}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y]["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "Obj",
+                  "land",
+                  "sigma",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    ((\\Obj Q_{q_i}(x', y) \\land \\Obj S_{\\sigma}(x', y)) \\lif {}]]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "qquad",
+                  "Obj",
+                  "land",
+                  "sigma"
+                ]
+              },
+              "literal": "& \\qquad   (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x', y') \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "land",
+                  "\\"
+                ]
+              },
+              "literal": "!A(x, y))) \\land {}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "lforall",
+                  "Obj",
+                  "num",
+                  "land",
+                  "sigma"
+                ]
+              },
+              "literal": "& \\lforall[y][((\\Obj Q_{q_i}(\\num{0}, y) \\land \\Obj S_{\\sigma}(\\num{0},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    y)) \\lif {}]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "qquad",
+                  "Obj",
+                  "num",
+                  "land",
+                  "sigma"
+                ]
+              },
+              "literal": "& \\qquad (\\Obj Q_{q_j}(\\num{0}, y') \\land \\Obj S_{\\sigma'}(\\num{0},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "land",
+                  "num"
+                ]
+              },
+              "literal": "  y') \\land !A(\\num{0}, y) \\land !B(y')))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "item",
+                  "ollabel",
+                  "delta",
+                  "sigma"
+                ]
+              },
+              "literal": "\\item \\ollabel{rep-stay} For every instruction $\\delta(q_i, \\sigma) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "tuple",
+                  "sigma",
+                  "TMstay"
+                ]
+              },
+              "literal": "  \\tuple{q_j, \\sigma', \\TMstay}$, the !!{sentence}:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "& \\lforall[x][\\lforall[y][("
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "Obj",
+                  "land",
+                  "sigma",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "qquad",
+                  "Obj",
+                  "land",
+                  "sigma"
+                ]
+              },
+              "literal": "&\\qquad (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x, y') \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "!A(x, y) \\land !B(y')))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": "104-105",
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMright}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": "106-111",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n& \\lforall[x][\\lforall[y][(\r\n   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\\r\n&\\qquad   (\\Obj Q_{q_j}(x', y') \\land \\Obj S_{\\sigma'}(x, y') \\land\r\n!A(x, y) \\land !B(y')))\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": "112-113",
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMleft}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": "114-123",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n& \\lforall[x][\\lforall[y][\r\n    ((\\Obj Q_{q_i}(x', y) \\land \\Obj S_{\\sigma}(x', y)) \\lif {}]]\\\\\r\n& \\qquad   (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x', y') \\land\r\n!A(x, y))) \\land {}\\\\\r\n& \\lforall[y][((\\Obj Q_{q_i}(\\num{0}, y) \\land \\Obj S_{\\sigma}(\\num{0},\r\n    y)) \\lif {}]\\\\\r\n& \\qquad (\\Obj Q_{q_j}(\\num{0}, y') \\land \\Obj S_{\\sigma'}(\\num{0},\r\n  y') \\land !A(\\num{0}, y) \\land !B(y')))\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": "124-125",
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_i, \\sigma) =\r\n  \\tuple{q_j, \\sigma', \\TMstay}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": "126-131",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n& \\lforall[x][\\lforall[y][(\r\n   (\\Obj Q_{q_i}(x, y) \\land \\Obj S_{\\sigma}(x, y)) \\lif {}]] \\\\\r\n&\\qquad (\\Obj Q_{q_j}(x, y') \\land \\Obj S_{\\sigma'}(x, y') \\land\r\n!A(x, y) \\land !B(y')))\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U08",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:133-164",
+      "discourse_role": "definition of the strengthened theory",
+      "concepts": [
+        "THEORY.COMPUTATION_PRIME",
+        "SOURCE.COMMENTED_ALTERNATIVE",
+        "FORMULA.CONJUNCTION"
+      ],
+      "semantic_core": "Explain the intended freshness conjunct, retain inactive commented consistency candidates, and let T-prime(M,w) conjoin the active axioms. Contrary to the prose, the frozen positive-square left branch does not add B(y-prime).",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U08-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "133-164",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "As you can see, the !!{sentence}s describing the transitions of~$M$ \r\nare the same as the corresponding !!{sentence}\r\nin~$!T(M,w)$, except we add $!B(y')$ at the end. $!B(y')$~ensures\r\nthat the number $y'$ of the ``next'' configuration is different from\r\nall previous numbers $\\Obj 0$, $\\Obj 0'$, \\dots.\r\n% \\item Sentences that express consistency conditions:\r\n% \\begin{enumerate}\r\n%   \\item\\ollabel{rep-con-symb}%\r\n%   !!^a{sentence} that says that no square can have more than one\r\n%   symbol on it at any given time:\r\n%   \\[\\lforall[x][\\lforall[y][(\\Obj S_{\\sigma}(x, y) \\lif \\lnot \\Obj\r\n%   S_{\\sigma'}(x, y))]],\\]\r\n%   for every pair $\\sigma \\neq \\sigma'$ of tape symbols of~$T$.\r\n%   \\item\\ollabel{rep-con-state}%\r\n%   !!^a{sentence} that says that $M$ cannot be in more than one state\r\n%   at any given time:\r\n%   \\[\\lforall[x][\\lforall[y][(\\Obj Q_{q}(x, y) \\lif\r\n%   \\lforall[z][\\lnot \\Obj\r\n%   Q_{q'}(z, y))]],\\]\r\n%   for every pair $q \\neq q'$ of states of~$T$.\r\n%   \\item\\ollabel{rep-con-tape}%\r\n%   !!^a{sentence} that says that $M$ cannot be on more than one tape\r\n%   square at any given time:\r\n%   \\[\\lforall[x][\\lforall[y][(\\Obj Q_{q}(x, y) \\lif\r\n%   \\lforall[z][\\eq/[z][y]\\lif \\lnot \\Obj\r\n%   Q_{q'}(z, y))]],\\]\r\n%   for every pair $q$, $q'$ of states of~$T$.\r\n% \\end{enumerate}\r\n\\end{enumerate}\r\nLet $!T'(M, w)$ be the conjunction of all the above !!{sentence}s for Turing\r\nmachine~$M$ and input~$w$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "Obj",
+                  "dots"
+                ]
+              },
+              "literal": "all previous numbers $\\Obj 0$, $\\Obj 0'$, \\dots."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "% \\item Sentences that express consistency conditions:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "% \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "item",
+                  "ollabel"
+                ]
+              },
+              "literal": "%   \\item\\ollabel{rep-con-symb}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "[",
+                  "lforall",
+                  "Obj",
+                  "sigma",
+                  "lif",
+                  "lnot"
+                ]
+              },
+              "literal": "%   \\[\\lforall[x][\\lforall[y][(\\Obj S_{\\sigma}(x, y) \\lif \\lnot \\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "sigma",
+                  "]"
+                ]
+              },
+              "literal": "%   S_{\\sigma'}(x, y))]],\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 145,
+                "commands": [
+                  "sigma",
+                  "neq"
+                ]
+              },
+              "literal": "%   for every pair $\\sigma \\neq \\sigma'$ of tape symbols of~$T$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 146,
+                "commands": [
+                  "item",
+                  "ollabel"
+                ]
+              },
+              "literal": "%   \\item\\ollabel{rep-con-state}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 149,
+                "commands": [
+                  "[",
+                  "lforall",
+                  "Obj",
+                  "lif"
+                ]
+              },
+              "literal": "%   \\[\\lforall[x][\\lforall[y][(\\Obj Q_{q}(x, y) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "lforall",
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "%   \\lforall[z][\\lnot \\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "%   Q_{q'}(z, y))]],\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "neq"
+                ]
+              },
+              "literal": "%   for every pair $q \\neq q'$ of states of~$T$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "item",
+                  "ollabel"
+                ]
+              },
+              "literal": "%   \\item\\ollabel{rep-con-tape}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "[",
+                  "lforall",
+                  "Obj",
+                  "lif"
+                ]
+              },
+              "literal": "%   \\[\\lforall[x][\\lforall[y][(\\Obj Q_{q}(x, y) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "lforall",
+                  "eq",
+                  "lif",
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "%   \\lforall[z][\\eq/[z][y]\\lif \\lnot \\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "%   Q_{q'}(z, y))]],\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "% \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 133,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$!B(y')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$!B(y')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$y'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 137,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 137,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj 0'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 163,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 163,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "The claim that every transition receives the freshness conjunct is false until B(y-prime) is restored to the positive-square left branch."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U09",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:165-185",
+      "discourse_role": "halting implies finite satisfiability",
+      "concepts": [
+        "LEMMA.HALTING_FINITE_MODEL",
+        "MODEL.FINITE",
+        "SEMANTICS.SATISFACTION"
+      ],
+      "semantic_core": "For a least k-step halting run, build a bounded actual-run structure and leave as an exercise the verification that it satisfies T-prime(M,w) together with E(M,w). The bound can omit square k+1, the final display misnames E, and the frozen strengthened theory has a positive-left branch with the wrong frame and no freshness conjunct.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "165-185",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:halts-sat}\r\n  If $M$ started on input~$w$ halts, then $!T'(M,w) \\land !E(M,w)$ has\r\n  a finite model.\r\n\\end{lem}\r\n\r\n\\begin{proof}\r\n  Let $\\Struct{M'}$ be as in the proof of\r\n  \\olref[ver]{lem:halt-if-valid}, except\r\n  \\begin{align*}\r\n    \\Domain{M'} & = \\{0, \\dots, n\\},\\\\\r\n    \\Assign{\\prime}{M'}(x) & = \r\n    \\begin{cases}\r\n      x + 1 &\\text{if $x < n$}\\\\\r\n      n &\\text{otherwise,}\r\n    \\end{cases} \\\\\r\n    \\tuple{x,y} \\in \\Assign{<}{M'} &\\text{iff $x < y$ or $x = y = n$,}\r\n  \\end{align*}\r\n  where $n = \\max(k,\\len{w})$ and $k$~is the least number such that\r\n  $M$ started on input~$w$ has halted after~$k$ steps. We leave the\r\n  verification that $\\Sat{M'}{!T'(M,w) \\land E(M,w)}$ as an exercise.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:halts-sat}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  If $M$ started on input~$w$ halts, then $!T'(M,w) \\land !E(M,w)$ has"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 171,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Let $\\Struct{M'}$ be as in the proof of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 172,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[ver]{lem:halt-if-valid}, except"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 173,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 174,
+                "commands": [
+                  "Domain",
+                  "{",
+                  "dots",
+                  "}",
+                  "\\"
+                ]
+              },
+              "literal": "    \\Domain{M'} & = \\{0, \\dots, n\\},\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "Assign",
+                  "prime"
+                ]
+              },
+              "literal": "    \\Assign{\\prime}{M'}(x) & = "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "    \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "      x + 1 &\\text{if $x < n$}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "      n &\\text{otherwise,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.122",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "end",
+                  "\\"
+                ]
+              },
+              "literal": "    \\end{cases} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.123",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 180,
+                "commands": [
+                  "tuple",
+                  "in",
+                  "Assign",
+                  "text"
+                ]
+              },
+              "literal": "    \\tuple{x,y} \\in \\Assign{<}{M'} &\\text{iff $x < y$ or $x = y = n$,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.124",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 181,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.125",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 182,
+                "commands": [
+                  "max",
+                  "len"
+                ]
+              },
+              "literal": "  where $n = \\max(k,\\len{w})$ and $k$~is the least number such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.126",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 184,
+                "commands": [
+                  "Sat",
+                  "land"
+                ]
+              },
+              "literal": "  verification that $\\Sat{M'}{!T'(M,w) \\land E(M,w)}$ as an exercise."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.127",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": "173-181",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n    \\Domain{M'} & = \\{0, \\dots, n\\},\\\\\r\n    \\Assign{\\prime}{M'}(x) & = \r\n    \\begin{cases}\r\n      x + 1 &\\text{if $x < n$}\\\\\r\n      n &\\text{otherwise,}\r\n    \\end{cases} \\\\\r\n    \\tuple{x,y} \\in \\Assign{<}{M'} &\\text{iff $x < y$ or $x = y = n$,}\r\n  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$x < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 180,
+                "delimiter": "inline"
+              },
+              "literal": "$x < y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 180,
+                "delimiter": "inline"
+              },
+              "literal": "$x = y = n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 182,
+                "delimiter": "inline"
+              },
+              "literal": "$n = \\max(k,\\len{w})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 182,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 183,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 183,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 183,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 184,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M'}{!T'(M,w) \\land E(M,w)}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-06",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "The actual-run structure is not shown to satisfy the frozen strengthened positive-left transition until its frame and freshness consequent are repaired."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U10",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:186-190",
+      "discourse_role": "finite-model construction exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "MODEL.FINITE",
+        "THEORY.COMPUTATION_PRIME"
+      ],
+      "semantic_core": "Complete the intended proof that the bounded structure satisfies the strengthened computation and halting sentences. The frozen exercise instead names unprimed T and unmarked E, while the frozen positive-left transition prevents the advertised verification for symbol-changing left moves.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U10-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "186-190",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Complete the proof of \\olref[tur][und][tra]{lem:halts-sat} by\r\n  proving that $\\Sat{M'}{!T(M,w) \\land E(M,w)}$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.128",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.129",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Complete the proof of \\olref[tur][und][tra]{lem:halts-sat} by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.130",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "Sat",
+                  "land"
+                ]
+              },
+              "literal": "  proving that $\\Sat{M'}{!T(M,w) \\land E(M,w)}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.131",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 190,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M'}{!T(M,w) \\land E(M,w)}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-06",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "After correcting the displayed theory names, the bounded-model exercise still requires the positive-left frame and missing freshness conjunct to be repaired."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U11",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:191-215",
+      "discourse_role": "finite satisfiability implies halting",
+      "concepts": [
+        "LEMMA.FINITE_MODEL_IMPLIES_HALTING",
+        "PROOF.CONTRAPOSITIVE",
+        "DOMAIN.INFINITE"
+      ],
+      "semantic_core": "Contrapositively, the intended proof uses positive-stage freshness formulas to force all numeral values pairwise distinct, so any model of T-prime and E must be infinite. The frozen proof assumes unprimed T, asserts unsupported freshness at stage zero, and cannot derive freshness through its defective positive-square left branch.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U11-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "191-215",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{lem}\\ollabel{lem:sat-halts}\r\n  If $!T'(M,w) \\land !E(M,w)$ has a finite model, then $M$ started on\r\n  input~$w$ halts.\r\n\\end{lem}\r\n\r\n\\begin{proof}\r\n  We show the contrapositive. Suppose that $M$ started on~$w$ does not\r\n  halt. If $!T'(M,w) \\land !E(M,w)$ has no model at all, we are done.\r\n  So assume $\\Struct{M}$ is a model of~$!T(M,w) \\land !E(M, w)$. We\r\n  have to show that it cannot be finite.\r\n  \r\n  We can prove, just like in \\olref[ver]{lem:config}, that if~$M$,\r\n  started on input~$w$, has not halted after~$n$ steps, then $!T'(M,w)\r\n  \\Entails !C(M, w, n) \\land !B(\\num{n})$. Since $M$ started on\r\n  input~$w$ does not halt, $!T'(M,w) \\Entails !C(M, w, n) \\land\r\n  !B(\\num{n})$ for all~$n \\in \\Nat$. Note that by\r\n  \\olref[rep]{prop:mlessk}, $!T'(M,w) \\Entails \\num{k} < \\num{n}$ for\r\n  all~$k < n$. Also $!B(\\num{n}) \\Entails \\num{k} < \\num{n} \\lif\r\n  \\eq/[\\num{k}][\\num{n}]$. So, $\\Sat{M}{\\eq/[\\num{k}][\\num{n}]}$ for\r\n  all~$k < n$, i.e., the infinitely many terms~$\\num{k}$ must all have\r\n  different values in~$\\Struct{M}$. But this requires that\r\n  $\\Domain{M}$ be infinite, so $\\Struct{M}$ cannot be a finite model\r\n  of~$!T'(M,w) \\land !E(M, w)$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.132",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:sat-halts}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.133",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 193,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  If $!T'(M,w) \\land !E(M,w)$ has a finite model, then $M$ started on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.134",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 195,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.135",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 197,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.136",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 199,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  halt. If $!T'(M,w) \\land !E(M,w)$ has no model at all, we are done."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.137",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 200,
+                "commands": [
+                  "Struct",
+                  "land"
+                ]
+              },
+              "literal": "  So assume $\\Struct{M}$ is a model of~$!T(M,w) \\land !E(M, w)$. We"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.138",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 203,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  We can prove, just like in \\olref[ver]{lem:config}, that if~$M$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.139",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 205,
+                "commands": [
+                  "Entails",
+                  "land",
+                  "num"
+                ]
+              },
+              "literal": "  \\Entails !C(M, w, n) \\land !B(\\num{n})$. Since $M$ started on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.140",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 206,
+                "commands": [
+                  "Entails",
+                  "land"
+                ]
+              },
+              "literal": "  input~$w$ does not halt, $!T'(M,w) \\Entails !C(M, w, n) \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.141",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 207,
+                "commands": [
+                  "num",
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "  !B(\\num{n})$ for all~$n \\in \\Nat$. Note that by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.142",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 208,
+                "commands": [
+                  "olref",
+                  "Entails",
+                  "num"
+                ]
+              },
+              "literal": "  \\olref[rep]{prop:mlessk}, $!T'(M,w) \\Entails \\num{k} < \\num{n}$ for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.143",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 209,
+                "commands": [
+                  "num",
+                  "Entails",
+                  "lif"
+                ]
+              },
+              "literal": "  all~$k < n$. Also $!B(\\num{n}) \\Entails \\num{k} < \\num{n} \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.144",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 210,
+                "commands": [
+                  "eq",
+                  "num",
+                  "Sat"
+                ]
+              },
+              "literal": "  \\eq/[\\num{k}][\\num{n}]$. So, $\\Sat{M}{\\eq/[\\num{k}][\\num{n}]}$ for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.145",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 211,
+                "commands": [
+                  "num"
+                ]
+              },
+              "literal": "  all~$k < n$, i.e., the infinitely many terms~$\\num{k}$ must all have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.146",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 212,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  different values in~$\\Struct{M}$. But this requires that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.147",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 213,
+                "commands": [
+                  "Domain",
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\Domain{M}$ be infinite, so $\\Struct{M}$ cannot be a finite model"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.148",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 214,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  of~$!T'(M,w) \\land !E(M, w)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.149",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 215,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 193,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 193,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 194,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 198,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 198,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.111",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 111,
+                "source_lines": 199,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.112",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 112,
+                "source_lines": 200,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.113",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 113,
+                "source_lines": 200,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M,w) \\land !E(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.114",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 114,
+                "source_lines": 203,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.115",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 115,
+                "source_lines": 204,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.116",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 116,
+                "source_lines": 204,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.117",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 117,
+                "source_lines": "204-205",
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w)\r\n  \\Entails !C(M, w, n) \\land !B(\\num{n})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.118",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 118,
+                "source_lines": 205,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.119",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 119,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.120",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 120,
+                "source_lines": "206-207",
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\Entails !C(M, w, n) \\land\r\n  !B(\\num{n})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.121",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 121,
+                "source_lines": 207,
+                "delimiter": "inline"
+              },
+              "literal": "$n \\in \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.122",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 122,
+                "source_lines": 208,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\Entails \\num{k} < \\num{n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.123",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 123,
+                "source_lines": 209,
+                "delimiter": "inline"
+              },
+              "literal": "$k < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.124",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 124,
+                "source_lines": "209-210",
+                "delimiter": "inline"
+              },
+              "literal": "$!B(\\num{n}) \\Entails \\num{k} < \\num{n} \\lif\r\n  \\eq/[\\num{k}][\\num{n}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.125",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 125,
+                "source_lines": 210,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\eq/[\\num{k}][\\num{n}]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.126",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 126,
+                "source_lines": 211,
+                "delimiter": "inline"
+              },
+              "literal": "$k < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.127",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 127,
+                "source_lines": 211,
+                "delimiter": "inline"
+              },
+              "literal": "$\\num{k}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.128",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 128,
+                "source_lines": 212,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.129",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 129,
+                "source_lines": 213,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.130",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 130,
+                "source_lines": 213,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.131",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 131,
+                "source_lines": 214,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\land !E(M, w)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-07",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        },
+        {
+          "issue_id": "OLP0273-SRC-08",
+          "status": "source_defect_ledgered",
+          "resolution": "Restrict the freshness claim to positive stages; the number and input axioms do not entail B at the initial numeral."
+        },
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Repair the positive-square left-transition consequent before using induction to derive freshness for every reached successor stage."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U12",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:216-221",
+      "discourse_role": "freshness-induction exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "PROOF.INDUCTION",
+        "FORMULA.FRESHNESS"
+      ],
+      "semantic_core": "Prove the intended positive-stage freshness induction for each reached nonhalting stage. The frozen exercise includes stage zero, where T-prime need not entail B(0), and its positive-left branch omits the conjunct needed for the induction step.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U12-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "216-221",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Complete the proof of \\olref[tur][und][tra]{lem:sat-halts} by\r\n  proving that if~$M$, started on input~$w$, has not halted after~$n$\r\n  steps, then $!T'(M,w) \\Entails !B(\\num{n})$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.150",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 217,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.151",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 218,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Complete the proof of \\olref[tur][und][tra]{lem:sat-halts} by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.152",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 220,
+                "commands": [
+                  "Entails",
+                  "num"
+                ]
+              },
+              "literal": "  steps, then $!T'(M,w) \\Entails !B(\\num{n})$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.153",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 221,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.132",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 132,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.133",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 133,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.134",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 134,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.135",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 135,
+                "source_lines": 220,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\Entails !B(\\num{n})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-08",
+          "status": "source_defect_ledgered",
+          "resolution": "State the exercise for n greater than zero or separately add an initial-stage axiom sufficient for B(0)."
+        },
+        {
+          "issue_id": "OLP0273-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Restore B(y-prime) to the positive-square left consequent before attempting the transition induction."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U13",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:222-237",
+      "discourse_role": "Trakhtenbrot theorem and reduction proof",
+      "concepts": [
+        "THEOREM.TRAKHTENBROT",
+        "PROOF.REDUCTION",
+        "SEMANTICS.FINITE_SATISFIABILITY"
+      ],
+      "semantic_core": "A finite-satisfiability decider applied to the effectively constructed T-prime and E conjunction would decide halting if the cited finite-model equivalence were established; hence the intended reduction yields undecidability. Against the frozen bytes, both cited directions contain ledgered defects and the equivalence has not yet been proved as printed.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U13-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "222-237",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}[Trakhtenbrot's Theorem]\r\n  \\ollabel{thm:trakhtenbrodt}\r\n  It is undecidable if an arbitrary !!{sentence} of first-order logic has\r\n  a finite model (i.e., is finitely satisfiable).\r\n\\end{thm}\r\n\r\n\\begin{proof}\r\n  Suppose there were a Turing machine~$F$ that decides the finite\r\n  satisfiability problem. Then given any Turing machine~$M$ and\r\n  input~$w$, we could compute the sentence~$!T'(M,w) \\land !E(M,w)$,\r\n  and use~$F$ to decide if it has a finite model. By\r\n  \\cref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}, it does iff $M$\r\n  started on input~$w$ halts. So we could use $F$ to solve the halting\r\n  problem, which we know is unsolvable.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.154",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 223,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}[Trakhtenbrot's Theorem]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.155",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 224,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "  \\ollabel{thm:trakhtenbrodt}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.156",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 227,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.157",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 229,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.158",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 232,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  input~$w$, we could compute the sentence~$!T'(M,w) \\land !E(M,w)$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.159",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 234,
+                "commands": [
+                  "cref"
+                ]
+              },
+              "literal": "  \\cref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}, it does iff $M$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.160",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 237,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.136",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 136,
+                "source_lines": 230,
+                "delimiter": "inline"
+              },
+              "literal": "$F$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.137",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 137,
+                "source_lines": 231,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.138",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 138,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.139",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 139,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$!T'(M,w) \\land !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.140",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 140,
+                "source_lines": 233,
+                "delimiter": "inline"
+              },
+              "literal": "$F$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.141",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 141,
+                "source_lines": 234,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.142",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 142,
+                "source_lines": 235,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.143",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 143,
+                "source_lines": 235,
+                "delimiter": "inline"
+              },
+              "literal": "$F$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-10",
+          "status": "source_defect_ledgered",
+          "resolution": "Repair and replay both auxiliary lemmas before using their iff as the finite-satisfiability reduction invariant."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U14",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:238-247",
+      "discourse_role": "finite-validity incompleteness corollary",
+      "concepts": [
+        "COROLLARY",
+        "PROOF.SYSTEM.INCOMPLETENESS",
+        "SEMANTICS.FINITE_VALIDITY"
+      ],
+      "semantic_core": "State that no effective derivation system can be both sound and complete for validity over all finite structures, and leave the proof as an exercise. The chapter's advertised route inherits the unproved frozen finite-satisfiability reduction until its auxiliary lemmas are repaired.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U14-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "238-247",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{cor}\\ollabel{cor:fproof-incomp}%\r\n  There can be no !!{derivation} system that is sound and complete for\r\n  \\emph{finite} validity, i.e., !!a{derivation} system which has $\\Proves !B$\r\n  iff $\\Sat{M}{!B}$ for every finite !!{structure}~$\\Struct{M}$.\r\n\\end{cor}\r\n\r\n\\begin{proof}\r\n  Exercise.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.161",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 239,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{cor}\\ollabel{cor:fproof-incomp}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.162",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 241,
+                "commands": [
+                  "emph",
+                  "Proves"
+                ]
+              },
+              "literal": "  \\emph{finite} validity, i.e., !!a{derivation} system which has $\\Proves !B$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.163",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 242,
+                "commands": [
+                  "Sat",
+                  "Struct"
+                ]
+              },
+              "literal": "  iff $\\Sat{M}{!B}$ for every finite !!{structure}~$\\Struct{M}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.164",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 243,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cor}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.165",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 245,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.166",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 247,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.144",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 144,
+                "source_lines": 241,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Proves !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.145",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 145,
+                "source_lines": 242,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!B}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.146",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 146,
+                "source_lines": 242,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-10",
+          "status": "source_defect_ledgered",
+          "resolution": "Replay the repaired Trakhtenbrot reduction before treating this corollary as derived within the frozen chapter."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U15",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:248-257",
+      "discourse_role": "corollary proof exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "SET.SEMIDECIDABLE",
+        "SEMANTICS.FINITE_VALIDITY"
+      ],
+      "semantic_core": "Use semidecidability of finite satisfiability and a hypothetical effective proof enumeration for finite validity to derive a forbidden decision procedure. This exercise depends on the preceding undecidability theorem, whose frozen reduction chain has unresolved auxiliary-lemma defects.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U15-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.15",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "248-257",
+                "ordinal": 15,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Prove \\olref[tur][und][tra]{cor:fproof-incomp}. Observe that $!B$ is\r\n  satisfied in every finite !!{structure} iff $\\lnot !B$ is not\r\n  finitely satisfiable.  Explain why finite satisfiability is\r\n  semi-decidable in the sense of\r\n  \\olref[tur][und][uns]{thm:valid-ce}. Use this to argue that if\r\n  there were !!a{derivation} system for finite validity, then finite\r\n  satisfiability would be decidable.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.167",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 249,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.168",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 250,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Prove \\olref[tur][und][tra]{cor:fproof-incomp}. Observe that $!B$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.169",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 251,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "  satisfied in every finite !!{structure} iff $\\lnot !B$ is not"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.170",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 254,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref[tur][und][uns]{thm:valid-ce}. Use this to argue that if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.171",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 257,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.147",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 147,
+                "source_lines": 250,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0273.148",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 148,
+                "source_lines": 251,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0273-SRC-10",
+          "status": "source_defect_ledgered",
+          "resolution": "The metaproof becomes available after the finite-satisfiability undecidability reduction is repaired and replayed."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0273-U16",
+      "source_locator": "content/turing-machines/undecidability/trakhtenbrot.tex:258-260",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the Trakhtenbrot document.",
+      "segments": [
+        {
+          "segment_id": "OLP0273-U16-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0273.16",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "258-260",
+                "ordinal": 16,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0273.172",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 260,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 16 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-260",
+    "formula_replay": "148 ordered active delimited source math segments retained one-for-one with exact bytes; 12 fully commented TeX spans remain in exact reader and structural provenance but are excluded from active formula semantics.",
+    "structure_replay": "172 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0273-SRC-01",
+      "status": "finite_run_domain_bound_omits_head_offset",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "35-50"
+      },
+      "original": "n is the larger of k and the length of w",
+      "rationale": "The head starts on square 1 and can move right once per step, so a k-step run may visit square k+1; the stated domain can omit a represented position.",
+      "independent_replay": "Turkish lines 34-50 independently uses the larger of k+1 and the input length.",
+      "smallest_correction": "replace k by k+1 in the maximum",
+      "semantic_effect": "The proposed finite actual-run structure may lack a tape position used by the halting run.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "34-50",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-02",
+      "status": "undeclared_target_state_in_stationary_machine",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "68-77"
+      },
+      "original": "single state q_0 and a transition whose target is q",
+      "rationale": "A machine declared to have only q_0 cannot transition to the undeclared state q; the preceding example uses q_0 as both source and target.",
+      "independent_replay": "Turkish lines 67-77 independently uses q_0 as the target state.",
+      "smallest_correction": "replace q by q_0 in the transition tuple",
+      "semantic_effect": "The exercise does not define a well-formed one-state machine as written.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "67-77",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-03",
+      "status": "wrong_structure_in_successor_assignment",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "71-73"
+      },
+      "original": "one successor value is assigned in M-prime inside the definition of M-double-prime",
+      "rationale": "Every other component in the exercise belongs to M-double-prime; this one value is accidentally assigned in a different structure.",
+      "independent_replay": "Turkish lines 70-73 independently uses M-double-prime for both arguments 0 and 1.",
+      "smallest_correction": "replace M-prime by M-double-prime",
+      "semantic_effect": "The successor interpretation of M-double-prime is left incomplete.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "70-73",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-04",
+      "status": "incomplete_positive_left_freshness_consequent",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "112-123"
+      },
+      "original": "A(x,y) with no B(y-prime) in the positive-square left-transition consequent",
+      "rationale": "The scanned and rewritten square is x-prime, and the strengthened theory is defined by adding B(y-prime) to every transition; this branch instead exempts x and omits freshness.",
+      "independent_replay": "Turkish lines 113-125 independently uses A(x-prime,y) and includes B(y-prime) in this branch.",
+      "smallest_correction": "replace A(x,y) with A(x-prime,y) and conjoin B(y-prime)",
+      "semantic_effect": "The left-transition axiom both preserves the wrong square and fails to force a fresh successor moment.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "113-125",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-05",
+      "status": "repeated_finite_domain_bound_omits_head_offset",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "170-184"
+      },
+      "original": "n = max(k,len(w))",
+      "rationale": "As in the preceding construction, a k-step run can reach square k+1 because the initial head position is one.",
+      "independent_replay": "Turkish lines 172-186 independently uses max(k+1,len(w)).",
+      "smallest_correction": "replace k by k+1 in the maximum",
+      "semantic_effect": "The finite structure used in the lemma may omit a visited tape position.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "172-186",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-06",
+      "status": "wrong_formulas_in_finite_model_proof_and_exercise",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "170-190"
+      },
+      "original": "the proof omits the marker on E, and the exercise also uses unprimed T",
+      "rationale": "The defined halting metavariable requires !E, and the lemma concerns the strengthened theory !T-prime rather than unprimed !T.",
+      "independent_replay": "Turkish lines 172-192 independently uses !T-prime(M,w) and !E(M,w) in both places.",
+      "smallest_correction": "write !T-prime(M,w) conjoined with !E(M,w) in the proof and exercise",
+      "semantic_effect": "The asserted verification and assigned exercise do not name the lemma statement.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "172-192",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-07",
+      "status": "unprimed_theory_assumed_in_contrapositive",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "197-214"
+      },
+      "original": "assume the structure is a model of unprimed T and E",
+      "rationale": "The lemma premise and subsequent freshness entailments require strengthened T-prime; a model of unprimed T need not satisfy B at successive moments.",
+      "independent_replay": "Turkish lines 199-217 independently assumes a model of !T-prime(M,w) and !E(M,w).",
+      "smallest_correction": "replace !T(M,w) by !T-prime(M,w)",
+      "semantic_effect": "The infinitude conclusion does not follow from the assumption actually stated.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "199-217",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-08",
+      "status": "freshness_entailment_includes_unsupported_zero_stage",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "191-221"
+      },
+      "original": "T-prime entails C(M,w,n) and B(num n) for every natural n, and the exercise repeats the same claim without excluding n=0",
+      "rationale": "Freshness B(y-prime) appears only in transition consequents and therefore constrains successor moments. The number and input axioms do not rule out an arbitrary element below zero, so they do not entail B(num 0). The infinitude proof only needs the corrected claim for positive n.",
+      "independent_replay": "Turkish lines 205-223 retain the same all-natural-n claim and the same unrestricted exercise.",
+      "smallest_correction": "restrict both freshness claims to n greater than zero, then run the transition induction from the first successor stage",
+      "semantic_effect": "The displayed universal entailment and the exercise are false at their base case, although the later pairwise-distinctness argument can be repaired without using B(num 0).",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "205-223",
+        "status": "same_zero_stage_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-09",
+      "status": "opening_and_finite_actual_run_claims_inherit_unestablished_verification_chain",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "12-51"
+      },
+      "original": "the opening says the earlier halting-validity iff was shown and the finite actual-run interpretation satisfies T just like the earlier model",
+      "rationale": "The cited verification lemma excludes the first halting configuration through its after-n condition, and the imported frozen positive-square left-transition axiom preserves the rewritten square. Thus the iff is not established and an actual-run interpretation with a symbol-changing positive left move need not satisfy frozen T.",
+      "independent_replay": "Turkish lines 12-51 retain the citation chain but repair the finite domain to max(k+1,len(w)); the Turkish representation and left-case proof repair the frame, while the cited Turkish configuration lemma retains the halting-time condition defect.",
+      "smallest_correction": "repair the imported positive-left frame and local instance, replace the configuration timing condition by not halted before n steps, and replay the cited equivalence and finite-model verification",
+      "semantic_effect": "The section begins from an iff and a finite actual-run model that the frozen dependency chain has not proved.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "12-51",
+        "status": "same_citation_chain_with_domain_and_frame_repairs_but_timing_defect_retained_upstream"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0273-SRC-10",
+      "status": "trakhtenbrot_reduction_and_corollary_depend_on_defective_auxiliary_lemmas",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "165-257"
+      },
+      "original": "the theorem cites the two preceding lemmas as an iff between halting and finite satisfiability, and the corollary then uses finite-satisfiability undecidability",
+      "rationale": "The forward lemma uses a domain that can omit a visited square, misnames a formula, and relies on a positive-left transition with the wrong frame and no freshness conjunct. The converse assumes unprimed T, includes unsupported B(num 0), and relies on the same defective transition. Therefore the cited iff is not proved against the frozen bytes.",
+      "independent_replay": "Turkish lines 167-223 repair the domain, formula names, unprimed assumption, and positive-left branch, but retain the unsupported zero-stage freshness claim.",
+      "smallest_correction": "apply the bounded repairs recorded in OLP0273-SRC-04 through OLP0273-SRC-08, replay both lemmas, and only then invoke their iff in the theorem and corollary exercise",
+      "semantic_effect": "Trakhtenbrot's theorem and its finite-validity corollary are standard results, but the exact frozen chapter does not establish them by the proof chain it prints.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/trakhtenbrot.tex",
+        "lines": "167-223",
+        "status": "most_local_defects_independently_corrected_but_zero_stage_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ],
+  "closure_findings": [
+    {
+      "finding_id": "OLP0273-CLOSURE-01",
+      "status": "active_math_count_excludes_commented_raw_segments",
+      "closure_math_segment_count": 148,
+      "raw_delimited_segment_count": 160,
+      "commented_delimited_segment_count": 12,
+      "source_lines": "138-160",
+      "effect": "The validator raw replay regex sees 160 segments while the frozen closure records 148 active segments; no authority or validator file was changed."
+    }
+  ]
+}

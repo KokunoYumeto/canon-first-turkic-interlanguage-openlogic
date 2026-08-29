@@ -1,0 +1,45 @@
+Bölim: Özdeşlik men sağlamlıq
+
+1. ⁦FOL⁩ özdeşlik-sağlamlıq bölim kimligi ve önerme
+Bu bölim yalnız ⁦FOL⁩ okuyucu yolu-na aiddir; dəqiq fayl kimlik-i ⁦\olfileid{fol}{seq}{sid}⁩-dır ve qaynaq başlıq-ı ⁦\usetoken{S}{identity}⁩ men sağlamlıq haqqındadır. Önerme belə-dir: ⁦$\Log{LK}$⁩-ga özdeşlik üçün ilkin sekvent-lär ve eki yerine-qoyma qa'de-si əlavə edil-gen sistem sağlam-dır. Qaynaq-ta ⁦PL⁩ qol-u, içə-alım, sitat, yardımçı nesne, məsələ yaki məşq yoxdur; taslaq bunlar-nı icad et-mes.
+
+2. Refleksiv özdeşlik ilkin sekvent-i-niñ sağlamlığı
+İsbat-nıñ ilkin-sekvent hal-ı: ⁦${} \Sequent \eq[t][t]$⁩ biçim-i-də-ki her ilkin sekvent keçerli-dir. Çünkü her ⁦$\Struct M$⁩ struktur-ı üçün ⁦$\Sat{M}{\eq[t][t]}$⁩ doğru-dur. Burada ⁦$t$⁩ qapalı terim olaraq qəbul edil-er, yəni içinde deyişken yoxdur; buna görə deyişken män-beriw-lär-i nəticə üçün önemsiz-dir. Bu, genel önerme-niñ ⁦OLP0083-P01⁩ altında-ki ⁦partially_proved⁩ isbat-ı-nıñ tamam ilkin hal-ı-dır; bütün önerme üçün tamam isbat iddia edil-mes.
+
+3. Yerine-qoyma yön-i, dört başvuru ve buraxıl-an simmetrik hal
+Son çıxarım ⁦$=$⁩ qa'de-si olsun. Dondurul-an isbat açıqça yalnız bir yön-i al-ar: öncül ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_1)$⁩, sonuç ise ⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$⁩-dir. Bir ⁦$\Struct M$⁩ struktur-ı üçün sonucuñ keçerli olduğu göstəril-meli: ⁦$\Sat{M}{\eq[t_1][t_2]}$⁩ ve ⁦$\Sat{M}{\Gamma}$⁩ doğru ise, ya bə'zi ⁦$!C \in \Delta$⁩ üçün ⁦$\Sat{M}{!C}$⁩, ya da ⁦$\Sat{M}{!A(t_2)}$⁩ doğru ol-ar.
+İnduksiya fərziyyə-si öncül-ü keçerli ber-er. Demek ⁦$\Sat{M}{\eq[t_1][t_2]}$⁩ ve ⁦$\Sat{M}{\Gamma}$⁩ doğru iken iki hal bar: (a) bə'zi ⁦$!C \in \Delta$⁩ üçün ⁦$\Sat{M}{!C}$⁩; yaki (b) ⁦$\Sat{M}{!A(t_1)}$⁩. (a) hal-ı sonucu dərhal ber-er. (b) hal-ı üçün ⁦$s$⁩ öyle bir deyişken män-beriw-i olsun ki ⁦$s(x) = \Value{t_1}{M}$⁩. Birinci ⁦\olref[syn][ass]{prop:sentence-sat-true}⁩ başvuru-su men ⁦$\Sat{M}{!A(t_1)}[s]$⁩ alın-ar. ⁦$\varAssign{s}{s}{x}$⁩ olduğu-na görə birinci ⁦\olref[syn][ext]{prop:ext-formulas}⁩ başvuru-su ⁦$\Sat{M}{!A(x)}[s]$⁩ ber-er.
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩-den ⁦$\Value{t_1}{M} = \Value{t_2}{M}$⁩, bundan da ⁦$s(x) = \Value{t_2}{M}$⁩ çıx-ar. İkinci ⁦\olref[syn][ext]{prop:ext-formulas}⁩ başvuru-su-nu yenə tətbiq et-mek ⁦$\Sat{M}{!A(t_2)}[s]$⁩ ber-er; ikinci ⁦\olref[syn][ass]{prop:sentence-sat-true}⁩ başvuru-su ise son ⁦$\Sat{M}{!A(t_2)}$⁩ hökm-ü-nü ber-er. Beləce yalnız yazıl-an ⁦$!A(t_1)$⁩-den ⁦$!A(t_2)$⁩-ge yön isbatlan-ar.
+Qaynaq qüsur-u gizlen-mes: önerme ⁦OLP-0082⁩-de-ki eki özdeşlik qa'de-si-ni qapsa-yar, amma dondurulmuş isbat ters yön-i ayrıca işle-mes. Buna görə ⁦OLP0083-P01⁩ ⁦partially_proved⁩, ⁦OLP0083-P02⁩ ise ⁦implicit_case_omitted⁩ qal-ar. Qeyd dəftər-i-nde-ki en kiçi düzetiş yalnız ‘ters qa'de eyni gerekçe men ⁦$t_1$⁩ ve ⁦$t_2$⁩ yer değişdiril-ip işlen-er’ cümle-si-dir. Onuñ yetki-siz, isbatlan-mağan ⁦NORM⁩ öncül/sonuç yazım-lar-ı sırasıyla ⁦$\eq[t_1][t_2],\Gamma \Sequent \Delta,!A(t_2)$⁩ ve ⁦$\eq[t_1][t_2],\Gamma \Sequent \Delta,!A(t_1)$⁩-dır. Bu cümle dondurulmuş qaynaq yerine sessizçe qoyul-mas ve tamam isbat sayıl-mas. Qaynaq isbat ve sənəd mühit-lär-i-ni sıra men bağla-yar; son hadisə dəqiq ⁦\end{document}⁩-dir.
+
+Tam formula qayta-yazım:
+⁦$\Log{LK}$⁩
+⁦${} \Sequent \eq[t][t]$⁩
+⁦$\Struct M$⁩
+⁦$\Sat{M}{\eq[t][t]}$⁩
+⁦$t$⁩
+⁦$=$⁩
+⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_1)$⁩
+⁦$\eq[t_1][t_2], \Gamma \Sequent \Delta, !A(t_2)$⁩
+⁦$\Struct M$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat{M}{!A(t_2)}$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$!C
+\in \Delta$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$\Sat{M}{!A(t_1)}$⁩
+⁦$s$⁩
+⁦$s(x) = \Value{t_1}{M}$⁩
+⁦$\Sat{M}{!A(t_1)}[s]$⁩
+⁦$\varAssign{s}{s}{x}$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$\Sat{M}{\eq[t_1][t_2]}$⁩
+⁦$\Value{t_1}{M} = \Value{t_2}{M}$⁩
+⁦$s(x) = \Value{t_2}{M}$⁩
+⁦$\Sat{M}{!A(t_2)}[s]$⁩
+⁦$\Sat{M}{!A(t_2)}$⁩

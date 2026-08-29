@@ -1,0 +1,2089 @@
+OLP-0656
+
+1. üstki kesimlerdi joq-etüw üçün manba qısım, bob ve bölim meta-bağlanısı belgilenir.
+
+2. üstki kesimlerdi joq-etüw üçün açıq-manba alt-fayl qurılımı yüklenir.
+
+3. üstki kesimlerdi joq-etüw içinde işlevsiz komment ya qurılım bloki aynı orında saqlanır.
+
+4. üstki kesimlerdi joq-etüw üçün açıq-manba fayl kimligi belgilenir.
+
+5. En üsttegi kesimlerdi joq etüw
+
+6. Tanım. π ispatı, sergilengen şemada ⁦π₁⁩ ile ⁦π₂-ni⁩ birleştirgen bir CutCS qaydası ile bitsin ve başqa CutCS qorıtımı içermesin. π-nıñ kesim yüksekligi, ⁦π₁⁩ ve ⁦π₂⁩ ispatlarınıñ yükseklikleri toplamıdır. π-nıñ kesim rankı ise kesilgen A formulasınıñ derinligidir.
+
+6.F1 ⁦$\pi$⁩
+
+6.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$!A, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+6.F3 ⁦$\pi_1$⁩
+
+6.F4 ⁦$\Gamma \fCenter \Delta, !A$⁩
+
+6.F5 ⁦$\pi_2$⁩
+
+6.F6 ⁦$!A, \Gamma \fCenter \Delta$⁩
+
+6.F7 ⁦$\Gamma \fCenter \Delta$⁩
+
+6.F8 ⁦$\pi$⁩
+
+6.F9 ⁦$\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2}$⁩
+
+6.F10 ⁦$\pi$⁩
+
+6.F11 ⁦$\cutrank{\pi} = \depth{!A}$⁩
+
+7. Lemma. CutCS qaydası G3c içinde qabul edilebilirdir. Başqa sözle, π ispatı soñ addım olaraq tek bir CutCS qullansın ve qalan bütün addımları G3c qaydaları bolsın. O halda aynı soñ sekventi yalnız G3c qaydaları ile ispatlayan bir π′ bar.
+
+7.F1 ⁦$\pi$⁩
+
+7.F2 ⁦$\Log{G3c}$⁩
+
+7.F3 ⁦$\pi'$⁩
+
+8. İspat, kesim yüksekligi ile kesim rankı üstünde eki qat induksiya ile qurulur. π ispatı sergilengen şemadağı kimi, ⁦π₁⁩ ve ⁦π₂-ni⁩ A üstünde CutCS ile birleştirip Γ ⇒ Δ neticesi ile biter.
+
+8.F1 ⁦$\pi$⁩
+
+8.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$!A, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+8.F3 ⁦$\pi_1$⁩
+
+8.F4 ⁦$\Gamma \fCenter \Delta, !A$⁩
+
+8.F5 ⁦$\pi_2$⁩
+
+8.F6 ⁦$!A, \Gamma \fCenter \Delta$⁩
+
+8.F7 ⁦$\Gamma \fCenter \Delta$⁩
+
+9. İnduksiya negizinde kesim yüksekligi de, kesim rankı da sıfırdır. Kesim yüksekligi ⁦π₁⁩ ile ⁦π₂⁩ yükseklikleriniñ toplamı olduğundan, Γ ⇒ Δ, A ve A, Γ ⇒ Δ sekventleriniñ ekisi de aksiomadır. Eki hal bar: ya A bu aksiomalardıñ en az birinde baş formula emes, ya da ekisinde de baş formuladır. Tömendegi çözüm her eki halda Γ ⇒ Δ-nıñ aksioma bolğanını induksiya farazına başvurmadan körseter.
+
+9.F1 ⁦$\cheight{\pi} = 0$⁩
+
+9.F2 ⁦$\cutrank{\pi} = 0$⁩
+
+9.F3 ⁦$\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2} = 0$⁩
+
+9.F4 ⁦$\Gamma
+\Sequent \Delta, !A$⁩
+
+9.F5 ⁦$!A, \Gamma \Sequent \Delta$⁩
+
+9.F6 ⁦$!A$⁩
+
+9.F7 ⁦$!A$⁩
+
+9.F8 ⁦$\Gamma \Sequent \Delta$⁩
+
+10. Endi ⁦π₁⁩ ve ⁦π₂-niñ⁩ aksioma bolmasına ya da bir qorıtım ile bitmesine, ayrıca A-nıñ o qorıtımda baş formula bolmasına göre hallerdı ayıramız. A ve B halleri induksiya negizini qamraydı. İnduktiv addımda kesim yüksekligi sıfırdan büyük, kesim rankı sıfırdan büyük ya da ekisi birden böyükdür. İnduksiya farazına göre, soñunda tek CutCS bulunan bir ispatta kesim rankı π ile aynı, kesim yüksekligi ise π-dan kişi bolsa; ya da kesim rankı π-nıñ rankından kişi bolsa, o soñ CutCS joq etile alır. Kesim yüksekligi sıfır bolğan, yani eki öncülü aksioma bolğan haller A ve B-de; yükseklik sıfırdan büyük bolğan haller ise C ve D-de çözülür.
+
+10.F1 ⁦$\pi_1$⁩
+
+10.F2 ⁦$\pi_2$⁩
+
+10.F3 ⁦$!A$⁩
+
+10.F4 ⁦$\cheight{\pi} > 0$⁩
+
+10.F5 ⁦$\cutrank{\pi} > 0$⁩
+
+10.F6 ⁦$= \cutrank{\pi}$⁩
+
+10.F7 ⁦$< \cheight{\pi}$⁩
+
+10.F8 ⁦$<
+\cutrank{\pi}$⁩
+
+10.F9 ⁦$\cheight{\pi} = 0$⁩
+
+10.F10 ⁦$\cheight{\pi} >
+0$⁩
+
+11. A hali. Bir B formulası Γ ve Δ bağlamlarınıñ ekisinde de bulunsın. B atom bolsa Γ ⇒ Δ aksiomadır; atom emes bolsa genişletilgen aksiomalar neticesi Γ ⇒ Δ üçün CutCS-siz bir G3c ispatı π′ beredi. Bu, induksiya negiziniñ birinci halını qamraydı: eki kesim öncülü aksioma iken A olardan birinde baş formula emes bolsa, A-dan başqa bir atom B hem Γ-da hem Δ-da bulunmalıdır. Aynı delil induktiv addımda da işler: öncüllerden biri, A baş formula bolmağan bir aksioma ise, ekinci öncül bir qayda neticesi bolsa bile kesim gereksizdir.
+
+11.F1 ⁦$!B$⁩
+
+11.F2 ⁦$\Gamma$⁩
+
+11.F3 ⁦$\Delta$⁩
+
+11.F4 ⁦$\Gamma \Sequent \Delta$⁩
+
+11.F5 ⁦$!B$⁩
+
+11.F6 ⁦$\pi'$⁩
+
+11.F7 ⁦$!A$⁩
+
+11.F8 ⁦$\Gamma
+\Sequent \Delta, !A$⁩
+
+11.F9 ⁦$!A, \Gamma \Sequent \Delta$⁩
+
+11.F10 ⁦$!B$⁩
+
+11.F11 ⁦$\Gamma$⁩
+
+11.F12 ⁦$\Delta$⁩
+
+11.F13 ⁦$!A$⁩
+
+12. B hali. Eki öncül de aksioma ve A ekisinde de baş formula bolsın; bu nedenle A atomdır. Sol öncül Γ ⇒ Δ, A aksioma olduğuna ve A baş formula olduğuna göre A, Γ içinde bulunmalıdır. Benzer olaraq sağ öncül A, Γ ⇒ Δ-nıñ aksioma bolması A-nıñ Δ içinde bulunmasını gerektirir. Demek A atomu Γ ile Δ-nıñ ekisinde de bulunur ve Γ ⇒ Δ özü aksiomadır. Böylece induksiya negiziniñ ekinci hali de tamamlanır.
+
+12.F1 ⁦$!A$⁩
+
+12.F2 ⁦$\Gamma \Sequent
+\Delta, !A$⁩
+
+12.F3 ⁦$!A$⁩
+
+12.F4 ⁦$\Gamma$⁩
+
+12.F5 ⁦$\Gamma \Sequent \Delta, !A$⁩
+
+12.F6 ⁦$!A$⁩
+
+12.F7 ⁦$\Delta$⁩
+
+12.F8 ⁦$!A, \Gamma \Sequent \Delta$⁩
+
+12.F9 ⁦$!A$⁩
+
+12.F10 ⁦$\Gamma$⁩
+
+12.F11 ⁦$\Delta$⁩
+
+12.F12 ⁦$\Gamma \Sequent \Delta$⁩
+
+13. A ve B halleriniñ alternativ çözümü
+
+14. A hali. Kesim öncüllerinden biri, atom C-ni eki tarafta taşığan C, Γ′ ⇒ Δ′, C biçiminde bir aksioma bolsın. C kesim formulu A emes bolsa, C hem Γ-da hem Δ-da bulunur; demek Γ ⇒ Δ aksiomadır ve π′ olaraq o alınır. C = A bolsa eki imkan bar. Sol öncül aksioma ise A, Γ içinde bulunur ve Γ = Γ′, A olur; bu halda ⁦π₂⁩ solda A-nıñ eki nusqası bulunan sekventi ispatlar, sol qısqartıwnıñ qabul edilebilirligi de Γ ⇒ Δ ispatını beredi. Sağ öncül aksioma ise A, Δ içinde bulunur ve Δ = Δ′, A olur; bu halda berilgen alt ispat sağda A-nıñ eki nusqasını taşıyır, sağ qısqartıw qabul edilebilirligi de yine Γ ⇒ Δ-nı ispatlar.
+
+14.F1 ⁦$!C, \Gamma' \Sequent \Delta', !C$⁩
+
+14.F2 ⁦$!C$⁩
+
+14.F3 ⁦$!C$⁩
+
+14.F4 ⁦$!A$⁩
+
+14.F5 ⁦$!C$⁩
+
+14.F6 ⁦$\Gamma$⁩
+
+14.F7 ⁦$\Delta$⁩
+
+14.F8 ⁦$\Gamma \Sequent \Delta$⁩
+
+14.F9 ⁦$\pi'$⁩
+
+14.F10 ⁦$!C \ident !A$⁩
+
+14.F11 ⁦$!A \in \Gamma$⁩
+
+14.F12 ⁦$\Gamma = \Gamma', !A$⁩
+
+14.F13 ⁦$!A \in
+\Delta$⁩
+
+14.F14 ⁦$\Delta = \Delta', !A$⁩
+
+14.F15 ⁦$\pi_2$⁩
+
+14.F16 ⁦$!A, !A, \Gamma' \Sequent \Delta$⁩
+
+14.F17 ⁦$\Gamma \Sequent \Delta$⁩
+
+14.F18 ⁦$\pi_2$⁩
+
+14.F19 ⁦$\Gamma \Sequent \Delta', !A, !A$⁩
+
+14.F20 ⁦$\Gamma \Sequent
+\Delta$⁩
+
+15. B hali. Kesim öncüllerinden biri ⊥, Γ′ ⇒ Δ′ biçiminde bir aksioma bolsın. Böyle aksioma sol öncül ise ⊥, Γ içinde bulunur ve Γ ⇒ Δ da aksiomadır. Sağ öncül böyle ise ya ⊥ yine Γ içinde bulunur ve netice aksiomadır, ya da kesim formulu A doğrudan ⊥-dir. Soñ halda ⁦π₁⁩, Γ ⇒ Δ, ⊥ sekventini ispatlar. ⁦π₁⁩ içindegi her sekventniñ soñ qısmından bir ⊥ nusqasını silüw, Γ ⇒ Δ üçün ispat beredi; bu dönüşüm ⁦π₁-niñ⁩ yüksekligi boyunca induksiya ile tekşirile alır.
+
+15.F1 ⁦$\lfalse, \Gamma' \Sequent \Delta'$⁩
+
+15.F2 ⁦$\lfalse \in \Gamma$⁩
+
+15.F3 ⁦$\Gamma \Sequent \Delta$⁩
+
+15.F4 ⁦$\lfalse \in \Gamma$⁩
+
+15.F5 ⁦$\Gamma \Sequent \Delta$⁩
+
+15.F6 ⁦$!A \ident \lfalse$⁩
+
+15.F7 ⁦$\pi_1$⁩
+
+15.F8 ⁦$\Gamma \Sequent \Delta, \lfalse$⁩
+
+15.F9 ⁦$\Gamma \Sequent \Delta$⁩
+
+15.F10 ⁦$\lfalse$⁩
+
+15.F11 ⁦$\pi_1$⁩
+
+15.F12 ⁦$\pheight{\pi_1}$⁩
+
+16. Endi ne A ne de B hali qullanılmasın. Qalan bütün hallerde kesim yüksekligi sıfırdan büyüktür; yani öncüllerden en az biri bir qorıtım qaydasınıñ neticesidir.
+
+16.F1 ⁦$\cheight{\pi} > 0$⁩
+
+17. C ve D halleri: kesimdi yuxarı orınlaştıruw. Bu haller ortak bir biçime iyedir. İspat CutCS ile biter; onıñ öncüllerinden biri R qaydası ile alınır ve kesim formulu A bu R qorıtımında baş formula emes, başqa bir D formulası baş formuladır. Başlangıç tärtibinde R önce, CutCS ondan soñ kelir; birinci şema bunı körseter. Şemada R, bir öncüllü sağ qaydasıdır; A R-niñ baş formulası emes, baş formula D ise CutCS-niñ sağ öncülünüñ soñ qısmında bulunur. D ön qısımda bolsa, R sol qaydası bolsa ya da R CutCS-niñ sol öncülünde bulunsa şemanıñ yönü uyğunça değişer. Π ve Λ bağlamlarındağı formulalar R qaydasınıñ işlevli formulalarını temsil eder.
+
+17.F1 ⁦$R$⁩
+
+17.F2 ⁦$!A$⁩
+
+17.F3 ⁦$!D$⁩
+
+17.F4 ⁦$R$⁩
+
+17.F5 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !D, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, \Gamma, \Pi \fCenter \Delta', \Lambda$
+\RightLabel{$R$}
+\UnaryInf$!A, \Gamma \fCenter \Delta', !D$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !D$
+\DisplayProof
+\]⁩
+
+17.F6 ⁦$\pi_1$⁩
+
+17.F7 ⁦$\Gamma \fCenter \Delta', !D, !A$⁩
+
+17.F8 ⁦$\pi_3$⁩
+
+17.F9 ⁦$!A, \Gamma, \Pi \fCenter \Delta', \Lambda$⁩
+
+17.F10 ⁦$R$⁩
+
+17.F11 ⁦$!A, \Gamma \fCenter \Delta', !D$⁩
+
+17.F12 ⁦$\pi_2$⁩
+
+17.F13 ⁦$\Gamma \fCenter \Delta', !D$⁩
+
+17.F14 ⁦$R$⁩
+
+17.F15 ⁦$A$⁩
+
+17.F16 ⁦$R$⁩
+
+17.F17 ⁦$!D$⁩
+
+17.F18 ⁦$!D$⁩
+
+17.F19 ⁦$R$⁩
+
+17.F20 ⁦$\Pi$⁩
+
+17.F21 ⁦$\Lambda$⁩
+
+17.F22 ⁦$R$⁩
+
+18. Qorıtımlardıñ tärtibin tersine çevirip, önce CutCS, ondan soñ R qullanılğan ekinci şemadagi ispatı quramız. ⁦π₁⁩ yükseklik saqlayıcı zayıflatma ile sol tarafta Π, sağ tarafta D ile Λ qosulğan ⁦π₁′⁩ ispatına genişletilir. ⁦π₃⁩ de aynı usul ile bağlamları tamamlanğan ⁦π₃′⁩ ispatına çevrilir. Bu eki genişletilgen ispat A üstünde kesilir; alınğan sekvente R qullanılıp sağda D-niñ eki nusqası bulunan netice elde edilir.
+
+18.F1 ⁦$R$⁩
+
+18.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma, \Pi \fCenter \Delta', !D, \Lambda, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, \Gamma, \Pi \fCenter \Delta', !D, \Lambda$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
+\RightLabel{$R$}
+\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
+\DisplayProof
+\]⁩
+
+18.F3 ⁦$\pi_1'$⁩
+
+18.F4 ⁦$\Gamma, \Pi \fCenter \Delta', !D, \Lambda, !A$⁩
+
+18.F5 ⁦$\pi_3'$⁩
+
+18.F6 ⁦$!A, \Gamma, \Pi \fCenter \Delta', !D, \Lambda$⁩
+
+18.F7 ⁦$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$⁩
+
+18.F8 ⁦$R$⁩
+
+18.F9 ⁦$\Gamma, \fCenter \Delta', !D, !D$⁩
+
+18.F10 ⁦$\pi_1'$⁩
+
+18.F11 ⁦$\pi_3'$⁩
+
+18.F12 ⁦$\pi_1$⁩
+
+18.F13 ⁦$\pi_3$⁩
+
+19. CutCS ile R-niñ sırası böyle değiştirildiginde, kesim R üstünden yuxarı orınlaştırıldı dep aytılır. Bu işlem CutCS-niñ sağ öncülüne aparğan ispatnıñ yüksekliginden bir R addımını çıkarır; bu yüzden kesim yüksekligi azalır. Yeni CutCS-niñ alt ispatları ⁦π₁⁩ ve ⁦π₃-den⁩ yüksek emesdir. Kesim rankı değişmese de yükseklik azaldığı üçün induksiya farazı CutCS-ni joq eter. Soñda D-niñ artıq nusqası sağ qısqartıwnıñ qabul edilebilirligi ile silinir.
+
+19.F1 ⁦$R$⁩
+
+19.F2 ⁦$R$⁩
+
+19.F3 ⁦$\pi_1$⁩
+
+19.F4 ⁦$\pi_3$⁩
+
+19.F5 ⁦$!D$⁩
+
+19.F6 ⁦$\RightR{\Contraction}$⁩
+
+20. C hali. ⁦π₁⁩ ya da ⁦π₂-den⁩ en az biri, A baş formula bolmağan bir öncüllü R qaydası ile biter. A-nıñ CutCS-niñ sol ya da sağ öncülünde baş formula olmamasına ve R-niñ dokuz bir-öncüllü qaydadan qaysısı bolmasına göre on sekiz hal bar: negasyonnıñ sol ve sağ qaydaları, ayırımnıñ sağ qaydası, birleşimniñ sol qaydası, şartlı bağnıñ sağ qaydası ve tört niceleyici qaydası. Burada yalnız ⁦π₂-niñ⁩ soñ qorıtımında A baş formula emes iken R-niñ şartlı-bağ-sağ ya da varlıq-niceleyicisi-sol bolğan eki örnegi çözülür; qalan haller benzer meselelerdir.
+
+20.F1 ⁦$\pi_1$⁩
+
+20.F2 ⁦$\pi_2$⁩
+
+20.F3 ⁦$R$⁩
+
+20.F4 ⁦$!A$⁩
+
+20.F5 ⁦$!A$⁩
+
+20.F6 ⁦$R$⁩
+
+20.F7 ⁦$!A$⁩
+
+20.F8 ⁦$\pi_2$⁩
+
+20.F9 ⁦$\RightR{\lif}$⁩
+
+21. Birinci örnekte π, sağ öncülü şartlı-bağ-sağ qaydası ile qurulğan ve soñra A üstünde CutCS qullanılğan birinci şema ile bitsin; Δ bağlamı Δ′ ile B → C formulasından ibaretdir. ⁦π₁-ge⁩ yükseklik saqlayıcı zayıflatma qullanıp solda B, sağda C qosamız ve ⁦π₁′-ni⁩ alamız. ⁦π₃-ge⁩ sağda B → C qosup ⁦π₃′-ni⁩ alamız. Ekinci şemada ⁦π₁′⁩ ile ⁦π₃′⁩ A üstünde kesilir. Bu kesim başlangıç π ile aynı ranklı, amma bir R addımı eksik olduğu üçün daha kişi kesim yüksekligine iyedir. İnduksiya farazı onı joq etip G3c içinde ⁦π₄⁩ ispatını beredi; ⁦π₄⁩ solda B, sağda hem C hem B → C bulunan sekvent ile biter. ⁦π₄-ge⁩ şartlı-bağ-sağ qaydası qullanılınca sağda B → C-niñ eki nusqası bulunan sekvent alınır. Sağ qısqartıwnıñ qabul edilebilirligi artıq nusqanı silip istenilgen Γ ⇒ Δ ispatı π′-ni beredi.
+
+21.F1 ⁦$\pi$⁩
+
+21.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !B \lif !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, !B, \Gamma \fCenter \Delta', !C$
+\RightLabel{$\RightR{\lif}$}
+\UnaryInf$!A, \Gamma \fCenter \Delta', !B \lif !C$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \lif !C$
+\DisplayProof
+\]⁩
+
+21.F3 ⁦$\pi_1$⁩
+
+21.F4 ⁦$\Gamma \fCenter \Delta', !B \lif !C, !A$⁩
+
+21.F5 ⁦$\pi_3$⁩
+
+21.F6 ⁦$!A, !B, \Gamma \fCenter \Delta', !C$⁩
+
+21.F7 ⁦$\RightR{\lif}$⁩
+
+21.F8 ⁦$!A, \Gamma \fCenter \Delta', !B \lif !C$⁩
+
+21.F9 ⁦$\pi_2$⁩
+
+21.F10 ⁦$\Gamma \fCenter \Delta', !B \lif !C$⁩
+
+21.F11 ⁦$\Delta = \Delta', !B \lif !C$⁩
+
+21.F12 ⁦$\pi_1$⁩
+
+21.F13 ⁦$\pi_1'$⁩
+
+21.F14 ⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C,
+!A$⁩
+
+21.F15 ⁦$!B$⁩
+
+21.F16 ⁦$!C$⁩
+
+21.F17 ⁦$\pi_3$⁩
+
+21.F18 ⁦$\pi_3'$⁩
+
+21.F19 ⁦$!A, !B, \Gamma \fCenter
+\Delta', !B \lif !C, !C$⁩
+
+21.F20 ⁦$!B \lif !C$⁩
+
+21.F21 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, !B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\DisplayProof
+\]⁩
+
+21.F22 ⁦$\pi_1'$⁩
+
+21.F23 ⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$⁩
+
+21.F24 ⁦$\pi_3'$⁩
+
+21.F25 ⁦$!A, !B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+
+21.F26 ⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+
+21.F27 ⁦$!A$⁩
+
+21.F28 ⁦$\pi$⁩
+
+21.F29 ⁦$\pi_4$⁩
+
+21.F30 ⁦$!B, \Gamma \fCenter \Delta', !B \lif
+!C, !C$⁩
+
+21.F31 ⁦$\RightR{\lif}$⁩
+
+21.F32 ⁦$\Gamma \fCenter
+\Delta', !B \lif !C, !B \lif !C$⁩
+
+21.F33 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_4$}
+\Deduce$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\RightLabel{$\RightR{\lif}$}
+\UnaryInf$\Gamma \fCenter \Delta', !B \lif !C, !B \lif !C$
+\DisplayProof
+\]⁩
+
+21.F34 ⁦$\pi_4$⁩
+
+21.F35 ⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+
+21.F36 ⁦$\RightR{\lif}$⁩
+
+21.F37 ⁦$\Gamma \fCenter \Delta', !B \lif !C, !B \lif !C$⁩
+
+21.F38 ⁦$\pi'$⁩
+
+21.F39 ⁦$\Gamma \Sequent \Delta$⁩
+
+21.F40 ⁦$\Gamma
+\fCenter \Delta', !B \lif !C$⁩
+
+22. Ekinci örnekte π-nıñ sağ öncülü varlıq-niceleyicisi-sol qaydası ile, B(c) örneginden ∃x B(x) formulasına keçer; soñra A üstünde CutCS qullanılır. ⁦π₁⁩ solda B(c) ile, ⁦π₃⁩ ise solda ∃x B(x) ile yükseklik saqlayıcı zayıflatılır. Bu genişletilgen alt ispatlar A üstünde kesilir; induksiya farazı bu daha kişi yükseklikli kesimdi joq eter. Alınğan sekvente ∃-sol qaydası qullanılınca solda ∃x B(x)-niñ eki nusqası qalır; qısqartıw olarnı birleştirir. Öz-degişken şartı da saqlanır: ⁦π₂-degi⁩ ∃-sol qorıtımınıñ c şartı, c-niñ ∃x B(x), Γ′ ve Δ içinde bulunmamasını önceden temin eder.
+
+22.F1 ⁦$\pi$⁩
+
+22.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\lexists[x][!B(x)], \Gamma' \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{$\LeftR{\lexists}$}
+\UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma' \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+22.F3 ⁦$\pi_1$⁩
+
+22.F4 ⁦$\lexists[x][!B(x)], \Gamma' \fCenter \Delta, !A$⁩
+
+22.F5 ⁦$\pi_3$⁩
+
+22.F6 ⁦$!A, !B(c), \Gamma' \fCenter \Delta$⁩
+
+22.F7 ⁦$\LeftR{\lexists}$⁩
+
+22.F8 ⁦$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$⁩
+
+22.F9 ⁦$\pi_2$⁩
+
+22.F10 ⁦$\Gamma' \fCenter \Delta$⁩
+
+22.F11 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1[!B(c) \Sequent {}]$}
+\Deduce$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta, !A$
+\AxiomC{}
+\LeftLabel{$\pi_3[\lexists[x][!B(x)] \Sequent {}]$}
+\Deduce$!A, \lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{\LeftR{\lexists}}
+\UnaryInf$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+22.F12 ⁦$\pi_1[!B(c) \Sequent {}]$⁩
+
+22.F13 ⁦$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta, !A$⁩
+
+22.F14 ⁦$\pi_3[\lexists[x][!B(x)] \Sequent {}]$⁩
+
+22.F15 ⁦$!A, \lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$⁩
+
+22.F16 ⁦$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$⁩
+
+22.F17 ⁦$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$⁩
+
+22.F18 ⁦$\pi_2$⁩
+
+22.F19 ⁦$c$⁩
+
+22.F20 ⁦$\lexists[x][!B(x)]$⁩
+
+22.F21 ⁦$\Gamma'$⁩
+
+22.F22 ⁦$\Delta$⁩
+
+23. D hali. ⁦π₁⁩ ya da ⁦π₂-den⁩ en az biri, A baş formula bolmağan eki öncüllü bir R qaydası ile biter. Bunda altı hal bar. Burada ⁦π₂-niñ⁩ soñ addımı sağ-birleşim qaydası iken A-nıñ baş formula olmadığı hal çözülür; qalan beş hal aynı biçimde qurulur.
+
+23.F1 ⁦$\pi_1$⁩
+
+23.F2 ⁦$\pi_2$⁩
+
+23.F3 ⁦$R$⁩
+
+23.F4 ⁦$!A$⁩
+
+23.F5 ⁦$!A$⁩
+
+23.F6 ⁦$\pi_2$⁩
+
+23.F7 ⁦$\RightR{\land}$⁩
+
+24. π, birinci şemadagi kimi bitsin: ⁦π₁⁩ sağda B ∧ C ve A-nı taşısın; ⁦π₃⁩ ile ⁦π₄⁩, solda A bolğan bağlamdan sırası ile B ve C-ni sağda ispatlasın; bu eki alt ispat sağ-birleşim ile ⁦π₂-ge⁩, soñra ⁦π₁⁩ ile CutCS-ge bağlansın. İnduksiya farazı eki ayrı yeni kesim ispatına qullanılır. Birincide ⁦π₁⁩, sağa B qosularaq ⁦π₁′-ge⁩; ⁦π₃⁩ ise sağa B ∧ C qosularaq ⁦π₃′-ge⁩ genişletilir ve olar A üstünde kesilir. Ekincide ⁦π₁⁩ sağa C qosularaq ⁦π₁′′-ge⁩; ⁦π₄⁩ sağa B ∧ C qosularaq ⁦π₄′-ge⁩ genişletilir ve yine A üstünde kesilir. Bütün bu zayıflatmalar yüksekligi saqlaydı. Her yeni kesim, π-dağı kesim ile aynı ranklı, amma sağ-birleşim addımı artıq altında olmadığı üçün daha kişi yüksekliklidir.
+
+24.F1 ⁦$\pi$⁩
+
+24.F2 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B$
+\AxiomC{}
+\RightLabel{$\pi_4$}
+\Deduce$!A, \Gamma \fCenter \Delta', !C$
+\RightLabel{$\RightR{\land}$}
+\BinaryInf$!A, \Gamma \fCenter \Delta', !B \land !C$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+24.F3 ⁦$\pi_1$⁩
+
+24.F4 ⁦$\Gamma \fCenter \Delta', !B \land !C, !A$⁩
+
+24.F5 ⁦$\pi_3$⁩
+
+24.F6 ⁦$!A, \Gamma \fCenter \Delta', !B$⁩
+
+24.F7 ⁦$\pi_4$⁩
+
+24.F8 ⁦$!A, \Gamma \fCenter \Delta', !C$⁩
+
+24.F9 ⁦$\RightR{\land}$⁩
+
+24.F10 ⁦$!A, \Gamma \fCenter \Delta', !B \land !C$⁩
+
+24.F11 ⁦$\pi_2$⁩
+
+24.F12 ⁦$\Gamma \fCenter \Delta$⁩
+
+24.F13 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !B, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !B$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B$
+\DisplayProof
+\]⁩
+
+24.F14 ⁦$\pi_1'$⁩
+
+24.F15 ⁦$\Gamma \fCenter \Delta', !B \land !C, !B, !A$⁩
+
+24.F16 ⁦$\pi_3'$⁩
+
+24.F17 ⁦$!A, \Gamma \fCenter \Delta', !B \land !C, !B$⁩
+
+24.F18 ⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+
+24.F19 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_4'$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !C$
+\DisplayProof
+\]⁩
+
+24.F20 ⁦$\pi_1''$⁩
+
+24.F21 ⁦$\Gamma \fCenter \Delta, !B \land !C, !C, !A$⁩
+
+24.F22 ⁦$\pi_4'$⁩
+
+24.F23 ⁦$!A, \Gamma \fCenter \Delta', !B \land !C, !C$⁩
+
+24.F24 ⁦$\Gamma \fCenter \Delta', !B \land !C, !C$⁩
+
+24.F25 ⁦$\pi_1'$⁩
+
+24.F26 ⁦$\pi_1''$⁩
+
+24.F27 ⁦$\pi_1$⁩
+
+24.F28 ⁦$!B$⁩
+
+24.F29 ⁦$!C$⁩
+
+24.F30 ⁦$\pi_3'$⁩
+
+24.F31 ⁦$\pi_4'$⁩
+
+24.F32 ⁦$\pi_3$⁩
+
+24.F33 ⁦$\pi_4$⁩
+
+24.F34 ⁦$\pi_3$⁩
+
+24.F35 ⁦$\pi_4$⁩
+
+24.F36 ⁦$!B \land !C$⁩
+
+25. İnduksiya farazı birinci yeni kesimden, sağda B ∧ C ile B bulunan ⁦π₅⁩ G3c-ispatını; ekincisinden, sağda B ∧ C ile C bulunan ⁦π₆⁩ G3c-ispatını beredi. ⁦π₅⁩ ve ⁦π₆⁩ sağ-birleşim qaydası ile birleştirilince, sağda B ∧ C-niñ eki nusqasını taşığan sekvent ispatlanır. Sağ qısqartıwnıñ qabul edilebilirligi bu eki nusqanı birleştirip Γ ⇒ Δ, yani istenilgen π′ ispatını beredi.
+
+25.F1 ⁦$\pi_5$⁩
+
+25.F2 ⁦$\pi_6$⁩
+
+25.F3 ⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+
+25.F4 ⁦$\Gamma
+\fCenter \Delta', !B \land !C, !C$⁩
+
+25.F5 ⁦$\Gamma \Sequent \Delta', !B \land !C, !B \land !C$⁩
+
+25.F6 ⁦$\RightR{\land}$⁩
+
+25.F7 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_5$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !B$
+\AxiomC{}
+\RightLabel{$\pi_6$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
+\DisplayProof
+\]⁩
+
+25.F8 ⁦$\pi_5$⁩
+
+25.F9 ⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+
+25.F10 ⁦$\pi_6$⁩
+
+25.F11 ⁦$\Gamma \fCenter \Delta', !B \land !C, !C$⁩
+
+25.F12 ⁦$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$⁩
+
+25.F13 ⁦$\Gamma \Sequent \Delta$⁩
+
+25.F14 ⁦$\Gamma \fCenter
+\Delta', !B \land !C$⁩
+
+26. E hali: kesimdi küçültiw. Soñ halda ⁦π₁⁩ ve ⁦π₂-niñ⁩ ekisi de birer qorıtım ile biter ve A her eki soñ qorıtımda baş formuladır. A-nıñ mümkin altı baş operatorınıñ her biri ayrıca bir hal beredi.
+
+26.F1 ⁦$\pi_1$⁩
+
+26.F2 ⁦$\pi_2$⁩
+
+26.F3 ⁦$!A$⁩
+
+26.F4 ⁦$!A$⁩
+
+27. Her halda A üstündegi bir CutCS, A-nıñ alt formulaları üstündegi bir ya da birneçe kesim ile almastırılır. Bu alt formulalar, A-nı baş formula qılğan sol ve sağ qorıtımlardıñ işlevli formulalarıdır. Bu nedenle işlem kesim qorıtımını küçültiw ya da dönüştürüw dep atalır.
+
+27.F1 ⁦$!A$⁩
+
+27.F2 ⁦$!A$⁩
+
+27.F3 ⁦$!A$⁩
+
+28. Birinci hal A = ¬B-dir. ⁦π₁⁩ sağ-negasyon ile solda B bulunan öncülünden sağda ¬B-ni; ⁦π₂⁩ sol-negasyon ile sağda B bulunan öncülünden solda ¬B-ni chiqarır ve bunlar ¬B üstünde kesilir. Negasyon qaydalarını kaldırıp ⁦π₂′⁩ ile ⁦π₁′-ni⁩ doğrudan B üstünde kesemiz. B, ¬B-niñ alt formulası olduğu üçün bu yeni kesim daha kişi ranklıdır; induksiya farazı onı joq etip Γ ⇒ Δ ispatını beredi.
+
+28.F1 ⁦$!A \ident \lnot !B$⁩
+
+28.F2 ⁦$\pi$⁩
+
+28.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\Gamma \fCenter \Delta, \lnot !B$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !B, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+28.F4 ⁦$\pi_1'$⁩
+
+28.F5 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+28.F6 ⁦$\Gamma \fCenter \Delta, \lnot !B$⁩
+
+28.F7 ⁦$\pi_1$⁩
+
+28.F8 ⁦$\pi_2'$⁩
+
+28.F9 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+28.F10 ⁦$\lnot !B, \Gamma \fCenter \Delta$⁩
+
+28.F11 ⁦$\pi_2$⁩
+
+28.F12 ⁦$\Gamma \fCenter \Delta$⁩
+
+28.F13 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+28.F14 ⁦$\pi_2'$⁩
+
+28.F15 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+28.F16 ⁦$\pi_1'$⁩
+
+28.F17 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+28.F18 ⁦$\Gamma \fCenter \Delta$⁩
+
+29. Ekinci hal A = B ∨ C-dir. ⁦π₁⁩ sağ-ayırım qaydası ile sağda B ve C bulunan ⁦π₁′-den⁩ B ∨ C-ni chiqarır. ⁦π₂⁩ sol-ayırım qaydası ile solda B bulunan ⁦π₂′⁩ ve solda C bulunan ⁦π₂′′-ni⁩ birleştirir. Önce ⁦π₂′′⁩ yükseklik saqlayıcı zayıflatma ile sağda B-ni de taşığan ⁦π₂′′′-ge⁩ çevrilir. ⁦π₁′⁩ ile ⁦π₂′′′⁩, C üstünde kesilir; C-niñ derinligi B ∨ C-den kişi olduğu üçün induksiya farazı bu kesimdi joq etip sağda B qalan ⁦π₁′′⁩ ispatını beredi. Soñra ⁦π₁′′⁩ ile ⁦π₂′⁩ B üstünde kesilir. B-niñ derinligi de B ∨ C-den kişidir; induksiya farazı bu ekinci kesimdi de joq etip Γ ⇒ Δ ispatı π′-ni beredi.
+
+29.F1 ⁦$!A \ident (!B \lor !C)$⁩
+
+29.F2 ⁦$\pi$⁩
+
+29.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$\Gamma \fCenter \Delta, !B \lor !C$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!B \lor !C, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+29.F4 ⁦$\pi_1'$⁩
+
+29.F5 ⁦$\Gamma \fCenter \Delta, !B, !C$⁩
+
+29.F6 ⁦$\Gamma \fCenter \Delta, !B \lor !C$⁩
+
+29.F7 ⁦$\pi_1$⁩
+
+29.F8 ⁦$\pi_2'$⁩
+
+29.F9 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+29.F10 ⁦$\pi_2''$⁩
+
+29.F11 ⁦$!C, \Gamma \fCenter \Delta$⁩
+
+29.F12 ⁦$!B \lor !C, \Gamma \fCenter \Delta$⁩
+
+29.F13 ⁦$\pi_2$⁩
+
+29.F14 ⁦$\Gamma \fCenter \Delta$⁩
+
+29.F15 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B, !C$
+\AxiomC{}
+\RightLabel{$\pi_2'''$}
+\Deduce$!C, \Gamma \fCenter \Delta, !B$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta, !B$
+\DisplayProof
+\]⁩
+
+29.F16 ⁦$\pi_1'$⁩
+
+29.F17 ⁦$\Gamma \fCenter \Delta, !B, !C$⁩
+
+29.F18 ⁦$\pi_2'''$⁩
+
+29.F19 ⁦$!C, \Gamma \fCenter \Delta, !B$⁩
+
+29.F20 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+29.F21 ⁦$\pi_2'''$⁩
+
+29.F22 ⁦$\pi_2''$⁩
+
+29.F23 ⁦$< \cutr{\pi}$⁩
+
+29.F24 ⁦$\depth{!C} < \depth{!B \lor !C}$⁩
+
+29.F25 ⁦$\pi_1''$⁩
+
+29.F26 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+29.F27 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+29.F28 ⁦$\pi_1''$⁩
+
+29.F29 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+29.F30 ⁦$\pi_2'$⁩
+
+29.F31 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+29.F32 ⁦$\Gamma \fCenter \Delta$⁩
+
+29.F33 ⁦$= \depth{!B} < \depth{!B \lor !C}$⁩
+
+29.F34 ⁦$\pi'$⁩
+
+29.F35 ⁦$\Gamma
+\fCenter \Delta$⁩
+
+30. Üçüncü hal A = B ∧ C-dir. Bu birleşim halınıñ indirgemesini mesele olaraq ispatlañ.
+
+30.F1 ⁦$!A \ident (!B \land !C)$⁩
+
+31. Dördüncü hal A = B → C-dir. ⁦π₁⁩ sağ-şartlı-bağ qaydası ile solda B, sağda C bulunan ⁦π₁′-den⁩ A-nı chiqarır; ⁦π₂⁩ sol-şartlı-bağ qaydası ile sağda B bulunan ⁦π₂′⁩ ve solda C bulunan ⁦π₂′′-ni⁩ birleştirir. Önce ⁦π₁′⁩ ile ⁦π₂′′⁩, C üstünde kesilir. Bu daha kişi ranklı kesimdi induksiya farazı joq etip solda B qalan ⁦π₁′′⁩ ispatını beredi. Soñra ⁦π₂′⁩ ile ⁦π₁′′⁩, B üstünde kesilir; rank yine A-nıñ rankından kişidir ve induksiya farazı Γ ⇒ Δ ispatı π′-ni beredi. Beşinci hal A = ∀x B(x)-dir. ⁦π₁⁩, öz-degişken c ile B(c)-den sağda ∀x B(x)-ge keçer; ⁦π₂⁩ ise bir t terimi ile B(t)-den solda aynı nicelenmiş formulağa keçer. ⁦π₁-niñ⁩ bütünü, ⁦π₁′⁩ emes, yükseklik saqlayıcı zayıflatma ile solda B(t) qosulğan ⁦π₁′′-ge⁩ çevrilir. ⁦π₁′′⁩ ile ⁦π₂′⁩, A üstünde kesilir. Bu kesim aynı ranklı, amma daha kişi yükseklikli olduğu üçün induksiya farazı onı joq etip B(t), Γ ⇒ Δ ispatı ⁦π₂′′-ni⁩ beredi.
+
+31.F1 ⁦$!A \ident (!B \lif !C)$⁩
+
+31.F2 ⁦$\pi$⁩
+
+31.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\RightLabel{\RightR{\lif}}
+\UnaryInf$\Gamma \fCenter \Delta, !B \lif !C$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+31.F4 ⁦$\pi_1'$⁩
+
+31.F5 ⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+
+31.F6 ⁦$\Gamma \fCenter \Delta, !B \lif !C$⁩
+
+31.F7 ⁦$\pi_1$⁩
+
+31.F8 ⁦$\pi_2'$⁩
+
+31.F9 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+31.F10 ⁦$\pi_2''$⁩
+
+31.F11 ⁦$!C, \Gamma \fCenter \Delta$⁩
+
+31.F12 ⁦$!B \lif !C, \Gamma \fCenter \Delta$⁩
+
+31.F13 ⁦$\pi_2$⁩
+
+31.F14 ⁦$\Gamma \fCenter \Delta$⁩
+
+31.F15 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+31.F16 ⁦$\pi_1'$⁩
+
+31.F17 ⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+
+31.F18 ⁦$\pi_2''$⁩
+
+31.F19 ⁦$!C, \Gamma \fCenter \Delta$⁩
+
+31.F20 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+31.F21 ⁦$\pi$⁩
+
+31.F22 ⁦$\pi_1''$⁩
+
+31.F23 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+31.F24 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+31.F25 ⁦$\pi_2'$⁩
+
+31.F26 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+31.F27 ⁦$\pi_1''$⁩
+
+31.F28 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+31.F29 ⁦$\Gamma \fCenter \Delta$⁩
+
+31.F30 ⁦$\pi$⁩
+
+31.F31 ⁦$\pi'$⁩
+
+31.F32 ⁦$\Gamma \fCenter
+\Delta$⁩
+
+31.F33 ⁦$!A \ident \lforall[x][!B(x)]$⁩
+
+31.F34 ⁦$\pi$⁩
+
+31.F35 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)]$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lforall}}
+\UnaryInf$\lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+31.F36 ⁦$\pi_1'$⁩
+
+31.F37 ⁦$\Gamma \fCenter \Delta, !B(c)$⁩
+
+31.F38 ⁦$\Gamma \fCenter \Delta, \lforall[x][!B(x)]$⁩
+
+31.F39 ⁦$\pi_1$⁩
+
+31.F40 ⁦$\pi_2'$⁩
+
+31.F41 ⁦$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+
+31.F42 ⁦$\lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+
+31.F43 ⁦$\pi_2$⁩
+
+31.F44 ⁦$\Gamma \fCenter \Delta$⁩
+
+31.F45 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$!B(t), \Gamma \fCenter \Delta, \lforall[x][!B(x)]$
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B(t), \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+31.F46 ⁦$\pi_1''$⁩
+
+31.F47 ⁦$!B(t), \Gamma \fCenter \Delta, \lforall[x][!B(x)]$⁩
+
+31.F48 ⁦$\pi_2'$⁩
+
+31.F49 ⁦$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+
+31.F50 ⁦$!B(t), \Gamma \fCenter \Delta$⁩
+
+31.F51 ⁦$\pi_1''$⁩
+
+31.F52 ⁦$\pi_1$⁩
+
+31.F53 ⁦$\pi_1'$⁩
+
+31.F54 ⁦$\pi_2''$⁩
+
+31.F55 ⁦$!B(t), \Gamma \fCenter \Delta$⁩
+
+32. ⁦π₁′⁩ ispatınıñ soñ sekventi sağda B(c)-ni taşır ve c, onu izlegen ∀-sağ qorıtımınıñ öz-degişkenidir. Bu yüzden c; B(x), Γ ya da Δ içinde bulunmaz. π ispatını muntazam dep faraz etemiz: c yalnız o ∀-sağ qorıtımınıñ öz-degişkenidir, yalnız onıñ üstündegi ⁦π₁′⁩ parçasında geçer ve ⁦π₁′⁩ içindegi başqa qorıtımğa öz-degişken olmaz. c ⁦π₂⁩ içinde bulunmadığından t teriminde de bulunamaz. Muntazam ispatta yerine qoyma lemması, ⁦π₁′⁩ içinde c yerine t qoyulğan ispatnıñ Γ ⇒ Δ, B(t) sekventini ispatladığını beredi. Bu ispat ⁦π₂′′⁩ ile B(t) üstünde kesilir. Kesim formulu B(t), A-dan kişi derinlikli olduğu üçün induksiya farazı CutCS-ni joq etip Γ ⇒ Δ-nı beredi. Altıncı hal A = ∃x B(x) mesele olaraq bırakılır.
+
+32.F1 ⁦$\pi_1'$⁩
+
+32.F2 ⁦$\Gamma \Sequent \Delta,
+!B(c)$⁩
+
+32.F3 ⁦$c$⁩
+
+32.F4 ⁦$\RightR{\lforall}$⁩
+
+32.F5 ⁦$c$⁩
+
+32.F6 ⁦$!B(x)$⁩
+
+32.F7 ⁦$\Gamma$⁩
+
+32.F8 ⁦$\Delta$⁩
+
+32.F9 ⁦$\pi$⁩
+
+32.F10 ⁦$c$⁩
+
+32.F11 ⁦$\RightR{\lforall}$⁩
+
+32.F12 ⁦$\pi_1'$⁩
+
+32.F13 ⁦$\pi_1'$⁩
+
+32.F14 ⁦$c$⁩
+
+32.F15 ⁦$\pi_2$⁩
+
+32.F16 ⁦$t$⁩
+
+32.F17 ⁦$\Subst{\pi_1'}{t}{c}$⁩
+
+32.F18 ⁦$\Gamma \Sequent \Delta,
+!B(t)$⁩
+
+32.F19 ⁦\[
+\AxiomC{}
+\RightLabel{$\Subst{\pi_1'}{t}{c}$}
+\Deduce$\Gamma \fCenter \Delta, !B(t)$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!B(t), \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+32.F20 ⁦$\Subst{\pi_1'}{t}{c}$⁩
+
+32.F21 ⁦$\Gamma \fCenter \Delta, !B(t)$⁩
+
+32.F22 ⁦$\pi_2''$⁩
+
+32.F23 ⁦$!B(t), \Gamma \fCenter \Delta$⁩
+
+32.F24 ⁦$\Gamma \fCenter \Delta$⁩
+
+32.F25 ⁦$!B(t)$⁩
+
+32.F26 ⁦$\pi$⁩
+
+32.F27 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+33. Mesele. Kesim qabul edilebilirligi lemmasınıñ D halında şu alt halı tekşiriñ: A, ⁦π₁-niñ⁩ soñ qorıtımında baş formula emes ve ⁦π₁⁩ sol-şartlı-bağ qaydası ile biter. İspatlanacaq şeyiñ tam biçimini, özellikle bu halda π-nıñ hangi şemağa iye olduğunu açıkça bildiriñ.
+
+33.F1 ⁦$!A$⁩
+
+33.F2 ⁦$\pi_1$⁩
+
+33.F3 ⁦$\LeftR{\lif}$⁩
+
+33.F4 ⁦$\pi$⁩
+
+34. Mesele. Kesim qabul edilebilirligi lemmasınıñ D halında, A-nıñ ⁦π₁-degi⁩ soñ sol-barlıq-niceleyicisi qorıtımında baş formula olmadığı alt halı tekşiriñ.
+
+34.F1 ⁦$!A$⁩
+
+34.F2 ⁦$\pi_1$⁩
+
+34.F3 ⁦$\LeftR{\lforall}$⁩
+
+35. Mesele. Kesim qabul edilebilirligi lemmasınıñ E halında A, hem ⁦π₁⁩ hem ⁦π₂-niñ⁩ soñ qorıtımında baş formula ve A = B ∧ C bolsın. Bu birleşim kesimini alt formulalar üstündegi kişi ranklı kesimlerge indirgeme alt halını tekşiriñ.
+
+35.F1 ⁦$!A$⁩
+
+35.F2 ⁦$\pi_1$⁩
+
+35.F3 ⁦$\pi_2$⁩
+
+35.F4 ⁦$!A \ident (!B \land !C)$⁩
+
+36. Mesele. Kesim qabul edilebilirligi lemmasınıñ E halında A, hem ⁦π₁⁩ hem ⁦π₂-niñ⁩ soñ qorıtımında baş formula ve A = ∃x B(x) bolsın. Bu varlıq-niceleyicisi kesimini alt formula örnekleri üstündegi kişi ranklı kesimlerge indirgeme alt halını tekşiriñ.
+
+36.F1 ⁦$!A$⁩
+
+36.F2 ⁦$\pi_1$⁩
+
+36.F3 ⁦$\pi_2$⁩
+
+36.F4 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+37. E halinde induksiya farazı qullanılğan yeni CutCS ispatınıñ kesim yüksekligi, başlanğıç π-nıñ kesim yüksekliginden bazen büyük olabilir. Mısal olaraq A = B → C halinde π, eki kesimli bir ispatqa çevrilir. Yuxarıdağı, ⁦π₁′⁩ ile ⁦π₂′′⁩ arasında C üstünde qurulğan CutCS, π-dan hem kişi ranklı hem kişi yüksekliklidir. İnduksiya farazı onı joq etip ⁦π₁′′⁩ ispatını qurğanda, ⁦π₁′′-ni⁩ qullanğan alttağı kesim artık π-dan kişi yükseklikli bolmayabilir. Lakin alttağı CutCS-niñ kesim formulu B-dir; B-niñ derinligi B → C-niñ derinliginden kişi olduğu üçün bu kesimniñ rankı π-nıñ rankından kesin olarak kişidir. Eki qat induksiya bu rank azalması sayesinde davam eder.
+
+37.F1 ⁦$!A
+\ident (!B \lif !C)$⁩
+
+37.F2 ⁦$\pi$⁩
+
+37.F3 ⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_1''$}
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+
+37.F4 ⁦$\pi_2'$⁩
+
+37.F5 ⁦$\Gamma \fCenter \Delta, !B$⁩
+
+37.F6 ⁦$\pi_1'$⁩
+
+37.F7 ⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+
+37.F8 ⁦$\pi_2''$⁩
+
+37.F9 ⁦$!C, \Gamma \fCenter \Delta$⁩
+
+37.F10 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+37.F11 ⁦$\pi_1''$⁩
+
+37.F12 ⁦$!B, \Gamma \fCenter \Delta$⁩
+
+37.F13 ⁦$\pi_1'$⁩
+
+37.F14 ⁦$\pi_2''$⁩
+
+37.F15 ⁦$\pi$⁩
+
+37.F16 ⁦$\pi_1''$⁩
+
+37.F17 ⁦$\pi$⁩
+
+37.F18 ⁦$!B$⁩
+
+37.F19 ⁦$\pi$⁩
+
+38. Kesim qabul edilebilirligi lemması bir ispattağı tek en üst CutCS qorıtımını joq eter. Lemmanı CutCS ile bitken en üst alt ispatlarğa izbe-iz qullanıp, başlangıç ispatta neçə CutCS bolmasına qaramay, olarnıñ barçasını joq ete alamız.
+
+39. Teorema. G3c + CutCS hesabındağı her π ispatı, yalnız G3c qaydalarını qullanğan bir ispatqa dönüştürüle alır.
+
+39.F1 ⁦$\pi$⁩
+
+39.F2 ⁦$\Log{G3c} + \CutCS$⁩
+
+40. İspat. π içindegi CutCS qorıtımlarınıñ sanı n boyunca induksiya quralıq. n = 0 bolsa π zaten G3c ispatıdır ve işlem gerek emes. n > 0 bolsa en üsttegi bir CutCS ile bitken π′ alt ispatını seçemiz. Bu alt ispatta yalnız soñ addım CutCS-dir; qalan bütün addımlar G3c qaydalarıdır. Kesim qabul edilebilirligi lemması π′-ni aynı soñ sekvent üçün CutCS-siz π′′ ispatına dönüştürer. Bütün π içinde π′ yerine π′′ qoyulğanda CutCS sanı n − 1-ge düşer; induksiya farazı qalan kesimlerdi joq eter.
+
+40.F1 ⁦$n$⁩
+
+40.F2 ⁦$\pi$⁩
+
+40.F3 ⁦$n=0$⁩
+
+40.F4 ⁦$\pi$⁩
+
+40.F5 ⁦$\pi'$⁩
+
+40.F6 ⁦$\pi''$⁩
+
+40.F7 ⁦$\pi'$⁩
+
+40.F8 ⁦$\pi''$⁩
+
+40.F9 ⁦$n-1$⁩
+
+41. üstki kesimlerdi joq-etüw içinde işlevsiz komment ya qurılım bloki aynı orında saqlanır.
+
+Tam formula qayta-yazım:
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$!A, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\pi_2$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$\pi$⁩
+⁦$\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2}$⁩
+⁦$\pi$⁩
+⁦$\cutrank{\pi} = \depth{!A}$⁩
+⁦$\pi$⁩
+⁦$\Log{G3c}$⁩
+⁦$\pi'$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_2$}
+\Deduce$!A, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\pi_2$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$\cheight{\pi} = 0$⁩
+⁦$\cutrank{\pi} = 0$⁩
+⁦$\cheight{\pi} = \pheight{\pi_1} + \pheight{\pi_2} = 0$⁩
+⁦$\Gamma
+\Sequent \Delta, !A$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$!A$⁩
+⁦$\cheight{\pi} > 0$⁩
+⁦$\cutrank{\pi} > 0$⁩
+⁦$= \cutrank{\pi}$⁩
+⁦$< \cheight{\pi}$⁩
+⁦$<
+\cutrank{\pi}$⁩
+⁦$\cheight{\pi} = 0$⁩
+⁦$\cheight{\pi} >
+0$⁩
+⁦$!B$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!B$⁩
+⁦$\pi'$⁩
+⁦$!A$⁩
+⁦$\Gamma
+\Sequent \Delta, !A$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$!B$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Sequent
+\Delta, !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$!A$⁩
+⁦$\Delta$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!C, \Gamma' \Sequent \Delta', !C$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$!C$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\pi'$⁩
+⁦$!C \ident !A$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\Gamma = \Gamma', !A$⁩
+⁦$!A \in
+\Delta$⁩
+⁦$\Delta = \Delta', !A$⁩
+⁦$\pi_2$⁩
+⁦$!A, !A, \Gamma' \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \Sequent \Delta', !A, !A$⁩
+⁦$\Gamma \Sequent
+\Delta$⁩
+⁦$\lfalse, \Gamma' \Sequent \Delta'$⁩
+⁦$\lfalse \in \Gamma$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\lfalse \in \Gamma$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!A \ident \lfalse$⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \Sequent \Delta, \lfalse$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\lfalse$⁩
+⁦$\pi_1$⁩
+⁦$\pheight{\pi_1}$⁩
+⁦$\cheight{\pi} > 0$⁩
+⁦$R$⁩
+⁦$!A$⁩
+⁦$!D$⁩
+⁦$R$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !D, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, \Gamma, \Pi \fCenter \Delta', \Lambda$
+\RightLabel{$R$}
+\UnaryInf$!A, \Gamma \fCenter \Delta', !D$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !D$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \fCenter \Delta', !D, !A$⁩
+⁦$\pi_3$⁩
+⁦$!A, \Gamma, \Pi \fCenter \Delta', \Lambda$⁩
+⁦$R$⁩
+⁦$!A, \Gamma \fCenter \Delta', !D$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta', !D$⁩
+⁦$R$⁩
+⁦$A$⁩
+⁦$R$⁩
+⁦$!D$⁩
+⁦$!D$⁩
+⁦$R$⁩
+⁦$\Pi$⁩
+⁦$\Lambda$⁩
+⁦$R$⁩
+⁦$R$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma, \Pi \fCenter \Delta', !D, \Lambda, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, \Gamma, \Pi \fCenter \Delta', !D, \Lambda$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
+\RightLabel{$R$}
+\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma, \Pi \fCenter \Delta', !D, \Lambda, !A$⁩
+⁦$\pi_3'$⁩
+⁦$!A, \Gamma, \Pi \fCenter \Delta', !D, \Lambda$⁩
+⁦$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$⁩
+⁦$R$⁩
+⁦$\Gamma, \fCenter \Delta', !D, !D$⁩
+⁦$\pi_1'$⁩
+⁦$\pi_3'$⁩
+⁦$\pi_1$⁩
+⁦$\pi_3$⁩
+⁦$R$⁩
+⁦$R$⁩
+⁦$\pi_1$⁩
+⁦$\pi_3$⁩
+⁦$!D$⁩
+⁦$\RightR{\Contraction}$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$R$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$R$⁩
+⁦$!A$⁩
+⁦$\pi_2$⁩
+⁦$\RightR{\lif}$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !B \lif !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, !B, \Gamma \fCenter \Delta', !C$
+\RightLabel{$\RightR{\lif}$}
+\UnaryInf$!A, \Gamma \fCenter \Delta', !B \lif !C$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \lif !C$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \fCenter \Delta', !B \lif !C, !A$⁩
+⁦$\pi_3$⁩
+⁦$!A, !B, \Gamma \fCenter \Delta', !C$⁩
+⁦$\RightR{\lif}$⁩
+⁦$!A, \Gamma \fCenter \Delta', !B \lif !C$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta', !B \lif !C$⁩
+⁦$\Delta = \Delta', !B \lif !C$⁩
+⁦$\pi_1$⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C,
+!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\pi_3$⁩
+⁦$\pi_3'$⁩
+⁦$!A, !B, \Gamma \fCenter
+\Delta', !B \lif !C, !C$⁩
+⁦$!B \lif !C$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, !B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C, !A$⁩
+⁦$\pi_3'$⁩
+⁦$!A, !B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+⁦$!A$⁩
+⁦$\pi$⁩
+⁦$\pi_4$⁩
+⁦$!B, \Gamma \fCenter \Delta', !B \lif
+!C, !C$⁩
+⁦$\RightR{\lif}$⁩
+⁦$\Gamma \fCenter
+\Delta', !B \lif !C, !B \lif !C$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_4$}
+\Deduce$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$
+\RightLabel{$\RightR{\lif}$}
+\UnaryInf$\Gamma \fCenter \Delta', !B \lif !C, !B \lif !C$
+\DisplayProof
+\]⁩
+⁦$\pi_4$⁩
+⁦$!B, \Gamma \fCenter \Delta', !B \lif !C, !C$⁩
+⁦$\RightR{\lif}$⁩
+⁦$\Gamma \fCenter \Delta', !B \lif !C, !B \lif !C$⁩
+⁦$\pi'$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma
+\fCenter \Delta', !B \lif !C$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\lexists[x][!B(x)], \Gamma' \fCenter \Delta, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{$\LeftR{\lexists}$}
+\UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma' \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\lexists[x][!B(x)], \Gamma' \fCenter \Delta, !A$⁩
+⁦$\pi_3$⁩
+⁦$!A, !B(c), \Gamma' \fCenter \Delta$⁩
+⁦$\LeftR{\lexists}$⁩
+⁦$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma' \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1[!B(c) \Sequent {}]$}
+\Deduce$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta, !A$
+\AxiomC{}
+\LeftLabel{$\pi_3[\lexists[x][!B(x)] \Sequent {}]$}
+\Deduce$!A, \lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$
+\RightLabel{\LeftR{\lexists}}
+\UnaryInf$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1[!B(c) \Sequent {}]$⁩
+⁦$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta, !A$⁩
+⁦$\pi_3[\lexists[x][!B(x)] \Sequent {}]$⁩
+⁦$!A, \lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$⁩
+⁦$\lexists[x][!B(x)], !B(c), \Gamma' \fCenter \Delta$⁩
+⁦$\lexists[x][!B(x)], \lexists[x][!B(x)], \Gamma' \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$c$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\Gamma'$⁩
+⁦$\Delta$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$R$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\pi_2$⁩
+⁦$\RightR{\land}$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_3$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B$
+\AxiomC{}
+\RightLabel{$\pi_4$}
+\Deduce$!A, \Gamma \fCenter \Delta', !C$
+\RightLabel{$\RightR{\land}$}
+\BinaryInf$!A, \Gamma \fCenter \Delta', !B \land !C$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !A$⁩
+⁦$\pi_3$⁩
+⁦$!A, \Gamma \fCenter \Delta', !B$⁩
+⁦$\pi_4$⁩
+⁦$!A, \Gamma \fCenter \Delta', !C$⁩
+⁦$\RightR{\land}$⁩
+⁦$!A, \Gamma \fCenter \Delta', !B \land !C$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !B, !A$
+\AxiomC{}
+\RightLabel{$\pi_3'$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !B$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !B, !A$⁩
+⁦$\pi_3'$⁩
+⁦$!A, \Gamma \fCenter \Delta', !B \land !C, !B$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
+\AxiomC{}
+\RightLabel{$\pi_4'$}
+\Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !C$
+\DisplayProof
+\]⁩
+⁦$\pi_1''$⁩
+⁦$\Gamma \fCenter \Delta, !B \land !C, !C, !A$⁩
+⁦$\pi_4'$⁩
+⁦$!A, \Gamma \fCenter \Delta', !B \land !C, !C$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !C$⁩
+⁦$\pi_1'$⁩
+⁦$\pi_1''$⁩
+⁦$\pi_1$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\pi_3'$⁩
+⁦$\pi_4'$⁩
+⁦$\pi_3$⁩
+⁦$\pi_4$⁩
+⁦$\pi_3$⁩
+⁦$\pi_4$⁩
+⁦$!B \land !C$⁩
+⁦$\pi_5$⁩
+⁦$\pi_6$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+⁦$\Gamma
+\fCenter \Delta', !B \land !C, !C$⁩
+⁦$\Gamma \Sequent \Delta', !B \land !C, !B \land !C$⁩
+⁦$\RightR{\land}$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_5$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !B$
+\AxiomC{}
+\RightLabel{$\pi_6$}
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
+\DisplayProof
+\]⁩
+⁦$\pi_5$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !B$⁩
+⁦$\pi_6$⁩
+⁦$\Gamma \fCenter \Delta', !B \land !C, !C$⁩
+⁦$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma \fCenter
+\Delta', !B \land !C$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A \ident \lnot !B$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\Gamma \fCenter \Delta, \lnot !B$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !B, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, \lnot !B$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\lnot !B, \Gamma \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$!A \ident (!B \lor !C)$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$\Gamma \fCenter \Delta, !B \lor !C$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!B \lor !C, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma \fCenter \Delta, !B, !C$⁩
+⁦$\Gamma \fCenter \Delta, !B \lor !C$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2'$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\pi_2''$⁩
+⁦$!C, \Gamma \fCenter \Delta$⁩
+⁦$!B \lor !C, \Gamma \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B, !C$
+\AxiomC{}
+\RightLabel{$\pi_2'''$}
+\Deduce$!C, \Gamma \fCenter \Delta, !B$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta, !B$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma \fCenter \Delta, !B, !C$⁩
+⁦$\pi_2'''$⁩
+⁦$!C, \Gamma \fCenter \Delta, !B$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_2'''$⁩
+⁦$\pi_2''$⁩
+⁦$< \cutr{\pi}$⁩
+⁦$\depth{!C} < \depth{!B \lor !C}$⁩
+⁦$\pi_1''$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1''$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_2'$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$= \depth{!B} < \depth{!B \lor !C}$⁩
+⁦$\pi'$⁩
+⁦$\Gamma
+\fCenter \Delta$⁩
+⁦$!A \ident (!B \land !C)$⁩
+⁦$!A \ident (!B \lif !C)$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\RightLabel{\RightR{\lif}}
+\UnaryInf$\Gamma \fCenter \Delta, !B \lif !C$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lif}}
+\BinaryInf$!B \lif !C, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+⁦$\Gamma \fCenter \Delta, !B \lif !C$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_2''$⁩
+⁦$!C, \Gamma \fCenter \Delta$⁩
+⁦$!B \lif !C, \Gamma \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+⁦$\pi_2''$⁩
+⁦$!C, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\pi$⁩
+⁦$\pi_1''$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$!B, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_1''$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$\pi$⁩
+⁦$\pi'$⁩
+⁦$\Gamma \fCenter
+\Delta$⁩
+⁦$!A \ident \lforall[x][!B(x)]$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$\Gamma \fCenter \Delta, !B(c)$
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)]$
+\LeftSubproofLabel{$\pi_1$}
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lforall}}
+\UnaryInf$\lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_2$}
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma \fCenter \Delta, !B(c)$⁩
+⁦$\Gamma \fCenter \Delta, \lforall[x][!B(x)]$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2'$⁩
+⁦$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+⁦$\lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+⁦$\pi_2$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_1''$}
+\Deduce$!B(t), \Gamma \fCenter \Delta, \lforall[x][!B(x)]$
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B(t), \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_1''$⁩
+⁦$!B(t), \Gamma \fCenter \Delta, \lforall[x][!B(x)]$⁩
+⁦$\pi_2'$⁩
+⁦$!B(t), \lforall[x][!B(x)], \Gamma \fCenter \Delta$⁩
+⁦$!B(t), \Gamma \fCenter \Delta$⁩
+⁦$\pi_1''$⁩
+⁦$\pi_1$⁩
+⁦$\pi_1'$⁩
+⁦$\pi_2''$⁩
+⁦$!B(t), \Gamma \fCenter \Delta$⁩
+⁦$\pi_1'$⁩
+⁦$\Gamma \Sequent \Delta,
+!B(c)$⁩
+⁦$c$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$c$⁩
+⁦$!B(x)$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\pi$⁩
+⁦$c$⁩
+⁦$\RightR{\lforall}$⁩
+⁦$\pi_1'$⁩
+⁦$\pi_1'$⁩
+⁦$c$⁩
+⁦$\pi_2$⁩
+⁦$t$⁩
+⁦$\Subst{\pi_1'}{t}{c}$⁩
+⁦$\Gamma \Sequent \Delta,
+!B(t)$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\Subst{\pi_1'}{t}{c}$}
+\Deduce$\Gamma \fCenter \Delta, !B(t)$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!B(t), \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$\Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\Subst{\pi_1'}{t}{c}$⁩
+⁦$\Gamma \fCenter \Delta, !B(t)$⁩
+⁦$\pi_2''$⁩
+⁦$!B(t), \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$!B(t)$⁩
+⁦$\pi$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$!A$⁩
+⁦$\pi_1$⁩
+⁦$\LeftR{\lif}$⁩
+⁦$\pi$⁩
+⁦$!A$⁩
+⁦$\pi_1$⁩
+⁦$\LeftR{\lforall}$⁩
+⁦$!A$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$!A \ident (!B \land !C)$⁩
+⁦$!A$⁩
+⁦$\pi_1$⁩
+⁦$\pi_2$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$!A
+\ident (!B \lif !C)$⁩
+⁦$\pi$⁩
+⁦\[
+\AxiomC{}
+\RightLabel{$\pi_2'$}
+\Deduce$\Gamma \fCenter \Delta, !B$
+\AxiomC{}
+\RightLabel{$\pi_1'$}
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\AxiomC{}
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\RightSubproofLabel{$\pi_1''$}
+\RightLabel{\CutCS}
+\BinaryInf$!B, \Gamma \fCenter \Delta$
+\DisplayProof
+\]⁩
+⁦$\pi_2'$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\pi_1'$⁩
+⁦$!B, \Gamma \fCenter \Delta, !C$⁩
+⁦$\pi_2''$⁩
+⁦$!C, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\pi_1''$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$\pi_1'$⁩
+⁦$\pi_2''$⁩
+⁦$\pi$⁩
+⁦$\pi_1''$⁩
+⁦$\pi$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$\pi$⁩
+⁦$\Log{G3c} + \CutCS$⁩
+⁦$n$⁩
+⁦$\pi$⁩
+⁦$n=0$⁩
+⁦$\pi$⁩
+⁦$\pi'$⁩
+⁦$\pi''$⁩
+⁦$\pi'$⁩
+⁦$\pi''$⁩
+⁦$n-1$⁩

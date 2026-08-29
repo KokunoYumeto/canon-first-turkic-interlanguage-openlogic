@@ -1,0 +1,185 @@
+OLP-0220
+
+1. Sonlu tizbek-lär-i başlanğıç rekursiv kodlama ve işlä-mä bölüm-i açıl-ar.
+
+2. Sonlu natural-san tizbek-i ardıcıl asal-lar-nıñ, hər element-i bir artırıl-ğan qüvvät-lär-i men kodlan-ar; son-da-ki sıfır-lar ayrıl-ar. Hem sıfır hem bir boş-tizbek kod-u alın-ar, konkret boş-tizbek yazım-ı isə sıfır-nı bildir-er. Dondurul-muş motivasiya yanlış a artikl-i-ni qullan-ar.
+
+3. Asal çarpan-lar-a tek ayrışma tizbek kodlama-sı-nı inyektiv et-er; başlanğıç rekursiv uzunluq, proyeksiya, sona-eklemä ve birləşdirmä amal-lar-ı elan edil-er. Dondurul-muş inyektivlik izah-ı yalnız ve en-çox sınırlağıç-lar-ı-nı artıq birleştir-er.
+
+4. En-böyük asal bölən-i tapan başlanğıç rekursiv bölünmä qatnas-ı tanımlan-ar; sıfır men bir boş kod sayıl-araq tizbek uzunluq-ı sınır-lı minimallaşdırma men hesablan-ar.
+
+5. Sona element eklemä, boş kod üçün onun bir artırıl-ğan qüvvät-i-ne qaldırıl-mış eki-ni, başqa halda isə köhnä kod men sonrakı asal-nıñ uyğun qüvvät-i-niñ hasil-i-ni qaytar-ar.
+
+6. İndeks-li element uyğun asal-nıñ kod-u böl-än en-böyük qüvvät-i-nden geri alın-ar; indeks tizbek uzunluq-ı dışı-da bolsa sıfır qaytarıl-ar.
+
+7. İndeks-li element yazım-ı ve açıq kodlan-ğan tizbek-lär üçün iç-içə sona-eklemä yazım-ı tanıtıl-ar; uzunluq-ı k olan tizbek-niñ indeks-lär-i sıfır-dan k-minus-bir-gä qadar-dır.
+
+8. Ekinci tizbek-niñ ilk n element-i-ni birinci-ge sona-ekle-yän yardımçı funksiya başlanğıç rekursiya men tanımlan-ar; birləşdirmä ekinci tizbek-niñ uzunluq-ı-da alın-ar ve aralıq yazım tanıtıl-ar.
+
+9. Element-lär-i en-çox x olan uzunluq-k tizbek üçün, mümkün en-böyük asal ve qüvvät-ä dayanan k-qatlı asal-qüvvät üst-sınır-ı veril-er.
+
+10. Birləşdirmä öz uzunluq ve koordinat eşitlik-lär-i men belgilen-er ve başlanğıç rekursiv kod sınır-ı altında aran-ar.
+
+11. Məşq bir tizbek içində kodlan-ğan barça tizbek-lär-i ardıcıl birləşdir-än amal-nıñ başlanğıç rekursiv olduğu-nı ispat et-mäk-ni talab et-er.
+
+12. Məşq boş tizbek-ni sıfır-a apar-maq şart-ı men ilk element-ni silmä-niñ başlanğıç rekursiv olduğu-nı ispat et-mäk-ni talab et-er.
+
+13. i indeks-i-nden başla-yan n element-li alt-tizbek çıxarılma-sı-nıñ başlanğıç rekursiv olduğu iddia edil-er; ispat məşq-ä buraxıl-ar.
+
+14. Öncäki alt-tizbek iddia-sı məşq olaraq atan-ar ve belge qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\langle a_0, a_1, a_2, \dots, a_k \rangle$⁩
+⁦\[
+p_0^{a_0+1} \cdot p_1^{a_1+1} \cdot p_2^{a_2+1} \cdot \dots \cdot
+p_k^{a_k+1}.
+\]⁩
+⁦$\langle 2, 7, 3\rangle$⁩
+⁦$\langle 2, 7, 3, 0, 0 \rangle$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$\emptyseq$⁩
+⁦$0$⁩
+⁦$n \ge 2$⁩
+⁦\[
+n = p_0^{a_0} \cdot p_1^{a_1} \cdot \dots \cdot p_k^{a_k}
+\]⁩
+⁦$a_k \ge 1$⁩
+⁦$\tuple{}(a_0,
+\dots, a_k) = \tuple{a_0, \dots, a_k}$⁩
+⁦$i$⁩
+⁦$\len{s}$⁩
+⁦$s$⁩
+⁦$R(i, s)$⁩
+⁦\[
+  R(i, s) \text{ iff }
+  p_i \mid s \land p_{i+1} \nmid s.
+  \]⁩
+⁦$R$⁩
+⁦$s$⁩
+⁦\[
+  s = p_0^{a_0+1} \cdot \dots \cdot p_{k}^{a_{k}+1},
+  \]⁩
+⁦$R(i,s)$⁩
+⁦$p_i$⁩
+⁦$p_i \mid s$⁩
+⁦$i = k$⁩
+⁦$s$⁩
+⁦$i+1$⁩
+⁦$p_i$⁩
+⁦$s$⁩
+⁦\[
+  \len{s} =
+  \begin{cases}
+    0 & \text{if $s = 0$ or $s = 1$} \\
+    1 + \bmin{i < s}{R(i, s)} & \text{otherwise}
+  \end{cases}
+  \]⁩
+⁦$s = 0$⁩
+⁦$s = 1$⁩
+⁦$i$⁩
+⁦$R(i,s)$⁩
+⁦$s$⁩
+⁦$i$⁩
+⁦$s$⁩
+⁦$\fn{append}(s,a)$⁩
+⁦$a$⁩
+⁦$s$⁩
+⁦$\fn{append}$⁩
+⁦\[
+  \fn{append}(s,a) =
+  \begin{cases}
+    2^{a+1} & \text{if $s = 0$ or $s = 1$} \\
+    s \cdot p_{\len{s}}^{a+1} & \text{otherwise.}
+  \end{cases}
+  \]⁩
+⁦$s = 0$⁩
+⁦$s = 1$⁩
+⁦$\fn{element}(s,i)$⁩
+⁦$i$⁩
+⁦$s$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦$i$⁩
+⁦$s$⁩
+⁦$a$⁩
+⁦$i$⁩
+⁦$s$⁩
+⁦$p_i^{a+1}$⁩
+⁦$p_i$⁩
+⁦$s$⁩
+⁦$p_i^{a+1} \mid s$⁩
+⁦$p_i^{a+2} \nmid s$⁩
+⁦\[
+  \fn{element}(s,i) =
+  \begin{cases}
+    0 & \mbox{if $i \geq \len{s}$} \\
+    \bmin{a < s}{(p_i^{a+2} \nmid s)} & \text{otherwise.}
+  \end{cases}
+  \]⁩
+⁦$i \geq \len{s}$⁩
+⁦$(s)_i$⁩
+⁦$\fn{element}(s,i)$⁩
+⁦$\tuple{s_0, \dots, s_k}$⁩
+⁦\[
+\fn{append}(\fn{append}(\dots \fn{append}(\emptyseq,s_0)
+\dots),s_k).
+\]⁩
+⁦$s$⁩
+⁦$k$⁩
+⁦$s$⁩
+⁦$(s)_0$⁩
+⁦$(s)_{k-1}$⁩
+⁦$\fn{concat}(s,t)$⁩
+⁦$\fn{concat}$⁩
+⁦\[
+    \fn{concat}(\tuple{a_0, \dots, a_k}, \tuple{b_0, \dots, b_l}) =
+    \tuple{a_0, \dots, a_k, b_0, \dots, b_l}.
+  \]⁩
+⁦$\fn{hconcat}(s,t,n)$⁩
+⁦$n$⁩
+⁦$t$⁩
+⁦$s$⁩
+⁦\begin{align*}
+    \fn{hconcat}(s,t,0) & = s\\
+    \fn{hconcat}(s,t,n+1) & = \fn{append}(\fn{hconcat}(s,t,n),(t)_n)
+    \intertext{Then we can define $\fn{concat}$ by}
+    \fn{concat}(s,t) & = \fn{hconcat}(s,t,\len{t}).
+  \end{align*}⁩
+⁦$\fn{concat}$⁩
+⁦$s \concat t$⁩
+⁦$\fn{concat}(s,t)$⁩
+⁦$s$⁩
+⁦$k$⁩
+⁦$x$⁩
+⁦$s$⁩
+⁦$k$⁩
+⁦$p_{k-1}$⁩
+⁦$x+1$⁩
+⁦$s$⁩
+⁦\[
+\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\]⁩
+⁦$s$⁩
+⁦$\fn{sequenceBound}(x,k)$⁩
+⁦$\fn{concat}$⁩
+⁦\begin{align*}
+  \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
+    \len{t})}{} \\
+  & \quad(\len{v} = \len{s} + \len{t} \land {}\\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+\end{align*}⁩
+⁦$\fn{sconcat}(s)$⁩
+⁦\[
+\fn{sconcat}(\tuple{s_0, \dots, s_k}) = s_0 \concat \dots \concat s_k.
+\]⁩
+⁦$\fn{tail}(s)$⁩
+⁦\begin{align*}
+  \fn{tail}(\emptyseq) & = 0 \text{ and}\\
+  \fn{tail}(\tuple{s_0, \dots, s_{k}}) & = \tuple{s_1, \dots, s_{k}}.
+\end{align*}⁩
+⁦$\fn{subseq}(s, i, n)$⁩
+⁦$s$⁩
+⁦$n$⁩
+⁦$i$⁩

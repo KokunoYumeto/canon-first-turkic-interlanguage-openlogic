@@ -1,0 +1,930 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0111",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/tableaux/soundness-identity.tex",
+    "source_sha256": "3e9430f5d59a07997815894a8a190147e796825fea24a326dd9f7af6767ad519",
+    "source_bytes": 1745,
+    "manifest_source_lines": 46,
+    "numbered_source_span": "1-45; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/tableaux/soundness-identity.tex",
+    "turkish_sha256": "016510564b1ab402a06412f8bde1c0e4bcc4e69ad2aa28bae479041996b0348b",
+    "turkish_bytes": 1815,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0111-U01",
+      "source_locator": "content/first-order-logic/tableaux/soundness-identity.tex:1-16",
+      "discourse_role": "FOL identity-soundness section and proposition",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "PROOF.SOUNDNESS",
+        "LOGIC.IDENTITY"
+      ],
+      "semantic_core": "The FOL-only proposition states that tableaux extended with identity rules are sound: no closed tableau is satisfiable.",
+      "segments": [
+        {
+          "segment_id": "OLP0111-U01-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0111.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-16",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: tableaux\r\n% Section: soundness-identity\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{tab}{sid}\r\n\r\n\\olsection{Soundness with \\usetoken{S}{identity}}\r\n\r\n\\begin{prop}\r\n!!^{tableau}s with rules for identity are sound: no closed !!{tableau}\r\n  is satisfiable.\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{tab}{sid}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{Soundness with \\usetoken{S}{identity}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0111-U02",
+      "source_locator": "content/first-order-logic/tableaux/soundness-identity.tex:17-24",
+      "discourse_role": "branch-preservation proof setup",
+      "concepts": [
+        "PROOF.RULE_PRESERVATION",
+        "SEMANTICS.SATISFIABLE_BRANCH",
+        "LOGIC.IDENTITY"
+      ],
+      "semantic_core": "It suffices to show that applying any identity rule to a satisfiable branch preserves satisfiability; let Γ be its signed formulas and M satisfy Γ.",
+      "segments": [
+        {
+          "segment_id": "OLP0111-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0111.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "17-24",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nWe just have to show as before that if !!a{tableau} has a satisfiable\r\nbranch, the branch resulting from applying one of the rules for~$\\eq$\r\nto it is also satisfiable. Let $\\Gamma$ be the set of signed\r\n!!{formula}s on the branch, and let $\\Struct{M}$ be !!a{structure}\r\nsatisfying~$\\Gamma$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "eq"
+                ]
+              },
+              "literal": "branch, the branch resulting from applying one of the rules for~$\\eq$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "to it is also satisfiable. Let $\\Gamma$ be the set of signed"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{formula}s on the branch, and let $\\Struct{M}$ be !!a{structure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "satisfying~$\\Gamma$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0111-U03",
+      "source_locator": "content/first-order-logic/tableaux/soundness-identity.tex:25-29",
+      "discourse_role": "soundness of reflexive identity addition",
+      "concepts": [
+        "PROOF.IDENTITY_INTRODUCTION",
+        "SEMANTICS.IDENTITY",
+        "TERM.CLOSED"
+      ],
+      "semantic_core": "Adding True:t=t preserves satisfaction because every closed term denotes itself in every structure.",
+      "segments": [
+        {
+          "segment_id": "OLP0111-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0111.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "25-29",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "Suppose the branch is expanded using~$\\eq$, i.e., by adding the signed\r\n!!{formula}~$\\sFmla{\\True}{\\eq[t][t]}$. Trivially,\r\n$\\Sat{M}{\\eq[t][t]}$, so $\\Struct{M}$ also satisfies $\\Gamma \\cup\r\n\\{\\sFmla{\\True}{\\eq[t][t]}\\}$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "eq"
+                ]
+              },
+              "literal": "Suppose the branch is expanded using~$\\eq$, i.e., by adding the signed"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "eq"
+                ]
+              },
+              "literal": "!!{formula}~$\\sFmla{\\True}{\\eq[t][t]}$. Trivially,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Sat",
+                  "eq",
+                  "Struct",
+                  "Gamma",
+                  "cup"
+                ]
+              },
+              "literal": "$\\Sat{M}{\\eq[t][t]}$, so $\\Struct{M}$ also satisfies $\\Gamma \\cup"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "{",
+                  "sFmla",
+                  "True",
+                  "eq",
+                  "}"
+                ]
+              },
+              "literal": "\\{\\sFmla{\\True}{\\eq[t][t]}\\}$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{\\eq[t][t]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\eq[t][t]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": "27-28",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\cup\r\n\\{\\sFmla{\\True}{\\eq[t][t]}\\}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0111-U04",
+      "source_locator": "content/first-order-logic/tableaux/soundness-identity.tex:30-43",
+      "discourse_role": "soundness of signed identity substitution",
+      "concepts": [
+        "PROOF.IDENTITY_ELIMINATION",
+        "SEMANTICS.EXTENSIONALITY",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "For the true-identity rule, Γ contains True:t₁=t₂ and True:A(t₁), so equal denotations plus substitution/extensionality give True:A(t₂); the false case is analogous. The English first gives the added node an arbitrary sign S despite treating the true rule, and its extensionality step states only the tautological x-variant relation s~x s instead of the needed assignment-update equality.",
+      "segments": [
+        {
+          "segment_id": "OLP0111-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0111.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-43",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "If the branch is expanded using $\\TRule{\\True}{\\eq}$, we add a signed\r\n!!{formula}~$\\sFmla{S}{!A(t_2)}$, but $\\Gamma$ contains\r\nboth~$\\sFmla{\\True}{\\eq[t_1][t_2]}$ and $\\sFmla{\\True}{!A(t_1)}$. Thus\r\nwe have $\\Sat{M}{\\eq[t_1][t_2]}$ and $\\Sat{M}{!A(t_1)}$. Let $s$ be a\r\nvariable assignment with $s(x) = \\Value{t_1}{M}$.  By\r\n\\olref[syn][ass]{prop:sentence-sat-true}, $\\Sat{M}{!A(t_1)}[s]$. Since\r\n$\\varAssign{s}{s}{x}$, by \\olref[syn][ext]{prop:ext-formulas},\r\n$\\Sat{M}{!A(x)}[s]$. since $\\Sat{M}{\\eq[t_1][t_2]}$, we have\r\n$\\Value{t_1}{M} = \\Value{t_2}{M}$, and hence $s(x) = \\Value{t_2}{M}$.\r\nBy applying \\olref[syn][ext]{prop:ext-formulas} again, we also have\r\n$\\Sat{M}{!A(t_2)}[s]$.  By \\olref[syn][ass]{prop:sentence-sat-true},\r\n$\\Sat{M}{!A(t_2)}$. The case of $\\TRule{\\False}{\\eq}$ is treated\r\nsimilarly.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "eq"
+                ]
+              },
+              "literal": "If the branch is expanded using $\\TRule{\\True}{\\eq}$, we add a signed"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "sFmla",
+                  "Gamma"
+                ]
+              },
+              "literal": "!!{formula}~$\\sFmla{S}{!A(t_2)}$, but $\\Gamma$ contains"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "eq"
+                ]
+              },
+              "literal": "both~$\\sFmla{\\True}{\\eq[t_1][t_2]}$ and $\\sFmla{\\True}{!A(t_1)}$. Thus"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "Sat",
+                  "eq"
+                ]
+              },
+              "literal": "we have $\\Sat{M}{\\eq[t_1][t_2]}$ and $\\Sat{M}{!A(t_1)}$. Let $s$ be a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "Value"
+                ]
+              },
+              "literal": "variable assignment with $s(x) = \\Value{t_1}{M}$.  By"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "olref",
+                  "Sat"
+                ]
+              },
+              "literal": "\\olref[syn][ass]{prop:sentence-sat-true}, $\\Sat{M}{!A(t_1)}[s]$. Since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "varAssign",
+                  "olref"
+                ]
+              },
+              "literal": "$\\varAssign{s}{s}{x}$, by \\olref[syn][ext]{prop:ext-formulas},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Sat",
+                  "eq"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A(x)}[s]$. since $\\Sat{M}{\\eq[t_1][t_2]}$, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "Value"
+                ]
+              },
+              "literal": "$\\Value{t_1}{M} = \\Value{t_2}{M}$, and hence $s(x) = \\Value{t_2}{M}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "By applying \\olref[syn][ext]{prop:ext-formulas} again, we also have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Sat",
+                  "olref"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A(t_2)}[s]$.  By \\olref[syn][ass]{prop:sentence-sat-true},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "Sat",
+                  "TRule",
+                  "False",
+                  "eq"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A(t_2)}$. The case of $\\TRule{\\False}{\\eq}$ is treated"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\eq}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{S}{!A(t_2)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{\\eq[t_1][t_2]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{!A(t_1)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\eq[t_1][t_2]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t_1)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$s(x) = \\Value{t_1}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t_1)}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\varAssign{s}{s}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(x)}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{\\eq[t_1][t_2]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Value{t_1}{M} = \\Value{t_2}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$s(x) = \\Value{t_2}{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t_2)}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t_2)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0111.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\eq}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0111-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0111-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0111-U05",
+      "source_locator": "content/first-order-logic/tableaux/soundness-identity.tex:44-45",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the identity-soundness section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0111-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0111.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "44-45",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0111.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and tableau structures remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-45",
+    "formula_replay": "27 ordered active delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "29 ordered command-bearing source lines retained one-for-one with exact bytes",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0111-SRC-01",
+      "status": "true_identity_rule_conclusion_given_arbitrary_sign",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/tableaux/soundness-identity.tex",
+        "lines": "30-33"
+      },
+      "original": "using True-equality, we add signed formula S:A(t_2)",
+      "rationale": "The true identity-substitution rule preserves the True sign: its premises include True:t₁=t₂ and True:A(t₁), and its conclusion is True:A(t₂). The arbitrary sign S belongs only in a generic paired-rule summary.",
+      "independent_replay": "The rule display in the identity section and the remainder of this proof use True throughout. Turkish lines 29-32 independently writes True:A(t₂).",
+      "smallest_correction": "replace S with True in the added signed formula",
+      "semantic_effect": "The literal statement claims the true rule can add a false-signed conclusion, which its premises and soundness argument do not support.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/tableaux/soundness-identity.tex",
+        "lines": "29-32",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0111-SRC-02",
+      "status": "extensionality_step_uses_tautological_variant_relation_instead_of_assignment_update",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/tableaux/soundness-identity.tex",
+        "lines": "33-40"
+      },
+      "original": "choose s(x)=Value(t_1)^M; since varAssign{s}{s}{x}, ext-formulas yields A(x)[s]",
+      "rationale": "The cited substitution lemma requires Subst{s}{Value(t₁)^M}{x}=s. The displayed x-variant relation only says s is its own x-variant and does not express why substituting t₁ into A corresponds to evaluation under s.",
+      "independent_replay": "The chosen equality s(x)=Value(t₁)^M makes the required assignment-update equality immediate by definition; the cited ext-formulas proposition states its right side with Subst{s}{Value(t')^M[s]}{x}. Turkish retains the same shorthand and therefore does not independently repair it.",
+      "smallest_correction": "state that Subst{s}{Value(t_1)^M}{x}=s because s(x)=Value(t_1)^M, then invoke ext-formulas",
+      "semantic_effect": "The conclusion is valid, but the frozen proof's stated premise does not instantiate the cited lemma and leaves a formal justificatory gap.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/tableaux/soundness-identity.tex",
+        "lines": "33-40",
+        "status": "same_gap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

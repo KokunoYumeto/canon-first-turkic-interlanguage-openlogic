@@ -1,0 +1,198 @@
+Бөлим: Чөзүм ағажы дүзен-и-ниң сағламлық-ы
+
+1. Ортақ кимлик ве сағламлық герек-и
+Бу сағламлық бөлим-и ⁦FOL⁩ мен ⁦PL⁩ үчүн ортақ-дыр. Дәқиқ ⁦\iftag{FOL}⁩ сечими ⁦FOL⁩ йолу-да ⁦\olfileid{fol}{tab}{sou}⁩, ⁦PL⁩ йолу-да ⁦\olfileid{pl}{tab}{sou}⁩ кимлик-и-ни ач-ар. Бир түретим дүзен-и, герчәкдә кечәрли олма-йан шейи түрет-мес исә сағлам-дыр. Буна гөрә үч гүвенже герек-дир: фәрз-сиз түретил-ен ⁦$!A$⁩ ФОЛ-да кечәрли, ПЛ-дә тотоложи олмалы-дыр; түретилме мәна нәтижә-ни қорумалы-дыр; тутарсыз жүмле топлу-сы сағлан-маз олмалы-дыр. Бу үчү қапалы чөзүм ағаж-лар-ы мен танымлан-дығы үчүн әсас иш белә-дир: қапалы ағаж-ың бүтүн фәрз-ләр-и-ни хеч бир йапы йаки доғрулуқ мән-берив-и бирлик-дә сағлайа бил-мес.
+
+2. Ишарет-ли формула ве топлу-ны сағлама
+ФОЛ йапы-сы йаки ПЛ доғрулуқ мән-берив-и ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ үчүн доғру ишарет-ли ⁦$\sFmla{\True}{!A}$⁩ там о ҳалда сағлан-ар ки ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩; йанлыш ишарет-ли ⁦$\sFmla{\False}{!A}$⁩ там о ҳалда сағлан-ар ки ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩. Ейни йорум ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩, ишарет-ли топлу ⁦$\Gamma$⁩-ны о ҳалда сағлай-ар ки ҳәр ⁦$\sFmla{S}{!A} \in \Gamma$⁩ үзв-ү сағлан-сын. ⁦$\Gamma$⁩ үчүн белә бир йорум вар исе топлу сағлан-билир, йох исе сағлан-маз-дыр.
+
+3. Чөзүм ағажы сағламлық теорем-и
+⁦thm:tableau-soundness⁩ теорем-и белә-дир: ишарет-ли фәрз топлу-сы ⁦$\Gamma$⁩ үчүн қапалы чөзүм ағажы вар исе, ⁦$\Gamma$⁩ сағлан-маз-дыр. Теорем, қапаныш йазым-ы-ны мәна бахым-ы-ндан ортақ модель имкансызлық-ы-на бағла-йар.
+
+4. Бир-қайда генишлетмә мен сағланабилир қол-у қорума
+Бир қол, үзәриндә-ки ишарет-ли формула-лар бирлик-дә сағлан-а бил-ер исә сағланабилир-дир; бир чөзүм ағажы ән аз бир белә қол сақла-са сағланабилир-дир. Башланғыж фәрз-ләр ⁦$\Gamma$⁩ сағланабилир олса, қа'де-ләр мен ҳәр сонракы ағаж-да ән аз бир сағланабилир қол қалмалы-дыр; бу ҳалда қапалы ағаж алына бил-мес. Чүнкү қапалы ағаж-да ҳәр қол ҳәм ⁦$\Gamma$⁩ дахилиндә ⁦$\sFmla{\True}{!A}$⁩, ҳәм ⁦$\sFmla{\False}{!A}$⁩ сақла-йар вә хеч бир йорум ⁦$!A$⁩-ны ҳәм доғру, ҳәм йанлыш едә бил-мес. Буна гөрә йалныз тәтбиқ едил-ен сағланабилир қол-у йохламақ йетәр. О қол-уң дүйүн топлу-сы ⁦$\Gamma$⁩, тәтбиқ йер-и ⁦$\sFmla{S}{!A} \in \Gamma$⁩ олсун. Бөлүнме-йән қа'де-дә нәтижә-ләр әлавә едил-миш ⁦$\Gamma$⁩ сағланабилир қалмалы; бөлүн-ен қа'де-дә исә еки йени қол-дан ән аз бири сағланабилир олмалы-дыр.
+
+5. Бөлүнме-йән өнерме қа'де ҳаллар-ы
+Қайнақ беш хал-ы сыра мен нәзәрә ал-ар.
+1) Доғру инкар хал-ы-ның дондурул-муш формула сыра-сы: ⁦$\TRule{\True}{\lnot}$⁩ → ⁦$\sFmla{\True}{\lnot !B} \in \Gamma$⁩ → ⁦$\Gamma \cup \{\sFmla{\False}{!B}\}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!B}$⁩. Инкар доғру исе ич формула йанлыш-дыр; демек йанлыш Б-ни ейни қол-а қошмақ модели қору-йар.
+2) Йанлыш инкар хал-ы: ⁦$\TRule{\False}{\lnot}$⁩ → ⁦$\sFmla{\False}{\lnot !B} \in \Gamma$⁩. Қайнақ буну мәшқ қой-ар; ⁦exercise_unproved⁩ қал-ар.
+3) Доғру бирлешим хал-ы: ⁦$\TRule{\True}{\land}$⁩ → ⁦$\sFmla{\True}{!B \land !C} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\True}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\True}{!C}$⁩. Бирлешим-и сағлай-ан йорум ҳәр еки парчаны доғру етдийи үчүн доғру Б мен доғру Ж-ни ейни қол-а қошмақ гүвенли-дир.
+4) Йанлыш айрым хал-ы: ⁦$\TRule{\False}{\lor}$⁩ → ⁦$\sFmla{\False}{!B \lor !C} \in \Gamma$⁩. Бу да мәшқ-дир ве ⁦exercise_unproved⁩ қал-ар.
+5) Йанлыш кошул хал-ы: ⁦$\TRule{\False}{\lif}$⁩ → ⁦$\sFmla{\False}{!B \lif !C} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩. Кошул йанлыш исе өн-парча доғру, сон-парча йанлыш-дыр; еки йени ишарет ейни йорум тәрәфиндән сағлан-ар.
+
+6. ФОЛ нижелик ҳаллар-ы ве Б/А қүсур-у
+Бу ваҳид йалныз ⁦FOL⁩ қол-ы-да бөлүнме-йән нижелик қа'де-ләр-и-ни йохла-йар.
+1) Доғру түмел хал-ы-ның дондурул-муш формула сыра-сы: ⁦$\TRule{\True}{\lforall}$⁩ → ⁦$\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$⁩ → ⁦$\sFmla{\True}{!A(t)}$⁩ → ⁦$\Sat{M}{\Gamma}$⁩ → ⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩ → ⁦$\Sat{M}{!A(t)}$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\sFmla{\True}{!A(t)}$⁩. Мәна дәлил-и түмел доғру-луқ-дан истәнилән қапалы терим өрнәк-и-ниң доғру-луқ-ы-на кеч-ер.
+2) Йанлыш түмел хал-ы-ның башланғыж сыра-сы: ⁦$\TRule{\False}{\lforall}$⁩ → ⁦$\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$⁩ → ⁦$\sFmla{\False}{!A(a)}$⁩ → ⁦$a$⁩ → ⁦$\Gamma$⁩ → ⁦$\Gamma$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\Sat{M}{\Gamma}$⁩ → ⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩ → ⁦$\Gamma \cup \{\sFmla{\False}{!A(a)}\}$⁩. Тәзә сабит сечил-ер вә генишлетил-миш фәрз топлу-сы-ны сағлай-ан йени йапы қурыл-ар.
+Йени йапы мәрҳәлә-си: ⁦$\Struct{M'}$⁩ → ⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩ → ⁦$s$⁩ → ⁦$\Sat/{M}{!B(x)}[s]$⁩ → ⁦$\Struct{M'}$⁩ → ⁦$\Struct{M}$⁩ → ⁦$\Assign{a}{M'} = s(x)$⁩ → ⁦$\sFmla{\True}{!C} \in \Gamma$⁩ → ⁦$\Sat{M'}{!C}$⁩ → ⁦$\sFmla{\False}{!C} \in \Gamma$⁩ → ⁦$\Sat/{M'}{!C}$⁩ → ⁦$a$⁩ → ⁦$\Gamma$⁩. Тәзә сабит әввәлки фәрз-ләр-дә кечмә-диги үчүн узаным ейнилиги онларын доғрулуқ ве йанлышлық ишарет-ләр-и-ни қору-йар.
+Сон йанлыш өрнәк мәрҳәлә-си: ⁦$\Sat/{M'}{!A(x)}[s]$⁩ → ⁦$\Sat/{M'}{!A(a)}[s]$⁩ → ⁦$!A(a)$⁩ → ⁦$\Sat/{M'}{!A(a)}$⁩ → ⁦$\Struct{M'}$⁩ → ⁦$\sFmla{\False}{!A(a)}$⁩. Беләже тәзә сабит-ли А өрнәк-и йанлыш олур.
+Дондурул-муш қайнақ бу ики түмел фәрз-дә Б яз-ар, амма нәтижә-ләр ве мәна дәлил-и А мен гед-ер. ⁦OLP0109-SRC-01⁩ бүтүн Б/А байт-лар-ы-ны сақла-йар. Тәк қа'де өрнәк-и үчүн ен кичи тутарлы окуйуш доғру фәрз-дә ⁦\sFmla{\True}{\lforall[x][!A(x)]}⁩, йанлыш фәрз-дә ⁦\sFmla{\False}{\lforall[x][!A(x)]}⁩ вә йанлышлық тәкрар-лар-ы-да А ишләт-мәк-дир; бу йалныз сынырлы охужу ачыклама-сы-дыр.
+3) Доғру варлық хал-ы ⁦$\TRule{\True}{\lexists}$⁩ → ⁦$\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$⁩ вә 4) йанлыш варлық хал-ы ⁦$\TRule{\False}{\lexists}$⁩ → ⁦$\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$⁩ қайнақ-да мәшқ-дир; ҳәр еки-си ⁦exercise_unproved⁩ қал-ар.
+
+7. Бөлүн-ен қа'де-ләр ве кәсме
+Қайнақ дөрд бөлүн-ен хал вер-ер.
+1) Йанлыш бирлешим хал-ы: ⁦$\TRule{\False}{\land}$⁩ → ⁦$\sFmla{\False}{!B \land !C} \in \Gamma$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \land !C}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ → ⁦$\sFmla{\False}{!C}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩. Бирлешим йанлыш исе Б йаки Ж-дән ән аз бири йанлыш-дыр; буна гөрә сол йаки сағ алт-қол-дан ән аз бири әввәлки модели қору-йар.
+2) Доғру айрым хал-ы ⁦$\TRule{\True}{\lor}$⁩ → ⁦$\sFmla{\True}{!B \lor !C} \in \Gamma$⁩ вә 3) доғру кошул хал-ы ⁦$\TRule{\True}{\lif}$⁩ → ⁦$\sFmla{\True}{!B \lif !C} \in \Gamma$⁩ мәшқ-дир; еки-си дә ⁦exercise_unproved⁩ қал-ар.
+4) Кәсме хал-ы-ның формула сыра-сы: ⁦$\sFmla{\True}{!B}$⁩ → ⁦$\sFmla{\False}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ → ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩ → ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩. Ҳәр йорум Б-ни я доғру, я йанлыш етдийи үчүн кәсме мен йаран-ан еки қол-дан ән аз бири сағланабилир қал-ар.
+
+8. Еки қол үчүн исбат тамамла-ма мәшқ-ләр-и
+Қайнақ ⁦\tagprob{FOL}⁩ алтында ⁦\olref[fol][tab][sou]{thm:tableau-soundness}⁩ исбат-ы-ны, ⁦\tagprob{notFOL}⁩ алтында исә ⁦\olref[pl][tab][sou]{thm:tableau-soundness}⁩ исбат-ы-ны тамамла-мағы исте-йәр. Қол сәрҳәд-ләр-и айры-дыр ве хеч бири о бири-си адына чөзүл-мес. Еки тапшырық да ⁦exercise_unproved⁩ қал-ар.
+
+9. Зәиф сағламлық нәтижә-си
+⁦cor:weak-soundness⁩ нәтижә-си белә-дир: ⁦$\Proves !A$⁩ исе, ⁦$!A$⁩ ФОЛ-да кечәрли, ПЛ-дә тотоложи-дир. Бу, әсас теорем-и бош фәрз-ли қапалы ағаж таным-ы-на тәтбиқ едән бирбаша нәтижә-дир.
+
+10. Мәна нәтижә-си үчүн сағламлық
+⁦cor:entailment-soundness⁩ белә де-йәр: ⁦$\Gamma \Proves !A$⁩ исе ⁦$\Gamma \Entails !A$⁩. Исбат-да әввәл ⁦$\Gamma \Proves !A$⁩ фәрз едил-ер; бә'зи ⁦$!B_1$⁩ илә ⁦$!B_n \in \Gamma$⁩ сечил-ип ишарет-ли топлу ⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩ үчүн қапалы ағаж алын-ар. Сағламлық теорем-и-не гөрә ҳәр ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩ я бир ⁦$!B_i$⁩-ни йанлыш ед-ер, я ⁦$!A$⁩-ны доғру ед-ер. Долайысы мен ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩ сағлан-ар исе ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩ дә сағлан-ар.
+
+11. Тутарлық үчүн сағламлық
+⁦cor:consistency-soundness⁩ ҳәр сағланабилир ⁦$\Gamma$⁩ топлу-сы-ның тутарлы олдуғуну де-йәр. Қаршыт-терс исбат үчүн ⁦$\Gamma$⁩ тутарсыз олсун. Онда бә'зи ⁦$!B_1$⁩-дән ⁦$!B_n \in \Gamma$⁩ сечил-ер ве ⁦$\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩ үчүн қапалы ағаж вар. Әсас теорем хеч бир ⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩-ниң бүтүн ⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$⁩ шәрт-ләр-и-ни ⁦$i=1$⁩-дән ⁦$n$⁩-ә қәдәр сағлай-а бил-мә-диг-и-ни гөстәр-ер. Белә бир модель йох исе ⁦$\Gamma$⁩ сағлан-маз-дыр; демек сағланабилир ҳәр топлу тутарлы-дыр.
+
+12. Бөлим сон сәрҳәд-и
+Чөзүм ағажы сағламлық бөлим-и дәқиқ ⁦\end{document}⁩ буйруқ-у мен қапан-ар. Бу сон ваҳид йени қа'де хал-ы, исбат аддым-ы, мәшқ чөзүм-и, қүсур дүзетиш-и йаки нәтижә әлавә ет-мес; йалныз 1–240 нөмрәли қайнақ сыра-сы-ны тамамла-йар.
+
+Там формула қайта-йазым:
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{S}{!A} \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\sFmla{S}{!A} \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦$\sFmla{\True}{\lnot !B} \in \Gamma$⁩
+⁦$\Gamma \cup
+  \{\sFmla{\False}{!B}\}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\TRule{\False}{\lnot}$⁩
+⁦$\sFmla{\False}{\lnot !B} \in \Gamma$⁩
+⁦$\TRule{\True}{\land}$⁩
+⁦$\sFmla{\True}{!B \land !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\True}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\True}{!C}$⁩
+⁦$\TRule{\False}{\lor}$⁩
+⁦$\sFmla{\False}{!B \lor !C} \in \Gamma$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$\sFmla{\False}{!B \lif !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\TRule{\True}{\lforall}$⁩
+⁦$\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$⁩
+⁦$\sFmla{\True}{!A(t)}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(t)}$⁩
+⁦$\Struct{M}$⁩
+⁦$\sFmla{\True}{!A(t)}$⁩
+⁦$\TRule{\False}{\lforall}$⁩
+⁦$\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$⁩
+⁦$\sFmla{\False}{!A(a)}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\Sat{M}{\Gamma}$⁩
+⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩
+⁦$\Gamma \cup \{\sFmla{\False}{!A(a)}\}$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Sat/{M}{\lforall[x][!B(x)]}$⁩
+⁦$s$⁩
+⁦$\Sat/{M}{!B(x)}[s]$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Assign{a}{M'} = s(x)$⁩
+⁦$\sFmla{\True}{!C} \in \Gamma$⁩
+⁦$\Sat{M'}{!C}$⁩
+⁦$\sFmla{\False}{!C} \in \Gamma$⁩
+⁦$\Sat/{M'}{!C}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$\Sat/{M'}{!A(x)}[s]$⁩
+⁦$\Sat/{M'}{!A(a)}[s]$⁩
+⁦$!A(a)$⁩
+⁦$\Sat/{M'}{!A(a)}$⁩
+⁦$\Struct{M'}$⁩
+⁦$\sFmla{\False}{!A(a)}$⁩
+⁦$\TRule{\True}{\lexists}$⁩
+⁦$\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$⁩
+⁦$\TRule{\False}{\lexists}$⁩
+⁦$\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$⁩
+⁦$\TRule{\False}{\land}$⁩
+⁦$\sFmla{\False}{!B \land !C} \in \Gamma$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \land !C}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\sFmla{\False}{!C}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\TRule{\True}{\lor}$⁩
+⁦$\sFmla{\True}{!B \lor !C} \in \Gamma$⁩
+⁦$\TRule{\True}{\lif}$⁩
+⁦$\sFmla{\True}{!B \lif !C} \in \Gamma$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in
+  \Gamma$⁩
+⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots,
+  \sFmla{\True}{!B_n}\}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$!B_i$⁩
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in \Gamma$⁩
+⁦$\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$⁩
+⁦$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$⁩
+⁦$i=1$⁩
+⁦$n$⁩
+⁦$\Gamma$⁩

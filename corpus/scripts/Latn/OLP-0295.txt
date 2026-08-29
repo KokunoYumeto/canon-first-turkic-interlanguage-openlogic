@@ -1,0 +1,111 @@
+OLP-0295
+
+1. f ve komponent g_i funksiya-ları-ndan umumiy kompozitsiya h-ni sabitle, komponent-lər üçün temsil düstur-lar-ı fərz et ve h üçün temsil düstur-u qur-ıw vazifa-sı-n qoy.
+
+2. Tek-yer-li h kompozitsiya-sı, x giriş-i-ni önce g-gä, alın-an qiymat-nı sonra f-gä ber-er ve z-ni çıxış qıl-ar. g-ni x giriş-i ve y ara qiymat-ı üstinde temsil et-ken A_g(x,y) düstur-u men f-ni y giriş-i ve z çıxış-ı üstinde temsil et-ken A_f(y,z) düstur-u-nu birlikte qanaatlandır-gan var-lıqlı y öner. Belälik A_h(x,z) üçün namzäd, bir y var olup A_g(x,y) ve A_f(y,z)-ni birlikte ödämek-dir.
+
+3. h(n) m-ge teñ bolsa k-ni g(n) dep seç, eki komponent temsil düstur-u-nıñ Q-isbat-ları-nı birleştir ve doğru çıxış-ta kompozitsiya düstur-u-nu isbatla-w üçün k numeral-ı-n var-lıq menen kirgiz.
+
+4. g ve f temsil-lər-i-niñ tek-lik şart-ları-nı qullanıp kompozitsiya düstur-u-nuñ her tanıq-ı çıxış-nı m numeral-ı-na sabitle-gen-i-ni göster.
+
+5. İhtiyari yer say-ları-na geñeyt: her komponent g_i üçün bir qiymat-nı var-lıq menen bağla, bötün komponent temsil formula-ları-nı birleştir ve o qiymat-lar menen çıxış üstinde f-ni temsil et-ken formula-nı qullan.
+
+6. Umumiy kompozitsiya önerme-si-niñ isbat-ı-n tapşırıq olaraq bıraq.
+
+7. Önceki doğru-çıxış ve tek-çıxış isbat-ları-n yol gösterici qılıp umumiy kompozitsiya önerme-si-ne tafsilat-lı isbat ber-iw-ni tapşırıq et. Donmuş tapşırıq tek-lik önerme-si-ne iki kez atıf yapıp doğru-çıxış önerme-si-ni tüşür-er; sonra belge-ni qapat.
+
+Tam formula qayta-yazım:
+⁦$\Th{Q}$⁩
+⁦$h$⁩
+⁦\[
+h(x_0,\dots,x_{l-1}) = f(g_0(x_0,\dots,x_{l-1}), \dots,
+g_{k-1}(x_0,\dots,x_{l-1})).
+\]⁩
+⁦$!A_f, !A_{g_0}, \dots,
+!A_{g_{k-1}}$⁩
+⁦$f$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$!A_h$⁩
+⁦$h$⁩
+⁦$1$⁩
+⁦$h(x) = f(g(x))$⁩
+⁦$!A_f(y, z)$⁩
+⁦$f$⁩
+⁦$!A_g(x, y)$⁩
+⁦$g$⁩
+⁦$!A_h(x, z)$⁩
+⁦$h$⁩
+⁦$h(x) = z$⁩
+⁦$y$⁩
+⁦$z = f(y)$⁩
+⁦$y = g(x)$⁩
+⁦$h(x) = z$⁩
+⁦$g(x)$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$y = g(x)$⁩
+⁦$z = f(y)$⁩
+⁦$z
+= f(g(x))$⁩
+⁦$\lexists[y][(!A_g(x, y) \land !A_f(y,
+  z))]$⁩
+⁦$!A_h(x, z)$⁩
+⁦$\Th{Q}$⁩
+⁦$h(n) = m$⁩
+⁦$\Th{Q} \Proves !A_h(\num{n}, \num{m})$⁩
+⁦$h(n) = m$⁩
+⁦$f(g(n)) = m$⁩
+⁦$k = g(n)$⁩
+⁦\begin{align*}
+  \Th{Q} & \Proves !A_g(\num{n}, \num{k})
+  \intertext{since $!A_g$ represents~$g$, and}
+  \Th{Q} & \Proves !A_f(\num{k}, \num{m})
+  \intertext{since $!A_f$ represents~$f$. Thus,}
+  \Th{Q} & \Proves !A_g(\num{n}, \num{k}) \land !A_f(\num{k}, \num{m})
+  \intertext{and consequently also}
+  \Th{Q} & \Proves \lexists[y][(!A_g(\num{n}, y) \land !A_f(y, \num{m}))],
+\end{align*}⁩
+⁦$!A_g$⁩
+⁦$g$⁩
+⁦$!A_f$⁩
+⁦$f$⁩
+⁦$\Th{Q} \Proves !A_h(\num{n}, \num{m})$⁩
+⁦$h(n) = m$⁩
+⁦$\Th{Q} \Proves \lforall[z][(!A_h(\num{n}, z) \lif
+  z = \num{m})]$⁩
+⁦$h(n) = m$⁩
+⁦$f(g(n)) = m$⁩
+⁦$k = g(n)$⁩
+⁦\begin{align*}
+  \Th{Q} & \Proves \lforall[y][(!A_g(\num{n}, y) \lif \eq[y][\num{k}])]
+  \intertext{since $!A_g$ represents~$g$, and}
+  \Th{Q} & \Proves \lforall[z][(!A_f(\num{k}, z) \lif \eq[z][\num{m}])]
+  \intertext{since $!A_f$ represents~$f$. Using just a little bit of
+    logic, we can show that also}
+  \Th{Q} & \Proves \lforall[z][(\lexists[y][(!A_g(\num{n}, y) \land
+      !A_f(y, z))] \lif \eq[z][\num{m}])].
+\end{align*}⁩
+⁦$!A_g$⁩
+⁦$g$⁩
+⁦$!A_f$⁩
+⁦$f$⁩
+⁦$\Th{Q} \Proves \lforall[y][(!A_h(\num n, y) \lif \eq[y][\num m])]$⁩
+⁦$f$⁩
+⁦$g_i$⁩
+⁦$1$⁩
+⁦$!A_f(y_0, \dots, y_{k-1}, z)$⁩
+⁦$f(y_0, \dots, y_{k-1})$⁩
+⁦$\Th{Q}$⁩
+⁦$!A_{g_i}(x_0, \dots, x_{l-1}, y)$⁩
+⁦$g_i(x_0, \dots, x_{l-1})$⁩
+⁦$\Th{Q}$⁩
+⁦\begin{multline*}
+  \lexists[y_0\dots][\lexists[y_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},y_0) \land
+      \dots \land {}]]\\
+  !A_{g_{k-1}}(x_0,\dots,x_{l-1},y_{k-1}) \land !A_f(y_0,\dots,y_{k-1},z))
+\end{multline*}⁩
+⁦\[
+h(x_0, \dots, x_{l-1}) = f(g_0(x_0, \dots, x_{l-1}), \dots, g_{k-1}(x_0,
+\dots, x_{l-1})).
+\]⁩

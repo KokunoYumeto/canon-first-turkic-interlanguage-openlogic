@@ -1,0 +1,912 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0324",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/second-order-logic/syntax-and-semantics/introduction.tex",
+    "source_sha256": "e62d0693e430a7e79acd8cb1f75d4ccf29dabb85c8fb583f682bf45cd8a3ea06",
+    "source_bytes": 3125,
+    "manifest_source_lines": 60,
+    "numbered_source_span": "1-59; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/second-order-logic/syntax-and-semantics/introduction.tex",
+    "turkish_sha256": "ec09888cecd4868b65c855ac8989c22084ab64b542502078d22ac96eb947924d",
+    "turkish_bytes": 3355,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0324-U01",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/introduction.tex:1-12",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LOGIC.SECOND_ORDER"
+      ],
+      "semantic_core": "Open the introduction to second-order syntax and semantics.",
+      "segments": [
+        {
+          "segment_id": "OLP0324-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0324.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: second-order-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: introduction\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sol}{syn}{int}\r\n\r\n\\olsection{Introduction}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{sol}{syn}{int}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Introduction}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0324-U02",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/introduction.tex:13-29",
+      "discourse_role": "first-order semantic baseline",
+      "concepts": [
+        "LOGIC.FIRST_ORDER",
+        "STRUCTURE.FIRST_ORDER",
+        "ASSIGNMENT.VARIABLE",
+        "SEMANTICS.SATISFACTION",
+        "QUANTIFIER.OBJECT"
+      ],
+      "semantic_core": "Review first-order languages and satisfaction as a relation among a structure M, assignment s, and formula A; identity is fixed as domain identity, quantifiers range over the whole domain, and only object variables may be quantified.",
+      "segments": [
+        {
+          "segment_id": "OLP0324-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0324.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-29",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "In first-order logic, we combine the non-logical symbols of a given\r\nlanguage, i.e., its !!{constant}s, !!{function}s, and !!{predicate}s,\r\nwith the logical symbols to express things about first-order\r\n!!{structure}s.  This is done using the notion of satisfaction, which\r\nrelates !!a{structure}~$\\Struct{M}$, together with a variable\r\nassignment~$s$, and !!a{formula}~$!A$: $\\Sat{M}{!A}[s]$ holds iff what\r\n$!A$ expresses when its !!{constant}s, !!{function}s, and\r\n!!{predicate}s are interpreted as $\\Struct{M}$ says, and its free\r\nvariables are interpreted as~$s$ says, is true.  The interpretation of\r\nthe !!{identity}~$\\eq$ is built into the definition of\r\n$\\Sat{M}{!A}[s]$, as is the interpretation of~$\\lforall$ and\r\n$\\lexists$. The former is always interpreted as the identity relation\r\non the !!{domain}~$\\Domain{M}$ of the structure, and the quantifiers\r\nare always interpreted as ranging over the entire !!{domain}.  But,\r\ncrucially, quantification is only allowed over elements of the\r\n!!{domain}, and so only object !!{variable}s are allowed to follow a\r\nquantifier."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "relates !!a{structure}~$\\Struct{M}$, together with a variable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "assignment~$s$, and !!a{formula}~$!A$: $\\Sat{M}{!A}[s]$ holds iff what"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!{predicate}s are interpreted as $\\Struct{M}$ says, and its free"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "eq"
+                ]
+              },
+              "literal": "the !!{identity}~$\\eq$ is built into the definition of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Sat",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A}[s]$, as is the interpretation of~$\\lforall$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "$\\lexists$. The former is always interpreted as the identity relation"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "on the !!{domain}~$\\Domain{M}$ of the structure, and the quantifiers"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\eq$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0324-U03",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/introduction.tex:30-41",
+      "discourse_role": "second-order extension and standard ranges",
+      "concepts": [
+        "LOGIC.SECOND_ORDER",
+        "VARIABLE.FUNCTION",
+        "VARIABLE.PREDICATE",
+        "SEMANTICS.STANDARD",
+        "QUANTIFIER.SECOND_ORDER"
+      ],
+      "semantic_core": "Add free and bound function and predicate variables, which play for functions and predicates the role object variables play for constants; in standard semantics quantify over every function or relation of the appropriate arity.",
+      "segments": [
+        {
+          "segment_id": "OLP0324-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0324.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-41",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIn second-order logic, both the language and the definition of\r\nsatisfaction are extended to include free and bound function and\r\npredicate variables, and quantification over them.  These variables\r\nare related to !!{function}s and !!{predicate}s the same way that\r\nobject variables are related to !!{constant}s.  They play the same\r\nrole in the formation of terms and !!{formula}s of second-order logic,\r\nand quantification over them is handled in a similar way.  In the\r\n\\emph{standard} semantics, the second-order quantifiers range over all\r\npossible objects of the right type ($n$-place functions from\r\n$\\Domain{M}$ to~$\\Domain{M}$ for function variables, $n$-place\r\nrelations for predicate variables).  For instance, while"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{standard} semantics, the second-order quantifiers range over all"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "$\\Domain{M}$ to~$\\Domain{M}$ for function variables, $n$-place"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0324-U04",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/introduction.tex:42-58",
+      "discourse_role": "predicate-variable examples",
+      "concepts": [
+        "FORMULA.SECOND_ORDER",
+        "RELATION.UNARY",
+        "SET.SUBSET",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Compare first- and second-order excluded-middle sentences and interpret unary predicate-variable quantification as ranging over subsets of the domain; both universal and existential versions are true because every subset either contains or omits each object. Preserve two malformed object-variable macro occurrences and the frozen 'the same that' comparison defect.",
+      "segments": [
+        {
+          "segment_id": "OLP0324-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0324.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-58",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "$\\lforall[\\Obj{v_0}][(\\Obj{P^1_0}(\\Obj{v_0}) \\lor \\lnot\r\n  \\Obj{P^1_0}(\\Obj{v_0}))]$ is a formula in both first- and second-order\r\nlogic, in the latter we can also consider\r\n$\\lforall[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor\r\n    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$ and\r\n$\\lexists[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor\r\n    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$. Since these contain no free variables,\r\nthey are !!{sentence}s of second-order logic. Here, $\\Obj{V^1_0}$ is a\r\nsecond-order $1$-place predicate variable.  The allowable\r\ninterpretations of $\\Obj{V^1_0}$ are the same that we can assign to a\r\n$1$-place !!{predicate} like $\\Obj{P^1_0}$, i.e., subsets\r\nof~$\\Domain{M}$.  Quantification over them then amounts to saying that\r\n$\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj v_0) \\lor \\lnot\r\n  \\Obj{V^1_0}(v_0))]$ holds for all ways of assigning a subset\r\nof~$\\Domain{M}$ as the value of $\\Obj{V^1_0}$, or for at least one.\r\nSince every set either contains or fails to contain a given object,\r\nboth are true in any !!{structure}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "lforall",
+                  "Obj",
+                  "lor",
+                  "lnot"
+                ]
+              },
+              "literal": "$\\lforall[\\Obj{v_0}][(\\Obj{P^1_0}(\\Obj{v_0}) \\lor \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "  \\Obj{P^1_0}(\\Obj{v_0}))]$ is a formula in both first- and second-order"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "lforall",
+                  "Obj",
+                  "lor"
+                ]
+              },
+              "literal": "$\\lforall[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "lexists",
+                  "Obj",
+                  "lforall",
+                  "lor"
+                ]
+              },
+              "literal": "$\\lexists[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$. Since these contain no free variables,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "they are !!{sentence}s of second-order logic. Here, $\\Obj{V^1_0}$ is a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "interpretations of $\\Obj{V^1_0}$ are the same that we can assign to a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "$1$-place !!{predicate} like $\\Obj{P^1_0}$, i.e., subsets"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "of~$\\Domain{M}$.  Quantification over them then amounts to saying that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "lforall",
+                  "Obj",
+                  "lor",
+                  "lnot"
+                ]
+              },
+              "literal": "$\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj v_0) \\lor \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "  \\Obj{V^1_0}(v_0))]$ holds for all ways of assigning a subset"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "Domain",
+                  "Obj"
+                ]
+              },
+              "literal": "of~$\\Domain{M}$ as the value of $\\Obj{V^1_0}$, or for at least one."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "42-43",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[\\Obj{v_0}][(\\Obj{P^1_0}(\\Obj{v_0}) \\lor \\lnot\r\n  \\Obj{P^1_0}(\\Obj{v_0}))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "45-46",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor\r\n    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "47-48",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj{V^1_0}][\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj{v_0}) \\lor\r\n    \\lnot \\Obj{V^1_0}(\\Obj{v_0}))]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj{V^1_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj{V^1_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj{P^1_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "54-55",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[\\Obj{v_0}][(\\Obj{V^1_0}(\\Obj v_0) \\lor \\lnot\r\n  \\Obj{V^1_0}(v_0))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0324.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj{V^1_0}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0324-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0324-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; reader prose uses an explicit subset comparison."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0324-U05",
+      "source_locator": "content/second-order-logic/syntax-and-semantics/introduction.tex:59-59",
+      "discourse_role": "section close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0324-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0324.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": 59,
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0324.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-59",
+    "formula_replay": "28 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "27 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0324-SRC-02",
+      "status": "malformed_same_that_comparison",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/syntax-and-semantics/introduction.tex",
+        "lines": "50-53"
+      },
+      "original": "The allowable interpretations ... are the same that we can assign to a 1-place predicate",
+      "rationale": "The comparison requires 'the same as those that' or an equivalent explicit statement that both ranges are the subsets of the domain.",
+      "independent_replay": "The next apposition identifies the intended common range as subsets of the domain.",
+      "smallest_correction": "replace are the same that with are the same as those that",
+      "semantic_effect": "Reader-facing comparison grammar defect; the intended standard-semantic range remains recoverable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/syntax-and-semantics/introduction.tex",
+        "lines": "50-53",
+        "status": "not_used_as_semantic_authority"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0324-SRC-01",
+      "status": "malformed_object_variable_macros_in_predicate_assignment_example",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/second-order-logic/syntax-and-semantics/introduction.tex",
+        "lines": "54-56"
+      },
+      "original": "\\Obj v_0 followed by bare v_0",
+      "rationale": "The first occurrence supplies the object macro without its braced argument and the second drops the object macro altogether, unlike every corresponding occurrence in the immediately preceding formulas.",
+      "independent_replay": "Turkish lines 54-56 independently writes \\Obj{v_0} in both positions.",
+      "smallest_correction": "replace both malformed occurrences with \\Obj{v_0}",
+      "semantic_effect": "The frozen example does not preserve the declared object-variable notation and may typeset the two occurrences differently.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/second-order-logic/syntax-and-semantics/introduction.tex",
+        "lines": "54-56",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

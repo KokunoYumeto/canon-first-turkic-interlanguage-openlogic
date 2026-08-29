@@ -1,0 +1,134 @@
+Bölim: İşaret-li çözüm ağacı örnək-lər-i
+
+1. Ortaq bölim kimlik-i ve başlıq
+Bu örnək-lər bölim-i ⁦FOL⁩ men ⁦PL⁩ üçün ortaq-dır. Dəqiq ⁦\iftag{FOL}⁩ seçimi ⁦FOL⁩ yolu-da ⁦\olfileid{fol}{tab}{pro}⁩ kimlik-i-ni, ⁦PL⁩ yolu-da ⁦\olfileid{pl}{tab}{pro}⁩ kimlik-i-ni aç-ar. Başlıq «İşaret-li çözüm ağacı örnək-lər-i»-dir. Eki yol eyni önerme qa'de tətbiq-lər-i-ni paylaş-ar, amma fayl kimlik-lər-i bir-biri-ne qatıl-mas.
+
+2. Birleşim-den hissə çıxarış üçün qapalı ağac
+İlk örnək ⁦$(!A \land !B) \lif !A$⁩ üçün qapalı çözüm ağacı qur-ar. Kök-də ⁦\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}⁩ fərz-i var. Tək uyğun ilk addım ⁦$\TRule{\False}{\lif}$⁩-dir; o eyni qol-a doğru birleşim-i ve yanlış nəticə-ni qoş-ar. Yeni ⁦$\sFmla{\True}{!A \land !B}$⁩ düyün-ü ⁦$2$⁩-ci sətir-də-dir. Sonra ⁦$\TRule{\True}{\land}$⁩ eyni qol-a doğru A ve doğru B-ni ardıcıl qoş-ar. Qol-da ⁦$\sFmla{\True}{!A}$⁩ ⁦$4$⁩-cü sətir-də, ⁦$\sFmla{\False}{!A}$⁩ isə ⁦$3$⁩-cü sətir-də birlik-də olduğu üçün qol qapan-ar; tək qol qapalı olduğundan ⁦$(!A \land !B) \lif !A$⁩ üçün bütün ağac qapalı-dır.
+Yoxlama işaret-i yalnız seçil-en qa'de həmin düyün-ü daşı-yan bütün açıq alt-qol-lar-da tətbiq edil-əndən sonra qoyul-ar. O, qurma yardım-ı-dır; çözüm ağacı yazım-ı-nıñ rəsmi parça-sı deyil.
+
+3. İç-içə koşul ve ilk qol ayrım-ı
+İkinci örnək ⁦$(\lnot !A \lor !B) \lif (!A \lif !B)$⁩ üçün qapalı ağac aray-ar. Kök cümle-niñ baş bağlayıcı-sı ⁦$\lif$⁩, işaret-i ⁦$\False$⁩ olduğu üçün əvvəl ⁦$\TRule{\False}{\lif}$⁩ tətbiq edil-er; doğru ⁦\lnot \formula{A} \lor \formula{B}⁩ ve yanlış ⁦\formula{A} \lif \formula{B}⁩ eyni qol-a gəl-er. Sonra ya ⁦$\TRule{\True}{\lor}$⁩-u ⁦$2$⁩-ci sətir-ə, ya ⁦$\TRule{\False}{\lif}$⁩-i ⁦$3$⁩-cü sətir-ə əvvəl tətbiq etmək olar. Sıra nəticə-ni dəyişdir-mes, yetər ki hər uyğun düyün bütün açıq qol-lar-da işlən-sin. Qaynaq əvvəl ⁦$\TRule{\True}{\lor}$⁩-u seç-er ve ağac-ı doğru ⁦\lnot \formula{A}⁩ qol-u men doğru ⁦\formula{B}⁩ qol-u-na ayır-ar.
+
+4. Eki qol-da ortak genişletmə ve tam qapanış
+Paylaşıl-an yanlış koşul-a ⁦$\TRule{\False}{\lif}$⁩ ⁦$3$⁩-cü sətir-dən hər eki açıq qol-da tətbiq edil-er; hər qol-a doğru A ve yanlış B qoşul-ar. Doğru B olan sağ qol dərhal yanlış B-yə qarşı qapan-ar. Sol qol-da isə ⁦$\TRule{\True}{\lnot}$⁩ ⁦$4$⁩-cü sətir-də-ki doğru inkar-a tətbiq edil-ip ⁦$\sFmla{\False}{!A}$⁩ ber-er; bu, qol-da-kı doğru A-ya qarşı-dır. Beləce sol qol da qapan-ar ve ikinci örnək tam qapalı ağac men bit-er. Ortaq düyün yalnız hər iki açıq qol-da işlən-dikdən sonra yoxlan-mış sayıl-ar.
+
+5. Çox fərz-li ve çox qol-lı örnək-iñ başlanğıc-ı
+Çözüm ağacı istənilən say-da işaret-li fərz ve qol saqla-ya bil-er. Bu uzun örnək ⁦$\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}\}$⁩ fərz toplu-sı men başlan-ar. Birinci fərz-ə ⁦$\TRule{\True}{\lor}$⁩ tətbiq edil-əndə ağac eki qol-a ayrıl-ar: bir qol-da doğru ⁦\formula{A}⁩, digəri-də doğru ⁦\formula{B} \land \formula{C}⁩ var. İkinci yanlış birleşim fərz-i hər eki qol-da hələ işlən-məmiş qal-ar.
+
+6. Yanlış birleşim-i hər qol-da ayırma
+İkinci fərz-ə ⁦$\TRule{\False}{\land}$⁩ qa'de-si ⁦$2$⁩-ci sətir-dən hər iki mövcud qol-da tətbiq edil-er. Hər mövcud qol yenidən eki seçim-ə ayrıl-ar: bir alt-qol-da yanlış ⁦\formula{A} \lor \formula{B}⁩, o biri-də yanlış ⁦\formula{A} \lor \formula{C}⁩ yer al-ar. Qa'de bütün açıq nəvə qol-lar-a çatdığı üçün ⁦$2$⁩-ci sətir bundan sonra yoxlan-mış işaret-i ala bil-er.
+
+7. Birinci yanlış ayrım-ı genişletmə
+İndi ⁦$\TRule{\False}{\lor}$⁩, ⁦$!A \lor !B$⁩ yazım-ı-nı daşı-yan bütün qol-lar-da işlən-er. Yanlış ayrım qol-u böl-mes; eyni qol-a əvvəl yanlış A, sonra yanlış B qoş-ar. Doğru A qol-u yanlış A men qapan-ar. Doğru B-birləşim-i-ni daşı-yan qarşı qol isə yanlış A ve yanlış B əlavə-lər-i men hələ açıq qal-ar.
+
+8. İkinci yanlış ayrım ve görünüş üçün yer dəyişme
+Sonra ⁦$\TRule{\False}{\lor}$⁩, ⁦$!A \lor !C$⁩ yazım-ı-na tətbiq edil-er; hər uyğun qol-a yanlış A ve yanlış C birlik-də qoşul-ar. Qaynaq eyni ⁦$\TRule{\False}{\lor}$⁩ nəticə-si-ni ikinci görünüş-də yalnız oxunuş aydınlıq-ı üçün aşağı sürüşdür-er; qa'de gerekçe-si dəyişmez. Doğru A daşı-yan yeni qol-lar yanlış A men qapan-ar, amma doğru B-birləşim-i qol-u-nuñ yanlış B ve yanlış C alt-qol-lar-ı olmaq üzre eki qol açıq qal-ar.
+
+9. Son doğru birleşim ve bütün qol-lar-ı qapatma
+Eki açıq qol qal-dığında ⁦$\sFmla{\True}{!B \land !C}$⁩ düyün-ü ⁦$3$⁩-cü sətir-də hələ yoxlan-mamış-dır. ⁦$\TRule{\True}{\land}$⁩ hər iki qol-da doğru B ve doğru C-ni eyni qol boyunca qoş-ar. Bir qol doğru B-ni yanlış B-yə qarşı, digəri doğru C-ni yanlış C-yə qarşı saqla-yar. Buna görə qal-an iki qol da qapan-ar ve uzun çözüm ağacı tam qapalı olur.
+
+10. Eyni fərz-lər üçün başqa qa'de sıra-sı
+Qaynaq eyni iki başlanğıc fərz üçün ikinci, tam yazıl-an qapalı ağac göstər-er. Bu kez əvvəl yanlış birleşim ayrıl-ar; sonra yaran-an eki yanlış ayrım düyün-ü eyni qol boyunca genişletil-er. Daha sonra birinci doğru ayrım fərz-i, doğru A qol-u men doğru B-birləşim-i qol-u-na ayrıl-ar ve birleşim açıl-ar. Dörd son qol-dan eki-si doğru A men yanlış A-ya, biri doğru B men yanlış B-yə, biri doğru C men yanlış C-yə qarşı qapan-ar. Bu yeni isbat deyil; eyni fərz-lər-də qa'de sıra-sı-nıñ dəyişə bil-dig-i-ni göstər-en qaynaq-da-kı ikinci açıq quruluş-dır.
+
+11. Dörd başlanğıc məşq toplu-sı
+Aşağı-da-kı dörd işaret-li fərz toplu-sı üçün qapalı çözüm ağacı qurmaq tələb edil-er. Qaynaq heç bir çözüm ber-mes; dörd-ü də ⁦exercise_unproved⁩ olaraq qal-ar.
+1) ⁦$\sFmla{\True}{!A \land (!B \land !C)}, \sFmla{\False}{(!A \land !B) \land !C}$⁩
+2) ⁦$\sFmla{\True}{!A \lor (!B \lor !C)}, \sFmla{\False}{(!A \lor !B) \lor !C}$⁩
+3) ⁦$\sFmla{\True}{!A \lif (!B \lif !C)}, \sFmla{\False}{!B \lif (!A \lif !C)}$⁩
+4) ⁦$\sFmla{\True}{!A}, \sFmla{\False}{\lnot\lnot !A}$⁩
+
+12. On eki orta düzey məşq ve dondurul-muş qüsur
+Aşağı-da-kı on eki önerme toplu-sı üçün qapalı çözüm ağacı tələb edil-er. Heç biri çözül-mes; hamı-sı ⁦exercise_unproved⁩ olaraq qal-ar.
+1) ⁦$\sFmla{\True}{(!A \lor !B) \lif !C}, \sFmla{\False}{!A \lif !C}$⁩
+2) ⁦$\sFmla{\True}{(!A \lif !C) \land (!B \lif !C)}, \sFmla{\False}{(!A \lor !B) \lif !C}$⁩
+3) ⁦$\sFmla{\False}{\lnot(!A \land \lnot !A)}$⁩
+4) ⁦$\sFmla{\True}{!B \lif !A}, \sFmla{\False}{\lnot !A \lif \lnot !B}$⁩
+5) ⁦$\sFmla{\False}{(!A \lif \lnot !A) \lif \lnot !A}$⁩
+6) ⁦$\sFmla{\False}{\lnot(!A \lif !B) \lif \lnot !B}$⁩
+7) ⁦$\sFmla{\True}{!A \lif !C}, \sFmla{\False}{\lnot (!A \land \lnot !C)}$⁩
+8) ⁦$\sFmla{\True}{!A \land \lnot !C}, \sFmla{\False}{\lnot (!A \lif !C)}$⁩
+9) ⁦$\sFmla{\True}{!A \lor !B, \lnot !B}, \sFmla{\False}{!A}$⁩
+10) ⁦$\sFmla{\True}{\lnot !A \lor \lnot !B}, \sFmla{\False}{\lnot(!A \land !B)}$⁩
+11) ⁦$\sFmla{\False}{(\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)}$⁩
+12) ⁦$\sFmla{\False}{\lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)}$⁩
+Doqquzuncu yazım dondurul-muş halda qüsur-lu-dır: vergül ilk doğru işaret-i-niñ formula iç-i-də qal-ar ve eki fərz-i tək biçim-ə çökdür-er. ⁦OLP0103-SRC-01⁩ bu bayt-lar-ı dəyişmədən saqla-yar. En kiçi nəzərdə tutıl-an ayrım ⁦\sFmla{\True}{!A \lor !B}⁩, ⁦\sFmla{\True}{\lnot !B}⁩ ve ⁦\sFmla{\False}{!A}⁩ biçim-lər-i-dir. Bu açıklama məşq-i çözmez; Türkçe tanıq da düzetiş yetki-si daşım-az.
+
+13. Sekiz ileri məşq toplu-sı
+Son sekiz işaret-li toplu klassik önerme nəticə-lər-i-ni, ikiqat inkar çıxarma-sı-nı, Peirce biçim-i-ni ve ayrım-lı koşul biçim-lər-i-ni sınay-ar. Qaynaq yalnız tapşırıq-lar-ı ver-er; sekiz-i də ⁦exercise_unproved⁩ olaraq qal-ar.
+1) ⁦$\sFmla{\True}{\lnot(!A \lif !B)}, \sFmla{\False}{!A}$⁩
+2) ⁦$\sFmla{\True}{\lnot(!A \land !B)}, \sFmla{\False}{\lnot !A \lor \lnot !B}$⁩
+3) ⁦$\sFmla{\True}{!A \lif !B}, \sFmla{\False}{\lnot !A \lor !B}$⁩
+4) ⁦$\sFmla{\False}{\lnot \lnot !A \lif !A}$⁩
+5) ⁦$\sFmla{\True}{!A \lif !B}, \sFmla{\True}{\lnot !A \lif !B}, \sFmla{\False}{!B}$⁩
+6) ⁦$\sFmla{\True}{(!A \land !B) \lif !C}, \sFmla{\False}{(!A \lif !C) \lor (!B \lif !C)}$⁩
+7) ⁦$\sFmla{\True}{(!A \lif !B) \lif !A}, \sFmla{\False}{!A}$⁩
+8) ⁦$\sFmla{\False}{(!A \lif !B) \lor (!B \lif !C)}$⁩
+
+14. Bölim son sərhəd-i
+Önerme çözüm ağacı örnək-lər-i bölim-i dəqiq ⁦\end{document}⁩ buyruq-u men qapan-ar. Bu son vahid yeni ağac, fərz, qa'de tətbiq-i, qapanış, məşq çözüm-i yaki qüsur düzetiş-i əlavə et-mes; yalnız 1–460 nömrəli qaynaq sıra-sı-nı tamamla-yar.
+
+Tam formula qayta-yazım:
+⁦$(!A \land !B) \lif !A$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$\sFmla{\True}{!A \land !B}$⁩
+⁦$2$⁩
+⁦$\TRule{\True}{\land}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$4$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$3$⁩
+⁦$(!A \land !B) \lif !A$⁩
+⁦$(\lnot !A \lor !B) \lif (!A
+\lif !B)$⁩
+⁦$\lif$⁩
+⁦$\False$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$\TRule{\True}{\lor}$⁩
+⁦$2$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$3$⁩
+⁦$\TRule{\True}{\lor}$⁩
+⁦$\TRule{\False}{\lif}$⁩
+⁦$3$⁩
+⁦$\TRule{\True}{\lnot}$⁩
+⁦$4$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
+  \lor !C)}\}$⁩
+⁦$\TRule{\True}{\lor}$⁩
+⁦$\TRule{\False}{\land}$⁩
+⁦$2$⁩
+⁦$2$⁩
+⁦$\TRule{\False}{\lor}$⁩
+⁦$!A \lor !B$⁩
+⁦$\TRule{\False}{\lor}$⁩
+⁦$!A \lor !C$⁩
+⁦$\TRule{\False}{\lor}$⁩
+⁦$\sFmla{\True}{!B \land !C}$⁩
+⁦$3$⁩
+⁦$\TRule{\True}{\land}$⁩
+⁦$\sFmla{\True}{!A \land (!B \land !C)}, \sFmla{\False}{(!A \land !B) \land !C}$⁩
+⁦$\sFmla{\True}{!A \lor (!B \lor !C)}, \sFmla{\False}{(!A \lor !B) \lor !C}$⁩
+⁦$\sFmla{\True}{!A \lif (!B \lif !C)}, \sFmla{\False}{!B \lif (!A \lif !C)}$⁩
+⁦$\sFmla{\True}{!A}, \sFmla{\False}{\lnot\lnot !A}$⁩
+⁦$\sFmla{\True}{(!A \lor !B) \lif !C}, \sFmla{\False}{!A \lif !C}$⁩
+⁦$\sFmla{\True}{(!A \lif !C) \land (!B \lif !C)}, \sFmla{\False}{(!A \lor !B) \lif !C}$⁩
+⁦$\sFmla{\False}{\lnot(!A \land \lnot !A)}$⁩
+⁦$\sFmla{\True}{!B \lif !A}, \sFmla{\False}{\lnot !A \lif \lnot !B}$⁩
+⁦$\sFmla{\False}{(!A \lif \lnot !A) \lif \lnot !A}$⁩
+⁦$\sFmla{\False}{\lnot(!A \lif !B) \lif \lnot !B}$⁩
+⁦$\sFmla{\True}{!A \lif !C}, \sFmla{\False}{\lnot (!A \land \lnot !C)}$⁩
+⁦$\sFmla{\True}{!A \land \lnot !C}, \sFmla{\False}{\lnot (!A \lif !C)}$⁩
+⁦$\sFmla{\True}{!A \lor !B, \lnot !B}, \sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot !A \lor \lnot !B}, \sFmla{\False}{\lnot(!A \land !B)}$⁩
+⁦$\sFmla{\False}{(\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)}$⁩
+⁦$\sFmla{\False}{\lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)}$⁩
+⁦$\sFmla{\True}{\lnot(!A \lif !B)}, \sFmla{\False}{!A}$⁩
+⁦$\sFmla{\True}{\lnot(!A \land !B)}, \sFmla{\False}{\lnot !A \lor \lnot !B}$⁩
+⁦$\sFmla{\True}{!A \lif !B}, \sFmla{\False}{\lnot !A \lor !B}$⁩
+⁦$\sFmla{\False}{\lnot \lnot !A \lif !A}$⁩
+⁦$\sFmla{\True}{!A \lif !B}, \sFmla{\True}{\lnot !A \lif !B}, \sFmla{\False}{!B}$⁩
+⁦$\sFmla{\True}{(!A \land !B) \lif !C}, \sFmla{\False}{(!A \lif !C) \lor (!B \lif !C)}$⁩
+⁦$\sFmla{\True}{(!A \lif !B) \lif !A}, \sFmla{\False}{!A}$⁩
+⁦$\sFmla{\False}{(!A \lif !B) \lor (!B \lif !C)}$⁩

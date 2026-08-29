@@ -1,0 +1,156 @@
+OLP-0216
+
+1. Başlanğıç rekursiv funksiya örnäk-lär-i bölüm-i açıl-ar.
+
+2. Toplama, çarpma, ayniyat ve barça tek-yer-li sabit funksiya-lar-nıñ başlanğıç rekursiv olduğu yada salın-ar; ekiqatlama, çarpma-nı sabit eki ve ayniyat proyeksiya-sı men bileştirmäk-dän tanımlan-ar. Dondurul-muş İngiliz cümle ala-bil-er feil-i-niñ mübtəda-sı-nı burax-ar.
+
+3. Qüvvät-ä yükseltmä sıfırıncı märhələ-də bir qiymat-ı ve çarpma adım-ı men tanımlan-ar. Rəsmi başlanğıç-rekursiya şema-sı-da negiz, sıfır men ardıl-nıñ kompozisiya-sı; adım isə birinci ve üçüncü proyeksiya-lar men çarpma-nıñ kompozisiya-sı olaraq veril-er.
+
+4. Sıfır-da sıfır ver-än qırpıl-mış öncül tanımlan-ar; k-en-az-bir şema-sı-nı qanaatlandırmaq üçün yardımçı parametr eklen-er, adım-da ekinci proyeksiya qullanıl-ar, sonra yardımçı argument kompozisiya men çıxarıl-ar.
+
+5. Faktorial bir-dən başlayıp ardıl indeks men əvvəlki qiymat-nı çarpmaq olaraq rekursiv tanımlan-ar; yardımçı argument ve kompozisiya men rəsmi quruluş ayrıca yazıl-ar.
+
+6. x-dən y-ni qırpıl-mış çıxarma, x y-dən aşağı-da bolsa sıfır, yox-sa adi fərq olaraq tanımlan-ar; sıfır çıxılan-da x ver-er ve hər sonrakı çıxılan əvvəlki qiymat-nıñ öncül-i men hesablan-ar.
+
+7. Mutlaq məsafä eki yön-lü qırpıl-mış fərq-niñ toplam-ı olaraq ifade edil-er ve kompozisiya men başlanğıç rekursiv olduğu göstäril-er.
+
+8. Maksimum x-gä y-dən-x-gä qırpıl-mış fərq-ni eklemäk olaraq tanımlan-ar; x en-az y ve y x-dən böyük hal-lar-ı ayrı doğrulan-ar.
+
+9. Minimum-nıñ başlanğıç rekursiv olduğu iddia edil-er ve ispat məşq-ä buraxıl-ar.
+
+10. Məşq minimum-nıñ başlanğıç rekursiv olduğu-nı ispat et-mäk-ni talab et-er.
+
+11. Məşq x göstärgüç-i üzär-indä y say-da eki-dän qurıl-ğan qüvvät qüllä-si-ni ver-än funksiya-nıñ başlanğıç rekursiv olduğu-nı ispat et-mäk-ni talab et-er.
+
+12. Məşq aşağı yuvarla-nmış bölmä-ni başlanğıç rekursiya ve kompozisiya men açıq tanımlamaq-nı talab et-er; bölən sıfır olduq-da çıxış sıfır belgilen-er.
+
+13. Başlanğıç rekursiv toplan-an yaki çarpan-nı sıfır-dan veril-än üst-sınır-a qadar o sınır-nı da içe al-araq birləşdir-än sonlu toplam ve hasil-lär başlanğıç rekursiv qal-ar. Toplam hal-ı sıfır negiz-i ve toplama adım-ı men ispatlan-ar.
+
+14. Örnäk-lär bölüm-i qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\Add$⁩
+⁦$\Mult$⁩
+⁦$\fn{id}(x) = x$⁩
+⁦$\Proj{1}{0}$⁩
+⁦$\fn{const}_n(x) = n$⁩
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$f(x) = 2 \cdot x$⁩
+⁦$\fn{const}_n(x)$⁩
+⁦$f(x) =
+\Mult(\fn{const}_2(x), \Proj{1}{0}(x))$⁩
+⁦$\fn{exp}(x, y) = x^y$⁩
+⁦$\fn{exp}$⁩
+⁦\begin{align*}
+    \fn{exp}(x, 0) & = 1\\
+    \fn{exp}(x, y+1) & = \Mult(x, \fn{exp}(x,y)).
+    \intertext{Strictly speaking, this is not a recursive definition
+      from primitive recursive functions. Officially, though, we
+      have:}
+    \fn{exp}(x, 0) & = f(x)\\
+    \fn{exp}(x, y+1) & = g(x, y, \fn{exp}(x,y)).
+    \intertext{where}
+    f(x) & = \Succ(\Zero(x)) = 1\\
+    g(x, y, z) & = \Mult(\Proj{3}{0}(x, y, z), \Proj{3}{2}(x, y, z)) = x \cdot z
+  \end{align*}⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$\fn{pred}(y)$⁩
+⁦\[
+  \fn{pred}(y) = \begin{cases}
+    0 & \text{if $y=0$}\\
+    y-1 & \text{otherwise}
+  \end{cases}
+  \]⁩
+⁦$y=0$⁩
+⁦\begin{align*}
+   \fn{pred}(0) & = 0 \text{ and}\\
+   \fn{pred}(y+1) & = y.
+ \end{align*}⁩
+⁦$x$⁩
+⁦$\fn{pred}(y)$⁩
+⁦$\fn{pred}(y+1)$⁩
+⁦$\fn{pred}'(x, y)$⁩
+⁦\begin{align*}
+   \fn{pred}'(x, 0) & = \Zero(x) = 0,\\
+   \fn{pred}'(x, y+1) & = \Proj{3}{1}(x, y, \fn{pred'}(x, y)) = y.
+ \end{align*}⁩
+⁦$\fn{pred}$⁩
+⁦$\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$⁩
+⁦$\fn{fac}(x) = \fact{x} = 1 \cdot 2 \cdot 3
+  \cdot \dots \cdot x$⁩
+⁦\begin{align*}
+    \fn{fac}(0) &= 1\\
+    \fn{fac}(y+1) & = \fn{fac}(y) \cdot (y+1).
+    \intertext{Officially, we have to first define a two-place function $h$}
+    h(x, 0) & = \fn{const}_1(x)\\
+    h(x, y+1) & = g(x, y, h(x, y))
+    \intertext{where $g(x, y, z) = \Mult(\Proj{3}{2}(x, y, z),
+      \Succ(\Proj{3}{1}(x, y, z)))$ and then let}
+    \fn{fac}(y) & = h(\Proj{1}{0}(y), \Proj{1}{0}(y)) = h(y,y).
+  \end{align*}⁩
+⁦$h$⁩
+⁦$g(x, y, z) = \Mult(\Proj{3}{2}(x, y, z),
+      \Succ(\Proj{3}{1}(x, y, z)))$⁩
+⁦$x \tsub y$⁩
+⁦\[
+  x \tsub y = \begin{cases}
+    0 & \text{if $x < y$}\\
+    x-y & \text{otherwise}
+  \end{cases}
+  \]⁩
+⁦$x < y$⁩
+⁦\begin{align*}
+    x \tsub 0 & = x\\
+    x \tsub (y+1) & = \fn{pred}(x \tsub y) 
+  \end{align*}⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\left|x-y\right|$⁩
+⁦$\left| x-y \right| = (x \tsub y) + (y \tsub x)$⁩
+⁦$+$⁩
+⁦$\tsub$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\fn{max}(x,y)$⁩
+⁦$\fn{max}(x,y)$⁩
+⁦$+$⁩
+⁦$\tsub$⁩
+⁦\[
+  \fn{max}(x,y) \defis x + (y \tsub x).
+  \]⁩
+⁦$x$⁩
+⁦$x \ge y$⁩
+⁦$y \tsub x = 0$⁩
+⁦$x
+  + (y \tsub x) = x + 0 = x$⁩
+⁦$y$⁩
+⁦$y \tsub x =
+  y - x$⁩
+⁦$x + (y \tsub x) = x + (y - x) = y$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\fn{min}(x,y)$⁩
+⁦\[
+f(x, y) =
+2^{(2^{\iddots^{2^{x}}})}\raisebox{1ex}{\bigg\rbrace}
+\raisebox{1ex}{\text {$y$ $2$'s}}\]⁩
+⁦$y$⁩
+⁦$2$⁩
+⁦$d(x, y) = \lfloor x/y \rfloor$⁩
+⁦$y = 0$⁩
+⁦$d(x, y) = 0$⁩
+⁦$d$⁩
+⁦$f(\vec x, z)$⁩
+⁦\[
+g(\vec x, y) \defis \sum_{z = 0}^y f(\vec x, z).
+\]⁩
+⁦$f(\vec x, z)$⁩
+⁦\[
+h(\vec x, y) \defis \prod_{z = 0}^y f(\vec x, z).
+\]⁩
+⁦\begin{align*}
+  g(\vec x, 0) & = f(\vec x, 0)\\
+  g(\vec x, y+1) & = g(\vec x, y) + f(\vec x, y+1).
+\end{align*}⁩

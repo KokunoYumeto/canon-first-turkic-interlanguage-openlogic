@@ -1,0 +1,76 @@
+ОЛП-0520
+
+1. Сыкы шарт бөлим-и-ни ач.
+
+2. Сыкы шарт-ны зорур маддий шарт оларақ анықла.
+
+3. Сыкы импликасийа бирнече маддий парадокс-дан не үчүн қач-ушы-ны ве не үчүн доғрулуқ-функсийалы эмес екен-и-ни изаҳла.
+
+4. Сыкы шарт үчүн кечерли ве кечерли эмес семантик нәтиже-ләр-ни тиз. Донмуш формула тизбек-и бир йерде қате бағлайыжы қуллан-ар.
+
+5. Кечерли эмес сыкы-шарт нәтиже-ләр-и үчүн С5 қаршы-модель-лер қур-увны сора.
+
+6. Кечерли сыкы-шарт нәтиже-ләр-и үчүн С5 исбат-лар-ы қур-увны сора.
+
+7. Сыкы шарт-лар-да қал-ган парадокс-лар-ны ве модал қаты-лық-ны изаҳла.
+
+8. Сыкы импликасийа-ның модал қаты-лық принсип-лер-и-ни исбатла-увны сора.
+
+9. Сыкы шарт бөлим-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\strictif$⁩
+⁦$!A \strictif !B$⁩
+⁦$\Box(!A \lif
+!B)$⁩
+⁦$(!A \strictif !B) \lor (!B \strictif !A)$⁩
+⁦$!A \strictif !B$⁩
+⁦$\lnot !A \lor !B$⁩
+⁦\begin{align}
+  !A \strictif !B & \Entails \lnot !A \lor !B
+  \text{ but:}\\
+  \lnot !A \lor !B & \Entails/ !A \strictif !B\\
+  !B & \Entails/ !A \strictif !B\\
+  \lnot !A & \Entails/ !A \strictif !B\\
+  \lnot(!A \lif !B) & \Entails/ !A \land \lnot !B
+  \text{ but:}\\
+  !A \land \lnot !B & \Entails \lnot(!A \strictif !B)
+  \intertext{However, the strict conditional still supports modus ponens:}
+  !A, !A \strictif !B & \Entails !B
+  \intertext{The strict conditional agglomerates:}
+  !A \strictif !B,  !A \strictif !C & \Entails !A \strictif (!B \land !C)
+  \intertext{Antecedent strengthening holds for the strict conditional:}
+  !A \strictif !B & \Entails (!A \land !C) \strictif !B
+  \intertext{The strict conditional is also transitive:}
+  !A \strictif !B, !B \strictif !C & \Entails !A \strictif !C
+  \intertext{Finally, the strict conditional is equivalent to its
+    contrapositive:}
+  !A \strictif !B & \Entails \lnot !B \strictif \lnot !A\\
+  \lnot !B \strictif \lnot !A & \Entails !A \strictif !B
+\end{align}⁩
+⁦$\lnot p \Entails/ \Box(p \lif q)$⁩
+⁦$q \Entails/ \Box(p \lif q)$⁩
+⁦$\lnot\Box(p \lif q) \Entails/ p \land \lnot q$⁩
+⁦$\Entails/ \Box(p \lif q) \lor \Box(q \lif p)$⁩
+⁦$\Box(!A \lif !B) \Entails \lnot !A \lor !B$⁩
+⁦$!A \land \lnot !B \Entails \lnot\Box(!A \lif !B)$⁩
+⁦$!A, \Box(!A \lif !B) \Entails !B$⁩
+⁦$\Box(!A \lif !B), \Box(!A \lif !C) \Entails \Box(!A \lif (!B
+    \land !C))$⁩
+⁦$\Box(!A \lif !B) \Entails \Box((!A \land !C) \lif !B)$⁩
+⁦$\Box(!A \lif !B), \Box(!B \lif !C) \Entails \Box(!A
+    \lif !C)$⁩
+⁦$\Box(!A \lif !B) \Entails \Box(\lnot !B \lif \lnot !A)$⁩
+⁦$\Box(\lnot !B \lif \lnot !A) \Entails \Box(!A \lif !B)$⁩
+⁦\begin{align}
+  \Box \lnot !A & \Entails !A \strictif !B\\
+  \Box !B & \Entails !A \strictif !B\\
+  !A \strictif !B& \Entails \Box(!A \strictif !B)\\
+  \lnot(!A \strictif !B) & \Entails \Box\lnot(!A \strictif !B)
+\end{align}⁩
+⁦$\strictif$⁩
+⁦$\strictif$⁩
+⁦$\Box \lnot !A \Entails !A \strictif !B$⁩
+⁦$!A \strictif !B \Entails \Box(!A \strictif !B)$⁩
+⁦$\lnot(!A \strictif !B)  \Entails \Box\lnot(!A \strictif !B)$⁩
+⁦$\strictif$⁩

@@ -1,0 +1,4288 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0104",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/tableaux/proving-things-quant.tex",
+    "source_sha256": "72370c12bee0766fb0e674ebae09ec7940f611ff7f9592284dadfe21516b4032",
+    "source_bytes": 13575,
+    "manifest_source_lines": 345,
+    "numbered_source_span": "1-344; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/tableaux/proving-things-quant.tex",
+    "turkish_sha256": "857b8b7e5307eef845a348eb55d861d0f30124cf74293ffe5e447e88168a0607",
+    "turkish_bytes": 13693,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0104-U01",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:1-12",
+      "discourse_role": "FOL section identity and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "PROOF.QUANTIFIER_TABLEAU"
+      ],
+      "semantic_core": "The FOL-only section is headed Tableaux with Quantifiers.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: tableaux\r\n% Section: proving-things-quant\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{tab}{prq}\r\n\r\n\\olsection{\\usetoken{P}{tableau} with Quantifiers}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{tab}{prq}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{\\usetoken{P}{tableau} with Quantifiers}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U02",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:13-38",
+      "discourse_role": "eigenvariable-first strategy and first false target expansion",
+      "concepts": [
+        "PROOF.EIGENVARIABLE",
+        "PROOF.RULE_ORDER",
+        "LOGIC.CONDITIONAL"
+      ],
+      "semantic_core": "Quantifier tableaux should prioritize freshness-constrained rules, which appear higher in the finished tree. For ∃x¬A(x)→¬∀xA(x), begin with its False sign and apply false-conditional.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-38",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{ex}\r\nWhen dealing with quantifiers, we have to make sure not to violate the\r\neigenvariable condition, and sometimes this requires us to play around\r\nwith the order of carrying out certain inferences. In general, it\r\nhelps to try and take care of rules subject to the eigenvariable\r\ncondition first (they will be higher up in the finished !!{tableau}).\r\n\r\nLet's see how we'd give !!a{tableau} for the !!{sentence}\r\n$\\lexists[x][\\lnot !A(x)] \\lif \\lnot \\lforall[x][!A(x)]$.\r\nStarting as usual, we start by recording the assumption,\r\n\\begin{oltableau}\r\n[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot\r\n    \\lforall[x][\\formula{A}(x)]}, just=\\TAss]\r\n\\end{oltableau}\r\nSince the !!{main operator} is $\\lif$, we apply the\r\n$\\TRule{\\False}{\\lif}$:\r\n\\begin{oltableau}\r\n[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot\r\n    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked\r\n  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},\r\n    just={\\TRule{\\False}{\\lif}[1]}\r\n    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},\r\n      just={\\TRule{\\False}{\\lif}[1]}]\r\n  ]\r\n]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "lexists",
+                  "lnot",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\lexists[x][\\lnot !A(x)] \\lif \\lnot \\lforall[x][!A(x)]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lnot",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "    \\lforall[x][\\formula{A}(x)]}, just=\\TAss]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "Since the !!{main operator} is $\\lif$, we apply the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "$\\TRule{\\False}{\\lif}$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lnot",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "lnot",
+                  "formula"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "    just={\\TRule{\\False}{\\lif}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "      just={\\TRule{\\False}{\\lif}[1]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\lnot !A(x)] \\lif \\lnot \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\lif}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U03",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:39-53",
+      "discourse_role": "fresh witness for true existential",
+      "concepts": [
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE",
+        "PROOF.BRANCH"
+      ],
+      "semantic_core": "Apply true-existential to True:∃x¬A(x), selecting a new constant a and adding True:¬A(a).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "39-53",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "The next line to deal with is~$2$. We use\r\n$\\TRule{\\True}{\\lexists}$. This requires a new !!{constant}; since no\r\n!!{constant}s yet occur, we can pick any one, say,~$a$.\r\n\\begin{oltableau}\r\n[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot\r\n    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked\r\n  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},\r\n    just={\\TRule{\\False}{\\lif}[1]}, checked\r\n    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},\r\n      just={\\TRule{\\False}{\\lif}[1]}\r\n      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}]\r\n    ]\r\n  ]\r\n]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "$\\TRule{\\True}{\\lexists}$. This requires a new !!{constant}; since no"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lnot",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "lnot",
+                  "formula"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "    just={\\TRule{\\False}{\\lif}[1]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "      just={\\TRule{\\False}{\\lif}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lexists}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U04",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:54-70",
+      "discourse_role": "false-negation expansion",
+      "concepts": [
+        "LOGIC.NEGATION",
+        "LOGIC.UNIVERSAL_QUANTIFIER",
+        "PROOF.NONBRANCHING_RULE"
+      ],
+      "semantic_core": "Apply false-negation to False:¬∀xA(x), adding True:∀xA(x).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-70",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "Now we apply $\\TRule{\\False}{\\lnot}$ to line~$3$:\r\n\\begin{oltableau}\r\n[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot\r\n    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked\r\n  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},\r\n    just={\\TRule{\\False}{\\lif}[1]}, checked\r\n    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},\r\n      just={\\TRule{\\False}{\\lif}[1]}, checked\r\n      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}\r\n        [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]},\r\n          just = {\\TRule{\\False}{\\lnot}[3]}\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lnot"
+                ]
+              },
+              "literal": "Now we apply $\\TRule{\\False}{\\lnot}$ to line~$3$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lnot",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "lnot",
+                  "formula"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "    just={\\TRule{\\False}{\\lif}[1]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "      just={\\TRule{\\False}{\\lif}[1]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lnot"
+                ]
+              },
+              "literal": "          just = {\\TRule{\\False}{\\lnot}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\lnot}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U05",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:71-94",
+      "discourse_role": "universal instantiation and closure of first tableau",
+      "concepts": [
+        "LOGIC.UNIVERSAL_QUANTIFIER",
+        "LOGIC.NEGATION",
+        "PROOF.CLOSED_TABLEAU"
+      ],
+      "semantic_core": "True-negation on True:¬A(a) adds False:A(a); true-universal instantiation at a adds True:A(a), closing the sole branch.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "71-94",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "We obtain a closed !!{tableau} by applying $\\TRule{\\True}{\\lnot}$ to\r\nline~$4$, followed by $\\TRule{\\True}{\\lforall}$ to line~$5$.\r\n\\begin{oltableau}\r\n[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot\r\n    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked\r\n  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},\r\n    just={\\TRule{\\False}{\\lif}[1]}, checked\r\n    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},\r\n      just={\\TRule{\\False}{\\lif}[1]}, checked\r\n      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}\r\n        [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]},\r\n          just = {\\TRule{\\False}{\\lnot}[3]}\r\n          [\\sFmla{\\False}{\\formula{A}(a)}, just={\\TRule{\\True}{\\lnot}[4]}\r\n            [\\sFmla{\\True}{\\formula{A}(a)},\r\n              just={\\TRule{\\True}{\\lforall}[5]}, close\r\n            ]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n]\r\n\\end{oltableau}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "We obtain a closed !!{tableau} by applying $\\TRule{\\True}{\\lnot}$ to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "line~$4$, followed by $\\TRule{\\True}{\\lforall}$ to line~$5$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lnot",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "[\\sFmla{\\False}{\\lexists[x][\\lnot \\formula{A}(x)]\\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "    \\lforall[x][\\formula{A}(x)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "lnot",
+                  "formula"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lexists[x][\\lnot \\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "    just={\\TRule{\\False}{\\lif}[1]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "    [\\sFmla{\\False}{\\lnot\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lif"
+                ]
+              },
+              "literal": "      just={\\TRule{\\False}{\\lif}[1]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\formula{A}(a)}, just={\\TRule{\\True}{\\lexists}[2]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lnot"
+                ]
+              },
+              "literal": "          just = {\\TRule{\\False}{\\lnot}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula",
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\formula{A}(a)}, just={\\TRule{\\True}{\\lnot}[4]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{A}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "              just={\\TRule{\\True}{\\lforall}[5]}, close"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lnot}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$4$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lforall}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$5$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U06",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:95-112",
+      "discourse_role": "second example assumptions",
+      "concepts": [
+        "PROOF.MULTIPLE_ASSUMPTIONS",
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "LOGIC.UNIVERSAL_QUANTIFIER"
+      ],
+      "semantic_core": "The second tableau starts from False:∃xC(x,b), True:∃x(A(x)∧B(x)), and True:∀x(B(x)→C(x,b)).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "95-112",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nLet's see how we'd give !!a{tableau} for the set\r\n\\[\r\n\\sFmla{\\False}{\\lexists[x][!C(x,b)]},\r\n\\sFmla{\\True}{\\lexists[x][(!A(x) \\land !B(x))]},\r\n\\sFmla{\\True}{\\lforall[x][(!B(x) \\lif !C(x,b))]}.\r\n\\]\r\nStarting as usual, we start with the assumptions:\r\n\\begin{oltableau}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},\r\n      just=\\TAss\r\n      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},\r\n        just=\\TAss]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "\\sFmla{\\False}{\\lexists[x][!C(x,b)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "land"
+                ]
+              },
+              "literal": "\\sFmla{\\True}{\\lexists[x][(!A(x) \\land !B(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\sFmla{\\True}{\\lforall[x][(!B(x) \\lif !C(x,b))]}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "      just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "        just=\\TAss]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "98-102",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\sFmla{\\False}{\\lexists[x][!C(x,b)]},\r\n\\sFmla{\\True}{\\lexists[x][(!A(x) \\land !B(x))]},\r\n\\sFmla{\\True}{\\lforall[x][(!B(x) \\lif !C(x,b))]}.\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U07",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:113-128",
+      "discourse_role": "fresh existential witness before unrestricted rules",
+      "concepts": [
+        "PROOF.EIGENVARIABLE",
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.RULE_ORDER"
+      ],
+      "semantic_core": "Apply the freshness-constrained true-existential rule first to line 2, choosing a rather than the already present b and adding True:A(a)∧B(a).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "113-128",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "We should always apply a rule with the eigenvariable condition first;\r\nin this case that would be $\\TRule{\\True}{\\lexists}$ to\r\nline~$2$. Since the assumptions contain the !!{constant}~$b$, we have\r\nto use a different one; let's pick~$a$ again.\r\n\\begin{oltableau}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},\r\n      just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},\r\n        just=\\TAss\r\n        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},\r\n          just={\\TRule{\\True}{\\lexists}[2]}]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "in this case that would be $\\TRule{\\True}{\\lexists}$ to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "      just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "        just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lexists}[2]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lexists}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U08",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:129-152",
+      "discourse_role": "unrestricted quantifier instantiation strategy",
+      "concepts": [
+        "TERM.CLOSED",
+        "PROOF.REUSE_RULE",
+        "LOGIC.QUANTIFIER"
+      ],
+      "semantic_core": "False existential and true universal may use any closed term and may need repeated instantiation. Choosing an existing useful term a yields False:C(a,b) and True:B(a)→C(a,b); these nodes remain unchecked because later reuse may be required.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "129-152",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "If we now apply $\\TRule{\\False}{\\lexists}$ to line~$1$ or\r\n$\\TRule{\\True}{\\lforall}$ to line~$3$, we have to decide which term~$t$\r\nto substitute for~$x$. Since there is no eigenvariable condition for\r\nthese rules, we can pick any term we like. In some cases we may even\r\nhave to apply the rule several times with different~$t$s. But as a\r\ngeneral rule, it pays to pick one of the terms already occurring in the\r\n!!{tableau}---in this case, $a$ and~$b$---and in this case we can\r\nguess that $a$ will be more likely to result in a closed branch.\r\n\\begin{oltableau}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},\r\n      just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]}, just=\\TAss\r\n        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)}, just={\\TRule{\\True}{\\lexists}[2]}\r\n          [\\sFmla{\\False}{\\formula{C}(a,b)}, just={\\TRule{\\False}{\\lexists}[1]}\r\n            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},\r\n              just={\\TRule{\\True}{\\lforall}[3]}\r\n            ]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "If we now apply $\\TRule{\\False}{\\lexists}$ to line~$1$ or"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\TRule{\\True}{\\lforall}$ to line~$3$, we have to decide which term~$t$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "      just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 142,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "land",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)}, just={\\TRule{\\True}{\\lexists}[2]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\formula{C}(a,b)}, just={\\TRule{\\False}{\\lexists}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 145,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "              just={\\TRule{\\True}{\\lforall}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 129,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\lexists}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 129,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 130,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lforall}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 130,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 130,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 131,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 133,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 135,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U09",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:153-175",
+      "discourse_role": "conjunction expansion",
+      "concepts": [
+        "LOGIC.CONJUNCTION",
+        "PROOF.CHECKMARK",
+        "PROOF.NONBRANCHING_RULE"
+      ],
+      "semantic_core": "Leave repeatable quantifier nodes unchecked, apply true-conjunction to True:A(a)∧B(a), and add True:A(a) and True:B(a).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "153-175",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "We don't check the !!{signed formula}s in lines $1$ and $3$, since we may\r\nhave to use them again. Now apply $\\TRule{\\True}{\\land}$ to line~$4$:\r\n\\begin{oltableau}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},\r\n      just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]}, just=\\TAss\r\n        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},\r\n          just={\\TRule{\\True}{\\lexists}[2]}, checked\r\n          [\\sFmla{\\False}{\\formula{C}(a,b)}, just={\\TRule{\\False}{\\lexists}[1]}\r\n            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},\r\n              just={\\TRule{\\True}{\\lforall}[3]}\r\n              [\\sFmla{\\True}{\\formula{A}(a)}, just={\\TRule{\\True}{\\land}[4]}\r\n                [\\sFmla{\\True}{\\formula{B}(a)}, just={\\TRule{\\True}{\\land}[4]}\r\n                ]\r\n              ]\r\n            ]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "land"
+                ]
+              },
+              "literal": "have to use them again. Now apply $\\TRule{\\True}{\\land}$ to line~$4$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "      just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 159,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lexists}[2]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\formula{C}(a,b)}, just={\\TRule{\\False}{\\lexists}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "              just={\\TRule{\\True}{\\lforall}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "TRule",
+                  "land"
+                ]
+              },
+              "literal": "              [\\sFmla{\\True}{\\formula{A}(a)}, just={\\TRule{\\True}{\\land}[4]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "TRule",
+                  "land"
+                ]
+              },
+              "literal": "                [\\sFmla{\\True}{\\formula{B}(a)}, just={\\TRule{\\True}{\\land}[4]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 153,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 153,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\land}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 154,
+                "delimiter": "inline"
+              },
+              "literal": "$4$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U10",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:176-210",
+      "discourse_role": "conditional split and closure of second tableau",
+      "concepts": [
+        "LOGIC.CONDITIONAL",
+        "PROOF.BRANCH",
+        "PROOF.CLOSED_TABLEAU"
+      ],
+      "semantic_core": "Applying true-conditional to B(a)→C(a,b) creates False:B(a) and True:C(a,b) branches; they close against True:B(a) and False:C(a,b), respectively.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U10-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "176-210",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "If we now apply $\\TRule{\\True}{\\lif}$ to line~$6$, the !!{tableau} closes:\r\n\\begin{oltableau}\r\n  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},\r\n      just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},\r\n        just=\\TAss\r\n        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},\r\n          just={\\TRule{\\True}{\\lexists}[2]}, checked\r\n          [\\sFmla{\\False}{\\formula{C}(a,b)},\r\n            just={\\TRule{\\False}{\\lexists}[1]}\r\n            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},\r\n              just={\\TRule{\\True}{\\lforall}[3]}, checked\r\n              [\\sFmla{\\True}{\\formula{A}(a)},\r\n                just={\\TRule{\\True}{\\land}[4]}\r\n                [\\sFmla{\\True}{\\formula{B}(a)},\r\n                  just={\\TRule{\\True}{\\land}[4]}\r\n                  [\\sFmla{\\False}{\\formula{B}(a)},\r\n                    just={\\TRule{\\True}{\\lif}[6]},close\r\n                  ]\r\n                  [\\sFmla{\\True}{\\formula{C}(a,b)},\r\n                    just={\\TRule{\\True}{\\lif}[6]},close\r\n                  ]\r\n                ]\r\n              ]\r\n            ]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}\r\n\r\n\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 176,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "If we now apply $\\TRule{\\True}{\\lif}$ to line~$6$, the !!{tableau} closes:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\False}{\\lexists[x][\\formula{C}(x,b)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lexists[x][(\\formula{A}(x) \\land \\formula{B}(x))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 180,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "      just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 181,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lforall[x][(\\formula{B}(x) \\lif \\formula{C}(x,b))]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 182,
+                "commands": [
+                  "TAss"
+                ]
+              },
+              "literal": "        just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 183,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "land"
+                ]
+              },
+              "literal": "        [\\sFmla{\\True}{\\formula{A}(a) \\land \\formula{B}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 184,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lexists}[2]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\formula{C}(a,b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 186,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "            just={\\TRule{\\False}{\\lexists}[1]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{B}(a) \\lif \\formula{C}(a,b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "              just={\\TRule{\\True}{\\lforall}[3]}, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.122",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "              [\\sFmla{\\True}{\\formula{A}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.123",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 190,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "land"
+                ]
+              },
+              "literal": "                just={\\TRule{\\True}{\\land}[4]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.124",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 191,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "                [\\sFmla{\\True}{\\formula{B}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.125",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "land"
+                ]
+              },
+              "literal": "                  just={\\TRule{\\True}{\\land}[4]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.126",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 193,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula"
+                ]
+              },
+              "literal": "                  [\\sFmla{\\False}{\\formula{B}(a)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.127",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "                    just={\\TRule{\\True}{\\lif}[6]},close"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.128",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "                  [\\sFmla{\\True}{\\formula{C}(a,b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.129",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 197,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "                    just={\\TRule{\\True}{\\lif}[6]},close"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.130",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 207,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.131",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 210,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lif}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$6$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U11",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:211-242",
+      "discourse_role": "third example assumptions and strategic first negation",
+      "concepts": [
+        "PROOF.RULE_ORDER",
+        "LOGIC.NEGATION",
+        "LOGIC.EXISTENTIAL_QUANTIFIER"
+      ],
+      "semantic_core": "For True:∀xA(x), True:(∀xA(x)→∃yB(y)), and True:¬∃yB(y), first expand the negation. Defer unconstrained quantifier instantiation and branch-producing rules until needed.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U11-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "211-242",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nWe construct !!a{tableau} for the set\r\n\\[\r\n\\sFmla{\\True}{\\lforall[x][!A(x)]}, \\sFmla{\\True}{\\lforall[x][!A(x)] \r\n  \\lif \\lexists[y][!B(y)]}, \\sFmla{\\True}{\\lnot\\lexists[y][!B(y)]}.\r\n\\]\r\nStarting as usual, we write down the assumptions:\r\n\\begin{oltableau}\r\n  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif\r\n        \\lexists[y][\\formula{B}(y)]}, just=\\TAss\r\n      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}\r\nWe begin by applying the $\\TRule{\\True}{\\lnot}$ rule to line~$3$. A\r\ncorollary to the rule ``always apply rules with eigenvariable\r\nconditions first'' is ``defer applying quantifier rules without\r\neigenvariable conditions until needed.'' Also, defer rules that result\r\nin a split.\r\n\\begin{oltableau}\r\n  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif\r\n        \\lexists[y][\\formula{B}(y)]}, just=\\TAss\r\n      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lnot}[3]}]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.132",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 212,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.133",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 214,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.134",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 215,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "\\sFmla{\\True}{\\lforall[x][!A(x)]}, \\sFmla{\\True}{\\lforall[x][!A(x)] "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.135",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 216,
+                "commands": [
+                  "lif",
+                  "lexists",
+                  "sFmla",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\lif \\lexists[y][!B(y)]}, \\sFmla{\\True}{\\lnot\\lexists[y][!B(y)]}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.136",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 217,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.137",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 219,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.138",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 220,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.139",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 221,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.140",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 222,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "        \\lexists[y][\\formula{B}(y)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.141",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 223,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.142",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 227,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.143",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 228,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "We begin by applying the $\\TRule{\\True}{\\lnot}$ rule to line~$3$. A"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.144",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 233,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.145",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 234,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.146",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 235,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.147",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 236,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "        \\lexists[y][\\formula{B}(y)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.148",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 237,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.149",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 238,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula",
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lnot}[3]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.150",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 242,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "214-217",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\sFmla{\\True}{\\lforall[x][!A(x)]}, \\sFmla{\\True}{\\lforall[x][!A(x)] \r\n  \\lif \\lexists[y][!B(y)]}, \\sFmla{\\True}{\\lnot\\lexists[y][!B(y)]}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 228,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lnot}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 228,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U12",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:243-259",
+      "discourse_role": "conditional branch before deferred quantifier rule",
+      "concepts": [
+        "LOGIC.CONDITIONAL",
+        "PROOF.BRANCH",
+        "PROOF.RULE_ORDER"
+      ],
+      "semantic_core": "Defer false-existential on the new False:∃yB(y) and instead split the conditional into branches False:∀xA(x) and True:∃yB(y).",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U12-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "243-259",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "The new line~$4$ requires $\\TRule{\\False}{\\lexists}$, a quantifier\r\nrule without the eigenvariable condition. So we defer this in favor of\r\nusing $\\TRule{\\True}{\\lif}$ on line~$2$.\r\n\\begin{oltableau}\r\n  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif\r\n        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},\r\n          just={\\TRule{\\True}{\\lnot}[3]},\r\n          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]}, just={\\TRule{\\True}{\\lif}[2]}]\r\n          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lif}[2]}]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.151",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 243,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "The new line~$4$ requires $\\TRule{\\False}{\\lexists}$, a quantifier"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.152",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 245,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "using $\\TRule{\\True}{\\lif}$ on line~$2$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.153",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 246,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.154",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 247,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.155",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 248,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.156",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 249,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.157",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 250,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.158",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 251,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.159",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 252,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lnot}[3]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.160",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 253,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "formula",
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]}, just={\\TRule{\\True}{\\lif}[2]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.161",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 254,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "TRule",
+                  "lif"
+                ]
+              },
+              "literal": "          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lif}[2]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.162",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 259,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 243,
+                "delimiter": "inline"
+              },
+              "literal": "$4$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 243,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\False}{\\lexists}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 245,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TRule{\\True}{\\lif}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 245,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U13",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:260-279",
+      "discourse_role": "fresh constants on both branches",
+      "concepts": [
+        "PROOF.EIGENVARIABLE",
+        "LOGIC.UNIVERSAL_QUANTIFIER",
+        "LOGIC.EXISTENTIAL_QUANTIFIER"
+      ],
+      "semantic_core": "Apply the two freshness-constrained rules next: false-universal introduces False:A(b) on one branch, and true-existential introduces True:B(c) on the other.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U13-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "260-279",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "Both new !!{signed formula}s require rules with eigenvariable conditions, so\r\nthese should be next:\r\n\\begin{oltableau}\r\n  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif\r\n        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},\r\n          just={\\TRule{\\True}{\\lnot}[3]}\r\n          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]}, just={\\TRule{\\True}{\\lif}[2]},checked\r\n            [\\sFmla{\\False}{\\formula{A}(b)}, just={\\TRule{\\False}{\\lforall}[5]}]\r\n          ]\r\n          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lif}[2]},checked\r\n            [\\sFmla{\\True}{\\formula{B}(c)}, just={\\TRule{\\True}{\\lexists}[5]}]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.163",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 262,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.164",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 263,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.165",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 264,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.166",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 265,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.167",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 266,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.168",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 267,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.169",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 268,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lnot}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.170",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 269,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "formula",
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]}, just={\\TRule{\\True}{\\lif}[2]},checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.171",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 270,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula",
+                  "TRule",
+                  "lforall"
+                ]
+              },
+              "literal": "            [\\sFmla{\\False}{\\formula{A}(b)}, just={\\TRule{\\False}{\\lforall}[5]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.172",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 272,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula",
+                  "TRule",
+                  "lif"
+                ]
+              },
+              "literal": "          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]}, just={\\TRule{\\True}{\\lif}[2]},checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.173",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 273,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula",
+                  "TRule",
+                  "lexists"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{B}(c)}, just={\\TRule{\\True}{\\lexists}[5]}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.174",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 279,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U14",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:280-315",
+      "discourse_role": "unrestricted instantiations and final branch closure",
+      "concepts": [
+        "PROOF.CLOSED_TABLEAU",
+        "PROOF.SOURCE_DEFECT",
+        "LOGIC.QUANTIFIER"
+      ],
+      "semantic_core": "Close the left branch by instantiating True:∀xA(x) at b and the right by instantiating False:∃yB(y) at c. The English prose incorrectly refers to reusable lines 1 and 3; false-existential is on line 4.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U14-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "280-315",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "To close the branches, we have to use the !!{signed formula}s on lines $1$\r\nand~$3$. The corresponding rules (\\TRule{\\True}{\\lforall} and\r\n\\TRule{\\False}{\\lexists}) don't have eigenvariable conditions, so we\r\nare free to pick whichever terms are suitable. In this case, that's\r\n$b$ and~$c$, respectively.\r\n\\begin{oltableau}\r\n  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss\r\n    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif\r\n        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked\r\n        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},\r\n          just={\\TRule{\\True}{\\lnot}[3]}\r\n          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]},\r\n            just={\\TRule{\\True}{\\lif}[2]},checked\r\n            [\\sFmla{\\False}{\\formula{A}(b)},\r\n              just={\\TRule{\\False}{\\lforall}[5]}\r\n              [\\sFmla{\\True}{\\formula{A}(b)},\r\n                just={\\TRule{\\True}{\\lforall}[1]},close\r\n              ]\r\n            ]\r\n          ]\r\n          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]},\r\n            just={\\TRule{\\True}{\\lif}[2]},checked\r\n            [\\sFmla{\\True}{\\formula{B}(c)},\r\n              just={\\TRule{\\True}{\\lexists}[5]}\r\n              [\\sFmla{\\False}{\\formula{B}(c)},\r\n                just={\\TRule{\\False}{\\lexists}[4]},close\r\n              ]\r\n            ]\r\n          ]\r\n        ]\r\n      ]\r\n    ]\r\n  ]\r\n\\end{oltableau}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.175",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 281,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "and~$3$. The corresponding rules (\\TRule{\\True}{\\lforall} and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.176",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 282,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "\\TRule{\\False}{\\lexists}) don't have eigenvariable conditions, so we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.177",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 285,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.178",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 286,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "  [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)]}, just=\\TAss"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.179",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 287,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "formula",
+                  "lif"
+                ]
+              },
+              "literal": "    [\\sFmla{\\True}{\\lforall[x][\\formula{A}(x)] \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.180",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 288,
+                "commands": [
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "        \\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.181",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 289,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lnot",
+                  "lexists",
+                  "formula",
+                  "TAss"
+                ]
+              },
+              "literal": "      [\\sFmla{\\True}{\\lnot\\lexists[y][\\formula{B}(y)]}, just=\\TAss, checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.182",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 290,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "formula"
+                ]
+              },
+              "literal": "        [\\sFmla{\\False}{\\lexists[y][\\formula{B}(y)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.183",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 291,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lnot"
+                ]
+              },
+              "literal": "          just={\\TRule{\\True}{\\lnot}[3]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.184",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 292,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "formula"
+                ]
+              },
+              "literal": "          [\\sFmla{\\False}{\\lforall[x][\\formula{A}(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.185",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 293,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "            just={\\TRule{\\True}{\\lif}[2]},checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.186",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 294,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula"
+                ]
+              },
+              "literal": "            [\\sFmla{\\False}{\\formula{A}(b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.187",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 295,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lforall"
+                ]
+              },
+              "literal": "              just={\\TRule{\\False}{\\lforall}[5]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.188",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 296,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "              [\\sFmla{\\True}{\\formula{A}(b)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.189",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 297,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lforall"
+                ]
+              },
+              "literal": "                just={\\TRule{\\True}{\\lforall}[1]},close"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.190",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 301,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "lexists",
+                  "formula"
+                ]
+              },
+              "literal": "          [\\sFmla{\\True}{\\lexists[y][\\formula{B}(y)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.191",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 302,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lif"
+                ]
+              },
+              "literal": "            just={\\TRule{\\True}{\\lif}[2]},checked"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.192",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 303,
+                "commands": [
+                  "sFmla",
+                  "True",
+                  "formula"
+                ]
+              },
+              "literal": "            [\\sFmla{\\True}{\\formula{B}(c)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.193",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 304,
+                "commands": [
+                  "TRule",
+                  "True",
+                  "lexists"
+                ]
+              },
+              "literal": "              just={\\TRule{\\True}{\\lexists}[5]}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.194",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 305,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "formula"
+                ]
+              },
+              "literal": "              [\\sFmla{\\False}{\\formula{B}(c)},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.195",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 306,
+                "commands": [
+                  "TRule",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "                just={\\TRule{\\False}{\\lexists}[4]},close"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.196",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 314,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{oltableau}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.197",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 315,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 280,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 281,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 284,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 284,
+                "delimiter": "inline"
+              },
+              "literal": "$c$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0104-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0104-U15",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:316-333",
+      "discourse_role": "quantifier tableau exercises",
+      "concepts": [
+        "EXERCISE.TABLEAU",
+        "LOGIC.QUANTIFIER_DISTRIBUTION",
+        "LOGIC.QUANTIFIER_NEGATION"
+      ],
+      "semantic_core": "Six exercises request closed tableaux for quantified distribution, quantified conditional reasoning, quantifier negation, and a diagonal nonexistence formula.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U15-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.15",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "316-333",
+                "ordinal": 15,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nGive closed !!{tableau}s of the following:\r\n\\begin{enumerate}\r\n\\item $\\sFmla{\\False}{(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)])\r\n\\lif \\lforall[z][(!A(z) \\land !B(z))]}$.\r\n\\item $\\sFmla{\\False}{(\\lexists[x][!A(x)] \\lor \\lexists[y][!B(y)])\r\n\\lif \\lexists[z][(!A(z) \\lor !B(z))]}$.\r\n\\item $\\sFmla{\\True}{\\lforall[x][(!A(x) \\lif !B)]},\r\n\\sFmla{\\False}{\\lexists[y][!A(y)] \\lif !B}$.\r\n\\item $\\sFmla{\\True}{\\lforall[x][\\lnot !A(x)]},\r\n\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)]}$.\r\n\\item $\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)] \\lif \\lforall[x][\\lnot\r\n!A(x)]}$.\r\n\\item $\\sFmla{\\False}{\\lnot\\lexists[x][\\lforall[y][((!A(x,y) \\lif\r\n\\lnot !A(y,y)) \\land (\\lnot !A(y,y) \\lif !A(x,y)))]]}$.\r\n\\end{enumerate}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.198",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 317,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.199",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 319,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.200",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 320,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lforall",
+                  "land"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.201",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 321,
+                "commands": [
+                  "lif",
+                  "lforall",
+                  "land"
+                ]
+              },
+              "literal": "\\lif \\lforall[z][(!A(z) \\land !B(z))]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.202",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 322,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lor"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{(\\lexists[x][!A(x)] \\lor \\lexists[y][!B(y)])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.203",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 323,
+                "commands": [
+                  "lif",
+                  "lexists",
+                  "lor"
+                ]
+              },
+              "literal": "\\lif \\lexists[z][(!A(z) \\lor !B(z))]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.204",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 324,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\True}{\\lforall[x][(!A(x) \\lif !B)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.205",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 325,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lif"
+                ]
+              },
+              "literal": "\\sFmla{\\False}{\\lexists[y][!A(y)] \\lif !B}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.206",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 326,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "lnot"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\True}{\\lforall[x][\\lnot !A(x)]},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.207",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 327,
+                "commands": [
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lexists"
+                ]
+              },
+              "literal": "\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.208",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 328,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lexists",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)] \\lif \\lforall[x][\\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.209",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 330,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lexists",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{\\lnot\\lexists[x][\\lforall[y][((!A(x,y) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.210",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 331,
+                "commands": [
+                  "lnot",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "\\lnot !A(y,y)) \\land (\\lnot !A(y,y) \\lif !A(x,y)))]]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.211",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 332,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.212",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 333,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "320-321",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)])\r\n\\lif \\lforall[z][(!A(z) \\land !B(z))]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": "322-323",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{(\\lexists[x][!A(x)] \\lor \\lexists[y][!B(y)])\r\n\\lif \\lexists[z][(!A(z) \\lor !B(z))]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "324-325",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{\\lforall[x][(!A(x) \\lif !B)]},\r\n\\sFmla{\\False}{\\lexists[y][!A(y)] \\lif !B}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "326-327",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{\\lforall[x][\\lnot !A(x)]},\r\n\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": "328-329",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\lnot\\lexists[x][!A(x)] \\lif \\lforall[x][\\lnot\r\n!A(x)]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": "330-331",
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\lnot\\lexists[x][\\lforall[y][((!A(x,y) \\lif\r\n\\lnot !A(y,y)) \\land (\\lnot !A(y,y) \\lif !A(x,y)))]]}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U16",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:334-342",
+      "discourse_role": "advanced quantified tableau exercises",
+      "concepts": [
+        "EXERCISE.TABLEAU",
+        "LOGIC.QUANTIFIER_NEGATION",
+        "LOGIC.CLASSICAL"
+      ],
+      "semantic_core": "Three further closed-tableau exercises cover ¬∀ to ∃¬, a quantified conditional witness, and existence of an element satisfying A→∀A.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U16-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.16",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "334-342",
+                "ordinal": 16,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nGive closed !!{tableau}s of the following:\r\n\\begin{enumerate}\r\n\\item $\\sFmla{\\False}{\\lnot\\lforall[x][!A(x)] \\lif \\lexists[x][\\lnot!A(x)]}$.\r\n\\item $\\sFmla{\\True}{(\\lforall[x][!A(x)] \\lif !B)}, \\sFmla{\\False}{\\lexists[y][(!A(y) \\lif !B)]}$.\r\n\\item $\\sFmla{\\False}{\\lexists[x][(!A(x) \\lif \\lforall[y][!A(y)])]}$.\r\n\\end{enumerate}\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.213",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 335,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.214",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 337,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.215",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 338,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lnot",
+                  "lforall",
+                  "lif",
+                  "lexists"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{\\lnot\\lforall[x][!A(x)] \\lif \\lexists[x][\\lnot!A(x)]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.216",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 339,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "True",
+                  "lforall",
+                  "lif",
+                  "False",
+                  "lexists"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\True}{(\\lforall[x][!A(x)] \\lif !B)}, \\sFmla{\\False}{\\lexists[y][(!A(y) \\lif !B)]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.217",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 340,
+                "commands": [
+                  "item",
+                  "sFmla",
+                  "False",
+                  "lexists",
+                  "lif",
+                  "lforall"
+                ]
+              },
+              "literal": "\\item $\\sFmla{\\False}{\\lexists[x][(!A(x) \\lif \\lforall[y][!A(y)])]}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.218",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 341,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.219",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 342,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 338,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\lnot\\lforall[x][!A(x)] \\lif \\lexists[x][\\lnot!A(x)]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 339,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\True}{(\\lforall[x][!A(x)] \\lif !B)}, \\sFmla{\\False}{\\lexists[y][(!A(y) \\lif !B)]}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0104.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 340,
+                "delimiter": "inline"
+              },
+              "literal": "$\\sFmla{\\False}{\\lexists[x][(!A(x) \\lif \\lforall[y][!A(y)])]}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0104-U17",
+      "source_locator": "content/first-order-logic/tableaux/proving-things-quant.tex:343-344",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the quantified tableau-examples section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0104-U17-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0104.17",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "343-344",
+                "ordinal": 17,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0104.220",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 344,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and tableau structures remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 17 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-344",
+    "formula_replay": "53 ordered active delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "220 ordered command-bearing source lines retained one-for-one with exact bytes",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0104-SRC-01",
+      "status": "wrong_source_line_named_for_false_existential_reuse",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/tableaux/proving-things-quant.tex",
+        "lines": "280-284"
+      },
+      "original": "use the signed formulas on lines 1 and 3; corresponding rules are true-universal and false-existential",
+      "rationale": "Line 3 is True:¬∃yB(y), already expanded by true-negation. Its false-existential conclusion False:∃yB(y) is line 4; true-universal is line 1.",
+      "independent_replay": "The displayed tableau lines 285-307 justifies False:B(c) by false-existential applied to line 4. Turkish lines 282-285 independently names lines 1 and 4.",
+      "smallest_correction": "replace 'lines 1 and 3' with 'lines 1 and 4'",
+      "semantic_effect": "The prose points the closing quantifier inference to a node with the wrong sign and main operator.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/tableaux/proving-things-quant.tex",
+        "lines": "282-285",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

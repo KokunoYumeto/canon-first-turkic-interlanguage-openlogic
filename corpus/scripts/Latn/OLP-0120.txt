@@ -1,0 +1,42 @@
+OLP-0120
+
+1. FOL-da Γ ile A färz-i birlikdə B-ni türet-se, Γ A-dan B-gä keçiş-i türet-er.
+
+2. İspat türetim uzunlıq-ı üzär-inä yenä induksiya qur-ar ve başlanğıç hal-ı ävväl-ki türetim teorem-i ispat-ı-ndan al-ar.
+
+3. Son düstur C-dän D-nıñ universal biçim-i-ne keçiş olsa ve bu QR men C-dän D(a)-ga keçiş-dän alın-sa, induksiya Γ-nıñ A-dan C-dän D(a)-ga keçiş-i türet-dik-i-ni ver-er. Önerme säviyyä-si köri dönüş A ile C-ni birläşdir-ip D(a)-ga keçir-er; QR universal sonucu ver-er, ters köri dönüş isə A-dan ilk son düstur-a keçiş-i qaytar-ar. Dondurul-muş qaynaq-da ters dönüş düstur-u biçimsiz-dir ve arxasından yanlış nəticä yazıl-ar; eki qüsur da ayrı saxlan-ar.
+
+4. Varlıq miqdar-lı D-dän C-gä keçiş olan qarşılıq-lı son hal məşq olaraq qal-ar ve okuyucu-dan teorem ispat-ı-nı tamamla-maq istän-er. İspat ve belge sonra qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \cup \{!A\} \Proves !B$⁩
+⁦$\Gamma \Proves !A \lif !B$⁩
+⁦$!B$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$!B$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$!B$⁩
+⁦$!B \ident !C \lif \lforall[x][!D(x)]$⁩
+⁦$!C \lif !D(a)$⁩
+⁦$a$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦\begin{align*}
+  \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
+  \intertext{and the induction hypothesis applies, i.e., we have that}
+    \Gamma & \Proves !A \lif (!C \lif !D(a)).\\
+  \intertext{By}
+  & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
+  \intertext{and modus ponens we get}
+  \Gamma & \Proves (!A \land !C) \lif !D(a).\\
+  \intertext{Since the eigenvariable condition still applies, we can add a step to this !!{derivation} justified by \QR, and get}
+    \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
+    \intertext{We also have}
+    & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)]),\\
+    \intertext{so by modus ponens,}
+    \Gamma & \Proves !A \lif (!C \lif \lforall[x][!D(x)]),
+\end{align*}⁩
+⁦$\Gamma \Proves !B$⁩
+⁦$!B$⁩
+⁦$\lexists[x][!D(x)] \lif !C$⁩

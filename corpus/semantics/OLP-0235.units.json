@@ -1,0 +1,1601 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0235",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/computability-theory/halting-problem.tex",
+    "source_sha256": "07a2761be56b61fdf53a8059c14ccc93f9e10e467834f49086bf1033b3325da2",
+    "source_bytes": 3650,
+    "manifest_source_lines": 102,
+    "numbered_source_span": "1-101; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/computability-theory/halting-problem.tex",
+    "turkish_sha256": "520f8fb00d50e9a5c9625bc577b18ee1cad40cad9435c76428575aaf5edd762f",
+    "turkish_bytes": 3702,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0235-U01",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:1-21",
+      "discourse_role": "section metadata, halting motivation, and proof roadmap",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "HALTING.PROBLEM",
+        "FUNCTION.UNIVERSAL_PARTIAL",
+        "PROPERTY.UNDECIDABLE"
+      ],
+      "semantic_core": "Open the halting-problem section: the universal partial evaluator is defined exactly when its indexed computation produces a value, but no computation decides this definedness in every index-input case; in the Turing-machine model this is the undecidability of whether a given machine halts on a given input. Announce two proofs, first by reduction to nonexistence of a universal total computable function and then by direct diagonalization.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-21",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: computability-theory\r\n% Section: halting-problem\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{thy}{hlt}\r\n\\olsection{The Halting Problem}\r\n\r\nBy construction, the universal partial computable\r\nfunction~$\\fn{Un}(e,x)$ is defined if and only if the computation of\r\nthe function coded by~$e$ produces a value for input~$x$. It is\r\nnatural to ask if we can decide whether this is the case. In fact, it\r\nis not. For the Turing machine model of computation, this means that\r\nwhether a given Turing machine halts on a given input is\r\ncomputationally undecidable. The following theorem is therefore known\r\nas the ``undecidability of the halting problem.'' We will provide two\r\nproofs below. The first continues the thread of our previous\r\ndiscussion, while the second is more direct."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{thy}{hlt}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Halting Problem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "function~$\\fn{Un}(e,x)$ is defined if and only if the computation of"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}(e,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0235-U02",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:22-34",
+      "discourse_role": "halting-function theorem statement",
+      "concepts": [
+        "THEOREM.HALTING",
+        "FUNCTION.CHARACTERISTIC",
+        "PROPERTY.UNDECIDABLE"
+      ],
+      "semantic_core": "Define the total halting characteristic h(e,x) to be one exactly when the universal partial computation Un(e,x) is defined and zero otherwise; state that h is not computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "22-34",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\r\n\\ollabel{thm:halting-problem}\r\nLet\r\n\\[\r\nh(e, x)  =\r\n\\begin{cases}\r\n1 & \\text{if\\/ $\\fn{Un}(e, x)$ is defined} \\\\\r\n0 & \\text{otherwise.}\r\n\\end{cases}\r\n\\]\r\nThen $h$ is not computable.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{thm:halting-problem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "text",
+                  "/",
+                  "fn",
+                  "\\"
+                ]
+              },
+              "literal": "1 & \\text{if\\/ $\\fn{Un}(e, x)$ is defined} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "0 & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "26-32",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nh(e, x)  =\r\n\\begin{cases}\r\n1 & \\text{if\\/ $\\fn{Un}(e, x)$ is defined} \\\\\r\n0 & \\text{otherwise.}\r\n\\end{cases}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}(e, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0235-U03",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:35-60",
+      "discourse_role": "first proof by totalizing the universal partial function",
+      "concepts": [
+        "PROOF.REDUCTION",
+        "FUNCTION.TOTALIZATION",
+        "FUNCTION.UNIVERSAL",
+        "PROOF.CONTRADICTION"
+      ],
+      "semantic_core": "Assume h computable and totalize Un by returning Un(e,x) when h(e,x)=1 and zero otherwise; implement the branch by primitive recursion. The resulting total computable Un-prime agrees with Un wherever Un is defined and therefore enumerates every total computable function, contradicting the no-universal-computable-function theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "35-60",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nSuppose $h$ is computable. We show that this would let us define a\r\nuniversal computable function. Define\r\n\\[\r\n\\fn{Un'}(e,x) =\r\n\\begin{cases}\r\n\\fn{Un}(e,x) & \\text{if $h(e,x) = 1$} \\\\\r\n0 & \\text{otherwise.}\r\n\\end{cases}\r\n\\]\r\nBut now $\\fn{Un'}(e, x)$ is a total function, and is computable if~$h$\r\nis. For instance, we could define $g$ using primitive recursion, by\r\n\\begin{align*}\r\ng(0, e, x) & \\simeq 0 \\\\\r\ng(y+1, e, x) & \\simeq \\fn{Un}(e,x);\r\n\\end{align*}\r\nthen\r\n\\[\r\n\\fn{Un'}(e,x) \\simeq g(h(e,x),e,x).\r\n\\]\r\nSince $\\fn{Un'}(e,x)$ agrees with $\\fn{Un}(e,x)$ wherever the latter\r\nis defined, $\\fn{Un'}$ is universal for those partial computable\r\nfunctions that happen to be total. But this contradicts\r\n\\olref[nou]{thm:no-univ}.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "\\fn{Un'}(e,x) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "fn",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "\\fn{Un}(e,x) & \\text{if $h(e,x) = 1$} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "0 & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "But now $\\fn{Un'}(e, x)$ is a total function, and is computable if~$h$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "simeq",
+                  "\\"
+                ]
+              },
+              "literal": "g(0, e, x) & \\simeq 0 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "simeq",
+                  "fn"
+                ]
+              },
+              "literal": "g(y+1, e, x) & \\simeq \\fn{Un}(e,x);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "fn",
+                  "simeq"
+                ]
+              },
+              "literal": "\\fn{Un'}(e,x) \\simeq g(h(e,x),e,x)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "Since $\\fn{Un'}(e,x)$ agrees with $\\fn{Un}(e,x)$ wherever the latter"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "is defined, $\\fn{Un'}$ is universal for those partial computable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "\\olref[nou]{thm:no-univ}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "39-45",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Un'}(e,x) =\r\n\\begin{cases}\r\n\\fn{Un}(e,x) & \\text{if $h(e,x) = 1$} \\\\\r\n0 & \\text{otherwise.}\r\n\\end{cases}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,x) = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un'}(e, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "48-51",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\ng(0, e, x) & \\simeq 0 \\\\\r\ng(y+1, e, x) & \\simeq \\fn{Un}(e,x);\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "53-55",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Un'}(e,x) \\simeq g(h(e,x),e,x).\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un'}(e,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}(e,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un'}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0235-U04",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:61-82",
+      "discourse_role": "second diagonal proof contradiction",
+      "concepts": [
+        "PROOF.CASES",
+        "PROOF.CONTRADICTION",
+        "FUNCTION.INDEX"
+      ],
+      "semantic_core": "Assume h computable and define partial g(x) to return zero exactly when h(x,x)=0 and otherwise diverge. Give g an index e. If g(e) is defined, h(e,e)=0 makes Un(e,e) undefined; if g(e) is undefined, h(e,e)=1 makes Un(e,e) defined. Either case contradicts g(x) approximately equal to Un(e,x). The frozen defined-case parenthetical names h rather than g and gives a vacuous definedness condition for total h.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "61-82",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nSuppose $h(e,x)$ were computable. Define the function $g$ by\r\n\\[\r\ng(x) =\r\n\\begin{cases}\r\n  0                & \\text{if $h(x,x) = 0$} \\\\\r\n  \\fundefined & \\text{otherwise.}\r\n\\end{cases}\r\n\\]\r\nThe function $g$ is partial computable. For example, one can define it\r\nas $\\umin{y}{h(x,x) = 0}$. So, for some~$e$, $g(x) \\simeq \\fn{Un}(e,\r\nx)$ for every~$x$. Is $g$ defined at $e$?  If it is, then, by the\r\ndefinition of~$g$, $h(e,e) = 0$ ($h$~can only take the value~$0$ if it\r\nis defined). By the definition of~$h$, this means that $\\fn{Un}(e, e)$\r\nis undefined. By our assumption that $g(x) \\simeq \\fn{Un}(e, x)$\r\nfor every~$x$, we have that $g(e)$ is undefined, a contradiction.\r\nOn the other hand, if $g(e)$ is undefined, then $h(e,e) \\neq 0$, and\r\nso $h(e,e) = 1$. It follows that $\\fn{Un}(e, e)$ is defined. But since\r\n$g(x) \\simeq \\fn{Un}(e, x)$, then $g(e)$ would also be defined. Again,\r\na contradiction.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  0                & \\text{if $h(x,x) = 0$} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "fundefined",
+                  "text"
+                ]
+              },
+              "literal": "  \\fundefined & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "umin",
+                  "simeq",
+                  "fn"
+                ]
+              },
+              "literal": "as $\\umin{y}{h(x,x) = 0}$. So, for some~$e$, $g(x) \\simeq \\fn{Un}(e,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "is defined). By the definition of~$h$, this means that $\\fn{Un}(e, e)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "simeq",
+                  "fn"
+                ]
+              },
+              "literal": "is undefined. By our assumption that $g(x) \\simeq \\fn{Un}(e, x)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "neq"
+                ]
+              },
+              "literal": "On the other hand, if $g(e)$ is undefined, then $h(e,e) \\neq 0$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "so $h(e,e) = 1$. It follows that $\\fn{Un}(e, e)$ is defined. But since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "simeq",
+                  "fn"
+                ]
+              },
+              "literal": "$g(x) \\simeq \\fn{Un}(e, x)$, then $g(e)$ would also be defined. Again,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "64-70",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\ng(x) =\r\n\\begin{cases}\r\n  0                & \\text{if $h(x,x) = 0$} \\\\\r\n  \\fundefined & \\text{otherwise.}\r\n\\end{cases}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x,x) = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\umin{y}{h(x,x) = 0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": "72-73",
+                "delimiter": "inline"
+              },
+              "literal": "$g(x) \\simeq \\fn{Un}(e,\r\nx)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,e) = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}(e, e)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x) \\simeq \\fn{Un}(e, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$g(e)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$g(e)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,e) \\neq 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,e) = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Un}(e, e)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x) \\simeq \\fn{Un}(e, x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$g(e)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0235-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0235-U05",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:83-99",
+      "discourse_role": "Turing-machine enumeration digression",
+      "concepts": [
+        "MACHINE.TURING",
+        "FUNCTION.PARTIAL_COMPUTABLE",
+        "PROPERTY.UNDECIDABLE"
+      ],
+      "semantic_core": "Translate the direct diagonal proof to Turing machines: a supposed decider H for whether machine M_x halts on input x would let G do the opposite on each diagonal input, so G halts on its own index exactly when it does not. The frozen conclusion has the malformed article order a such rather than such a.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "83-99",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{tagblock}{TMs}\r\n\\begin{explain}\r\nWe can describe this argument in terms of Turing machines.  Suppose\r\nthere were a Turing machine~$H$ that takes as input a description of a\r\nTuring machine~$E$ and an input~$x$, and decides whether or not $E$\r\nhalts on input~$x$. Then we could build another Turing machine~$G$\r\nwhich takes a single input~$x$, runs $H$ to decide if the machine\r\n$M_x$ with index~$x$ halts on input~$x$, and does the opposite. In\r\nother words, if $H$ reports that $M_x$ halts on input~$x$, $G$ goes\r\ninto an infinite loop, and if $H$ reports that $M_x$ doesn't halt on\r\ninput~$x$, then $G$ just halts. Does $G$ halt on its own index as\r\ninput? The argument above shows that it does if and only if it\r\ndoesn't---a contradiction. So our supposition that there is a such\r\nTuring machine~$H$ must be false.\r\n\\end{explain}\r\n\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tagblock}{TMs}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$E$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$E$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$G$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$M_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$M_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$G$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$H$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$M_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$G$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$G$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0235.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$H$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0235-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0235-U06",
+      "source_locator": "content/computability/computability-theory/halting-problem.tex:100-101",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the halting-problem document.",
+      "segments": [
+        {
+          "segment_id": "OLP0235-U06-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0235.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "100-101",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0235.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 6 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-101",
+    "formula_replay": "64 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "53 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0235-SRC-01",
+      "status": "wrong_function_named_in_zero_case_parenthetical",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/computability-theory/halting-problem.tex",
+        "lines": "70-76"
+      },
+      "original": "h(k) is defined in both cases and can only take the value 0 if it is defined",
+      "rationale": "Under the contradiction hypothesis h is total and therefore defined in both cases. The case distinction depends on whether g(k,k) is defined and whether its value is zero.",
+      "independent_replay": "Turkish independently rewrites the parenthetical in terms of the value tested in the two cases.",
+      "smallest_correction": "state the zero/nonzero condition for g(k,k), not definedness of h(k)",
+      "semantic_effect": "The explanatory parenthetical gives the wrong function and a vacuous definedness condition.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/computability-theory/halting-problem.tex",
+        "lines": "70-76",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0235-SRC-02",
+      "status": "malformed_indefinite_article_order",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/computability-theory/halting-problem.tex",
+        "lines": "94-98"
+      },
+      "original": "a such Turing machine",
+      "rationale": "English requires such a Turing machine.",
+      "independent_replay": "Turkish independently renders the phrase grammatically.",
+      "smallest_correction": "replace a such with such a",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/computability-theory/halting-problem.tex",
+        "lines": "94-98",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

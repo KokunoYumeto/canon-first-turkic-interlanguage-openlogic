@@ -1,0 +1,26 @@
+⁧ئولپ-0117
+
+1. يالنىز فول ئۈچۈن ئولان بۇ بۆلۈم مىقدار-لار مەن بىر ئاكسىوماتىك تۈرەتىم ۋەر-ەر.
+
+2. ئەكى ئۇنىۋەرسال ئىددىا-نىڭ باغلام-ى-ندان نۆقتەدەش ئۆرنەك-لەر باغلام-ى-نى ئۇنىۋەرسال ئولاراق تۈرەت-مەك ئۈچۈن، ھەر ئۇنىۋەرسال قول ئايرى چىكارىل-ار ۋە ئەكى-سى تەزە ئا سابىت-ى-دە ئۆرنەكلەن-ەر. كەچىش-لەر بىرلەشدىر-ىل-ەر، ئا(ئا) ۋە ب(ئا) باغلام ئاكسىوم-ۇ ۋە ئەكى مپ مەن بىرلەشدىر-ىل-ەر، سونرا قر ئۇنىۋەرسال ئۈمۇمىلەشدىرمە-نى ۋەر-ەر ۋە بەلگە قاپاتىل-ار.
+
+تام فورمۇلا قايتا-يازىم:
+⁦$(\lforall[x][!A(x)] \land
+\lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$⁩
+⁦\begin{align*}
+  (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\
+  \intertext{is an instance of \olref[prp]{ax:land1}, and}
+  \lforall[x][!A(x)] & \lif !A(a) \\
+  \intertext{of \olref[qua]{ax:q1}. So, by \olref[pro]{prop:chain}, we know that}
+  (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !A(a) \\
+  \intertext{is !!{derivable}. Likewise, since}
+  (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[y][!B(y)] \qquad\text{and}\\
+    \lforall[y][!B(y)] & \lif !B(a)\\
+    \intertext{are instances of \olref[prp]{ax:land2} and \olref[qua]{ax:q1}, respectively,}
+    (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
+    \intertext{is derivable by \olref[pro]{prop:chain}. Using an appropriate instance of \olref[prp]{ax:land3} and two applications of~\MP, we see that}
+    (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
+    \intertext{is derivable. We can now apply \QR{} to obtain}
+(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].
+\end{align*}⁩
+⁩

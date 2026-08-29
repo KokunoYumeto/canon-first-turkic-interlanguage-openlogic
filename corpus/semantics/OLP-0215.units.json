@@ -1,0 +1,833 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0215",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/pr-functions-computable.tex",
+    "source_sha256": "10a26513e18c31ee991a53c54bc10682710d93b5766f0ee758cc766b38e321c9",
+    "source_bytes": 1861,
+    "manifest_source_lines": 43,
+    "numbered_source_span": "1-42; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/pr-functions-computable.tex",
+    "turkish_sha256": "fcdd94c26581573dbe43d59e6a748fa4815ecdd74ffef9fbabf5a6dc9ba3539a",
+    "turkish_bytes": 1861,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0215-U01",
+      "source_locator": "content/computability/recursive-functions/pr-functions-computable.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "COMPUTABILITY"
+      ],
+      "semantic_core": "Open Primitive Recursive Functions are Computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0215-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0215.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n% Section: pr-functions-computable\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{rec}{cmp}\r\n\\olsection{Primitive Recursive Functions are Computable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{rec}{cmp}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Primitive Recursive Functions are Computable}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0215-U02",
+      "source_locator": "content/computability/recursive-functions/pr-functions-computable.tex:11-30",
+      "discourse_role": "finite iteration of a primitive recursion",
+      "concepts": [
+        "PRIMITIVE_RECURSION",
+        "COMPUTABILITY.CLOSURE",
+        "PROOF.ITERATION"
+      ],
+      "semantic_core": "Assuming computable base f and step g, compute h at zero and then successively at one, two, three, and onward; any requested h(x-vector,y) is reached after finitely many iterations.",
+      "segments": [
+        {
+          "segment_id": "OLP0215-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0215.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-30",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSuppose a function $h$ is defined by primitive recursion\r\n\\begin{eqnarray*}\r\nh(\\vec x, 0)     & = & f(\\vec x) \\\\\r\nh(\\vec x, y + 1) & = & g(\\vec x, y, h(\\vec x, y))\r\n\\end{eqnarray*}\r\nand suppose the functions $f$ and $g$ are computable.  (We use $\\vec x$ to abbreviate $x_0$, \\dots, $x_{k-1}$.) Then $h(\\vec\r\nx, 0)$ can obviously be computed, since it is just $f(\\vec x)$ which we\r\nassume is computable.  $h(\\vec x, 1)$ can then also be computed, since\r\n$1 = 0 + 1$ and so $h(\\vec x, 1)$ is just\r\n\\begin{align*}\r\n h(\\vec x, 1) & = g(\\vec x, 0, h(\\vec x, 0)) =  g(\\vec x, 0, f(\\vec x)).\r\n\\intertext{We can go on in this way and  compute}\r\nh(\\vec x, 2) & = g(\\vec x, 1, h(\\vec x, 1)) = g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))\\\\\r\nh(\\vec x, 3) & = g(\\vec x, 2, h(\\vec x, 2)) = g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x))))\\\\\r\nh(\\vec x, 4) & = g(\\vec x, 3, h(\\vec x, 3)) = g(\\vec x, 3, g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))))\\\\\r\n& \\vdots\r\n\\end{align*}\r\nThus, to compute $h(\\vec x, y)$ in general, successively compute\r\n$h(\\vec x, 0)$, $h(\\vec x, 1)$, \\dots, until we reach $h(\\vec x, y)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "vec",
+                  "\\"
+                ]
+              },
+              "literal": "h(\\vec x, 0)     & = & f(\\vec x) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": "h(\\vec x, y + 1) & = & g(\\vec x, y, h(\\vec x, y))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "vec",
+                  "dots"
+                ]
+              },
+              "literal": "and suppose the functions $f$ and $g$ are computable.  (We use $\\vec x$ to abbreviate $x_0$, \\dots, $x_{k-1}$.) Then $h(\\vec"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": "x, 0)$ can obviously be computed, since it is just $f(\\vec x)$ which we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": "assume is computable.  $h(\\vec x, 1)$ can then also be computed, since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": "$1 = 0 + 1$ and so $h(\\vec x, 1)$ is just"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": " h(\\vec x, 1) & = g(\\vec x, 0, h(\\vec x, 0)) =  g(\\vec x, 0, f(\\vec x))."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "\\intertext{We can go on in this way and  compute}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "vec",
+                  "\\"
+                ]
+              },
+              "literal": "h(\\vec x, 2) & = g(\\vec x, 1, h(\\vec x, 1)) = g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "vec",
+                  "\\"
+                ]
+              },
+              "literal": "h(\\vec x, 3) & = g(\\vec x, 2, h(\\vec x, 2)) = g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x))))\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "vec",
+                  "\\"
+                ]
+              },
+              "literal": "h(\\vec x, 4) & = g(\\vec x, 3, h(\\vec x, 3)) = g(\\vec x, 3, g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))))\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "vdots"
+                ]
+              },
+              "literal": "& \\vdots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "vec"
+                ]
+              },
+              "literal": "Thus, to compute $h(\\vec x, y)$ in general, successively compute"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "vec",
+                  "dots"
+                ]
+              },
+              "literal": "$h(\\vec x, 0)$, $h(\\vec x, 1)$, \\dots, until we reach $h(\\vec x, y)$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\vec x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$x_{k-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "17-18",
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec\r\nx, 0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$f(\\vec x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, 1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$1 = 0 + 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, 1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "21-28",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n h(\\vec x, 1) & = g(\\vec x, 0, h(\\vec x, 0)) =  g(\\vec x, 0, f(\\vec x)).\r\n\\intertext{We can go on in this way and  compute}\r\nh(\\vec x, 2) & = g(\\vec x, 1, h(\\vec x, 1)) = g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))\\\\\r\nh(\\vec x, 3) & = g(\\vec x, 2, h(\\vec x, 2)) = g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x))))\\\\\r\nh(\\vec x, 4) & = g(\\vec x, 3, h(\\vec x, 3)) = g(\\vec x, 3, g(\\vec x, 2, g(\\vec x, 1, g(\\vec x, 0, f(\\vec x)))))\\\\\r\n& \\vdots\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, 0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, 1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$h(\\vec x, y)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0215-U03",
+      "source_locator": "content/computability/recursive-functions/pr-functions-computable.tex:31-35",
+      "discourse_role": "computability preserved by recursion and composition",
+      "concepts": [
+        "COMPUTABILITY.CLOSURE",
+        "PRIMITIVE_RECURSION",
+        "FUNCTION.COMPOSITION"
+      ],
+      "semantic_core": "State that primitive recursion and composition produce computable functions whenever their component functions are computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0215-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0215.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-35",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThus, a primitive recursive definition yields a new computable\r\nfunction if the functions $f$ and $g$ are computable.  Composition of\r\nfunctions also results in a computable function if the functions $f$\r\nand $g_i$ are computable."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$g_i$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0215-U04",
+      "source_locator": "content/computability/recursive-functions/pr-functions-computable.tex:36-40",
+      "discourse_role": "primitive-recursive implies computable",
+      "concepts": [
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "FUNCTION.COMPUTABLE",
+        "PROOF.INDUCTION"
+      ],
+      "semantic_core": "Since zero, successor, and projections are computable and both constructors preserve computability, conclude by inductive generation that every primitive-recursive function is computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0215-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0215.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-40",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSince the basic functions $\\Zero$, $\\Succ$, and $\\Proj{n}{i}$ are\r\ncomputable, and composition and primitive recursion yield computable\r\nfunctions from computable functions, this means that every primitive\r\nrecursive function is computable."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Zero",
+                  "Succ",
+                  "Proj"
+                ]
+              },
+              "literal": "Since the basic functions $\\Zero$, $\\Succ$, and $\\Proj{n}{i}$ are"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Zero$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Succ$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0215.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Proj{n}{i}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0215-U05",
+      "source_locator": "content/computability/recursive-functions/pr-functions-computable.tex:41-42",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the computability proof.",
+      "segments": [
+        {
+          "segment_id": "OLP0215-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0215.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-42",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0215.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:1|document:1|eqnarray*:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 23
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "eqnarray*",
+          "literal": "\\begin{eqnarray*}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 16,
+          "event": "end",
+          "name": "eqnarray*",
+          "literal": "\\end{eqnarray*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 21,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 28,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 42,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 24,
+      "ordered_math_segment_count": 23
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-42",
+    "formula_replay": "23 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "24 ordered structural lines retain all source command-bearing lines; 6 environment boundary events, 0 active imports, 0 labels, 0 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": []
+}

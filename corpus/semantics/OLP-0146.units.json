@@ -1,0 +1,803 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0146",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0146"
+    },
+    "source_path": "content/first-order-logic/introduction/substitution.tex",
+    "source_sha256": "d1e27e94b43fda8329176530bfa9528c859d444123257a7408d5a979151b8941",
+    "source_bytes": 2335,
+    "manifest_source_lines": 48,
+    "numbered_source_span": "1-47; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/introduction/substitution.tex",
+    "turkish_sha256": "8ae11c17ffa7ea7fd3e9c94339a2e90e48386f5443ff520ce840e723417c664f",
+    "turkish_bytes": 2594,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0146-U01",
+      "source_locator": "content/first-order-logic/introduction/substitution.tex:1-29",
+      "discourse_role": "universal-instantiation motivation",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "SUBSTITUTION",
+        "UNIVERSAL.QUANTIFIER",
+        "RULE.INFERENCE",
+        "TERM",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "A general inference rule should pass from ∀xA(x) to A(t), not merely from ∀v₀P(v₀) to P(a). Stating it rigorously requires defining how A(t) results from replacing x by t and determining when replacement is legitimate. The frozen motivating universal formula is malformed and separately recorded.",
+      "segments": [
+        {
+          "segment_id": "OLP0146-U01-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0146.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-29",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: introduction\r\n% Section: substitution\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{int}{sub}\r\n\r\n\\olsection{Substitution}\r\n\r\nWe'll discuss an example to illustrate how things hang together, and\r\nhow the development of syntax and semantics lays the foundation for\r\nour more advanced investigations later. Our !!{derivation} systems should let\r\nus !!{derive} $\\Atom{\\Obj P}{\\Obj a}$ from $\\lforall[\\Obj\r\nv_0][\\Atom{\\Obj P}]{\\Obj v_0}$. Maybe we even want to state this as a\r\nrule of inference. However, to do so, we must be able to state it in\r\nthe most general terms: not just for $\\Obj P$, $\\Obj a$, and $\\Obj\r\nv_0$, but for any !!{formula}~$!A$, and term~$t$, and\r\n!!{variable}~$x$. (Recall that !!{constant}s are terms, but we'll\r\nconsider also more complicated terms built from !!{constant}s and\r\n!!{function}s.) So we want to be able to say something like,\r\n``whenever you have !!{derive}d $\\lforall[x][!A(x)]$ you are justified\r\nin inferring~$!A(t)$---the result of removing $\\lforall[x]$ and\r\nreplacing~$x$ by~$t$.'' But what exactly does ``replacing $x$ by~$t$''\r\nmean? What is the relation between $!A(x)$ and~$!A(t)$?  Does this\r\nalways work?\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{int}{sub}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Substitution}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "lforall"
+                ]
+              },
+              "literal": "us !!{derive} $\\Atom{\\Obj P}{\\Obj a}$ from $\\lforall[\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "v_0][\\Atom{\\Obj P}]{\\Obj v_0}$. Maybe we even want to state this as a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "the most general terms: not just for $\\Obj P$, $\\Obj a$, and $\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "``whenever you have !!{derive}d $\\lforall[x][!A(x)]$ you are justified"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "in inferring~$!A(t)$---the result of removing $\\lforall[x]$ and"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{\\Obj a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "16-17",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[\\Obj\r\nv_0][\\Atom{\\Obj P}]{\\Obj v_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "19-20",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj\r\nv_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0146-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0146-U02",
+      "source_locator": "content/first-order-logic/introduction/substitution.tex:30-47",
+      "discourse_role": "substitution and its semantic connection",
+      "concepts": [
+        "SUBSTITUTION",
+        "CAPTURE.AVOIDANCE",
+        "INDUCTIVE.DEFINITION",
+        "SUBSTITUTION.LEMMA",
+        "VARIABLE.ASSIGNMENT.UPDATE"
+      ],
+      "semantic_core": "Substitution cannot be naïve replacement and must enforce admissibility. Once defined, universal instantiation is precise and semantically valid; its key lemma relates satisfaction of A(t) to satisfaction of A(x) under an assignment updated to t's denotation, with additional care when t contains variables. The document then closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0146-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0146.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-47",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "To make this precise, we define the operation of \\emph{substitution}.\r\nSubstitution is actually tricky, because we can't just replace\r\nall~$x$'s in~$!A$ by~$t$, and not every~$t$ can be substituted for\r\nany~$x$. We'll deal with this, again, using inductive definitions. But\r\nonce this is done, specifying an inference rule as ``infer $!A(t)$\r\nfrom $\\lforall[x][!A(x)]$'' becomes a precise definition.  Moreover,\r\nwe'll be able to show that this is a good inference rule in the sense\r\nthat $\\lforall[x][!A(x)]$ entails~$!A(t)$. But to prove this, we have\r\nto again prove something that may at first glance prompt you to ask\r\n``why are we doing this?'' That $\\lforall[x][!A(x)]$ entails~$!A(t)$\r\nrelies on the fact that whether or not $\\Sat{M}{!A(t)}$ holds depends\r\nonly on the value of the term~$t$, i.e., if we let $m$ be whatever\r\n!!{element} of~$\\Domain{M}$ is picked out by~$t$, then\r\n$\\Sat{M}{!A(t)}[s]$ iff $\\Sat{M}{!A(x)}[\\Subst{s}{m}{x}]$. This holds\r\neven when $t$ contains !!{variable}s, but we'll have to be careful\r\nwith how exactly we state the result.\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "To make this precise, we define the operation of \\emph{substitution}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "from $\\lforall[x][!A(x)]$'' becomes a precise definition.  Moreover,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "that $\\lforall[x][!A(x)]$ entails~$!A(t)$. But to prove this, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "``why are we doing this?'' That $\\lforall[x][!A(x)]$ entails~$!A(t)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "relies on the fact that whether or not $\\Sat{M}{!A(t)}$ holds depends"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "!!{element} of~$\\Domain{M}$ is picked out by~$t$, then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Sat",
+                  "Subst"
+                ]
+              },
+              "literal": "$\\Sat{M}{!A(t)}[s]$ iff $\\Sat{M}{!A(x)}[\\Subst{s}{m}{x}]$. This holds"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0146.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(t)}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A(x)}[\\Subst{s}{m}{x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0146.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 2 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-47",
+    "formula_replay": "36 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "17 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 36,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 47,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: introduction",
+          "line_literal": "% Chapter: introduction"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: substitution",
+          "line_literal": "% Section: substitution"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 17,
+      "ordered_math_segment_count": 36
+    }
+  },
+  "proof_disposition_inventory": [],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0146-M01",
+      "source_lines": "1-47",
+      "subject": "Substitution, admissibility, and semantic update",
+      "status": "verified_after_one_ledgered_repair",
+      "method": "Reconstruct the universal-instantiation schema after the isolated atomic-argument repair and check the stated assignment-update correspondence and capture-avoidance requirement.",
+      "result": "The intended substitution principle is semantically coherent; the frozen malformed atom remains separately ledgered."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0146-SRC-01",
+      "status": "malformed_atomic_formula_arguments",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/substitution.tex",
+        "lines": "16-17"
+      },
+      "original": "The universal premise is written `\\lforall[\\Obj v_0][\\Atom{\\Obj P}]{\\Obj v_0}]`, placing the atom's second argument outside `\\Atom` and outside the quantifier's formula argument.",
+      "rationale": "The intended formula is universal closure of the atomic formula P(v₀).",
+      "independent_replay": "Independent macro-argument replay of lines 16-17 finds that Atom consumes only the predicate while the variable falls outside both the atom and the quantifier formula argument.",
+      "smallest_correction": "Replace it with `\\lforall[\\Obj v_0][\\Atom{\\Obj P}{\\Obj v_0}]`.",
+      "semantic_effect": "Restores the intended universal-instantiation premise.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/substitution.tex",
+        "lines": "16-17",
+        "status": "corrected_not_authoritative",
+        "note": "Turkish uses the balanced atom and universal-quantifier arguments.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    }
+  ]
+}

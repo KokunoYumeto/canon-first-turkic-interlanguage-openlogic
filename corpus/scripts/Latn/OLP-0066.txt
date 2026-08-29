@@ -1,0 +1,55 @@
+Bölim: Tabiiy deduksiya
+
+1. Ortaq bölim kimlig-i ve başlıq
+Bu ortaq bölim ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ sänäd sinif-i bilen açıl-ar ve ⁦\begin{document}⁩ bilen başla-yar. ⁦\iftag{FOL}⁩ budaq-ı aktiv bolsa ⁦\olfileid{fol}{prf}{ntd}⁩, başqa halda ⁦\olfileid{pl}{prf}{ntd}⁩ kimlik-i seçil-er. Eki lane-da ⁦\olsection{Natural Deduction}⁩ başlıq-ı oqucu-ya ‘Tabiiy deduksiya’ olaraq beril-er.
+
+2. Tabiiy çıqarım qalıp-lar-ı ve çift qa'de-lär
+Tabiiy deduksiya, özellikle matematik-lär qullan-an nizama salınğan real düşün-üw usul-lar-ı-nı yansıtmaq üçün qurılğan bir çıqarım sistem-i-dir. Real düşün-üw bir neçe ‘tabiiy’ qalıp men yürür. Hal-lar boyınça ispat ayırmalı öncül-dän bir sonuç çıxar-ar: sonuç-nıñ her eki ayırılan-dan kel-gen-i ayrılıqda gösteril-er. Dolayı ispat sonuç-nıñ inkar-ı ziddiyät-kä apar-ğan-ı-nı göster-er. Şärtli ispat ‘eger ... onda ...’ iddia-sı-nı sonuç-nıñ öncül-dän kel-gen-i bilen qur-ar. Her mantıqsıl bağlayıcı üçün bir kirgiz-üw ve bir gider-üw qa'de-si bar; FOL lane-da her kvantor üçün de bu eki qa'de bar, PL lane-da kvantor yoxdur. ⁦$\Intro{\lif}$⁩ şärtli ispat-a, ⁦$\Elim{\lor}$⁩ hal-lar boyınça ispat-a uyğun-dır; ⁦$\Elim{\land}$⁩ ise ⁦$!A \land !B$⁩-dän ⁦$!A$⁩ yaki ⁦$!B$⁩ çıxar-ar. Dondurulğan İngiliz qaynaq exact ⁦Each of the logical connectives and quantifiers comes with two rules, an introduction and an elimination rule⁩ dep yaza-dı ve kvantor söz-i-ni PL lane-da qorunma-sız qoya-dı. En kiçi bounded oqucu düzetiş-i ⁦FOL → connectives and quantifiers; PL → connectives only⁩-dir. Frozen cümle audit-te qal-ar; Türkçe-de-ki FOL tag-i yalnız witness-only şahid-dir.
+
+3. Färz-lär ve boşat-ıw
+Tabiiy deduksiya çıqarım-ı formula-lar ağac-ı-dır: kök-te tek sonuç formula-sı, yapraq-lar-da ondan sonuç alınğan formula-lar bar. Yapraq formula-lar färz-lär-dir. Bäzi färz-lär qısa-vaqıt hipotez olaraq işlä-r ve çıqarım sonuç-a çat-ınca bir qa'de tarafından boşatıl-ar. Hal-lar boyınça ispat her ayırılan-nı, şärtli ispat öncül-ni, dolayı ispat ise sonuç-nıñ inkar-ı-nı müväqqäti doğru dep färz et-er. Eger ⁦$!B$⁩-ni ⁦$!A$⁩-nı qamtı-ğan färz-lär-dän çıqar-an ağac bar bolsa, ⁦$\Intro{\lif}$⁩ ⁦$!A \lif !B$⁩-ni ber-er ve seçil-gen ⁦$!A$⁩ biçim-li färz-lär-ni boşat-ar. Sayı etiket-lär qaysı färz-niñ qaysı çıqarım-da boşatıl-ğan-ı-nı bağla-yar. Son-da boşatıl-mağan färz-lär birlik-te sonuç üçün yetärli-dir ve çıqarım, olar-nıñ sonuç-nı gerektir-gen-i-ni göster-er.
+
+4. Çıqarıla-bil-üw ve teorem-lik
+⁦$\Gamma \Proves !A$⁩ tam ve tek o halda ki, son cümle-si ⁦$!A$⁩ bolğan bir tabiiy-deduksiya ağac-ı bar ve boşatıl-mağan her yapraq ⁦$\Gamma$⁩ içinde-dir. ⁦$!A$⁩ tam ve tek bütün färz-lär boşatıl-ğan ve son cümle-si ⁦$!A$⁩ bolğan bir ağac bar ise teorem-dir. Qaynaq ardında-kı exact ağac-nıñ ⁦$\Proves (!A \land !B) \lif !A$⁩-nı göster-gen-i-ni bildir-er.
+
+5. Exact tabiiy-deduksiya ispat ağac-ı
+Qaynaq ispat ağac-ı-nı bu exact struktur sıra men qurar: ⁦\begin{prooftree}⁩; ⁦\AxiomC{$\Discharge{!A \land !B}{1}$}⁩; ⁦\RightLabel{\Elim{\land}}⁩; ⁦\UnaryInfC{$!A$}⁩; ⁦\DischargeRule{\Intro{\lif}}{1}⁩; ⁦\UnaryInfC{$(!A \land !B) \lif !A$}⁩; ⁦\end{prooftree}⁩. Ağac ävväl ⁦$\Discharge{!A \land !B}{1}$⁩ färz-i-ni al-ar, birleşim gider-üw ⁦$\Elim{\land}$⁩ qa'de-si men ⁦$!A$⁩-nı çıxar-ar, sonra şärtli kirgiz-üw ⁦$\Intro{\lif}$⁩ qa'de-si men ⁦$1$⁩ etiket-li färz-ni boşat-ar ve ⁦$(!A \land !B) \lif !A$⁩ sonuç-u-na çat-ar. Bu taslaq qaynaqta bar bolğan ispat-ı eyni sıra-da oqu-yar; qoşma öncül, qa'de yaki ispat addım-ı uydur-mas.
+
+6. Boşat-ıw etiket-i
+⁦$1$⁩ etiket-i ⁦$!A \land !B$⁩ färz-i-niñ ⁦\Intro{\lif}⁩ çıqarım-ı-da boşatıl-ğan-ı-nı göster-er. Eyni sayı färz yapraq-ı bilen onu boşat-an qa'de-ni bağla-yar; başqa bir boşat-ıw iddia-sı qoşul-mas.
+
+7. Tutarsızlıq ve patlama
+Bir ⁦$\Gamma$⁩ toplam-ı tabiiy deduksiya-da tutarsız-dır tam ve tek ⁦$\Gamma \Proves \lfalse$⁩ bolsa. Yalanlıq-nı gider-üw ⁦\FalseInt{}⁩ qa'de-si tutarsız toplam-dan ixtiyari cümle-ni çıqar-maq imkan-ı-nı ber-er. Bu patlama nätijä-si yalnız qaynaqtakı qa'de açıklama-sı olaraq çevril-er; yeni ispat qurıl-mas.
+
+8. Tarix, öyrätim ve ispat-teoriyalıq semantika
+Tabiiy deduksiya sistem-lär-i 1930-lar-da ⁦Gerhard Gentzen⁩ ve ⁦Stanisław Jaśkowski⁩ tarafından inkişaf et-tiril-gen, sonra ⁦Dag Prawitz⁩ ve ⁦Frederic Fitch⁩ tarafından ileri aparıl-ğan. Çıqarım-lar tabiiy ispat usul-lar-ı-nı yansıt-ğan-ı üçün sistem filosof-lar arasında üstün tutul-ar; Fitch variant-lar-ı giriş mantıq ders kitab-lar-ı-da köp qullanıl-ar. Mantıq filosofiya-sı-da tabiiy deduksiya qa'de-lär-i bäzen mantıqsıl operator-lar-nıñ ma'na-sı-nı ber-gen sayıl-ar; buna ‘ispat-teoriyalıq semantika’ deyil-er. Bu ad-lar ve tarix bänd-i qaynaq provenance-i-dir, termin seçimi authority-si emes.
+
+9. Bölim sänäd-i-ni qapat-ıw
+Tabiiy-deduksiya bölim sänäd-i ⁦\end{document}⁩ bilen qapatıl-ar. Pinned qaynaq-da import yaki asset token-i yoxdur; taslaq heç bir import, asset, çalışma yaki itkin ispat mazmun-u qoş-mas.
+
+Tam formula qayta-yazım:
+⁦$\Intro{\lif}$⁩
+⁦$\Elim{\lor}$⁩
+⁦$\Elim{\land}$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$\Intro{\lif}$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Proves (!A
+\land !B) \lif !A$⁩
+⁦$\Discharge{!A \land !B}{1}$⁩
+⁦$!A$⁩
+⁦$(!A \land !B) \lif !A$⁩
+⁦$1$⁩
+⁦$!A \land !B$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves \lfalse$⁩

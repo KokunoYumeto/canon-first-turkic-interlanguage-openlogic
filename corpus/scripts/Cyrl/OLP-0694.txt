@@ -1,0 +1,376 @@
+ОЛП-0694
+
+1. Файл үст-билги-си Ингилиз оторите кимлик-ин сақла-ир.
+
+2. Алт-файл бағланыш-лар-ы бу бөлүм қурылым-ин белги-ле-ир.
+
+3. Окур ичерик бөлүг-и мында башла-ир.
+
+4. Секвент табиий-чықарым файл кимлик-и.
+
+5. Секвент Табиий Чықарым.
+
+6. Γ ⊢ А йазы-сы, Γ-деки ачык·бошатылмаған фараз-лар-дан А нәтиже-ли табиий-чықарым испат-ы бар екен-ин билдир-ир. Γ бош болса, бош сол-тараплы бичим қоллан-ил-ир.
+
+6.Ф1 ⁦$\Gamma \Sequent !A$⁩
+
+6.Ф2 ⁦$\Gamma$⁩
+
+6.Ф3 ⁦$!A$⁩
+
+6.Ф4 ⁦$\Sequent !A$⁩
+
+6.Ф5 ⁦$\Gamma$⁩
+
+7. Гөстерилен қысқа секвент йазы-лар-ы, кайнак-та берилген узын бичим-лар үчүн айнен кысқартма-дыр.
+
+7.Ф1 ⁦$\Gamma, !A_1, \dots, !A_n$⁩
+
+7.Ф2 ⁦$\Gamma \cup \{!A_1, \dots,
+!A_n\}$⁩
+
+7.Ф3 ⁦$\Gamma, \Delta$⁩
+
+7.Ф4 ⁦$\Gamma \cup \Delta$⁩
+
+8. Γ-дан сон-формула-га испат бар болса, уйғун жоқ-етүв-ереже-ни алтта қолланып айны ачык фараз-лар менен йени нәтиже алын-ир; үст ве алт секвент бағ-ы буну гөстер-ир.
+
+8.Ф1 ⁦$\Gamma \Sequent !A \land !A$⁩
+
+8.Ф2 ⁦$\Gamma$⁩
+
+8.Ф3 ⁦$!A \land !A$⁩
+
+8.Ф4 ⁦$\Elim{\land}$⁩
+
+8.Ф5 ⁦$!A$⁩
+
+8.Ф6 ⁦$\Gamma
+\Sequent !A \land !B$⁩
+
+8.Ф7 ⁦$\Gamma \Sequent !A$⁩
+
+8.Ф8 ⁦$\Gamma \fCenter !A \land !B$⁩
+
+8.Ф9 ⁦$\Elim{\land}$⁩
+
+8.Ф10 ⁦$\Gamma \fCenter !A$⁩
+
+8.Ф11 ⁦$\Gamma \fCenter !A \land !B$⁩
+
+8.Ф12 ⁦$\Elim{\land}$⁩
+
+8.Ф13 ⁦$\Gamma \fCenter !B$⁩
+
+8.Ф14 ⁦$\Elim{\land}$⁩
+
+9. Кошуллу киргизив-ереже-си бошатыв-ны ачык гөстер-ир: сечилен фараз қол-дан чыхар-ил-ир, нәтиже-де кошуллу формула қурул-ир.
+
+9.Ф1 ⁦$\Gamma, !A \Sequent !B$⁩
+
+9.Ф2 ⁦$\Gamma, !A$⁩
+
+9.Ф3 ⁦$!B$⁩
+
+9.Ф4 ⁦$\Intro{\lif}$⁩
+
+9.Ф5 ⁦$\Gamma$⁩
+
+9.Ф6 ⁦$!A
+\lif !B$⁩
+
+9.Ф7 ⁦$\Gamma \Sequent !A \lif
+!B$⁩
+
+9.Ф8 ⁦$\Gamma, !A \fCenter !B$⁩
+
+9.Ф9 ⁦$\Intro{\lif}$⁩
+
+9.Ф10 ⁦$\Gamma \fCenter !A \lif !B$⁩
+
+10. Башқа табиий-чықарым ереже-лар-ы да айны усул менен секвент қайда-лар-на чеврил-ир; ҳер өнжүл, йан бағлам ве нәтиже йөн-и кайнак сыра-сын сақла-ир.
+
+10.Ф1 ⁦\begin{gather*}
+  \Axiom $\Gamma \fCenter !A$
+  \Axiom $\Delta \fCenter !B$
+  \RightLabel{$\Intro{\land}$}
+  \BinaryInf $\Gamma,\Delta \fCenter !A \land !B$
+  \DisplayProof\\
+  \Axiom $\Gamma \fCenter !A \land !B$
+  \RightLabel{$\Elim{\land}_1$}
+  \UnaryInf $\Gamma \fCenter !A$
+  \DisplayProof
+  \qquad
+  \Axiom $\Gamma \fCenter !A \land !B$
+  \RightLabel{$\Elim{\land}_2$}
+  \UnaryInf $\Gamma \fCenter !B$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma \fCenter !A$
+  \RightLabel{$\Intro{\lor}_1$}
+  \UnaryInf $\Gamma \fCenter !A \lor !B$
+  \DisplayProof\qquad
+  \Axiom $\Gamma \fCenter !B$
+  \RightLabel{$\Intro{\lor}_2$}
+  \UnaryInf $\Gamma \fCenter !A \lor !B$
+  \DisplayProof\\
+  \Axiom $\Gamma \fCenter !A \lor !B$
+  \Axiom $\Delta, !A \fCenter !C$
+  \Axiom $\Delta', !B \fCenter !C$
+  \RightLabel{$\Elim{\lor}$}
+  \TrinaryInf $\Gamma, \Delta, \Delta' \fCenter !C$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma, !A \fCenter !B$
+  \RightLabel{$\Intro{\lif}$}
+  \UnaryInf $\Gamma \fCenter !A \lif !B$
+  \DisplayProof
+  \qquad
+  \Axiom $\Delta \fCenter !A \lif !B$
+  \Axiom $\Gamma \fCenter !A$
+  \RightLabel{$\Elim{\lif}$}
+  \BinaryInf $\Gamma, \Delta \fCenter !B$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma \fCenter \lfalse$
+  \RightLabel{$\FalseInt$}
+  \UnaryInf $\Gamma \fCenter !A$
+  \DisplayProof
+\end{gather*}⁩
+
+10.Ф2 ⁦$\Gamma \fCenter !A$⁩
+
+10.Ф3 ⁦$\Delta \fCenter !B$⁩
+
+10.Ф4 ⁦$\Intro{\land}$⁩
+
+10.Ф5 ⁦$\Gamma,\Delta \fCenter !A \land !B$⁩
+
+10.Ф6 ⁦$\Gamma \fCenter !A \land !B$⁩
+
+10.Ф7 ⁦$\Elim{\land}_1$⁩
+
+10.Ф8 ⁦$\Gamma \fCenter !A$⁩
+
+10.Ф9 ⁦$\Gamma \fCenter !A \land !B$⁩
+
+10.Ф10 ⁦$\Elim{\land}_2$⁩
+
+10.Ф11 ⁦$\Gamma \fCenter !B$⁩
+
+10.Ф12 ⁦$\Gamma \fCenter !A$⁩
+
+10.Ф13 ⁦$\Intro{\lor}_1$⁩
+
+10.Ф14 ⁦$\Gamma \fCenter !A \lor !B$⁩
+
+10.Ф15 ⁦$\Gamma \fCenter !B$⁩
+
+10.Ф16 ⁦$\Intro{\lor}_2$⁩
+
+10.Ф17 ⁦$\Gamma \fCenter !A \lor !B$⁩
+
+10.Ф18 ⁦$\Gamma \fCenter !A \lor !B$⁩
+
+10.Ф19 ⁦$\Delta, !A \fCenter !C$⁩
+
+10.Ф20 ⁦$\Delta', !B \fCenter !C$⁩
+
+10.Ф21 ⁦$\Elim{\lor}$⁩
+
+10.Ф22 ⁦$\Gamma, \Delta, \Delta' \fCenter !C$⁩
+
+10.Ф23 ⁦$\Gamma, !A \fCenter !B$⁩
+
+10.Ф24 ⁦$\Intro{\lif}$⁩
+
+10.Ф25 ⁦$\Gamma \fCenter !A \lif !B$⁩
+
+10.Ф26 ⁦$\Delta \fCenter !A \lif !B$⁩
+
+10.Ф27 ⁦$\Gamma \fCenter !A$⁩
+
+10.Ф28 ⁦$\Elim{\lif}$⁩
+
+10.Ф29 ⁦$\Gamma, \Delta \fCenter !B$⁩
+
+10.Ф30 ⁦$\Gamma \fCenter \lfalse$⁩
+
+10.Ф31 ⁦$\FalseInt$⁩
+
+10.Ф32 ⁦$\Gamma \fCenter !A$⁩
+
+11. Ҳер фараз өз-өзүнден испат-дыр; буна гөрә А-дан А башлангыч секвент-и даима бар.
+
+11.Ф1 ⁦$!A$⁩
+
+11.Ф2 ⁦$!A$⁩
+
+11.Ф3 ⁦$!A \Sequent !A$⁩
+
+12. Бу бирим йалныз кайнак формүл гөстерим-ин ташыр; формүл байт-лар айнен текрар-ил-ир.
+
+12.Ф1 ⁦$ $⁩
+
+12.Ф2 ⁦$!A \fCenter !A$⁩
+
+13. Бу ереже-лар табиий-чықарым испат-лар-ынын барлық есап-ы киби оқыл-ир. Йаки улар формула менен ачык фараз жиын·топлам·күме-ин бирликте излеген табиий-чықарым нотасийа-сы-дыр.
+
+14. Гөстерилен секвент чыкарым-ы кайнак кысқартма-сын қоллан-ир; ҳер формүл ве кысқартма ачылым-ы айнен сақла-ил-ир.
+
+14.Ф1 ⁦$!A \fCenter !A$⁩
+
+14.Ф2 ⁦$!A \fCenter !A \lor (!A \lif \lfalse)$⁩
+
+14.Ф3 ⁦$!B \fCenter !B$⁩
+
+14.Ф4 ⁦$!A, !B\lif \fCenter \lfalse$⁩
+
+14.Ф5 ⁦$(!B \fCenter !A \lif \lfalse$⁩
+
+14.Ф6 ⁦$( !B \fCenter !A \lor (!A \lif \lfalse)$⁩
+
+14.Ф7 ⁦$(!B \fCenter !B$⁩
+
+14.Ф8 ⁦$(!B \fCenter \lfalse$⁩
+
+14.Ф9 ⁦$\fCenter !B \lif \lfalse$⁩
+
+14.Ф10 ⁦$!B$⁩
+
+14.Ф11 ⁦$(!A \lor (!A \lif \lfalse))\lif \lfalse$⁩
+
+15. Окур ичерик бөлүг-и мында бит-ир.
+
+Там формула қайта-йазым:
+⁦$\Gamma \Sequent !A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Sequent !A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma, !A_1, \dots, !A_n$⁩
+⁦$\Gamma \cup \{!A_1, \dots,
+!A_n\}$⁩
+⁦$\Gamma, \Delta$⁩
+⁦$\Gamma \cup \Delta$⁩
+⁦$\Gamma \Sequent !A \land !A$⁩
+⁦$\Gamma$⁩
+⁦$!A \land !A$⁩
+⁦$\Elim{\land}$⁩
+⁦$!A$⁩
+⁦$\Gamma
+\Sequent !A \land !B$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$\Gamma \fCenter !A \land !B$⁩
+⁦$\Elim{\land}$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Gamma \fCenter !A \land !B$⁩
+⁦$\Elim{\land}$⁩
+⁦$\Gamma \fCenter !B$⁩
+⁦$\Elim{\land}$⁩
+⁦$\Gamma, !A \Sequent !B$⁩
+⁦$\Gamma, !A$⁩
+⁦$!B$⁩
+⁦$\Intro{\lif}$⁩
+⁦$\Gamma$⁩
+⁦$!A
+\lif !B$⁩
+⁦$\Gamma \Sequent !A \lif
+!B$⁩
+⁦$\Gamma, !A \fCenter !B$⁩
+⁦$\Intro{\lif}$⁩
+⁦$\Gamma \fCenter !A \lif !B$⁩
+⁦\begin{gather*}
+  \Axiom $\Gamma \fCenter !A$
+  \Axiom $\Delta \fCenter !B$
+  \RightLabel{$\Intro{\land}$}
+  \BinaryInf $\Gamma,\Delta \fCenter !A \land !B$
+  \DisplayProof\\
+  \Axiom $\Gamma \fCenter !A \land !B$
+  \RightLabel{$\Elim{\land}_1$}
+  \UnaryInf $\Gamma \fCenter !A$
+  \DisplayProof
+  \qquad
+  \Axiom $\Gamma \fCenter !A \land !B$
+  \RightLabel{$\Elim{\land}_2$}
+  \UnaryInf $\Gamma \fCenter !B$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma \fCenter !A$
+  \RightLabel{$\Intro{\lor}_1$}
+  \UnaryInf $\Gamma \fCenter !A \lor !B$
+  \DisplayProof\qquad
+  \Axiom $\Gamma \fCenter !B$
+  \RightLabel{$\Intro{\lor}_2$}
+  \UnaryInf $\Gamma \fCenter !A \lor !B$
+  \DisplayProof\\
+  \Axiom $\Gamma \fCenter !A \lor !B$
+  \Axiom $\Delta, !A \fCenter !C$
+  \Axiom $\Delta', !B \fCenter !C$
+  \RightLabel{$\Elim{\lor}$}
+  \TrinaryInf $\Gamma, \Delta, \Delta' \fCenter !C$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma, !A \fCenter !B$
+  \RightLabel{$\Intro{\lif}$}
+  \UnaryInf $\Gamma \fCenter !A \lif !B$
+  \DisplayProof
+  \qquad
+  \Axiom $\Delta \fCenter !A \lif !B$
+  \Axiom $\Gamma \fCenter !A$
+  \RightLabel{$\Elim{\lif}$}
+  \BinaryInf $\Gamma, \Delta \fCenter !B$
+  \DisplayProof
+  \\
+  \Axiom $\Gamma \fCenter \lfalse$
+  \RightLabel{$\FalseInt$}
+  \UnaryInf $\Gamma \fCenter !A$
+  \DisplayProof
+\end{gather*}⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Delta \fCenter !B$⁩
+⁦$\Intro{\land}$⁩
+⁦$\Gamma,\Delta \fCenter !A \land !B$⁩
+⁦$\Gamma \fCenter !A \land !B$⁩
+⁦$\Elim{\land}_1$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Gamma \fCenter !A \land !B$⁩
+⁦$\Elim{\land}_2$⁩
+⁦$\Gamma \fCenter !B$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Intro{\lor}_1$⁩
+⁦$\Gamma \fCenter !A \lor !B$⁩
+⁦$\Gamma \fCenter !B$⁩
+⁦$\Intro{\lor}_2$⁩
+⁦$\Gamma \fCenter !A \lor !B$⁩
+⁦$\Gamma \fCenter !A \lor !B$⁩
+⁦$\Delta, !A \fCenter !C$⁩
+⁦$\Delta', !B \fCenter !C$⁩
+⁦$\Elim{\lor}$⁩
+⁦$\Gamma, \Delta, \Delta' \fCenter !C$⁩
+⁦$\Gamma, !A \fCenter !B$⁩
+⁦$\Intro{\lif}$⁩
+⁦$\Gamma \fCenter !A \lif !B$⁩
+⁦$\Delta \fCenter !A \lif !B$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Elim{\lif}$⁩
+⁦$\Gamma, \Delta \fCenter !B$⁩
+⁦$\Gamma \fCenter \lfalse$⁩
+⁦$\FalseInt$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A \Sequent !A$⁩
+⁦$ $⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A \fCenter !A \lor (!A \lif \lfalse)$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B\lif \fCenter \lfalse$⁩
+⁦$(!B \fCenter !A \lif \lfalse$⁩
+⁦$( !B \fCenter !A \lor (!A \lif \lfalse)$⁩
+⁦$(!B \fCenter !B$⁩
+⁦$(!B \fCenter \lfalse$⁩
+⁦$\fCenter !B \lif \lfalse$⁩
+⁦$!B$⁩
+⁦$(!A \lor (!A \lif \lfalse))\lif \lfalse$⁩

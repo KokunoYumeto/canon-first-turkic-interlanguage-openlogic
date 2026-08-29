@@ -1,0 +1,141 @@
+OLP-0197
+
+1. Hesaplana-bilän arifmetika model-lär-i bölüm-i açıl-ar.
+
+2. Standart model-niñ hesablana-bilän amal-lar-ı, soha-sı yenä natural san-lar olaraq sunula-bil-än sanaqlı standart emes model-lär men qarşılaşdırıl-ar.
+
+3. N üstündəki arifmetika qurılım-ı, ardıl, toplama ve çarpma funksiya-lar-ı hesablana-bilän ve tartip qatnas-ı qərar ver-ilä bilän olsa, hesablana-bilän sayıl-ar.
+
+4. Açıq tanımlan-ğan Q model-i K yada salın-ar. Dondurul-muş tartip qatnas-ı tizbek deyişken-i x yer-inä bağlı n-ni qullan-ar.
+
+5. K qurılım-ı N üstündəki K-prime sunum-ı-na daşınmaq istän-er. Dondurul-muş mətn bijeksiya de-yän eşleme eki natural san-nı menzil dışı burax-ar.
+
+6. Daşın-ğan sıfır, ardıl, toplama, çarpma ve tartip N üstündə açıq veril-er; onların barça-sı-nıñ hesablana-bilän yaki qərar ver-ilä bilän olduğu qeyd edil-er.
+
+7. Məşq eki əlavə element-li Q model-i L-niñ natural-san-soha-lı nüsxä-si-ni qurmaq-nı talab et-er.
+
+8. Hesablana-bilän standart emes Q model-lär-i, PA ve doğru arifmetika üçün Tennenbaum maneə-si men qarşılaşdırıl-ar.
+
+9. Tennenbaum teorema-sı iddia edil-er. Dondurul-muş literal teklik iddia-sı bu bölüm-dəki sunum-a bağlı tanım altında teorema-dan daha güclü-dür. Sonra belge qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\Struct{N}$⁩
+⁦$\Nat$⁩
+⁦$\num{n}$⁩
+⁦$n$⁩
+⁦$\Lang{L_A}$⁩
+⁦$\Assign{\prime}{N}$⁩
+⁦$\Assign{+}{N}$⁩
+⁦$\Assign{\times}{N}$⁩
+⁦$\Struct{N}$⁩
+⁦$\Assign{<}{N}$⁩
+⁦$\Th{Q}$⁩
+⁦$\Th{PA}$⁩
+⁦$\Nat$⁩
+⁦$\Nat$⁩
+⁦$\Nat$⁩
+⁦$\Struct{M}$⁩
+⁦$k$⁩
+⁦$\Value{\num{n}}{M}$⁩
+⁦$n \in \Nat$⁩
+⁦$\Struct{M}$⁩
+⁦$\Lang{L_A}$⁩
+⁦$\Domain{M} = \Nat$⁩
+⁦$\Assign{\prime}{M}$⁩
+⁦$\Assign{+}{M}$⁩
+⁦$\Assign{\times}{M}$⁩
+⁦$\Assign{<}{M}$⁩
+⁦$\Struct{K}$⁩
+⁦$\Domain{K} = \Nat
+\cup \{a\}$⁩
+⁦\begin{align*}
+  \Assign{\Obj{0}}{K} & = 0\\
+  \Assign{\prime}{K}(x) & =
+  \begin{cases}
+    x+1 & \text{if $x\in \Nat$}\\
+    a & \text{if $x = a$}
+  \end{cases}\\
+  \Assign{+}{K}(x, y) & =
+  \begin{cases}
+    x+y & \text{if $x$, $y \in\Nat$}\\
+    a & \text{otherwise}
+  \end{cases}\\
+  \Assign{\times}{K}(x, y) & =
+  \begin{cases}
+    xy & \text{if $x$, $y \in\Nat$}\\
+    0 & \text{if $x=0$ or $y=0$}\\
+    a & \text{otherwise}\\
+  \end{cases}\\
+  \Assign{<}{K} & =
+  \Setabs{\tuple{x,y}}{x, y \in \Nat \text{ and } x<y} \cup
+  \Setabs{\tuple{x,a}}{n \in \Domain{K}}
+\end{align*}⁩
+⁦$x\in \Nat$⁩
+⁦$x = a$⁩
+⁦$x$⁩
+⁦$y \in\Nat$⁩
+⁦$x$⁩
+⁦$y \in\Nat$⁩
+⁦$x=0$⁩
+⁦$y=0$⁩
+⁦$\Domain{K}$⁩
+⁦$\Nat$⁩
+⁦$g\colon \Nat \to \Domain{K}$⁩
+⁦$g(0) =
+a$⁩
+⁦$g(n) = n+1$⁩
+⁦$n>0$⁩
+⁦$\Struct{K'}$⁩
+⁦$\Th{Q}$⁩
+⁦$\Struct{K}$⁩
+⁦$\Struct{K'}$⁩
+⁦$\Lang{L_A}$⁩
+⁦$\Nat$⁩
+⁦$0$⁩
+⁦$a$⁩
+⁦$1$⁩
+⁦$\Assign{\Obj{0}}{K'} = 1$⁩
+⁦$n > 0$⁩
+⁦$n+1$⁩
+⁦$0$⁩
+⁦$a$⁩
+⁦$\Assign{\prime}{K'}(0) = 0$⁩
+⁦\begin{align*}
+\Assign{+}{K'}(x, y) & =
+  \begin{cases}
+    x+y-1 & \text{if $x$, $y >0$}\\
+    0 & \text{otherwise}
+  \end{cases}\\
+  \Assign{\times}{K'}(x, y) & =
+  \begin{cases}
+    1 & \text{if $x = 1$ or $y = 1$}\\
+    xy - x - y + 2 & \text{if $x$, $y > 1$}\\
+    0 & \text{otherwise}\\
+  \end{cases}
+\end{align*}⁩
+⁦$x$⁩
+⁦$y >0$⁩
+⁦$x = 1$⁩
+⁦$y = 1$⁩
+⁦$x$⁩
+⁦$y > 1$⁩
+⁦$\tuple{x, y} \in \Assign{<}{K'}$⁩
+⁦$x < y$⁩
+⁦$x > 0$⁩
+⁦$y > 0$⁩
+⁦$y = 0$⁩
+⁦$\Assign{<}{K'}$⁩
+⁦$\Nat$⁩
+⁦$\Nat$⁩
+⁦$\Assign{<}{K'}$⁩
+⁦$<$⁩
+⁦$\Nat$⁩
+⁦$\Struct{L'}$⁩
+⁦$\Domain{L'} = \Nat$⁩
+⁦$\Struct{L}$⁩
+⁦$\Th{Q}$⁩
+⁦$\Nat$⁩
+⁦$\Th{PA}$⁩
+⁦$\Th{TA}$⁩
+⁦$\Struct{N}$⁩
+⁦$\Th{PA}$⁩

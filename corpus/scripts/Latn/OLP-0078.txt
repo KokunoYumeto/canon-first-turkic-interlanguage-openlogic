@@ -1,0 +1,110 @@
+Bölim: Türetile-bilirlik ve tutarlılıq
+
+1. Ortaq FOL/PL bölim kimligi ve maqsad
+Bu qaynaq bölim-i hem ⁦FOL⁩ hem ⁦PL⁩ okuyucu yolu-na aiddir. ⁦\iftag{FOL}⁩ doğru-dur-sa file kimlik-i ⁦\olfileid{fol}{seq}{prv}⁩ seçil-er; deyil-se ⁦\olfileid{pl}{seq}{prv}⁩ seçil-er. Başlıq türetile-bilirlik ve tutarlılıq-dır. İndi türetile-bilirlik bağıntı-sı-nıñ bir sıra özellik-lär-i qurul-ar. Bu özellik-lär öz başı-na maraqlı-dır; amma her biri tamlıq teorem-i-nin isbat-ı-nda rol oyna-yar.
+
+2. Türetil-en cümle-ni tutarsızlıq men kes-mek
+Önerme. Eger ⁦$\Gamma \Proves !A$⁩ ve ⁦$\Gamma \cup \{!A\}$⁩ tutarsız ise, ⁦$\Gamma$⁩ tutarsız-dır.
+İsbat. Sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve ⁦$\Gamma_1 \subseteq \Gamma$⁩ tanıq-lar-ı seçil-er. ⁦$\Log{LK}$⁩ içinde ⁦$\pi_0$⁩ türetim-i ⁦$\Gamma_0 \Sequent !A$⁩-nı, ⁦$\pi_1$⁩ türetim-i ise ⁦$!A, \Gamma_1 \Sequent$⁩-nı ber-er. Sonra exact ağaç yolu ⁦$\Gamma_0 \Sequent !A$⁩ ve ⁦$!A, \Gamma_1 \Sequent$⁩ öncül-lär-i-ni ⁦\Cut⁩ men birleşdir-ip ⁦$\Gamma_0,\Gamma_1 \Sequent$⁩ al-ar. ⁦$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$⁩ olduğu üçün bu sonlu boş-sağ tanıq ⁦$\Gamma$⁩-nıñ tutarsız olduğu-nu körset-er. Bu önerme OLP0078-P01 altında ⁦proved⁩ qal-ar.
+
+3. İsbatlana-bilirlik, inkar men tutarsızlıq-ga denk-dir
+Önerme. ⁦$\Gamma \Proves !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsız-dır.
+İsbat, birinci yön. ⁦$\Gamma \Proves !A$⁩ ise, tanım sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve ⁦$\pi_0$⁩ men ⁦$\Gamma_0 \Sequent !A$⁩ ber-er. ⁦\LeftR{\lnot}⁩ qoş-ul-sa ⁦$\lnot !A,\Gamma_0 \Sequent \quad$⁩ alın-ar; demek ⁦$\Gamma \cup \{\lnot !A\}$⁩ tutarsız-dır.
+İkinci yön. Bu uzantı tutarsız ise, sonlu ⁦$\Gamma_1 \subseteq \Gamma$⁩ ve ⁦$\pi_1$⁩ men ⁦$\lnot !A,\Gamma_1 \Sequent \quad$⁩ vard-ır. İlkin ⁦$!A \Sequent !A$⁩-dan ⁦\RightR{\lnot}⁩ men ⁦$\Sequent !A, \lnot !A$⁩ alın-ar. Bunu ⁦$\pi_1$⁩ men ⁦\Cut⁩ et-mek ⁦$\Gamma_1 \Sequent !A$⁩ ber-er; buna göre ⁦$\Gamma \Proves !A$⁩.
+Qaynaq satır 51–68-de sonlu tanıq-lar yerine exact ⁦$\Gamma \Sequent !A$⁩ ve ⁦$\lnot !A, \Gamma \Sequent$⁩ yaza-dı. Sonsuz ola-bil-en ⁦$\Gamma$⁩ bir sonlu sekvent öncül-ü olama-dığı üçün altı bağlı yorum ⁦rejected_source_claim⁩-dır. Yuxarı-da-kı oxuyucu isbat-ı OLP0078-SRC-01-de ledger-len-en en kiçi düzetiş-i açıqça qullan-ar: ⁦$\Gamma_0 \Sequent !A$⁩, ⁦$\lnot !A,\Gamma_0 \Sequent \quad$⁩, ⁦$\lnot !A,\Gamma_1 \Sequent \quad$⁩, ve ⁦$\Gamma_1 \Sequent !A$⁩. Dondurul-an qaynaq byte-lar-ı audit-te dəyişme-den qal-ar; önerme değiş-mes.
+Soruw (çözül-me-gen): ⁦$\Gamma \Proves \lnot !A$⁩ ancak ve ancak ⁦$\Gamma \cup \{!A\}$⁩ tutarsız-dır dep isbat et. Qaynaq çözüm ber-mes; OLP0078-P02 disposition-ı ⁦exercise_unproved⁩ qal-ar.
+
+4. Açıq ziddiyet tutarsızlıq ber-er
+Önerme. Eger ⁦$\Gamma \Proves !A$⁩ ve ⁦$\lnot !A \in \Gamma$⁩ ise, ⁦$\Gamma$⁩ tutarsız-dır.
+İsbat. Sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ üçün ⁦$\pi$⁩ türetim-i ⁦$\Gamma_0 \Sequent !A$⁩ ber-sin. İlkin ⁦$!A \Sequent !A$⁩-ga ⁦\LeftR{\lnot}⁩ tətbiq edil-ip ⁦$\lnot !A, !A \Sequent$⁩ alın-ar; sonra ⁦\LeftR{\Exchange}⁩ men ⁦$!A, \lnot !A \Sequent$⁩ alın-ar. ⁦$\pi$⁩ yolu men bu yol-u ⁦\Cut⁩ et-mek ⁦$\Gamma_0, \lnot !A \Sequent$⁩ ber-er. Hem ⁦$\lnot !A \in \Gamma$⁩, hem də ⁦$\Gamma_0 \subseteq \Gamma$⁩ olduğu üçün bu sonlu tanıq ⁦$\Gamma$⁩-nıñ tutarsızlığı-nı isbat et-er. Bu da OLP0078-P01 altında ⁦proved⁩ qal-ar.
+
+5. İki qarşı uzantı tutarsız ise temel küme tutarsız-dır
+Önerme. Eger ⁦$\Gamma \cup \{!A\}$⁩ ve ⁦$\Gamma \cup \{\lnot !A\}$⁩ ikisi də tutarsız ise, ⁦$\Gamma$⁩ tutarsız-dır.
+İsbat. Sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve ⁦$\Gamma_1 \subseteq \Gamma$⁩ ile ⁦$\Log{LK}$⁩ türetim-lär-i seçil-er: ⁦$\pi_0$⁩ için ⁦$!A, \Gamma_0 \Sequent$⁩, ⁦$\pi_1$⁩ için ⁦$\lnot !A, \Gamma_1 \Sequent$⁩. Birinci türetim-e ⁦\RightR{\lnot}⁩ tətbiq edil-ip ⁦$\Gamma_0 \Sequent \lnot !A$⁩ alın-ar. Bu sekvent ikinci türetim men ⁦\Cut⁩ edil-se ⁦$\Gamma_0, \Gamma_1 \Sequent$⁩ çıx-ar. ⁦$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$⁩ olduğu üçün ⁦$\Gamma$⁩ tutarsız-dır. Dördüncü önerme də OLP0078-P01 altında ⁦proved⁩ qal-ar. Qaynaq exact ⁦\end{document}⁩ men yapıl-ar.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0$⁩
+⁦$\Gamma_1 \subseteq \Gamma$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$!A, \Gamma_1
+\Sequent \quad$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0 \Sequent
+!A$⁩
+⁦$\pi_0$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_1, !A
+\Sequent \quad$⁩
+⁦$\pi_1$⁩
+⁦$\pi_0$⁩
+⁦$ \Gamma_0 \fCenter !A $⁩
+⁦$\pi_1$⁩
+⁦$!A, \Gamma_1 \fCenter $⁩
+⁦$ \Gamma_0,\Gamma_1 \fCenter $⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\pi_0$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$\LeftR{\lnot}$⁩
+⁦$\lnot !A, \Gamma
+\Sequent \quad$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\pi_1$⁩
+⁦$\lnot !A, \Gamma \Sequent \quad$⁩
+⁦$\Gamma \Sequent !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\fCenter !A, \lnot !A$⁩
+⁦$\pi_1$⁩
+⁦$\lnot !A, \Gamma \fCenter$⁩
+⁦$\Gamma \fCenter !A$⁩
+⁦$\Gamma \Proves \lnot !A$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\pi$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\lnot !A, \Gamma_0 \Sequent \quad$⁩
+⁦$\pi$⁩
+⁦$\Gamma_0 \fCenter !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\lnot !A, !A \fCenter$⁩
+⁦$!A, \lnot !A \fCenter$⁩
+⁦$\Gamma_0, \lnot !A \fCenter$⁩
+⁦$\lnot !A \in \Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \cup \{!A\}$⁩
+⁦$\Gamma \cup \{\lnot !A\}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_1
+\subseteq \Gamma$⁩
+⁦$\Log{LK}$⁩
+⁦$\pi_0$⁩
+⁦$\pi_1$⁩
+⁦$!A, \Gamma_0 \Sequent \quad$⁩
+⁦$\lnot !A, \Gamma_1 \Sequent
+\quad$⁩
+⁦$\pi_0$⁩
+⁦$ !A, \Gamma_0 \fCenter $⁩
+⁦$ \Gamma_0 \fCenter \lnot !A$⁩
+⁦$\pi_1$⁩
+⁦$\lnot !A, \Gamma_1 \fCenter  $⁩
+⁦$ \Gamma_0, \Gamma_1 \fCenter $⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$⁩
+⁦$\Gamma$⁩

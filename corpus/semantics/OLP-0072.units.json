@@ -1,0 +1,2834 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0072",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0072"
+    },
+    "source_path": "content/first-order-logic/sequent-calculus/quantifier-rules.tex",
+    "source_sha256": "254abc98503c7370e046c43f8fec7cf7b5e9909be2959b0f1c513bb278d85b78",
+    "source_bytes": 3956,
+    "manifest_source_lines": 105,
+    "numbered_source_span": "1-104; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/sequent-calculus/quantifier-rules.tex",
+    "turkish_sha256": "0ad5880c4dd451c40b812a25f2164301a3d53c8397f6740ff488d17f5fcfdc11",
+    "turkish_bytes": 4150,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0072-U01",
+      "source_locator": "content/first-order-logic/sequent-calculus/quantifier-rules.tex:1-14",
+      "discourse_role": "FOL section identity",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "RULE.QUANTIFIER"
+      ],
+      "semantic_core": "This FOL-only section is fol/seq/qrl and introduces quantifier rules.",
+      "segments": [
+        {
+          "segment_id": "OLP0072-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0072.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-14",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: sequent-calculus\r\n% Section: quantifier-rules\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{seq}{qrl}\r\n\r\n\\olsection{Quantifier Rules}\r\n\r\n\\subsection{Rules for $\\lforall$}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{seq}{qrl}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Quantifier Rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "subsection",
+                  "lforall"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lforall$}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0072-U02",
+      "source_locator": "content/first-order-logic/sequent-calculus/quantifier-rules.tex:15-33",
+      "discourse_role": "universal rules and eigenconstant condition",
+      "concepts": [
+        "RULE.LEFT.FORALL",
+        "RULE.RIGHT.FORALL",
+        "TERM.CLOSED",
+        "PROOF.EIGENVARIABLE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Left universal derives forall x A(x) on the left from A(t), where t is closed. Right universal derives forall x A(x) on the right from A(a), where constant a occurs nowhere in the lower sequent. The source calls a an eigenvariable for historical reasons despite its formal role as a constant.",
+      "segments": [
+        {
+          "segment_id": "OLP0072-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0072.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "15-33",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{defish}\r\n\\Axiom$ !A(t), \\Gamma \\fCenter \\Delta$\r\n\\RightLabel{\\LeftR{\\lforall}}\r\n\\UnaryInf$ \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$\r\n\\DisplayProof\r\n\\hfill\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A(a) $\r\n\\RightLabel{\\RightR{\\lforall}}\r\n\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lforall[x][!A(x)]$\r\n\\DisplayProof\r\n\\end{defish}\r\n\r\nIn \\LeftR{\\lforall}, $t$ is a closed term (i.e., one without\r\nvariables). In \\RightR{\\lforall}, $a$~is !!a{constant} which must not\r\noccur anywhere in the lower sequent of the \\RightR{\\lforall} rule. We\r\ncall $a$ the \\emph{eigenvariable} of the \\RightR{\\forall}\r\ninference.\\footnote{We use the term ``eigenvariable'' even though $a$\r\nin the above rule is !!a{constant}. This has historical reasons.}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ !A(t), \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightLabel{\\LeftR{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "UnaryInf",
+                  "lforall",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(a) $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightLabel{\\RightR{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "lforall"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "LeftR",
+                  "lforall"
+                ]
+              },
+              "literal": "In \\LeftR{\\lforall}, $t$ is a closed term (i.e., one without"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "variables). In \\RightR{\\lforall}, $a$~is !!a{constant} which must not"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "occur anywhere in the lower sequent of the \\RightR{\\lforall} rule. We"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "emph",
+                  "RightR",
+                  "forall"
+                ]
+              },
+              "literal": "call $a$ the \\emph{eigenvariable} of the \\RightR{\\forall}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "footnote"
+                ]
+              },
+              "literal": "inference.\\footnote{We use the term ``eigenvariable'' even though $a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A(t), \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A(a) $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.001",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "16",
+                "source_authority": false,
+                "derived_from_source_lines": "16",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.002"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.007",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(t), \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.002",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "18",
+                "source_authority": false,
+                "derived_from_source_lines": "18",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.003"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.009",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lforall[x][!A(x)],\\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.003",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "21",
+                "source_authority": false,
+                "derived_from_source_lines": "21",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.004"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.012",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A(a)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.004",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "23",
+                "source_authority": false,
+                "derived_from_source_lines": "23",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.005"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.014",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\lforall[x][!A(x)]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0072-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0072-U03",
+      "source_locator": "content/first-order-logic/sequent-calculus/quantifier-rules.tex:34-55",
+      "discourse_role": "existential rules and eigenvariable condition",
+      "concepts": [
+        "RULE.LEFT.EXISTS",
+        "RULE.RIGHT.EXISTS",
+        "TERM.CLOSED",
+        "PROOF.EIGENVARIABLE"
+      ],
+      "semantic_core": "Left existential derives exists x A(x) on the left from A(a), with a absent from the lower sequent. Right existential derives exists x A(x) on the right from A(t), with t closed. Absence of the eigenconstant from the lower sequent is the eigenvariable condition for right universal and left existential.",
+      "segments": [
+        {
+          "segment_id": "OLP0072-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0072.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "34-55",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}\r\n\r\n\\begin{defish}\r\n\\Axiom$ !A(a), \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\lexists}}\r\n\\UnaryInf$ \\lexists[x][!A(x)], \\Gamma \\fCenter \\Delta$\r\n\\DisplayProof\r\n\\hfill\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A(t) $\r\n\\RightLabel{\\RightR{\\lexists}}\r\n\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lexists[x][!A(x)]$\r\n\\DisplayProof\r\n\\end{defish}\r\n\r\nAgain, $t$~is a closed term, and $a$~is !!a{constant} which does not\r\noccur in the lower sequent of the \\LeftR{\\lexists} rule. We call $a$\r\nthe \\emph{eigenvariable} of the \\LeftR{\\lexists} inference.\r\n\r\nThe condition that an eigenvariable not occur in the lower sequent of\r\nthe \\RightR{\\lforall} or \\LeftR{\\lexists} inference is called the\r\n\\emph{eigenvariable condition}.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "subsection",
+                  "lexists"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ !A(a), \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\LeftR{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "UnaryInf",
+                  "lexists",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\lexists[x][!A(x)], \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(t) $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\RightR{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "lexists"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "occur in the lower sequent of the \\LeftR{\\lexists} rule. We call $a$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "emph",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "the \\emph{eigenvariable} of the \\LeftR{\\lexists} inference."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "RightR",
+                  "lforall",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "the \\RightR{\\lforall} or \\LeftR{\\lexists} inference is called the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{eigenvariable condition}."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A(a), \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\lexists[x][!A(x)], \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A(t) $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, \\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.005",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "37",
+                "source_authority": false,
+                "derived_from_source_lines": "37",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.011"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.024",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(a), \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.006",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "39",
+                "source_authority": false,
+                "derived_from_source_lines": "39",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.012"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.026",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][!A(x)], \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.007",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "42",
+                "source_authority": false,
+                "derived_from_source_lines": "42",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.013"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.029",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A(t)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.008",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "44",
+                "source_authority": false,
+                "derived_from_source_lines": "44",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.014"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.031",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\lexists[x][!A(x)]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0072-U04",
+      "source_locator": "content/first-order-logic/sequent-calculus/quantifier-rules.tex:56-78",
+      "discourse_role": "substitution convention and partial occurrence replacement",
+      "concepts": [
+        "SYNTAX.SUBSTITUTION",
+        "RULE.RIGHT.EXISTS",
+        "RULE.RIGHT.FORALL",
+        "PROOF.EIGENVARIABLE"
+      ],
+      "semantic_core": "A(t) abbreviates substitution of t for free x in A. Right existential can be printed directly with Subst(A,t,x). If t already occurs in A, the inference may replace one or more, not necessarily all, occurrences by bound x. By contrast, the right-universal eigenconstant must not occur in A itself, so the displayed inference from P(a,a) to forall x P(a,x) is forbidden.",
+      "segments": [
+        {
+          "segment_id": "OLP0072-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0072.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "56-78",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{explain}\r\nRecall the convention that when $!A$ is !!a{formula} with the\r\n!!{variable}~$x$ free, we indicate this by writing~$!A(x)$. In the\r\nsame context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we\r\ncould also write the \\RightR{\\lexists} rule as:\r\n\\begin{prooftree}\r\n  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$\r\n  \\RightLabel{\\RightR{\\lexists}}\r\n  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$\r\n\\end{prooftree}\r\nNote that $t$ may already occur in~$!A$, e.g., $!A$~might\r\nbe~$\\Atom{\\Obj P}{t,x}$. Thus, inferring $\\Gamma \\Sequent \\Delta,\r\n\\lexists[x][\\Atom{\\Obj P}{t,x}]$ from~$\\Gamma \\Sequent \\Delta,\r\n\\Atom{\\Obj P}{t,t}$ is a correct application\r\nof~\\RightR{\\lexists}---you may ``replace'' one or more, and not\r\nnecessarily all, occurrences of~$t$ in the premise by the bound\r\n!!{variable}~$x$. However, the eigenvariable conditions in\r\n\\RightR{\\lforall} and~\\LeftR{\\lexists} require that the\r\n!!{constant}~$a$ does not occur in~$!A$. So, you cannot correctly\r\ninfer $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$ from\r\n$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ using~$\\RightR{\\lforall}$.\r\n\\end{explain}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Subst"
+                ]
+              },
+              "literal": "same context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "RightR",
+                  "lexists"
+                ]
+              },
+              "literal": "could also write the \\RightR{\\lexists} rule as:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "Subst"
+                ]
+              },
+              "literal": "  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\RightLabel{\\RightR{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "Gamma",
+                  "Sequent",
+                  "Delta"
+                ]
+              },
+              "literal": "be~$\\Atom{\\Obj P}{t,x}$. Thus, inferring $\\Gamma \\Sequent \\Delta,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "lexists",
+                  "Atom",
+                  "Obj",
+                  "Gamma",
+                  "Sequent",
+                  "Delta"
+                ]
+              },
+              "literal": "\\lexists[x][\\Atom{\\Obj P}{t,x}]$ from~$\\Gamma \\Sequent \\Delta,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "\\Atom{\\Obj P}{t,t}$ is a correct application"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "RightR",
+                  "lexists"
+                ]
+              },
+              "literal": "of~\\RightR{\\lexists}---you may ``replace'' one or more, and not"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "RightR",
+                  "lforall",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightR{\\lforall} and~\\LeftR{\\lexists} require that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Gamma",
+                  "Sequent",
+                  "Delta",
+                  "lforall",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "infer $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$ from"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Gamma",
+                  "Sequent",
+                  "Delta",
+                  "Atom",
+                  "Obj",
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ using~$\\RightR{\\lforall}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{t,x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "67-68",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Sequent \\Delta,\r\n\\lexists[x][\\Atom{\\Obj P}{t,x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "68-69",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Sequent \\Delta,\r\n\\Atom{\\Obj P}{t,t}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\RightR{\\lforall}$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.009",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "59",
+                "source_authority": false,
+                "derived_from_source_lines": "59",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.022"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.039",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "GLOBAL",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Subst{!A}{t}{x}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.010",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "62",
+                "source_authority": false,
+                "derived_from_source_lines": "62",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.023"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.042",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\Subst{!A}{t}{x}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.011",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "64",
+                "source_authority": false,
+                "derived_from_source_lines": "64",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.024"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.044",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\lexists[x][!A]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.012",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "67-68",
+                "source_authority": false,
+                "derived_from_source_lines": "67-68",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.029"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0072.046",
+                    "SRC.STRUCT.OLP0072.047"
+                  ],
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "GLOBAL",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\lexists[x][\\Atom{\\Obj P}{t,x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.013",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "68-69",
+                "source_authority": false,
+                "derived_from_source_lines": "68-69",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.030"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0072.047",
+                    "SRC.STRUCT.OLP0072.048"
+                  ],
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "GLOBAL",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{t,t}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.014",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "75",
+                "source_authority": false,
+                "derived_from_source_lines": "75",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.035"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.051",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "GLOBAL",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.015",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "76",
+                "source_authority": false,
+                "derived_from_source_lines": "76",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.036"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.052",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "GLOBAL",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0072-U05",
+      "source_locator": "content/first-order-logic/sequent-calculus/quantifier-rules.tex:79-104",
+      "discourse_role": "soundness motivation and forbidden derivations",
+      "concepts": [
+        "PROOF.SOUNDNESS",
+        "PROOF.EIGENVARIABLE",
+        "SEMANTICS.INVALIDITY",
+        "RULE.LEFT.EXISTS",
+        "RULE.RIGHT.FORALL"
+      ],
+      "semantic_core": "Right existential and left universal impose no eigencondition on t. Left existential and right universal require a to occur nowhere outside A(a) in the upper sequent. Without that restriction, either of the two displayed starred derivations would derive exists x A(x)⇒forall x A(x), which is invalid.",
+      "segments": [
+        {
+          "segment_id": "OLP0072-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0072.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "79-104",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{explain}\r\nIn \\RightR{\\lexists} and \\LeftR{\\lforall} there are no restrictions on\r\nthe term~$t$. On the other hand, in the \\LeftR{\\lexists} and\r\n\\RightR{\\lforall} rules, the eigenvariable condition requires that the\r\n!!{constant}~$a$ does not occur anywhere outside of~$!A(a)$ in the\r\nupper sequent. It is necessary to ensure that the system is sound,\r\ni.e., only !!{derive}s sequents that are valid. Without this\r\ncondition, the following would be allowed:\r\n\\begin{prooftree}\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$\r\n  \\RightLabel{\\RightR{\\lforall}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n  \\DisplayProof\\bottomAlignProof\r\n  \\qquad\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\RightR{\\lforall}}\r\n  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$\r\n  \\RightLabel{\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n\\end{prooftree}\r\nHowever, $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ is not valid.\r\n\\end{explain}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "RightR",
+                  "lexists",
+                  "LeftR",
+                  "lforall"
+                ]
+              },
+              "literal": "In \\RightR{\\lexists} and \\LeftR{\\lforall} there are no restrictions on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "the term~$t$. On the other hand, in the \\LeftR{\\lexists} and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightR{\\lforall} rules, the eigenvariable condition requires that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Axiom",
+                  "fCenter"
+                ]
+              },
+              "literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\RightLabel{*\\LeftR{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "UnaryInf",
+                  "lexists",
+                  "fCenter"
+                ]
+              },
+              "literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\RightLabel{\\RightR{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "UnaryInf",
+                  "lexists",
+                  "fCenter",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "DisplayProof",
+                  "bottomAlignProof"
+                ]
+              },
+              "literal": "  \\DisplayProof\\bottomAlignProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "qquad"
+                ]
+              },
+              "literal": "  \\qquad"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "Axiom",
+                  "fCenter"
+                ]
+              },
+              "literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\RightLabel{*\\RightR{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "UnaryInf",
+                  "fCenter",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\RightLabel{\\LeftR{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "UnaryInf",
+                  "lexists",
+                  "fCenter",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "lexists",
+                  "Sequent",
+                  "lforall"
+                ]
+              },
+              "literal": "However, $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ is not valid."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0072.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a) \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)] \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 95,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a) \\fCenter !A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a) \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0072.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 101,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.016",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "88",
+                "source_authority": false,
+                "derived_from_source_lines": "88",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.041"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.059",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "!A(a) \\Sequent !A(a)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.017",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "90",
+                "source_authority": false,
+                "derived_from_source_lines": "90",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.042"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.061",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Sequent !A(a)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.018",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "92",
+                "source_authority": false,
+                "derived_from_source_lines": "92",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.043"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.063",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.019",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "95",
+                "source_authority": false,
+                "derived_from_source_lines": "95",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.044"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.066",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "!A(a) \\Sequent !A(a)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.020",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "97",
+                "source_authority": false,
+                "derived_from_source_lines": "97",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.045"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.068",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "!A(a) \\Sequent \\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.021",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "99",
+                "source_authority": false,
+                "derived_from_source_lines": "99",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.046"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.070",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0072.022",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "101",
+                "source_authority": false,
+                "derived_from_source_lines": "101",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0072.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0072.047"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0072.072",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0072.U05.PROOF",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0072-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-104",
+    "formula_replay": "47 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "74 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "47 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "1 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defish:2|document:1|explain:2|prooftree:2",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 47,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 15,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 25,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 36,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 46,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 56,
+          "event": "begin",
+          "name": "explain",
+          "literal": "\\begin{explain}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 61,
+          "event": "begin",
+          "name": "prooftree",
+          "literal": "\\begin{prooftree}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 65,
+          "event": "end",
+          "name": "prooftree",
+          "literal": "\\end{prooftree}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 77,
+          "event": "end",
+          "name": "explain",
+          "literal": "\\end{explain}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 79,
+          "event": "begin",
+          "name": "explain",
+          "literal": "\\begin{explain}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 87,
+          "event": "begin",
+          "name": "prooftree",
+          "literal": "\\begin{prooftree}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 100,
+          "event": "end",
+          "name": "prooftree",
+          "literal": "\\end{prooftree}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 102,
+          "event": "end",
+          "name": "explain",
+          "literal": "\\end{explain}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 104,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: sequent-calculus",
+          "line_literal": "% Chapter: sequent-calculus"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: quantifier-rules",
+          "line_literal": "% Section: quantifier-rules"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [
+        {
+          "occurrence": 1,
+          "source_line": 16,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ !A(t), \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 16,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ !A(t), \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 17,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\LeftR{\\lforall}}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 18,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 18,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\lforall[x][!A(x)],\\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 19,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 21,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(a) $"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 21,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(a) $"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 22,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\RightR{\\lforall}}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 23,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 23,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 24,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 37,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ !A(a), \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 37,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ !A(a), \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 38,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\LeftR{\\lexists}}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 39,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\lexists[x][!A(x)], \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 39,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\lexists[x][!A(x)], \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 40,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 42,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(t) $"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 42,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A(t) $"
+        },
+        {
+          "occurrence": 21,
+          "source_line": 43,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\RightR{\\lexists}}"
+        },
+        {
+          "occurrence": 22,
+          "source_line": 44,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lexists[x][!A(x)]$"
+        },
+        {
+          "occurrence": 23,
+          "source_line": 44,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, \\lexists[x][!A(x)]$"
+        },
+        {
+          "occurrence": 24,
+          "source_line": 45,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 25,
+          "source_line": 62,
+          "command": "\\Axiom",
+          "line_literal": "  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$"
+        },
+        {
+          "occurrence": 26,
+          "source_line": 62,
+          "command": "\\fCenter",
+          "line_literal": "  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$"
+        },
+        {
+          "occurrence": 27,
+          "source_line": 63,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{\\RightR{\\lexists}}"
+        },
+        {
+          "occurrence": 28,
+          "source_line": 64,
+          "command": "\\UnaryInf",
+          "line_literal": "  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$"
+        },
+        {
+          "occurrence": 29,
+          "source_line": 64,
+          "command": "\\fCenter",
+          "line_literal": "  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$"
+        },
+        {
+          "occurrence": 30,
+          "source_line": 88,
+          "command": "\\Axiom",
+          "line_literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 31,
+          "source_line": 88,
+          "command": "\\fCenter",
+          "line_literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 32,
+          "source_line": 89,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{*\\LeftR{\\lexists}}"
+        },
+        {
+          "occurrence": 33,
+          "source_line": 90,
+          "command": "\\UnaryInf",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 34,
+          "source_line": 90,
+          "command": "\\fCenter",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 35,
+          "source_line": 91,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{\\RightR{\\lforall}}"
+        },
+        {
+          "occurrence": 36,
+          "source_line": 92,
+          "command": "\\UnaryInf",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 37,
+          "source_line": 92,
+          "command": "\\fCenter",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 38,
+          "source_line": 93,
+          "command": "\\DisplayProof",
+          "line_literal": "  \\DisplayProof\\bottomAlignProof"
+        },
+        {
+          "occurrence": 39,
+          "source_line": 93,
+          "command": "\\bottomAlignProof",
+          "line_literal": "  \\DisplayProof\\bottomAlignProof"
+        },
+        {
+          "occurrence": 40,
+          "source_line": 95,
+          "command": "\\Axiom",
+          "line_literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 41,
+          "source_line": 95,
+          "command": "\\fCenter",
+          "line_literal": "  \\Axiom$!A(a) \\fCenter !A(a)$"
+        },
+        {
+          "occurrence": 42,
+          "source_line": 96,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{*\\RightR{\\lforall}}"
+        },
+        {
+          "occurrence": 43,
+          "source_line": 97,
+          "command": "\\UnaryInf",
+          "line_literal": "  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 44,
+          "source_line": 97,
+          "command": "\\fCenter",
+          "line_literal": "  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 45,
+          "source_line": 98,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{\\LeftR{\\lexists}}"
+        },
+        {
+          "occurrence": 46,
+          "source_line": 99,
+          "command": "\\UnaryInf",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+        },
+        {
+          "occurrence": 47,
+          "source_line": 99,
+          "command": "\\fCenter",
+          "line_literal": "  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$"
+        }
+      ],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 74,
+      "ordered_math_segment_count": 47
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0072-P01",
+      "claim": "Two starred proof trees are counterexamples showing what the eigenvariable condition rejects, not accepted LK derivations.",
+      "status": "rejected_by_eigenvariable_condition",
+      "source_lines": "87-101",
+      "disposition": "Preserve the source's explicit disposition as 'rejected_by_eigenvariable_condition'; do not upgrade omitted, rejected, failed-search, or exercise material to a completed proof."
+    }
+  ],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0072-M01",
+      "source_lines": "15-104",
+      "subject": "Quantifier rules and eigenconstant restrictions",
+      "status": "verified_with_rejected_counterexamples",
+      "method": "Check closed-term substitution rules and freshness side conditions; replay both starred invalid trees with the freshness restriction removed.",
+      "result": "The four quantifier rules have the intended side conditions, and both starred trees correctly demonstrate why freshness is necessary."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0072-SRC-01",
+      "status": "quantifier_rule_macro_inconsistency",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/sequent-calculus/quantifier-rules.tex",
+        "lines": "30"
+      },
+      "original": "\\RightR{\\forall}",
+      "rationale": "Every surrounding occurrence and the displayed rule use the project-level lforall token; the bare TeX forall is a local notation slip.",
+      "independent_replay": "The frozen English bytes, local rule or proof context, and hash-bound Turkish contrast witness reproduce the recorded mismatch; English remains authoritative.",
+      "smallest_correction": "\\RightR{\\lforall}",
+      "semantic_effect": "No change to the intended right-universal rule; exact source notation remains in the literal slice.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/sequent-calculus/quantifier-rules.tex",
+        "lines": "28-30",
+        "status": "independently_corrected",
+        "note": "Turkish uses \\RightR{\\lforall}.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    }
+  ],
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "formula_eligibility": "typed_formula_interpretation plus nonempty same-unit ordered exact SRC.MATH provenance",
+    "formula_dispositions": "deterministically audited from unit role, proof command, proof inventory, branch condition, and source-defect ledger",
+    "conditional_semantics": "Condition ASTs and mutually exclusive scopes preserve source tag controls; fragmentary or conditional macro-bearing math remains exact machine metadata.",
+    "builder": "04_pipeline/build_lk_sequent_semantics.ps1",
+    "builder_version": "lk-sequent-normalization-v1"
+  }
+}

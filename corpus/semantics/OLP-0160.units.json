@@ -1,0 +1,438 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0160",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex",
+    "source_sha256": "0bcf5a399c46716183aba26ed6d331abae45bdb63ed5bb26b3a7085b840e86e4",
+    "source_bytes": 2415,
+    "manifest_source_lines": 48,
+    "numbered_source_span": "1-47; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/syntax-and-semantics/intro-semantics.tex",
+    "turkish_sha256": "c9ec239f1dfca854cfbe02f98378353b504cbfa58987369978bc9270ebf55f98",
+    "turkish_bytes": 2656,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0160-U01",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "SEMANTICS.INTRODUCTION"
+      ],
+      "semantic_core": "Open the semantics introduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0160-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0160.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: semantics\r\n% Section: intro-semantics\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{syn}{its}\r\n\r\n\\olsection{Introduction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{syn}{its}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Introduction}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0160-U02",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex:12-33",
+      "discourse_role": "structures, assignments, and satisfaction",
+      "concepts": [
+        "MODEL.STRUCTURE",
+        "VARIABLE.ASSIGNMENT",
+        "SEMANTICS.SATISFACTION"
+      ],
+      "semantic_core": "A structure supplies a domain and interpretations; a variable assignment supplies values for variables; satisfaction relative to both is recursively defined and becomes assignment-independent for sentences.",
+      "segments": [
+        {
+          "segment_id": "OLP0160-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0160.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-33",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nGiving the meaning of expressions is the domain of semantics.  The\r\ncentral concept in semantics is that of satisfaction in\r\n!!a{structure}. !!^a{structure} gives meaning to the building blocks\r\nof the language: !!a{domain} is a non-empty set of objects. The\r\nquantifiers are interpreted as ranging over this domain, !!{constant}s\r\nare assigned elements in the domain, !!{function}s are assigned\r\nfunctions from the !!{domain} to itself, and !!{predicate}s are\r\nassigned relations on the !!{domain}.  The !!{domain} together with\r\nassignments to the basic vocabulary constitutes !!a{structure}.\r\n!!^{variable}s may appear in !!{formula}s, and in order to give a\r\nsemantics, we also have to assign !!{element}s of the !!{domain} to\r\nthem---this is a variable assignment. The satisfaction relation,\r\nfinally, brings these together. !!^a{formula} may be satisfied in\r\n!!a{structure}~$\\Struct{M}$ relative to !!a{variable} assignment~$s$,\r\nwritten as $\\Sat{M}{!A}[s]$. This relation is also defined by\r\ninduction on the structure of~$!A$, using the truth tables for the\r\nlogical connectives to define, say, satisfaction of $(!A \\land !B)$ in\r\nterms of satisfaction (or not) of $!A$ and ~$!B$.  It then turns out\r\nthat the !!{variable} assignment is irrelevant if the !!{formula}~$!A$\r\nis !!a{sentence}, i.e., has no free variables, and so we can talk of\r\n!!{sentence}s being simply satisfied (or not) in !!{structure}s."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "!!a{structure}~$\\Struct{M}$ relative to !!a{variable} assignment~$s$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "written as $\\Sat{M}{!A}[s]$. This relation is also defined by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "logical connectives to define, say, satisfaction of $(!A \\land !B)$ in"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}[s]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\land !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0160-U03",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex:34-47",
+      "discourse_role": "validity entailment and satisfiability overview",
+      "concepts": [
+        "SEMANTICS.VALIDITY",
+        "SEMANTICS.ENTAILMENT",
+        "SEMANTICS.SATISFIABILITY"
+      ],
+      "semantic_core": "Sentence satisfaction supports validity, entailment, and satisfiability, whose properties can be proved by induction from formula syntax and satisfaction clauses; the document closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0160-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0160.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "34-47",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOn the basis of the satisfaction relation $\\Sat{M}{!A}$ for !!{sentence}s\r\nwe can then define the basic semantic notions of validity, entailment,\r\nand satisfiability. !!^a{sentence} is valid, $\\Entails !A$, if every\r\n!!{structure} satisfies it. It is entailed by a set of !!{sentence}s,\r\n$\\Gamma \\Entails !A$, if every !!{structure} that satisfies all the\r\n!!{sentence}s in~$\\Gamma$ also satisfies~$!A$. And a set of !!{sentence}s\r\nis satisfiable if some !!{structure} satisfies all !!{sentence}s in it\r\nat the same time.  Because !!{formula}s are inductively defined, and\r\nsatisfaction is in turn defined by induction on the structure of\r\n!!{formula}s, we can use induction to prove properties of our\r\nsemantics and to relate the semantic notions defined.\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "Sat"
+                ]
+              },
+              "literal": "On the basis of the satisfaction relation $\\Sat{M}{!A}$ for !!{sentence}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Entails"
+                ]
+              },
+              "literal": "and satisfiability. !!^a{sentence} is valid, $\\Entails !A$, if every"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Gamma",
+                  "Entails"
+                ]
+              },
+              "literal": "$\\Gamma \\Entails !A$, if every !!{structure} that satisfies all the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "!!{sentence}s in~$\\Gamma$ also satisfies~$!A$. And a set of !!{sentence}s"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0160.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\Entails !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0160.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 3 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-47",
+    "formula_replay": "13 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "12 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

@@ -1,0 +1,171 @@
+OLP-0416
+
+1. Tautologiya nusqa-ları bölim-i-ni aç.
+
+2. Modal-sız tautologiya-lar-nı modal formula-lar-dan ayır ve tautologiya-nıñ her yer almaştırma nusqa-sı geçerli-dir teorema-sı-n motivle.
+
+3. Bir modal formula-nı tautologiya nusqa-sı dep anıqla, eger o bir modal-sız tautologiya-da bir-waqıt-lı yer almaştırma-dan alın-sa.
+
+4. Bir modal-sız formula-nıñ propozisional atama altındaki qanaatlandırıl-ıw-ı-n, onun yer almaştırma nusqa-sı-nıñ atom-ları uyğun qiymat-lan-gan model dünya-sı-ndaki doğru-luq-ı menen bağla.
+
+5. Struktural induksiya-nı şartsız propozisional deyişken hal-i menen başlat; `prvFalse` ve `prvTrue` yalğan ve doğru başlanğıç hal-lar-ı-nı bağımsız qos-ar.
+
+6. Donmuş `prvFalse` qoruyıcı-sı, niyet edil-gen `prvNot` yer-inä inkâr induksiya hal-i-ni seç-er; son gerekçe-degi yanlış qanaatlandırma munasibet-i at-ı saqlan-ar.
+
+7. `prvAnd` işlek bolsa birleşim haqıqat şart-ı eki induksiya farz-ı ve yer almaştırma anıqlama-sı arqalu taşıl-ar; etiket işlek bolma-sa bu isbat hal-i yoq.
+
+8. `prvOr` işlek bolsa ayrılım haqıqat şart-ı eki induksiya farz-ı ve yer almaştırma anıqlama-sı arqalu taşıl-ar; etiket işlek bolma-sa bu isbat hal-i yoq.
+
+9. `prvIf` işlek bolsa material koşul haqıqat şart-ı eki induksiya farz-ı ve yer almaştırma anıqlama-sı arqalu taşıl-ar; etiket işlek bolma-sa bu isbat hal-i yoq.
+
+10. `prvIff` işlek bolsa eki-yönlü koşul haqıqat şart-ı eki induksiya farz-ı arqalu taşıl-ar; etiket işlek bolma-sa bu isbat hal-i yoq. Donmuş ilk qanaatlandırma ifade-si-ndeki tek-yönlü koşul belgisi saqlan-ar.
+
+11. Induksiya ve isbat ortam-ları-n sonlandır.
+
+12. Her tautologiya nusqa-sı geçerli-dir dep bildir.
+
+13. Bir yer almaştırma nusqa-sı üçün qarşı-model-den uyğun Boolean atama qur ve xarakteristik modal-sız formula-nıñ tautologiya degil eken-i-ni qarşıt yön-den çıqar.
+
+14. Tautologiya nusqa-ları bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦$\Box p \lor \lnot \Box p$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$p_1$⁩
+⁦$p_n$⁩
+⁦$!D_1$⁩
+⁦$!D_n$⁩
+⁦$!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
+    \dots, \subst{!D_n}{p_n}}$⁩
+⁦$!A$⁩
+⁦$p_1$⁩
+⁦$p_n$⁩
+⁦$!D_1$⁩
+⁦$!D_n$⁩
+⁦$\pAssign{v}$⁩
+⁦$\mModel{M} = \tuple{W, R, V}$⁩
+⁦$w \in W$⁩
+⁦$\pAssign{v}(p_i) = \True$⁩
+⁦$\mSat{M}{!D_i}[w]$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\mSat{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
+      \subst{!D_n}{p_n}}}[w]$⁩
+⁦$!A$⁩
+⁦$\pSat/{v}{\lfalse}$⁩
+⁦$\mSat/{M}{\lfalse}[w]$⁩
+⁦$\pSat{v}{\ltrue}$⁩
+⁦$\mSat{M}{\ltrue}[w]$⁩
+⁦\begin{align*}
+      \pSat{v}{p_i} \Leftrightarrow {} & \pAssign{v}(p_i) = \True \\
+      & \qquad \text{by definition of $\pSat{v}{p_i}$}\\
+      \Leftrightarrow {} & \mSat{M}{!D_i}[w] \\
+      &\qquad \text{by assumption}\\
+      \Leftrightarrow {} & \mSat{M}{\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+      &\qquad \text{since $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}} \ident !D_i$}.
+      \end{align*}⁩
+⁦$\pSat{v}{p_i}$⁩
+⁦$\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}} \ident !D_i$⁩
+⁦\begin{align*}
+        \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
+        &\qquad \text{by definition of $\pSat{v}{}$};\\
+        \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by induction hypothesis}\\
+        \Leftrightarrow {} &
+        \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by definition of $\pSat{v}{}$}.
+      \end{align*}⁩
+⁦$\pSat{v}{}$⁩
+⁦$\pSat{v}{}$⁩
+⁦\begin{align*}
+        \pSat{v}{!B \land !C} \Leftrightarrow {} &
+        \pSat{v}{!B} \text{ and } \pSat{v}{!C}\\
+        &\qquad \text{by definition of $\pSat{v}{}$}\\
+        \Leftrightarrow {} &
+        \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+            \subst{!D_n}{p_n}}}[w] \text{ and } \\
+        & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by induction hypothesis}\\
+        \Leftrightarrow{} &
+        \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by definition of $\mSat{M}{}[w]$}.
+      \end{align*}⁩
+⁦$\pSat{v}{}$⁩
+⁦$\mSat{M}{}[w]$⁩
+⁦\begin{align*}
+        \pSat{v}{!B \lor !C} \Leftrightarrow{} &
+        \pSat{v}{!B} \text{ or } \pSat{v}{!C}\\
+        &\qquad \text{by definition of $\pSat{v}{}$};\\
+        \Leftrightarrow{} & \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+            \subst{!D_n}{p_n}}}[w] \text{ or }\\
+        & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by induction hypothesis}\\
+        \Leftrightarrow{} &
+        \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by definition of $\mSat{M}{}[w]$}.
+      \end{align*}⁩
+⁦$\pSat{v}{}$⁩
+⁦$\mSat{M}{}[w]$⁩
+⁦\begin{align*}
+        \pSat{v}{!B \lif !C} \Leftrightarrow{} &
+        \pSat/{v}{!B} \text{ or } \pSat{v}{!C}\\
+        &\qquad \text{by definition of $\pSat{v}{}$}\\
+        \Leftrightarrow{} &
+        \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+            \subst{!D_n}{p_n}}}[w] \text{ or }\\
+        & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by induction hypothesis}\\
+        \Leftrightarrow{} &
+        \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by definition of $\mSat{M}{}[w]$}.
+      \end{align*}⁩
+⁦$\pSat{v}{}$⁩
+⁦$\mSat{M}{}[w]$⁩
+⁦\begin{align*}
+        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \text{either } \pSat{v}{!B} \text{ and } \pSat{v}{!C}\\
+        & \text{or } \pSat/{v}{!B} \text{ and } \pSat/{v}{!C}\\
+        &\qquad \text{by definition of $\pSat{v}{}$}\\
+        \Leftrightarrow {} &
+        \text{either } \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+            \subst{!D_n}{p_n}}}[w] \text{ and }\\
+        & \qquad \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\ 
+        &  \text{ or } \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+            \subst{!D_n}{p_n}}}[w] \text{ and }\\
+        & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad\text{by induction hypothesis}\\
+        \Leftrightarrow {} &
+        \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
+          \subst{!D_n}{p_n}}}[w]\\
+        &\qquad \text{by definition of $\mSat{M}{}[w]$}.
+      \end{align*}⁩
+⁦$\pSat{v}{}$⁩
+⁦$\mSat{M}{}[w]$⁩
+⁦$!A$⁩
+⁦$\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
+  \subst{!D_n}{p_n}}}[w]$⁩
+⁦$\mModel{M}$⁩
+⁦$w$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pAssign{v}(p_i) =
+  \True$⁩
+⁦$\mSat{M}{!D_i}[w]$⁩
+⁦$\pAssign{v}$⁩
+⁦$q \notin \{p_1, \dots, p_n \}$⁩
+⁦$\pSat/{v}{!A}$⁩
+⁦$!A$⁩

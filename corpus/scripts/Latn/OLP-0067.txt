@@ -1,0 +1,62 @@
+Bölim: Tableau-lar
+
+1. Ortaq bölim kimligi ve başlıq
+Bu ortaq bölim ⁦\iftag{FOL}⁩ butağı men eki kimlik-ten birini al-ar: ⁦FOL⁩ aktiv bolsa ⁦fol/prf/tab⁩, başqa halda ⁦pl/prf/tab⁩. Eki lane-da da P termin token-i-niñ çoğul başlığı ‘Tableau-lar’-dır. Branch ve eki file kimligi exact source audit-te ayrı saqlan-ar.
+
+2. İmzalı formula
+Tableau-lar cümle düziliş-i ornı-na imzalı formula-lar men işləy-er. Bir imzalı formula doğruluq nişanı ⁦$\True$⁩ yaki ⁦$\False$⁩ men bir cümle-niñ cüft-i-dir. Qaynaq eki mümkün şekil-ni exact bu sıra-da ber-er: ⁦$\sFmla{\True}{!A} \text{ or } \sFmla{\False}{!A}$⁩.
+
+3. Aşağı-ga butaqlan-an tableau ağaç-ı
+Tableau imzalı formula-lardan qurılğan, aşağı taraf-ga butaqlan-an ağaç-dır. O bir sıra faraz men başla-yar; sonra üsttegi imzalı formula-lardan birine çıqarım qa'desi tatbiq et-il-ip yeni imzalı formula-lar qosıl-ar. Bir qa'de butaq sonuna bir yaki bir-neçe formula qos-a bil-er. Eki formula yan-yana qosıl-sa butaq eki-ge ayrıl-ar ve her yeni formula öz butağınıñ sonu bol-ar.
+
+4. Bağlağıç qa'de-lär-i ve yapıq butaq
+Frozen qaynaq exact ⁦A rule applied to a complex signed formula results in the addition of signed formulas which are immediate sub-formulas.⁩ dep bütün qa'de-lär haqqında yaza-dı. Bounded reader düzetişi bu cümleni bağlağıç qa'de-lär-i men sınırlay-dı: onlar imzalı qurulma formula-nı imzalı doğrudan alt-formula-larına ayır-ar; her eki nişan üçün ayrı qa'de bar-dır. ⁦FOL⁩ lane-da kvantor qa'de-lär-i üçün yalnız ledgerdeki əlavə qeyd beril-er: onlar uyğun substitutsiya nümuneleri-ni, lazım bolsa yeni parametr men, qos-ar. Bu düzetiş source authority emes; Türkçe yalnız witness-only şahid-dir. Doğru konjunksiya qa'desi ⁦$\TRule{\True}{\land}$⁩, ⁦$\sFmla{\True}{!A \land !B}$⁩ bar butaq-ga həm ⁦$\sFmla{\True}{!A}$⁩, həm ⁦$\sFmla{\True}{!B}$⁩ qos-ar. Yalğan konjunksiya butaq-nı ⁦$\sFmla{\False}{!A}$⁩ ve ⁦$\sFmla{\False}{!B}$⁩ yan-yana qoy-uw men eki-ge böl-er. Frozen rule label ⁦$\TRule{\False}{!A \land !B}$⁩ dep tam formula-nı ikinci argument qıl-ar; en kiçi label düzetişi ⁦$\TRule{\False}{\land}$⁩-dır. Tableau her butağında bə'zi eyni ⁦$!A$⁩ üçün hem ⁦$\sFmla{\True}{!A}$⁩ hem ⁦$\sFmla{\False}{!A}$⁩ bar bolsa yapıq-dır.
+
+5. Tableau men çıqarıla-bil-üw
+⁦$\Gamma \Proves !A$⁩ tam ve tek o halda ki, bə'zi sonlu ⁦$\Gamma_0=\{!B_1,\dots,!B_n\}\subseteq\Gamma$⁩ üçün şu faraz-lar-dan yapıq tableau bar-dır: ⁦$\{\sFmla{\False}{!A},\sFmla{\True}{!B_1},\dots,\sFmla{\True}{!B_n}\}$⁩. Yəni nəticə yalğan imza men sınal-ar, sonlu premisa-lar doğru imza men başlan-ar; yapılış çıqarıla-bil-üw şahid-i-dir.
+
+6. Yapıq tableau teorem örnegi
+Qaynaq sonrakı yapıq tableau-nı ⁦$\Proves (!A \land !B) \lif !A$⁩ teorem-liğini körsət-en örnek dep tanıtır. Bu giriş yalnız berilgen exact ağaç-ga bağlan-ar; draft başqa theorem yaki ispat qos-may-dı.
+
+7. Exact yapıq tableau örnegi
+Ağaç kök-i faraz olaraq ⁦$\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}$⁩ men başlar. Yalğan şartlı qa'desi ⁦$\TRule{\False}{\lif}[1]$⁩, ⁦$\sFmla{\True}{\formula{A} \land \formula{B}}$⁩ ve ⁦$\sFmla{\False}{\formula{A}}$⁩ düyün-lərini ber-er. Sonra doğru konjunksiya ayırımı ⁦$\sFmla{\True}{\formula{A}}$⁩ ve ⁦$\sFmla{\True}{\formula{B}}$⁩-ni ber-er; doğru ⁦A⁩, yalğan ⁦A⁩ men uyğun kel-ip butaq-nı yap-ar. Frozen son eki justification label-i exact ⁦$\TRule{\True}{\lif}[2]$⁩ dep şartlı-nı atay-dı. Bounded düzetiş eki label-ni de ⁦$\TRule{\True}{\land}[2]$⁩ qıl-ar, çünki düyün 2 doğru konjunksiya-dır. Exact beş düyün, yapılış nesting-i ve yalğan label-lar audit-te saqlan-ar; reader düzetişi onları əvəz et-mey-di ve yeni ispat addım-ı icad et-mey-di.
+
+8. Tableau hesabında tutarsızlıq
+⁦$\Gamma$⁩ toplama-sı tutarsız-dır eger ⁦$\{\sFmla{\True}{!B_1},\dots,\sFmla{\True}{!B_n}\}$⁩ faraz-larından yapıq tableau bar bolsa ve bütün listelen-gen formula-lar ⁦$\Gamma$⁩-da bolsa. Frozen qaynaq bunu zəif biçimde exact ⁦for some $!B_i \in \Gamma$⁩ dep yalnız bir üzv-ge bağlay-dı. En kiçi reader düzetişi ⁦where every $!B_i \in \Gamma$⁩, eşdeger olaraq ⁦$\{!B_1,\dots,!B_n\}\subseteq\Gamma$⁩-dır. Exact cümle audit-te qal-ar; Türkçe düzetişi witness-only-dir.
+
+9. Tarih, avtomatlaşdırıw ve açıq butaq
+Tableau usul-ları 1950-lər-de Evert Beth ve Jaakko Hintikka tarafı-dan bir-birinden bağımsız icad et-il-gen, Raymond Smullyan tarafı-dan sadeleştiril-ip yayğınlaştırılğan. Sistemli quruluş tableau qur-uw-nı asanlaştır-ar ve computer implementatsiyası-na uyğun qıl-ar; yaklaşım köp ayrı mantıq-lar-ga genişlən-er. Frozen qiymet cümlesi exact ⁦a tableau is often hard to read and their connection to proofs are sometimes not easy to see⁩ dep sayı uyğunsuz qıl-ar. Bounded düzetiş ⁦tableaux are often hard to read and their connections to proofs are sometimes not easy to see⁩-dir. Qanaatlandırıla-bil-en toplam-nıñ yapıq tableau-su bol-may-dı; bütün uygulan-a bil-en qa'de-lär tatbiq et-il-gen açıq butaq semantik şahid ber-er. Frozen qaynaq exact ⁦The satisfying structure can be “read off” an open branch⁩ dep hər eki lane-da struktur atay-dı ve ⁦can be “read off” an open branch⁩ dep ‘from’ sözünü tüşür-er. Bounded reader oqılışı ⁦FOL → satisfying structure; PL → satisfying valuation⁩ ve ⁦can be “read off from” an open branch⁩-dır. Bu düzetiş-lər non-authoritative, Türkçe yalnız kontrast-dır. Son alaqa saqlan-ar: yapıq tableau, baş-aşağı yazılğan qısqartılmış sekvent çıqarımına əsasən uyğun kel-er.
+
+10. Bölim-niñ tamamı
+Qaynaq bu yerde document mühit-i-ni yap-ar. Bu son unit yeni mantıq iddia-sı, qa'de, misal yaki ispat qos-may-dı; yalnız bölim terminatsiyası-nı exact source replay-ge bağlay-dı.
+
+Tam formula qayta-yazım:
+⁦$\True$⁩
+⁦$\False$⁩
+⁦\[
+\sFmla{\True}{!A} \text{ or } \sFmla{\False}{!A}.
+\]⁩
+⁦$\TRule{\True}{\land}$⁩
+⁦$\sFmla{\True}{!A \land !B}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\True}{!B}$⁩
+⁦$\sFmla{\True}{!A \land !B}$⁩
+⁦$\TRule{\False}{!A \land !B}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\sFmla{\False}{!B}$⁩
+⁦$\sFmla{\True}{!A}$⁩
+⁦$\sFmla{\False}{!A}$⁩
+⁦$\Proves$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 = \{!B_1,
+\dots, !B_n\} \subseteq \Gamma$⁩
+⁦\[
+\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} 
+\]⁩
+⁦$\Proves
+(!A \land !B) \lif !A$⁩
+⁦$\Gamma$⁩
+⁦\[
+\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} 
+\]⁩
+⁦$!B_i \in \Gamma$⁩

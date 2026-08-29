@@ -1,0 +1,130 @@
+OLP-0680
+
+1. isbat-izlew·kanıt-arama kiris-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. isbat-izlew·kanıt-arama kiris-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. isbat-izlew·kanıt-arama kiris-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. isbat-izlew·kanıt-arama kiris-i manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. isbat-izlew·kanıt-arama kiris-i bölim-i aç-il-ir.
+
+6. G3c ya N1i aksioma ve netije-ereje·çıqarım-qaydası-lar-i beril-gen sekvent ya formula daraht-i-nın doğru ispat·delil bolıp bol-ma-ğan-i-ni mekanik tekser-et-ir; etiket ve bosatıw bilgisi de tekseriw-ge qatıl-ir. Ama beril-gen end-sekvent ya faraz-lar-dan bir ispat-ni tap-maq başqa ve adette qıyınraq mesele; bu isbat-izlew·kanıt-arama bol-ir.
+
+7. Sadə arama usul-i formula, sekvent ve daraht·ağaç-lar-ni sonlu alfavit üstünde belgi tizimi olarak kodla-ir. Barça tizim-lar mekanik üretil-ip aksioma ve qayda-lar men doğru ispat bolıp bol-ma-ğan-i tekser-il-ir; hedef end-sekvent-ge ya izinli açıq faraz-lar-ga uyğun bir doğru ispat tapıl-ğança sayım davam-et-ir. Bu usul tamam ama verimsiz bol-ir.
+
+8. Daha iyi arama end-sekvent-ten başla-ir: bir baş formula seç-il-ip onun negizgi bağlağıç-i-na uyğun netije-ereje·çıqarım-qaydası ters yön-de qollan-ir. Böylece bir ya birkaç öncül hedef yaral-ir; onların ispat-lar-i tapıl-sa son qayda men original hedef ispat-i qurıl-ir. Tabiiy netijelew-de de benzer ama daha karmaşık geriye arama qollan-ir.
+
+9. Erkin geriye arama yanılmas·şaşmas emes: yanlış qayda ya formula sırası ölü yol-ga apar-a-bil-ir, ayrıca bir dügün-de birden fazla seçim bulun-ir. İspat arama algoritm-i her seçimi däqiq·aniq belgile-gen prosedur bol-mak ve ispat bar bolsa mutlaq onu tap-mak kerek; aksi halda tamamlı arama emes.
+
+10. Sekvent sistem-de formula-nın negizgi bağlağıç-i ve sol ya sağ taraf-ta tur-ma-sı ters qollanılacaq qayda-nı çoğu kez belgile-ir. Məsələn sağ-da bağlam formula-sı iç-in sağ bağlam qayda-sı ters qollanıp hər bileşen-ge ayrı öncül hedef yaral-ir. Ama G1c daraltıw ek seçim ve eyni formula kopya-sı-ni qayta-qayta qosıp sonsuz tekrar yarata-ir. G2c-da eki öncülli qayda ters çevril-gende sol ve sağ kontekst kopya-lar-i-nın hansı öncül-ge bölün-etin-i-ni ayrıca tahmin-et-mek kerek; yanlış bölüw ancak daha sonra dead-end olaraq körün-ir. Sağ ayırıw qayda-sı da eki bileşen-den birini seçtir-ir; yanlış bileşen seçimi başarısız yol ve önceki seçim nöqtası-na geri-dönüw talap-et-ir. Buna görə qayda adı tek başına deterministik arama prosedur-i ber-me-ir.
+
+10.F1 ⁦$\Gamma \Sequent \Delta, !A \land !B$⁩
+
+10.F2 ⁦$!A \land
+!B$⁩
+
+10.F3 ⁦$\Gamma \Sequent \Delta, !A$⁩
+
+10.F4 ⁦$\Gamma \Sequent \Delta, !B$⁩
+
+10.F5 ⁦$\Gamma \Sequent \Delta, !A \land
+!B, !A \land !B$⁩
+
+10.F6 ⁦$\Gamma \Sequent
+\Delta, !A \land !B, !A \land !B, !A \land !B$⁩
+
+10.F7 ⁦$\Gamma_1$⁩
+
+10.F8 ⁦$\Gamma_2$⁩
+
+10.F9 ⁦$\Gamma
+= \Gamma_1 \cup \Gamma_2$⁩
+
+10.F10 ⁦$\Delta_1$⁩
+
+10.F11 ⁦$\Delta_2$⁩
+
+10.F12 ⁦$\Delta
+= \Delta_1 \cup \Delta_2$⁩
+
+10.F13 ⁦$\Gamma_1 \Sequent \Delta_1, !A$⁩
+
+10.F14 ⁦$\Gamma_2 \Sequent \Delta_2, !B$⁩
+
+10.F15 ⁦$\Gamma_1$⁩
+
+10.F16 ⁦$\Gamma_2$⁩
+
+10.F17 ⁦$\Delta_1$⁩
+
+10.F18 ⁦$\Delta_2$⁩
+
+10.F19 ⁦$!A \lor !B$⁩
+
+10.F20 ⁦$\Gamma \Sequent \Delta,
+!A$⁩
+
+10.F21 ⁦$\Gamma \Sequent \Delta, !B$⁩
+
+11. G3c yapısal qayda taşımay-ir; ters qayda formula bağlağıç-i ve sekvent taraf-i men bir-tek belgile-il-ir. Buna görə G1c ya G2c-dan arama-ga daha uyğun. Başarılı G3c arama-sı bir G3c ispat-i ber-ir; mevcut tarjima·awdarım·çeviri algoritm-lar-i bunu G1c, G2c ya N1c ispat-i-na köçür-ir.
+
+12. Bir arama algoritm-i-nın yanılmas·şaşmas bol-ma-sı, ispat tap-a-ma-ğan her run-da heç ispat bar bol-ma-ğan-i-ni ispat-et-mek-ni talap-et-ir. Barça belgi tizim-lar-i-ni say-ğan sadə usul bu güvence-ge avtomatik sahip, ama verimsiz. Amaç seçim-lar-ni az qıl-ğan etkin algoritm qurıp, başarısızlıq-tan imkansızlıq sertifikatı çıkar-maq.
+
+13. Temel fikir: G3c arama-sı başarısız bolsa, başarısız dal-dan sol kontekst barça aqiqi, sağ kontekst barça yalğan bol-ğan bir qurılım·yapı tanımlan-ir. Klassik birinci-derejeli semantika-da sekvent geçerli bol-ir, eger her qurılım-da ya sol formula-lar-dan en az biri yalğan, ya sağ formula-lar-dan en az biri aqiqi bolsa. Qurılğan model bun-nın ters-i-ni verdigi iç-in başlangıç sekvent-ni geçersiz qil-ir. G3c aqıqat-saqlaw·sağlamlıq-i ispat daraht-i üstüne induksiya men bilinir: aksioma-lar geçerli, her qayda-nın öncül-lar-i geçerli bolsa netije-si de geçerli. Demek geçersiz sekvent G3c-da ispat-lan-ma-ir. Tersine her başarısız arama geçersizlik modeli ber-gen iç-in her geçerli sekvent arama-da başarı ber-ir; dolayısıyla G3c tamamlayıcı bol-ir.
+
+13.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+13.F2 ⁦$\Gamma$⁩
+
+13.F3 ⁦$\Delta$⁩
+
+13.F4 ⁦$\Gamma \Sequent \Delta$⁩
+
+13.F5 ⁦$\Gamma$⁩
+
+13.F6 ⁦$\Delta$⁩
+
+13.F7 ⁦$\Gamma \Sequent \Delta$⁩
+
+13.F8 ⁦$\Gamma \Sequent \Delta$⁩
+
+14. isbat-izlew·kanıt-arama kiris-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Sequent \Delta, !A \land !B$⁩
+⁦$!A \land
+!B$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\Gamma \Sequent \Delta, !B$⁩
+⁦$\Gamma \Sequent \Delta, !A \land
+!B, !A \land !B$⁩
+⁦$\Gamma \Sequent
+\Delta, !A \land !B, !A \land !B, !A \land !B$⁩
+⁦$\Gamma_1$⁩
+⁦$\Gamma_2$⁩
+⁦$\Gamma
+= \Gamma_1 \cup \Gamma_2$⁩
+⁦$\Delta_1$⁩
+⁦$\Delta_2$⁩
+⁦$\Delta
+= \Delta_1 \cup \Delta_2$⁩
+⁦$\Gamma_1 \Sequent \Delta_1, !A$⁩
+⁦$\Gamma_2 \Sequent \Delta_2, !B$⁩
+⁦$\Gamma_1$⁩
+⁦$\Gamma_2$⁩
+⁦$\Delta_1$⁩
+⁦$\Delta_2$⁩
+⁦$!A \lor !B$⁩
+⁦$\Gamma \Sequent \Delta,
+!A$⁩
+⁦$\Gamma \Sequent \Delta, !B$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩

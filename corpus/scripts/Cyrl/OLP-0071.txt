@@ -1,0 +1,45 @@
+Бөлим: Пропозитсионал секвент қа'де-ләр-и
+
+1. Бөлим кимлик-и ве негатсийа башлық-ы
+Қайнақ сүрүжү-си ехажт ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ сәнәд синиф-и мен ачыл-ар ве ⁦\begin{document}⁩ мен башла-йар. Сонра ⁦\iftag{FOL}⁩ шерт-и сынал-ар: ⁦FOL⁩ актив болса ⁦\olfileid{fol}{seq}{prl}⁩, актив эмес болса ⁦\olfileid{pl}{seq}{prl}⁩ кимлик-и сечил-ер. Еки будақ үчүн ортақ реадер башлық-ы ехажт ⁦\olsection{Propositional Rules}⁩ қайнақ башлығы-ны ‘Пропозитсионал секвент қа'де-ләр-и’ деп бер-ер. Илк алт-бөлим негатсийа бағлағыч-ы ⁦$\lnot$⁩ үчүн сол ве сағ гириш қа'де-ләр-и-ни көрсәт-ер. ⁦FOL⁩ ве ⁦PL⁩ кимлик-ләр-и айры сақлан-ар; қайнақ-та импорт йаки ассет йохдур.
+
+2. Негатсийа-ның сол ве сағ қа'де-ләр-и
+Сол негатсийа қа'де-си ⁦\LeftR{\lnot}⁩ бир-премисалы-дыр: ехажт премиса ⁦$ \Gamma \fCenter \Delta, !A $⁩-дан ехажт нетиже ⁦$ \lnot !A, \Gamma \fCenter \Delta$⁩ алын-ар. Йә'ни сағ тараф-дағы ⁦!A⁩ сол тараф-ның ен башы-на ⁦\lnot !A⁩ оларақ кеч-ер; ⁦\Gamma⁩ ве ⁦\Delta⁩ бағлам-лар-ы сақлан-ар. Сағ негатсийа қа'де-си ⁦\RightR{\lnot}⁩ да бир-премисалы-дыр: ехажт премиса ⁦$!A, \Gamma \fCenter \Delta$⁩-дан ехажт нетиже ⁦$ \Gamma \fCenter \Delta, \lnot !A $⁩ алын-ар. Бурада сол тараф-ның ен башы-дағы ⁦!A⁩ сағ тараф-га негатсийа мен кеч-ер. Еки йөн терс-дир, амма ҳәр еки дисплай-де йалныз бир премиса ве бир нетиже бар-дыр; йени испат аддым-ы қосыл-мас.
+
+3. Конжунксийа-ның сол вариант-лар-ы ве сағ қа'де-си
+Конжунксийа алт-бөлим-и бағлағыч-ны ехажт ⁦$\land$⁩ мен атай-ды. Биринжи сол вариант ⁦\LeftR{\land}⁩ бир-премисалы-дыр: ⁦$ !A, \Gamma \fCenter \Delta$⁩-дан ⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩ алын-ар. Еки-нжи сол вариант да ⁦\LeftR{\land}⁩ бир-премисалы-дыр: ⁦$!B, \Gamma \fCenter \Delta$⁩-дан ⁦$!A \land !B, \Gamma \fCenter \Delta$⁩ алын-ар. Демек, сол-да конжунксийа қур-ув үчүн қайнақ айры-айры ⁦!A⁩ йаки ⁦!B⁩ вариант-ы-ны бер-ер. Сағ конжунксийа қа'де-си ⁦\RightR{\land}⁩ еки-премисалы-дыр ве бағлам-лар уйғун қал-ар: бир премиса ⁦$\Gamma \fCenter \Delta, !A$⁩, еки-нжи премиса ⁦$ \Gamma \fCenter \Delta, !B$⁩, нетиже исе ехажт ⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩-дыр. Еки премиса-ны бир премиса кими оху-в йаки бағлам-лар-ны дәйишдир-ив олмаз.
+
+4. Дизжунксийа-ның сол қа'де-си ве сағ вариант-лар-ы
+Дизжунксийа алт-бөлим-и бағлағыч-ны ехажт ⁦$\lor$⁩ мен атай-ды. Сол дизжунксийа қа'де-си ⁦\LeftR{\lor}⁩ еки-премисалы-дыр: ехажт премиса-лар ⁦$!A, \Gamma \fCenter \Delta$⁩ ве ⁦$!B, \Gamma \fCenter \Delta$⁩, ехажт нетиже исе ⁦$!A \lor !B, \Gamma \fCenter \Delta$⁩-дыр. Сағ тараф-да еки айры бир-премисалы вариант бар-дыр. Биринжи ⁦\RightR{\lor}⁩, ⁦$\Gamma \fCenter \Delta, !A$⁩-дан ⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩ нетиже-си-ни бер-ер. Еки-нжи ⁦\RightR{\lor}⁩, ⁦$ \Gamma \fCenter \Delta, !B$⁩-дан ⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩ нетиже-си-ни бер-ер. Сол қа'де еки премиса-ны бирлик-те талап ет-ер; сағ қа'де исе айры ⁦!A⁩ ве ⁦!B⁩ вариант-лар-ы-ны сақлай-ар.
+
+5. Шәртли бағлағыч қа'де-ләр-и ве сәнәд сону
+Шәртли бағлағыч алт-бөлим-и ехажт ⁦$\lif$⁩ ишарә-си-ни қуллан-ар. Сол қа'де ⁦\LeftR{\lif}⁩ еки-премисалы-дыр: биринжи премиса ⁦$ \Gamma \fCenter \Delta, !A$⁩, еки-нжи премиса ⁦$ !B, \Pi \fCenter \Lambda$⁩-дыр. Ехажт нетиже ⁦$ !A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩ болуп, ⁦!A \lif !B⁩ сол-да ен баш-та тур-ар; сол бағлам-лар ⁦\Gamma, \Pi⁩, сағ бағлам-лар ⁦\Delta, \Lambda⁩ сыра-сы мен бирик-ер. Сағ қа'де ⁦\RightR{\lif}⁩ бир-премисалы-дыр: ехажт премиса ⁦$ !A, \Gamma \fCenter \Delta, !B$⁩-дан ехажт нетиже ⁦$ \Gamma \fCenter \Delta, !A \lif !B $⁩ алын-ар. Бурада сол-дағы ⁦!A⁩ ве сағ-дағы ⁦!B⁩ бир сағ шәртли формула-сы-на бағлан-ар. Бу дисплай-ләр қа'де шема-лар-ы-дыр, тамам испат иддиа-сы эмес. Сонунда ехажт ⁦\end{document}⁩ сәнәд-ни қапат-ар.
+
+Там формула қайта-йазым:
+⁦$\lnot$⁩
+⁦$ \Gamma \fCenter \Delta, !A $⁩
+⁦$ \lnot !A, \Gamma \fCenter \Delta$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$ \Gamma \fCenter \Delta, \lnot !A $⁩
+⁦$\land$⁩
+⁦$ !A, \Gamma \fCenter \Delta$⁩
+⁦$ !A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$!A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \land !B $⁩
+⁦$\lor$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$!B, \Gamma \fCenter \Delta$⁩
+⁦$!A \lor !B, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$ \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$\lif$⁩
+⁦$ \Gamma \fCenter \Delta, !A$⁩
+⁦$ !B, \Pi \fCenter \Lambda$⁩
+⁦$ !A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$ !A, \Gamma \fCenter \Delta, !B$⁩
+⁦$ \Gamma \fCenter \Delta, !A \lif !B $⁩

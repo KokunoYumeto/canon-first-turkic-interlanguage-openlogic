@@ -1,0 +1,116 @@
+⁦OLP-0022⁩ — Funksiya tür-leri
+
+⁦OLP0022-U01⁩ — Funksiya tür-leri
+Tez-tez qarşılaş-ıl-ğan funksiya tür-leri üçün bir sınıflandırıw qur-maq faydalı.
+Baş-ta, qarşı-alan-nıñ her elementi-ni bir qiymet olaraq al-ğan funksiya-lar-nı qaray-ıq. Bu funksiya-lar sürjektiv dep atal-ir.
+Manba-da bu özellik ⁦\olref{fig:surjective}⁩ görünüş-i men göster-il-ir.
+Şekil varlıq-ı: ⁦assets/diagrams/surjective.tikz⁩; sabit işaret: ⁦fig:surjective⁩.
+Şekil-niñ mazmun-ı: sürjektiv funksiya-da qarşı-alan-nıñ her elementi bir qiymet.
+Özellik-niñ qısqa işçi form-ı: ⁦\ran f=B⁩.
+
+⁦OLP0022-U02⁩ — Tarif: sürjektiv funksiya
+Tarif. ⁦f:A→B⁩ funksiya-sı sürjektiv, ancaq ve ancaq qarşı-alan ⁦B⁩ hem ⁦f⁩-nıñ qiymet-alan-ı ise:
+⁦SURJECTIVE(f\colon A\to B)\Longleftrightarrow B=\ran f⁩
+Başqaça, ⁦B⁩-degi her ⁦y⁩ üçün ⁦A⁩-da en az bir ⁦x⁩ bar ve ⁦f(x)=y⁩:
+⁦(\forall y\in B)(\exists x\in A)f(x)=y⁩
+Bu tür ⁦f⁩, ⁦A⁩-dan ⁦B⁩-ge sürjeksiya dep atal-ir.
+
+⁦OLP0022-U03⁩ — Sürjektiv-lik isbat-ı ve doğurıl-ğan sürjeksiya
+Bir funksiya-nıñ sürjeksiya eken-in göster-mek üçün, onıñ qarşı-alan-ı-dağı her nesne-niñ bir giriş ⁦x⁩ üçün ⁦f(x)⁩ qiymet-i eken-in göster.
+Her funksiya, qarşı-alan-ı öz qiymet-alan-ı men degiştir-il-gen-de, bir sürjeksiya doğur-ar. ⁦f:A→B⁩ ber-il-se, ⁦f':A→ran(f)⁩ funksiya-sı her nokta-da aynı qiymet men tarif et-il-ir:
+⁦f'\colon A\to\ran f;\quad f'(x)=f(x)⁩
+Yeni qarşı-alan tam olaraq manba-da tarif et-il-gen qiymet-alan:
+⁦\ran f=\Setabs{f(x)\in B}{x\in A}⁩
+Demek, ⁦f'⁩ sürjektiv; ancaq bu netice özgün qarşı-alan yerine qiymet-alan-nı qollan-ar.
+
+⁦OLP0022-U04⁩ — İnjektiv funksiya sezgi-si
+Her funksiya her mümkin giriş-ni tam bir çıxış-ga eşle-r. Buna qoşumça, ayrı giriş-ler-ni heç zaman aynı qiymet-ge eşle-me-yen funksiya-lar bar. Bular injektiv dep atal-ir.
+Manba-da bu şart ⁦\olref{fig:injective}⁩ görünüş-i men göster-il-ir.
+Şekil varlıq-ı: ⁦assets/diagrams/injective.tikz⁩; sabit işaret: ⁦fig:injective⁩.
+Şekil-niñ mazmun-ı: injektiv funksiya eki ayrı argument-ni aynı qiymet-ge eşle-mez.
+
+⁦OLP0022-U05⁩ — Tarif: injektiv funksiya
+Tarif. ⁦f:A→B⁩ funksiya-sı injektiv, ancaq ve ancaq ⁦B⁩-degi her ⁦y⁩ üçün ⁦A⁩-da ⁦f(x)=y⁩ şart-ı-nı qanaatlandır-ğan en köp bir ⁦x⁩ bar:
+⁦INJECTIVE(f\colon A\to B)\Longleftrightarrow\forall y\in B\,\exists^{\le1}x\in A(f(x)=y)⁩
+Bu tür ⁦f⁩, ⁦A⁩-dan ⁦B⁩-ge injeksiya dep atal-ir.
+
+⁦OLP0022-U06⁩ — İnjektiv-lik üçün isbat ölçüt-i
+Bir funksiya-nıñ injeksiya eken-in göster-mek üçün, giriş-alan-dan her qanday ⁦x⁩ ve ⁦y⁩-ni al. Eger ⁦f(x)=f(y)⁩ ise, ⁦x=y⁩ eken-in isbat et:
+⁦f(x)=f(y)\Longrightarrow x=y⁩
+
+⁦OLP0022-U07⁩ — Tabiiy san-lar üstinde dörd misal
+Sabit-bir funksiya ne injektiv ne sürjektiv:
+⁦f\colon\Nat\to\Nat;\quad f(x)=1⁩
+Özdeşlik funksiya-sı hem injektiv hem sürjektiv:
+⁦f\colon\Nat\to\Nat;\quad f(x)=x⁩
+Ardıl funksiya injektiv, ancaq sürjektiv emes:
+⁦f\colon\Nat\to\Nat;\quad f(x)=x+1⁩
+Soñğı funksiya çift ⁦x⁩ üçün ⁦x/2⁩, tek ⁦x⁩ üçün ⁦(x+1)/2⁩ qiymet-i-ni al-ar. Ol sürjektiv, ancaq injektiv emes:
+⁦f(x)=\begin{cases}x/2&\text{if }x\text{ is even}\\(x+1)/2&\text{if }x\text{ is odd}\end{cases}⁩
+
+⁦OLP0022-U08⁩ — Bijektiv funksiya ve bir-den-bir qarşılıq
+Hem injektiv hem sürjektiv funksiya bijektiv dep atal-ir. Bu funksiya tür-i ⁦\olref{fig:bijective}⁩ görünüş-i men göster-il-ir.
+Bijeksiya bazen bir-den-bir qarşılıq dep de atal-ir; çünki ol qarşı-alan-nıñ her elementi-ni giriş-alan-dağı tam bir element men eşle-r.
+Şekil varlıq-ı: ⁦assets/diagrams/bijective.tikz⁩; sabit işaret: ⁦fig:bijective⁩.
+Şekil-niñ mazmun-ı: bijektiv funksiya qarşı-alan element-leri-ni giriş-alan element-leri men bir-den-bir eşle-r.
+
+⁦OLP0022-U09⁩ — Tarif: bijeksiya
+Tarif. ⁦f:A→B⁩ funksiya-sı bijektiv, ancaq ve ancaq ol hem sürjektiv hem injektiv ise:
+⁦BIJECTIVE(f)\Longleftrightarrow(SURJECTIVE(f)\land INJECTIVE(f))⁩
+Bu tür ⁦f⁩, ⁦A⁩-dan ⁦B⁩-ge — ya ⁦A⁩ men ⁦B⁩ arasında — bijeksiya dep atal-ir.
+
+Tam formula qayta-yazım:
+⁦$f \colon A \rightarrow B$⁩
+⁦$B$⁩
+⁦$f$⁩
+⁦$y \in B$⁩
+⁦$x \in A$⁩
+⁦$f(x) = y$⁩
+⁦\[
+  (\forall y \in B)(\exists x \in A)f(x) = y.
+\]⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$f(x)$⁩
+⁦$x$⁩
+⁦$f \colon A \to B$⁩
+⁦$f' \colon A \to \ran{f}$⁩
+⁦$f'(x) = f(x)$⁩
+⁦$\ran{f}$⁩
+⁦$\Setabs{f(x) \in B}{x \in A}$⁩
+⁦$f'$⁩
+⁦$f \colon A \rightarrow B$⁩
+⁦$y \in B$⁩
+⁦$x \in A$⁩
+⁦$f(x) = y$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$f$⁩
+⁦$f(x)=f(y)$⁩
+⁦$x=y$⁩
+⁦$f\colon \Nat \to \Nat$⁩
+⁦$f(x) = 1$⁩
+⁦$f\colon \Nat \to \Nat$⁩
+⁦$f(x) = x$⁩
+⁦$f \colon \Nat \to \Nat$⁩
+⁦$f(x) = x+1$⁩
+⁦$f \colon \Nat \to \Nat$⁩
+⁦\[
+  f(x) =
+  \begin{cases}
+    \frac{x}{2} & \text{if $x$ is even} \\
+    \frac{x+1}{2} & \text{if $x$ is odd.}
+  \end{cases}
+\]⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$f \colon A \to B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩

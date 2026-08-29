@@ -1,0 +1,135 @@
+OLP-0462
+
+1. K mantıq-ı üçün qa'de-ler bölim-i-ni aç. Donmuş başlıq K mantıq-ı-nı Ax{K} dep yanlış aksioma tip-i menen işaret-le-r.
+
+2. Propozisional tablo qa'de-ler-i-niñ her netice-de faraz prefiks-i-ni saqla-gan-ı-n izahla.
+
+3. İnkâr, birleşim, ayrım ve koşul üçün prefiks-li üst-üstüne yaz-ıw ve qol-lan-ıw qa'de-ler-i-ni cedvel-de ber.
+
+4. Bir qol-nı, eyni prefiks-de eyni formula-nıñ qarşı işaret-ler-i bulun-sa qapalı dep anıqla.
+
+5. Bötün başlangıç faraz-ları üçün bir prefiks-i-ni qullan ve çıqarıl-a bilir-lik-ni qapalı tablo bar bol-uw-ı menen anıqla. Donmuş prose-da özne–fiil uyuşmaz-lıq-ı-n saqla.
+
+6. İşlek Qutu ve/ya Romb operator-ları üçün aldın qullanıl-gan prefiks talap et-gen modal qa'de-ler-ni taze prefiks talap et-gen-ler-den ayır.
+
+7. İşlek qutu ve/ya romb tableau qa'de-ler-i-ni qullanıl-gan-prefiks ve taze-prefiks yan şart-ları menen cedvel-de ber. Donmuş cedvel başlıq-ı K mantıq-ı-nı Ax{K} dep yanlış aksioma tip-i menen işaret-le-r.
+
+8. İşlek qutu-taraf ya romb-taraf gösterim-i-de qullanıl-gan-prefiks sınır-ı-n tüşür-uw-niñ semantik netice bolma-gan bir hüküm üçün saxta qapalı tableau doğur-gan-ı-n göster; donmuş artıq kiriş ifadə-si-ni saqla.
+
+9. İşlek qutu-taraf ya romb-taraf gösterim-i-de taze-prefiks sınır-ı-n tüşür-uw-niñ saxta qapalı tableau doğur-gan-ı-n göster. Donmuş qutu gösterim-i-ndeki bir yanlış qa'de etiketi-ni saqla.
+
+10. K üçün qa'de-ler bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\sFmla{S}{!A}[\sigma]$⁩
+⁦$\sigma$⁩
+⁦$!A
+\land !B$⁩
+⁦$\sigma$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\sigma$⁩
+⁦\[\def\arraystretch{3}\begin{array}{|c|c|}
+    \hline
+    \AxiomC{\sFmla{\True}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\True}{\lnot}}
+    \UnaryInfC{\sFmla{\False}{!A}[\sigma]}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\False}{\lnot}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma]}
+    \DisplayProof
+    \\[1ex]
+    \hline
+    \AxiomC{\sFmla{\True}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\land}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\True}{!B}[\sigma]}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\land}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\False}{!B}[\sigma]$}
+    \DisplayProof
+    \\[2ex]
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lor}}
+    \UnaryInfC{$\sFmla{\True}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lor}}
+    \UnaryInfC{\sFmla{\False}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma]}
+    \DisplayProof
+    \\[2ex]
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lif}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma] \quad \mid
+      \quad \sFmla{\True}{!B}[\sigma]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lif}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma]}
+    \DisplayProof
+    \\[2ex]
+    \hline
+  \end{array}\]⁩
+⁦$\sFmla{\False}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\False}{!B}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma]$⁩
+⁦$\sFmla{\False}{!A}[\sigma] \quad \mid
+      \quad \sFmla{\True}{!B}[\sigma]$⁩
+⁦\[
+\sFmla{\True}{!A}[\sigma] \quad\text{and}\quad \sFmla{\False}{!A}[\sigma]
+\]⁩
+⁦$\sigma$⁩
+⁦$!A$⁩
+⁦$1$⁩
+⁦\[
+!B_1, \dots, !B_n \Proves !A
+\]⁩
+⁦\[
+\sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
+\sFmla{\False}{!A}[1].
+\]⁩
+⁦$\Box$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦$\sigma$⁩
+⁦$\sigma.n$⁩
+⁦$n$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\TRule{\True}{\Box}$⁩
+⁦$\sFmla{\True}{\Box !A}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma.n]$⁩
+⁦$\TRule{\False}{\Diamond}$⁩
+⁦$\sFmla{\False}{\Diamond !A}[\sigma]$⁩
+⁦$\sFmla{\False}{!A}[\sigma.n]$⁩
+⁦$\sigma.n$⁩
+⁦$\TRule{\False}{\Box}$⁩
+⁦$\sFmla{\False}{\Box !A}[\sigma]$⁩
+⁦$\sFmla{\False}{!A}[\sigma.n]$⁩
+⁦$\TRule{\True}{\Diamond}$⁩
+⁦$\sFmla{\True}{\Diamond !A}[\sigma]$⁩
+⁦$\sFmla{\True}{!A}[\sigma.n]$⁩
+⁦$\sigma.n$⁩
+⁦$\sigma.n$⁩
+⁦$\sigma.n$⁩
+⁦$\sigma.n$⁩
+⁦$\sigma.n$⁩
+⁦$\Box \formula{A} \Entails/ \Diamond \formula{A}$⁩
+⁦$\Diamond \formula{A} \Entails/
+\Box \formula{A}$⁩

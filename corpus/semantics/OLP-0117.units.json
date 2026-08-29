@@ -1,0 +1,626 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0117",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0117"
+    },
+    "source_path": "content/first-order-logic/axiomatic-deduction/proving-things-quant.tex",
+    "source_sha256": "afb6d653daa62d083e07ff556fdde130783b2643fdd23270e1ae0e1ec0140767",
+    "source_bytes": 1527,
+    "manifest_source_lines": 37,
+    "numbered_source_span": "1-36; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/axiomatic-deduction/proving-things-quant.tex",
+    "turkish_sha256": "b3d1f7db39387af8a3e1a399b67379d69a18a76eba3bf103ef42e97a3467f637",
+    "turkish_bytes": 1654,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0117-U01",
+      "source_locator": "content/first-order-logic/axiomatic-deduction/proving-things-quant.tex:1-12",
+      "discourse_role": "quantified examples section identity",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "QUANTIFIER.PROOF"
+      ],
+      "semantic_core": "The FOL-only section gives an axiomatic derivation with quantifiers.",
+      "segments": [
+        {
+          "segment_id": "OLP0117-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0117.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic \r\n% Chapter: axiomatic-deduction \r\n% Section: proving-things-quant\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{axd}{prq}\r\n\r\n\\olsection{\\usetoken{P}{derivation} with Quantifiers}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{axd}{prq}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{\\usetoken{P}{derivation} with Quantifiers}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0117-U02",
+      "source_locator": "content/first-order-logic/axiomatic-deduction/proving-things-quant.tex:13-36",
+      "discourse_role": "quantified conjunction derivation",
+      "concepts": [
+        "PROOF.DERIVATION",
+        "UNIVERSAL.INSTANTIATION",
+        "UNIVERSAL.GENERALIZATION",
+        "CONJUNCTION"
+      ],
+      "semantic_core": "To derive (∀xA(x)∧∀yB(y))→∀x(A(x)∧B(x)), project each universal conjunct, instantiate both at a fresh a, compose the implications, combine A(a) and B(a) with the conjunction axiom and two MPs, then apply QR to universally generalize; the document then closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0117-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0117.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-36",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{ex}\r\nLet us give !!a{derivation} of $(\\lforall[x][!A(x)] \\land\r\n\\lforall[y][!B(y)]) \\lif \\lforall[x][(!A(x) \\land !B(x))]$.\r\n\r\nFirst, note that\r\n\\begin{align*}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][!A(x)]\\\\\r\n  \\intertext{is an instance of \\olref[prp]{ax:land1}, and}\r\n  \\lforall[x][!A(x)] & \\lif !A(a) \\\\\r\n  \\intertext{of \\olref[qua]{ax:q1}. So, by \\olref[pro]{prop:chain}, we know that}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !A(a) \\\\\r\n  \\intertext{is !!{derivable}. Likewise, since}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[y][!B(y)] \\qquad\\text{and}\\\\\r\n    \\lforall[y][!B(y)] & \\lif !B(a)\\\\\r\n    \\intertext{are instances of \\olref[prp]{ax:land2} and \\olref[qua]{ax:q1}, respectively,}\r\n    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !B(a)\\\\\r\n    \\intertext{is derivable by \\olref[pro]{prop:chain}. Using an appropriate instance of \\olref[prp]{ax:land3} and two applications of~\\MP, we see that}\r\n    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif (!A(a) \\land !B(a))\\\\\r\n    \\intertext{is derivable. We can now apply \\QR{} to obtain}\r\n(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][(!A(x) \\land !B(x))].\r\n\\end{align*}\r\n\\end{ex}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "lforall",
+                  "land"
+                ]
+              },
+              "literal": "Let us give !!a{derivation} of $(\\lforall[x][!A(x)] \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "lforall",
+                  "lif",
+                  "land"
+                ]
+              },
+              "literal": "\\lforall[y][!B(y)]) \\lif \\lforall[x][(!A(x) \\land !B(x))]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][!A(x)]\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "intertext",
+                  "olref"
+                ]
+              },
+              "literal": "  \\intertext{is an instance of \\olref[prp]{ax:land1}, and}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "lforall",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "  \\lforall[x][!A(x)] & \\lif !A(a) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "intertext",
+                  "olref"
+                ]
+              },
+              "literal": "  \\intertext{of \\olref[qua]{ax:q1}. So, by \\olref[pro]{prop:chain}, we know that}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !A(a) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "  \\intertext{is !!{derivable}. Likewise, since}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif",
+                  "qquad",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[y][!B(y)] \\qquad\\text{and}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "lforall",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    \\lforall[y][!B(y)] & \\lif !B(a)\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "intertext",
+                  "olref"
+                ]
+              },
+              "literal": "    \\intertext{are instances of \\olref[prp]{ax:land2} and \\olref[qua]{ax:q1}, respectively,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !B(a)\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "intertext",
+                  "olref",
+                  "MP"
+                ]
+              },
+              "literal": "    \\intertext{is derivable by \\olref[pro]{prop:chain}. Using an appropriate instance of \\olref[prp]{ax:land3} and two applications of~\\MP, we see that}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif",
+                  "\\"
+                ]
+              },
+              "literal": "    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif (!A(a) \\land !B(a))\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "intertext",
+                  "QR"
+                ]
+              },
+              "literal": "    \\intertext{is derivable. We can now apply \\QR{} to obtain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "lforall",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][(!A(x) \\land !B(x))]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0117.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0117.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": "14-15",
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lforall[x][!A(x)] \\land\r\n\\lforall[y][!B(y)]) \\lif \\lforall[x][(!A(x) \\land !B(x))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0117.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "18-33",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][!A(x)]\\\\\r\n  \\intertext{is an instance of \\olref[prp]{ax:land1}, and}\r\n  \\lforall[x][!A(x)] & \\lif !A(a) \\\\\r\n  \\intertext{of \\olref[qua]{ax:q1}. So, by \\olref[pro]{prop:chain}, we know that}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !A(a) \\\\\r\n  \\intertext{is !!{derivable}. Likewise, since}\r\n  (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[y][!B(y)] \\qquad\\text{and}\\\\\r\n    \\lforall[y][!B(y)] & \\lif !B(a)\\\\\r\n    \\intertext{are instances of \\olref[prp]{ax:land2} and \\olref[qua]{ax:q1}, respectively,}\r\n    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif !B(a)\\\\\r\n    \\intertext{is derivable by \\olref[pro]{prop:chain}. Using an appropriate instance of \\olref[prp]{ax:land3} and two applications of~\\MP, we see that}\r\n    (\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif (!A(a) \\land !B(a))\\\\\r\n    \\intertext{is derivable. We can now apply \\QR{} to obtain}\r\n(\\lforall[x][!A(x)] \\land \\lforall[y][!B(y)]) & \\lif \\lforall[x][(!A(x) \\land !B(x))].\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 2 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-36",
+    "formula_replay": "2 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "25 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "1 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:1|document:1|ex:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 7,
+      "citation_count": 0,
+      "math_segment_count": 2,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "ex",
+          "literal": "\\begin{ex}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 18,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 33,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 34,
+          "event": "end",
+          "name": "ex",
+          "literal": "\\end{ex}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 36,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 20,
+          "literal": "\\olref[prp]{ax:land1}",
+          "line_literal": "  \\intertext{is an instance of \\olref[prp]{ax:land1}, and}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 22,
+          "literal": "\\olref[qua]{ax:q1}",
+          "line_literal": "  \\intertext{of \\olref[qua]{ax:q1}. So, by \\olref[pro]{prop:chain}, we know that}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 22,
+          "literal": "\\olref[pro]{prop:chain}",
+          "line_literal": "  \\intertext{of \\olref[qua]{ax:q1}. So, by \\olref[pro]{prop:chain}, we know that}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 27,
+          "literal": "\\olref[prp]{ax:land2}",
+          "line_literal": "    \\intertext{are instances of \\olref[prp]{ax:land2} and \\olref[qua]{ax:q1}, respectively,}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 27,
+          "literal": "\\olref[qua]{ax:q1}",
+          "line_literal": "    \\intertext{are instances of \\olref[prp]{ax:land2} and \\olref[qua]{ax:q1}, respectively,}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 29,
+          "literal": "\\olref[pro]{prop:chain}",
+          "line_literal": "    \\intertext{is derivable by \\olref[pro]{prop:chain}. Using an appropriate instance of \\olref[prp]{ax:land3} and two applications of~\\MP, we see that}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 29,
+          "literal": "\\olref[prp]{ax:land3}",
+          "line_literal": "    \\intertext{is derivable by \\olref[pro]{prop:chain}. Using an appropriate instance of \\olref[prp]{ax:land3} and two applications of~\\MP, we see that}"
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic ",
+          "line_literal": "% Part: first-order-logic "
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: axiomatic-deduction ",
+          "line_literal": "% Chapter: axiomatic-deduction "
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: proving-things-quant",
+          "line_literal": "% Section: proving-things-quant"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 25,
+      "ordered_math_segment_count": 2
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0117-P01",
+      "claim": "The quantified-conjunction target is derived by cited axiom instances, chain composition, MP, and QR.",
+      "status": "proved_by_composition",
+      "source_lines": "13-34",
+      "disposition": "Preserve the source disposition 'proved_by_composition' exactly; do not upgrade exercises, deferred cases, abbreviations, partial proofs, or source-defective steps."
+    }
+  ],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0117-M01",
+      "source_lines": "13-36",
+      "subject": "Quantified conjunction derivation",
+      "status": "verified_line_by_line",
+      "method": "Trace projections, quantifier instantiation, implication composition, conjunction construction, MP steps, and final QR freshness.",
+      "result": "The displayed sequence derives the universally quantified conjunction under the stated fresh-constant condition."
+    }
+  ],
+  "source_defects": []
+}

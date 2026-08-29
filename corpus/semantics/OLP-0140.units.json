@@ -1,0 +1,1206 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0140",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0140"
+    },
+    "source_path": "content/first-order-logic/introduction/first-order-logic.tex",
+    "source_sha256": "32887943e2083de8ae7402ced896b1e5c85beee1c52df199a5dce311cdc91627",
+    "source_bytes": 4773,
+    "manifest_source_lines": 89,
+    "numbered_source_span": "1-88; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+    "turkish_sha256": "5d910491fcbafb9620d94f19d2552281a66d4337c24f717d49bdd4219396a8fb",
+    "turkish_bytes": 4996,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0140-U01",
+      "source_locator": "content/first-order-logic/introduction/first-order-logic.tex:1-12",
+      "discourse_role": "first-order-logic section identity",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FIRST_ORDER_LOGIC"
+      ],
+      "semantic_core": "The section introduces first-order logic and its role in the chapter.",
+      "segments": [
+        {
+          "segment_id": "OLP0140-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0140.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: introduction\r\n% Section: first-order-logic\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{int}{fol}\r\n\r\n\\olsection{First-Order Logic}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{int}{fol}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{First-Order Logic}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0140-U02",
+      "source_locator": "content/first-order-logic/introduction/first-order-logic.tex:13-31",
+      "discourse_role": "formal language and motivating questions",
+      "concepts": [
+        "FORMAL.LANGUAGE",
+        "TERM",
+        "FORMULA",
+        "SENTENCE",
+        "ENTAILMENT",
+        "VALIDITY",
+        "EQUIVALENCE"
+      ],
+      "semantic_core": "The text assumes prior familiarity with first-order logic and points an unprepared reader to an elementary review. First-order logic is a formal language whose vocabulary forms permitted terms, formulas, and sentences. The motivating semantic questions ask whether one sentence follows from another, whether it is logically true, false, or contingent, and whether two sentences are equivalent.",
+      "segments": [
+        {
+          "segment_id": "OLP0140-U02-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0140.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-31",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "You are probably familiar with first-order logic from your first\r\nintroduction to formal logic.\\footnote{In fact, we more or less assume\r\nyou are!{} If you're not, you could review a more elementary textbook,\r\nsuch as \\emph{forall x} \\citep{Magnus2021}.} You may know it as\r\n``quantificational logic'' or ``predicate logic.''  First-order\r\nlogic, first of all, is a formal language.  That means, it has a\r\ncertain vocabulary, and its expressions are strings from this\r\nvocabulary.  But not every string is permitted.  There are different\r\nkinds of permitted expressions: terms, !!{formula}s, and\r\n!!{sentence}s.  We are mainly interested in !!{sentence}s of\r\nfirst-order logic: they provide us with a formal analogue of sentences\r\nof English, and about them we can ask the questions a logician\r\ntypically is interested in. For instance: \r\n\\begin{itemize}\r\n    \\item Does $!B$ follow from~$!A$ logically?\r\n    \\item Is $!A$ logically true, logically false, or\r\ncontingent?\r\n    \\item Are $!A$ and $!B$ equivalent?\r\n\\end{itemize}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "footnote"
+                ]
+              },
+              "literal": "introduction to formal logic.\\footnote{In fact, we more or less assume"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "emph",
+                  "citep"
+                ]
+              },
+              "literal": "such as \\emph{forall x} \\citep{Magnus2021}.} You may know it as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{itemize}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item Does $!B$ follow from~$!A$ logically?"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item Is $!A$ logically true, logically false, or"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item Are $!A$ and $!B$ equivalent?"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{itemize}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0140-U03",
+      "source_locator": "content/first-order-logic/introduction/first-order-logic.tex:32-58",
+      "discourse_role": "structures, satisfaction, and entailment example",
+      "concepts": [
+        "SEMANTICS.STRUCTURE",
+        "SEMANTICS.SATISFACTION",
+        "META.ENTAILMENT",
+        "UNIVERSAL.QUANTIFIER",
+        "EXISTENTIAL.QUANTIFIER",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Semantics makes cases precise as structures and truth-in-a-case precise as satisfaction. These definitions support validity and entailment; the example says ∀x(A(x)→B(x)) together with ∃xA(x) entails ∃xB(x), mirroring the valid ants/insects argument. The frozen displayed formula has misplaced quantifier delimiters recorded separately.",
+      "segments": [
+        {
+          "segment_id": "OLP0140-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0140.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "32-58",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\nThese questions are primarily questions about the ``meaning'' of\r\n!!{sentence}s of first-order logic.  For instance, a philosopher would\r\nanalyze the question of whether $!B$ follows logically from~$!A$ as\r\nasking: is there a case where $!A$ is true but~$!B$ is false ($!B$\r\ndoesn't follow from~$!A$), or does every case that makes $!A$ true\r\nalso make~$!B$ true ($!B$ does follow from~$!A$)?  But we haven't been\r\ntold yet what a ``case'' is---that is the job of \\emph{semantics}.  The\r\nsemantics of first-order logic provides a mathematically precise model\r\nof the philosopher's intuitive idea of ``case,'' and also---and this\r\nis important---of what it is for !!a{sentence}~$!A$ to be \\emph{true\r\nin} a case. We call the mathematically precise model that we will\r\ndevelop !!a{structure}. The relation which makes ``true in'' precise,\r\nis called the relation of \\emph{satisfaction}.  So what we will define\r\nis ``$!A$ is satisfied in~$\\Struct{M}$'' (in symbols: $\\Sat{M}{!A}$)\r\nfor !!{sentence}s~$!A$ and !!{structure}s~$\\Struct{M}$. Once this is\r\ndone, we can also give precise definitions of the other semantical\r\nterms such as ``follows from'' or ``is logically true.'' These\r\ndefinitions will make it possible to settle, again with mathematical\r\nprecision, whether, e.g., $\\lforall[x][(!A(x) \\lif !B(x)),\r\n\\lexists[x][!A(x)] \\Entails \\lexists[x][!B(x)]]$. The answer will, of\r\ncourse, be ``yes.'' If you've already been trained to symbolize\r\nsentences of English in first-order logic, you will recognize this as,\r\ne.g., the symbolizations of, say, ``All ants are insects, there are\r\nants, therefore there are insects.'' That is obviously a valid\r\nargument, and so our mathematical model of ``follows from'' for our\r\nformal language should give the same answer."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "told yet what a ``case'' is---that is the job of \\emph{semantics}.  The"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "is important---of what it is for !!a{sentence}~$!A$ to be \\emph{true"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "is called the relation of \\emph{satisfaction}.  So what we will define"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "Struct",
+                  "Sat"
+                ]
+              },
+              "literal": "is ``$!A$ is satisfied in~$\\Struct{M}$'' (in symbols: $\\Sat{M}{!A}$)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "for !!{sentence}s~$!A$ and !!{structure}s~$\\Struct{M}$. Once this is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "precision, whether, e.g., $\\lforall[x][(!A(x) \\lif !B(x)),"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "lexists",
+                  "Entails"
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Entails \\lexists[x][!B(x)]]$. The answer will, of"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Sat{M}{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "51-52",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(!A(x) \\lif !B(x)),\r\n\\lexists[x][!A(x)] \\Entails \\lexists[x][!B(x)]]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0140-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0140-U04",
+      "source_locator": "content/first-order-logic/introduction/first-order-logic.tex:59-73",
+      "discourse_role": "derivation-system verification example",
+      "concepts": [
+        "PROOF.DERIVATION",
+        "NATURAL.DEDUCTION",
+        "TABLEAUX",
+        "META.ENTAILMENT",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Many derivation formats exist, including natural deduction and truth trees, and they provide syntactic tools for answering logical questions. A derivation with premises ∀x(A→B) and ∃xA and conclusion ∃xB verifies the same entailment; two frozen delimiter errors in this occurrence are separately recorded.",
+      "segments": [
+        {
+          "segment_id": "OLP0140-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0140.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "59-73",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\nAnother topic you probably remember from your first introduction to\r\nformal logic is that there are \\emph{!!{derivation}s}.  If you have\r\ntaken a first formal logic course, your instructor will have made you\r\npractice finding such !!{derivation}s, perhaps even !!a{derivation}\r\nthat shows that the above entailment holds.  There are many different\r\nways to give !!{derivation}s: you may have done something called\r\n``natural deduction'' or ``truth trees,'' but there are many others.\r\nThe purpose of !!{derivation} systems is to provide tools using which the\r\nlogicians' questions above can be answered: e.g., a natural deduction\r\n!!{derivation} in which $\\lforall[x][(!A(x) \\lif !B(x))$ and\r\n$\\lexists[x][!A(x)]$ are premises and $\\lexists[x][!B(x)]]$ is the\r\nconclusion (last line) \\emph{verifies} that $\\lexists[x][!B(x)]$\r\nlogically follows from $\\lforall[x][(!A(x) \\lif !B(x))]$ and\r\n$\\lexists[x][!A(x)]$.  "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "formal logic is that there are \\emph{!!{derivation}s}.  If you have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "!!{derivation} in which $\\lforall[x][(!A(x) \\lif !B(x))$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "$\\lexists[x][!A(x)]$ are premises and $\\lexists[x][!B(x)]]$ is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "emph",
+                  "lexists"
+                ]
+              },
+              "literal": "conclusion (last line) \\emph{verifies} that $\\lexists[x][!B(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "logically follows from $\\lforall[x][(!A(x) \\lif !B(x))]$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "$\\lexists[x][!A(x)]$.  "
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(!A(x) \\lif !B(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B(x)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(!A(x) \\lif !B(x))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0140-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        },
+        {
+          "issue_id": "OLP0140-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0140-U05",
+      "source_locator": "content/first-order-logic/introduction/first-order-logic.tex:74-88",
+      "discourse_role": "metalogical syntax-semantics connection",
+      "concepts": [
+        "META.SOUNDNESS",
+        "META.COMPLETENESS",
+        "METALOGIC",
+        "SYNTAX",
+        "SEMANTICS",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Because formal derivations manipulate symbols without mentioning truth in structures, their connection to entailment requires a metalogical proof: derivability of the example conclusion from its premises must coincide with semantic entailment. Precise syntax and semantics must be developed first; the frozen premise lacks a quantifier-argument bracket, the conclusion has an extra delimiter, and both defects are separately ledgered. The document then closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0140-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0140.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "74-88",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\nBut why is that?  On the face of it, !!{derivation} systems have nothing to do\r\nwith semantics: giving a formal !!{derivation} merely involves arranging symbols\r\nin certain rule-governed ways; they don't mention ``cases'' or ``true\r\nin'' at all.  The connection between !!{derivation} systems and semantics has\r\nto be established by a meta-logical investigation. What's needed is a\r\nmathematical proof, e.g., that a formal !!{derivation} of $\\lexists[x][!B(x)]$\r\nfrom premises $\\lforall[x][(!A(x) \\lif !B(x))]$ and\r\n$\\lexists[x][!A(x)]$ is possible, if, and only if, $\\lforall[x][(!A(x)\r\n\\lif !B(x))$ and $\\lexists[x][!A(x)]$ together\r\nentail~$\\lexists[x][!B(x)]]$.  Before this can be done, however, a\r\nlot of painstaking work has to be carried out to get the definitions\r\nof syntax and semantics correct.\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "mathematical proof, e.g., that a formal !!{derivation} of $\\lexists[x][!B(x)]$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "from premises $\\lforall[x][(!A(x) \\lif !B(x))]$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "lexists",
+                  "lforall"
+                ]
+              },
+              "literal": "$\\lexists[x][!A(x)]$ is possible, if, and only if, $\\lforall[x][(!A(x)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "lif",
+                  "lexists"
+                ]
+              },
+              "literal": "\\lif !B(x))$ and $\\lexists[x][!A(x)]$ together"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "entail~$\\lexists[x][!B(x)]]$.  Before this can be done, however, a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0140.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(!A(x) \\lif !B(x))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "82-83",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][(!A(x)\r\n\\lif !B(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0140.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B(x)]]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0140-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        },
+        {
+          "issue_id": "OLP0140-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-88",
+    "formula_replay": "34 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "30 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1|itemize:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 1,
+      "math_segment_count": 34,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 26,
+          "event": "begin",
+          "name": "itemize",
+          "literal": "\\begin{itemize}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 31,
+          "event": "end",
+          "name": "itemize",
+          "literal": "\\end{itemize}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 88,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 16,
+          "literal": "\\citep{Magnus2021}",
+          "line_literal": "such as \\emph{forall x} \\citep{Magnus2021}.} You may know it as"
+        }
+      ],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: introduction",
+          "line_literal": "% Chapter: introduction"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: first-order-logic",
+          "line_literal": "% Section: first-order-logic"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 30,
+      "ordered_math_segment_count": 34
+    }
+  },
+  "proof_disposition_inventory": [],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0140-M01",
+      "source_lines": "1-88",
+      "subject": "Formal-language motivation, semantic entailment, and syntactic verification",
+      "status": "verified_after_four_ledgered_repairs",
+      "method": "Trace the motivating semantic questions, structures and satisfaction, the ants entailment, its derivational counterpart, and the metalogical equivalence after applying only the four separately ledgered delimiter repairs.",
+      "result": "The intended two-premise entailment and derivability comparison are coherent; the four frozen bracket defects remain isolated and are never silently corrected."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0140-SRC-01",
+      "status": "malformed_entailment_formula_delimiters",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "51-52"
+      },
+      "original": "The displayed entailment leaves the universal quantifier's formula argument open after `!B(x))` and compensates with an extra closing bracket after the existential conclusion.",
+      "rationale": "The source parses the comma, second premise, entailment sign, and conclusion inside the universal macro rather than as a two-premise entailment.",
+      "independent_replay": "Independent delimiter-stack replay of lines 51-52 leaves the universal formula argument open across the comma, second premise, entailment sign, and conclusion, confirming malformed grouping.",
+      "smallest_correction": "Write `\\lforall[x][!A(x) \\lif !B(x)],` on the first line and `\\lexists[x][!A(x)] \\Entails \\lexists[x][!B(x)]` on the second.",
+      "semantic_effect": "Restores the intended two-premise entailment formula.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "51-54",
+        "status": "corrected_not_authoritative",
+        "note": "Turkish displays the universal premise, existential premise, entailment sign, and conclusion with balanced delimiters.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0140-SRC-02",
+      "status": "missing_quantifier_argument_bracket",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "69"
+      },
+      "original": "The derivation premise is written `\\lforall[x][(!A(x) \\lif !B(x))` without the closing `]`.",
+      "rationale": "The universal-quantifier macro's formula argument is unclosed.",
+      "independent_replay": "Independent macro-argument replay of line 69 finds an opening universal formula bracket with no matching close before the math delimiter.",
+      "smallest_correction": "Add `]` before the closing math delimiter.",
+      "semantic_effect": "Formula syntax only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "73",
+        "status": "corrected_not_authoritative",
+        "note": "Turkish writes `\\lforall[x][!A(x)\\lif !B(x)]`.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0140-SRC-03",
+      "status": "extra_quantifier_argument_bracket",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "70"
+      },
+      "original": "The derivation conclusion is written `\\lexists[x][!B(x)]]`.",
+      "rationale": "The existential-quantifier macro has one extra closing bracket.",
+      "independent_replay": "Independent macro-argument replay of line 70 finds two closing brackets for the existential formula argument where exactly one is licensed.",
+      "smallest_correction": "Remove the final extra `]`.",
+      "semantic_effect": "Formula syntax only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "74",
+        "status": "corrected_not_authoritative",
+        "note": "Turkish writes `\\lexists[x][!B(x)]`.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0140-SRC-04",
+      "status": "extra_quantifier_argument_bracket",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "84"
+      },
+      "original": "The metalogical entailment conclusion is written `\\lexists[x][!B(x)]]`.",
+      "rationale": "The existential-quantifier macro has one extra closing bracket.",
+      "independent_replay": "Independent macro-argument replay of line 84 finds two closing brackets for the existential formula argument where exactly one is licensed.",
+      "smallest_correction": "Remove the final extra `]`.",
+      "semantic_effect": "Formula syntax only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "86-87",
+        "status": "corrected_not_authoritative",
+        "note": "Turkish writes the existential conclusion with one balanced formula-argument bracket.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0140-SRC-05",
+      "status": "missing_quantifier_argument_bracket",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/introduction/first-order-logic.tex",
+        "lines": "82-83"
+      },
+      "original": "The metalogical entailment premise is written `\\lforall[x][(!A(x) \\lif !B(x))` without the closing formula-argument bracket.",
+      "rationale": "The universal-quantifier macro's formula argument remains open before the conjunction with the existential premise.",
+      "independent_replay": "Delimiter-stack replay of the frozen English occurrence leaves the universal formula-argument bracket unmatched before the math delimiter.",
+      "smallest_correction": "Add `]` after the conditional's closing parenthesis and before the closing math delimiter.",
+      "semantic_effect": "Restores the intended universal premise in the metalogical entailment statement.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/introduction/first-order-logic.tex",
+        "status": "not_required_for_detection",
+        "note": "The defect is established by direct delimiter replay of the frozen English occurrence.",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    }
+  ]
+}

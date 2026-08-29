@@ -1,0 +1,39 @@
+OLP-0256
+
+1. Turing maşina-ları bölim-i-ni aç.
+
+2. Durum-lar-nı, elifba-nı, başlangıç durum-ı-n ve talimat toplam-ı-n bir tek matematika qurulış içinde birleştir.
+
+3. Turing maşina-sı-nı sonlu durum ve sonlu elifba toplam-lı, son ve boş simvol-lı, başlangıç durum-lı hem durum, simvol ve hereket qaytar-gan sonlu qısmi ötüş funksiya-lı kortej dep anıqla.
+
+4. Bir-yönlü şerit üstinde sol-son belgisi-ni qullan; onun üstinen yaz-ıw-ğa izin ber, amma maşina qurul-ıw-ları alın-gan davranış-nı idarä et-sin.
+
+5. Çift-lik maşina-sı üçün resmi kortej-ni ve onun üç ötüş-i-ni ber.
+
+6. Resmi maşina anıqlama-sı dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$M$⁩
+⁦$\langle Q, \Sigma, q_0,
+\delta\rangle$⁩
+⁦$Q$⁩
+⁦$\Sigma$⁩
+⁦$\TMendtape$⁩
+⁦$\TMblank$⁩
+⁦$q_0 \in Q$⁩
+⁦$\delta\colon Q \times \Sigma
+  \pto Q \times \Sigma \times \{\TMleft, \TMright, \TMstay\}$⁩
+⁦$\delta$⁩
+⁦$M$⁩
+⁦$\TMendtape$⁩
+⁦$\delta(q,\TMendtape) = \tuple{q', \TMendtape, x}$⁩
+⁦$\delta(q,\TMendtape)$⁩
+⁦$\TMendtape$⁩
+⁦$\tuple{Q, \Sigma, q_0, \delta}$⁩
+⁦\begin{align*}
+Q & = \{ q_0, q_1 \} \\
+\Sigma & = \{ \TMendtape, \TMblank, \TMstroke \}, \\
+\delta(q_0, \TMstroke) & = \tuple{q_1, \TMstroke, \TMright},\\
+\delta(q_1, \TMstroke) & = \tuple{q_0, \TMstroke, \TMright},\\
+\delta(q_1, \TMblank)  & = \tuple{q_1, \TMblank, \TMright}.
+\end{align*}⁩

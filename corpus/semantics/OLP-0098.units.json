@@ -1,0 +1,694 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0098",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/tableaux/tableaux.tex",
+    "source_sha256": "eaf9e7719e1e71efb2b82fa80bae67063790e30ef901686a065a23536e253098",
+    "source_bytes": 980,
+    "manifest_source_lines": 55,
+    "numbered_source_span": "1-54; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/tableaux/tableaux.tex",
+    "turkish_sha256": "7b5a2dace53daaa487e364a87496b2d3db17dbe291506a841ec3df55af3a037f",
+    "turkish_bytes": 996,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0098-U01",
+      "source_locator": "content/first-order-logic/tableaux/tableaux.tex:1-10",
+      "discourse_role": "chapter identity and FOL/PL heading branch",
+      "concepts": [
+        "DOCUMENT.CHAPTER",
+        "TAG.FOL",
+        "TAG.PL",
+        "PROOF.TABLEAU",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "The chapter driver selects the FOL or propositional-logic Tableaux chapter identity.",
+      "segments": [
+        {
+          "segment_id": "OLP0098-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0098.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: tableaux\r\n\r\n\\documentclass[../../../include/open-logic-chapter]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\iftag{FOL}\r\n      {\\olchapter{fol}{tab}{Tableaux}}\r\n      {\\olchapter{pl}{tab}{Tableaux}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 4,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-chapter]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 6,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 8,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{fol}{tab}{Tableaux}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{pl}{tab}{Tableaux}}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0098.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "8-10",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}\r\n      {\\olchapter{fol}{tab}{Tableaux}}\r\n      {\\olchapter{pl}{tab}{Tableaux}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "9",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "10",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0098-U02",
+      "source_locator": "content/first-order-logic/tableaux/tableaux.tex:11-17",
+      "discourse_role": "editorial scope and proof-system tag",
+      "concepts": [
+        "PROOF.SIGNED_ANALYTIC_TABLEAU",
+        "TAG.PRF_TAB",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "The chapter presents a signed analytic tableau system and uses prfTab to control tableau proof-system material. The frozen English mistakenly calls that material natural deduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0098-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0098.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-17",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{editorial}\r\nThis chapter presents a signed analytic tableaux system.\r\n  \r\nTo include or exclude material relevant to natural deduction as a\r\nproof system, use the ``prfTab'' tag.\r\n\\end{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{editorial}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0098-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0098-U03",
+      "source_locator": "content/first-order-logic/tableaux/tableaux.tex:18-50",
+      "discourse_role": "ordered import graph with FOL-only branches",
+      "concepts": [
+        "DOCUMENT.IMPORT_GRAPH",
+        "TAG.FOL",
+        "TAG.PL",
+        "LOGIC.IDENTITY",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "The driver imports rules, propositional rules, derivations, examples, proof-theoretic notions, consistency, propositional provability, and soundness in fixed order; quantifier examples and provability are FOL-only, as are identity and identity soundness.",
+      "segments": [
+        {
+          "segment_id": "OLP0098-U03-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0098.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "18-50",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\olimport{rules-and-proofs}\r\n\r\n\\olimport{propositional-rules}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{quantifier-rules}\r\n}{}\r\n\r\n\\olimport{derivations}\r\n\r\n\\olimport{proving-things}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{proving-things-quant}\r\n}{}\r\n\r\n\\olimport{proof-theoretic-notions}\r\n\r\n\\olimport{provability-consistency}\r\n\r\n\\olimport{provability-propositional}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{provability-quantifiers}\r\n}{}\r\n\r\n\\olimport{soundness}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n  \\olimport{soundness-identity}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{rules-and-proofs}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{propositional-rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{quantifier-rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{derivations}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{proving-things}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{proving-things-quant}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{proof-theoretic-notions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{provability-consistency}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{provability-propositional}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{provability-quantifiers}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{soundness}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{identity}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{soundness-identity}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0098.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "23-25",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{quantifier-rules}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0098.003",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "31-33",
+                "ordinal": 3,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{proving-things-quant}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0098.004",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "41-43",
+                "ordinal": 4,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{provability-quantifiers}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0098.005",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "47-50",
+                "ordinal": 5,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n  \\olimport{soundness-identity}\r\n}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.002",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "23-24",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.003",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "31-32",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.004",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "41-42",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0098.005",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "47-49",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0098-U04",
+      "source_locator": "content/first-order-logic/tableaux/tableaux.tex:51-54",
+      "discourse_role": "chapter hook and termination",
+      "concepts": [
+        "DOCUMENT.CHAPTER_HOOK",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Run the end-of-chapter hook and close the chapter document.",
+      "segments": [
+        {
+          "segment_id": "OLP0098-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0098.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-54",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\OLEndChapterHook\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "OLEndChapterHook"
+                ]
+              },
+              "literal": "\\OLEndChapterHook"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0098.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and tableau structures remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-54",
+    "formula_replay": "0 ordered delimited source math segments retained one-for-one with exact bytes; formula-bearing tableau lines are retained in the structural stream",
+    "structure_replay": "26 ordered structural lines retain environments, tableau branch/bracket syntax, proof commands, tags, imports, labels, references, citations, and document boundaries; exact active branches=5",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0098-SRC-01",
+      "status": "editorial_names_wrong_proof_system",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/tableaux/tableaux.tex",
+        "lines": "12-17"
+      },
+      "original": "material relevant to natural deduction as a proof system",
+      "rationale": "This is the Tableaux chapter, the preceding sentence names a signed analytic tableaux system, and the controlling tag is prfTab.",
+      "independent_replay": "The import graph consists entirely of tableaux sections. Turkish lines 12-16 independently names tableau trees as the proof system.",
+      "smallest_correction": "replace 'natural deduction' with 'tableaux'",
+      "semantic_effect": "The editorial compilation instruction otherwise assigns the tableau tag to the wrong proof-system name.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/tableaux/tableaux.tex",
+        "lines": "12-16",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,1217 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0223",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/non-pr-functions.tex",
+    "source_sha256": "78d19b1607382b6e44c4c225c853b34634e4342b5998e3857be2360cb5f6d8d2",
+    "source_bytes": 4482,
+    "manifest_source_lines": 99,
+    "numbered_source_span": "1-98; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/non-pr-functions.tex",
+    "turkish_sha256": "bfae31ecfa657b774fa2042bd467093012d94412f9b0e828566afa922355c0cd",
+    "turkish_bytes": 4620,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0223-U01",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "COMPUTABILITY",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Open computable functions beyond the primitive-recursive class.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n% Section: non-pr-functions\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{rec}{npr}\r\n\\olsection{Non-Primitive Recursive Functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{rec}{npr}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Non-Primitive Recursive Functions}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U02",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:11-28",
+      "discourse_role": "effective diagonalization over primitive-recursive functions",
+      "concepts": [
+        "PROOF.DIAGONALIZATION",
+        "FUNCTION.UNIVERSAL_EVALUATOR",
+        "COMPUTABILITY.NON_PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Effectively enumerate unary primitive-recursive functions, form the computable universal evaluator g, and diagonalize with h(x)=g(x,x)+1; h differs from every enumerated function, so h is computable but not primitive recursive, and g cannot be primitive recursive either.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-28",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe primitive recursive functions do not exhaust the intuitively\r\ncomputable functions. It should be intuitively clear that we can make\r\na list of all the unary primitive recursive functions,\r\n$f_0$, $f_1$, $f_2$,~\\dots such that we can effectively compute the value of\r\n$f_x$ on input $y$; in other words, the function $g(x,y)$, defined by\r\n\\[\r\ng(x,y) = f_x(y)\r\n\\]\r\nis computable. But then so is the function\r\n\\begin{eqnarray*}\r\nh(x) & = & g(x,x) + 1 \\\\\r\n& = & f_x(x) +1.\r\n\\end{eqnarray*}\r\nFor each primitive recursive function $f_i$, the value of $h$ and\r\n$f_i$ differ at $i$. So $h$ is computable, but not primitive\r\nrecursive; and one can say the same about $g$. This is an\r\n``effective'' version of Cantor's diagonalization argument."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "$f_0$, $f_1$, $f_2$,~\\dots such that we can effectively compute the value of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "\\"
+                ]
+              },
+              "literal": "h(x) & = & g(x,x) + 1 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$f_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$f_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$f_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$f_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "17-19",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\ng(x,y) = f_x(y)\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$f_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$f_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U03",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:29-43",
+      "discourse_role": "Ackermann-style fast-growing hierarchy",
+      "concepts": [
+        "FUNCTION.ACKERMANN_PETER",
+        "FUNCTION.ITERATION",
+        "GROWTH.DOMINATION"
+      ],
+      "semantic_core": "Iterate a recursively defined hierarchy of primitive-recursive functions and identify its diagonal as an Ackermann–Péter function that dominates every primitive-recursive function.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "29-43",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOne can provide more explicit examples of computable functions that\r\nare not primitive recursive. For example, let the notation $g^n(x)$\r\ndenote $g(g(\\dots g(x)))$, with $n$ $g$'s in all; and define a\r\nsequence $g_0,g_1,\\dots$ of functions by\r\n\\begin{eqnarray*}\r\ng_0(x) & = & x+1 \\\\\r\ng_{n + 1}(x) & = & g_n^x(x)\r\n\\end{eqnarray*}\r\nYou can confirm that each function $g_n$ is primitive recursive. Each\r\nsuccessive function grows much faster than the one before; $g_1(x)$ is\r\nequal to $2x$, $g_2(x)$ is equal to $2^x \\cdot x$, and $g_3(x)$ grows\r\nroughly like an exponential stack of $x$ $2$'s. The Ackermann--P\\'eter\r\nfunction is essentially the function $G(x) = g_x(x)$, and one can show\r\nthat this grows faster than any primitive recursive function."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "denote $g(g(\\dots g(x)))$, with $n$ $g$'s in all; and define a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "sequence $g_0,g_1,\\dots$ of functions by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "\\"
+                ]
+              },
+              "literal": "g_0(x) & = & x+1 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "equal to $2x$, $g_2(x)$ is equal to $2^x \\cdot x$, and $g_3(x)$ grows"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "'"
+                ]
+              },
+              "literal": "roughly like an exponential stack of $x$ $2$'s. The Ackermann--P\\'eter"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$g^n(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$g(g(\\dots g(x)))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$g_0,g_1,\\dots$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$g_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$g_1(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$2x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$g_2(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$2^x \\cdot x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$g_3(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$G(x) = g_x(x)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U04",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:44-65",
+      "discourse_role": "coding notations and explicit enumeration",
+      "concepts": [
+        "SYNTAX.GODEL_CODE",
+        "FUNCTION.ENUMERATION",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Assign sequence codes recursively to zero, successor, projection, composition, and recursion notations; send invalid codes to the zero function to enumerate all unary primitive-recursive functions. The frozen upshot sentence reverses the coding relation by saying every code is assigned a natural number rather than every notation.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "44-65",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nLet us return to the issue of enumerating the primitive recursive\r\nfunctions. Remember that we have assigned symbolic notations to each\r\nprimitive recursive function; so it suffices to enumerate\r\nnotations. We can assign a natural number $\\#(F)$ to each notation $F$,\r\nrecursively, as follows:\r\n\\begin{eqnarray*}\r\n\\#(0) & = & \\langle 0 \\rangle \\\\\r\n\\#(S) & = & \\langle 1 \\rangle \\\\\r\n\\#(\\Proj{n}{i}) & = & \\langle 2, n, i \\rangle \\\\\r\n\\#(\\fn{Comp}_{k,l}[H,G_0,\\dots,G_{k-1}]) & = & \\langle\r\n3,k,l,\\#(H),\\#(G_0),\\dots,\\#(G_{k-1}) \\rangle \\\\\r\n\\#(\\fn{Rec}_l[G,H]) & = & \\langle 4, l, \\#(G), \\#(H) \\rangle\r\n\\end{eqnarray*}\r\nHere we are using the fact that every sequence of numbers can be viewed\r\nas a natural number, using the codes from the last section. The upshot\r\nis that every code is assigned a natural number. Of course, some\r\nsequences (and hence some numbers) do not correspond to notations; but\r\nwe can let $f_i$ be the unary primitive recursive function with\r\nnotation coded as $i$, if $i$ codes such a notation; and the constant\r\n$0$ function otherwise. The net result is that we have an explicit way of\r\nenumerating the unary primitive recursive functions."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "#"
+                ]
+              },
+              "literal": "notations. We can assign a natural number $\\#(F)$ to each notation $F$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "#",
+                  "langle",
+                  "rangle",
+                  "\\"
+                ]
+              },
+              "literal": "\\#(0) & = & \\langle 0 \\rangle \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "#",
+                  "langle",
+                  "rangle",
+                  "\\"
+                ]
+              },
+              "literal": "\\#(S) & = & \\langle 1 \\rangle \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "#",
+                  "Proj",
+                  "langle",
+                  "rangle",
+                  "\\"
+                ]
+              },
+              "literal": "\\#(\\Proj{n}{i}) & = & \\langle 2, n, i \\rangle \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "#",
+                  "fn",
+                  "dots",
+                  "langle"
+                ]
+              },
+              "literal": "\\#(\\fn{Comp}_{k,l}[H,G_0,\\dots,G_{k-1}]) & = & \\langle"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "#",
+                  "dots",
+                  "rangle",
+                  "\\"
+                ]
+              },
+              "literal": "3,k,l,\\#(H),\\#(G_0),\\dots,\\#(G_{k-1}) \\rangle \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "#",
+                  "fn",
+                  "langle",
+                  "rangle"
+                ]
+              },
+              "literal": "\\#(\\fn{Rec}_l[G,H]) & = & \\langle 4, l, \\#(G), \\#(H) \\rangle"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{eqnarray*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$\\#(F)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$F$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$f_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0223-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0223-U05",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:66-73",
+      "discourse_role": "unavoidable repetitions",
+      "concepts": [
+        "FUNCTION.NOTATION",
+        "ENUMERATION.REPETITION",
+        "DECIDABILITY.NEGATIVE"
+      ],
+      "semantic_core": "Explain that multiple notations give repeated functions and foreshadow the undecidability of recognizing the constant-zero function.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "66-73",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n(In fact, some functions, like the constant zero function, will appear\r\nmore than once on the list. This is not just an artifact of our\r\ncoding, but also a result of the fact that the constant zero function has\r\nmore than one notation. We will later see that one can not computably\r\navoid these repetitions; for example, there is no computable function\r\nthat decides whether or not a given notation represents the constant\r\nzero function.)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U06",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:74-80",
+      "discourse_role": "intuitive evaluation procedure",
+      "concepts": [
+        "FUNCTION.UNIVERSAL_EVALUATOR",
+        "ALGORITHM.INTERPRETER",
+        "COMPUTABILITY"
+      ],
+      "semantic_core": "Compute the universal evaluator by unpacking a code, recognizing unary function notation, and evaluating it on the supplied input.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "74-80",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWe can now take the function $g(x,y)$ to be given by $f_x(y)$, where\r\n$f_x$ refers to the enumeration we have just described. How do we know\r\nthat $g(x,y)$ is computable? Intuitively, this is clear: to compute\r\n$g(x,y)$, first ``unpack'' $x$, and see if it is a notation for a unary\r\nfunction. If it is, compute the value of that function on input~$y$.\r\n"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$f_x(y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$f_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U07",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:81-96",
+      "discourse_role": "Turing-machine tagged digression",
+      "concepts": [
+        "TAG.TURING_MACHINE",
+        "THESIS.CHURCH_TURING",
+        "COMPUTATION.SIMULATION"
+      ],
+      "semantic_core": "Under the Turing-machine tag, contrast an appeal to the Church–Turing thesis with an explicit machine or recursive-function simulation.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "81-96",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{tagblock}{TMs}\r\n\\begin{digress}\r\nYou may already be convinced that (with some work!) one can write a\r\nprogram (say, in Java or C++) that does this; and now we can appeal to\r\nthe Church--Turing thesis, which says that anything that, intuitively,\r\nis computable can be computed by a Turing machine.\r\n\r\nOf course, a more direct way to show that $g(x,y)$ is computable is to\r\ndescribe a Turing machine that computes it, explicitly. This would,\r\nin particular, avoid the Church--Turing thesis and appeals to\r\nintuition. Soon we will have built up enough machinery to show\r\nthat $g(x,y)$ is computable, appealing to a model of computation that\r\ncan be \\emph{simulated} on a Turing machine: namely, the recursive\r\nfunctions.\r\n\\end{digress}\r\n\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tagblock}{TMs}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{digress}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "can be \\emph{simulated} on a Turing machine: namely, the recursive"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{digress}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0223.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x,y)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0223-U08",
+      "source_locator": "content/computability/recursive-functions/non-pr-functions.tex:97-98",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the non-primitive-recursive-functions document.",
+      "segments": [
+        {
+          "segment_id": "OLP0223-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0223.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "97-98",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0223.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-98",
+    "formula_replay": "42 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "32 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0223-SRC-01",
+      "status": "code_notation_type_confusion",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/non-pr-functions.tex",
+        "lines": "58-64"
+      },
+      "original": "The upshot\nis that every code is assigned a natural number.",
+      "rationale": "The construction assigns a natural-number code to every function notation; a code is already a natural number.",
+      "independent_replay": "Turkish corresponding lines retain the same code-oriented wording.",
+      "smallest_correction": "replace every code with every notation",
+      "semantic_effect": "The intended enumeration is recoverable, but the sentence reverses the coding relation.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/non-pr-functions.tex",
+        "lines": "58-64",
+        "status": "same_wording_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,3500 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0316",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/incompleteness-provability/rosser-thm.tex",
+    "source_sha256": "41f6fcc111f4df5f50827d2c5e46ffda33b3477a165915bd5b3c8122f0445dad",
+    "source_bytes": 6840,
+    "manifest_source_lines": 137,
+    "numbered_source_span": "1-136; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/incompleteness-provability/rosser-thm.tex",
+    "turkish_sha256": "0b5098213b01e5131ab5dbf0bf8c10e43bae2283ba9824e3684edd3bd80d0a1b",
+    "turkish_bytes": 7411,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent non-authoritative contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0316-U01",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.ROSSER"
+      ],
+      "semantic_core": "Open Rosser's theorem section.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: incompleteness-provability\r\n% Section: rosser-thm\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{inp}{ros}\r\n\r\n\\olsection{Rosser's Theorem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olfileid{inc}{inp}{ros}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olsection{Rosser's Theorem}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U02",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:12-23",
+      "discourse_role": "Rosser motivation and theorem statement",
+      "proof_disposition": "theorem_statement",
+      "concepts": [
+        "THEOREM.ROSSER",
+        "THEORY.CONSISTENCY",
+        "THEORY.INCOMPLETENESS",
+        "ROSSER.PROVABILITY"
+      ],
+      "semantic_core": "Replace omega-consistency by consistency using a modified derivability predicate, and state that every consistent axiomatizable extension of Q is incomplete.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-23",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nCan we modify G\\\"odel's proof to get a stronger result, replacing\r\n``$\\omega$-consistent'' with simply ``consistent''? The answer is\r\n``yes,'' using a trick discovered by Rosser.  Rosser's trick is to use\r\na ``modified'' !!{derivability} predicate $\\ORProv_T(y)$ instead of\r\n$\\OProv[\\Th{T}](y)$.\r\n\r\n\\begin{thm}\r\n\\ollabel{thm:rosser}\r\nLet $\\Th{T}$ be any consistent, !!{axiomatizable} theory\r\nextending $\\Th{Q}$. Then $\\Th{T}$ is not complete.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Can we modify G\\\"odel's proof to get a stronger result, replacing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "``$\\omega$-consistent'' with simply ``consistent''? The answer is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "ORProv"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "a ``modified'' !!{derivability} predicate $\\ORProv_T(y)$ instead of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "OProv",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{thm:rosser}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Let $\\Th{T}$ be any consistent, !!{axiomatizable} theory"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "extending $\\Th{Q}$. Then $\\Th{T}$ is not complete."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv_T(y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 17,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 21,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 22,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 22,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U03",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:24-41",
+      "discourse_role": "proof, refutation, and Rosser predicate definitions",
+      "proof_disposition": "proof_definition",
+      "concepts": [
+        "PROOF.PREDICATE",
+        "REFUTATION.PREDICATE",
+        "ROSSER.PROVABILITY",
+        "BOUNDED.QUANTIFICATION"
+      ],
+      "semantic_core": "Represent proof and refutation code relations, then define Rosser provability as having a proof with no smaller refutation code.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "24-41",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nRecall that $\\OProv[\\Th{T}](y)$ is defined as $\\lexists[x][\\OPrf[\\Th{T}](x,\r\n  y)]$, where $\\OPrf[\\Th{T}](x, y)$ represents the decidable relation which\r\nholds iff $x$ is the G\\\"odel number of !!a{derivation} of the\r\n!!{sentence} with G\\\"odel number~$y$. The relation that holds between\r\n$x$ and~$y$ if $x$~is the G\\\"odel number of a \\emph{refutation} of the\r\nsentence with G\\\"odel number~$y$ is also decidable. Let $\\fn{not}(x)$\r\nbe the primitive recursive function which does the following: if $x$\r\nis the code of a formula $!A$, $\\fn{not}(x)$ is a code of $\\lnot\r\n!A$. Then $\\Refut[\\Th{T}](x, y)$ holds iff $\\Prf[\\Th{T}](x, \\fn{not}(y))$.  Let\r\n$\\ORefut[\\Th{T}](x, y)$ represent it.  Then, if $\\Th{T} \\Proves \\lnot !A$\r\nand $\\delta$ is a corresponding !!{derivation}, $\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\gn{\\delta}, \\gn{!A})$.  We define $\\ORProv[\\Th{T}](y)$ as\r\n\\[\r\n\\lexists[x][(\\OPrf[\\Th{T}](x,y) \\land \\lforall[z][(z < x \\lif \\lnot\r\n  \\ORefut[\\Th{T}](z,y))])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "OProv",
+                  "Th",
+                  "lexists",
+                  "OPrf"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Recall that $\\OProv[\\Th{T}](y)$ is defined as $\\lexists[x][\\OPrf[\\Th{T}](x,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "OPrf",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  y)]$, where $\\OPrf[\\Th{T}](x, y)$ represents the decidable relation which"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "holds iff $x$ is the G\\\"odel number of !!a{derivation} of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!{sentence} with G\\\"odel number~$y$. The relation that holds between"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "\"",
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$x$ and~$y$ if $x$~is the G\\\"odel number of a \\emph{refutation} of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "\"",
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "sentence with G\\\"odel number~$y$ is also decidable. Let $\\fn{not}(x)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "fn",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "is the code of a formula $!A$, $\\fn{not}(x)$ is a code of $\\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "Refut",
+                  "Th",
+                  "Prf",
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!A$. Then $\\Refut[\\Th{T}](x, y)$ holds iff $\\Prf[\\Th{T}](x, \\fn{not}(y))$.  Let"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "Proves",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\ORefut[\\Th{T}](x, y)$ represent it.  Then, if $\\Th{T} \\Proves \\lnot !A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "delta",
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "and $\\delta$ is a corresponding !!{derivation}, $\\Th{Q} \\Proves"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "gn",
+                  "delta",
+                  "ORProv"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORefut[\\Th{T}](\\gn{\\delta}, \\gn{!A})$.  We define $\\ORProv[\\Th{T}](y)$ as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lexists",
+                  "OPrf",
+                  "Th",
+                  "land",
+                  "lforall",
+                  "lif",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\lexists[x][(\\OPrf[\\Th{T}](x,y) \\land \\lforall[z][(z < x \\lif \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "ORefut",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\ORefut[\\Th{T}](z,y))])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 26,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "26-27",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[x][\\OPrf[\\Th{T}](x,\r\n  y)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 27,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}](x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 28,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 29,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 30,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 30,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 30,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 31,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 31,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{not}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 32,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 33,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 33,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{not}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "33-34",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot\r\n!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 34,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Refut[\\Th{T}](x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 34,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}](x, \\fn{not}(y))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 35,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORefut[\\Th{T}](x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 35,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves \\lnot !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 36,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "36-37",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\gn{\\delta}, \\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 37,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "38-41",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\lexists[x][(\\OPrf[\\Th{T}](x,y) \\land \\lforall[z][(z < x \\lif \\lnot\r\n  \\ORefut[\\Th{T}](z,y))])].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U04",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:42-54",
+      "discourse_role": "semantic contrast for Rosser provability",
+      "proof_disposition": "expository_claim",
+      "concepts": [
+        "ROSSER.PROVABILITY",
+        "PROVABILITY.PREDICATE",
+        "THEORY.CONSISTENCY",
+        "TRUTH.VERSUS.PROVABILITY"
+      ],
+      "semantic_core": "Explain that ordinary and Rosser provability have the same true extension under consistency but different internal properties, and diverge for inconsistent theories; preserve the warning that 'Rosser provable' is not a special species of provability and the suggested neutral reading 'shmovable'.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-54",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "Roughly, $\\ORProv[\\Th{T}](y)$ says ``there is a proof of $y$ in $\\Th{T}$,\r\nand there is no shorter refutation of~$y$.''  Assuming $\\Th{T}$ is\r\nconsistent, $\\ORProv[\\Th{T}](y)$ is true of the same numbers as\r\n$\\OProv[\\Th{T}](y)$; but from the point of view of \\emph{provability}\r\nin~$\\Th{T}$ (and we now know that there is a difference between truth\r\nand provability!) the two have different properties. If $\\Th{T}$ is\r\n\\emph{in}consistent, then the two do \\emph{not} hold of the same\r\nnumbers!{} ($\\ORProv[\\Th{T}](y)$ is often read as ``$y$ is Rosser\r\nprovable.'' Since, as just discussed, Rosser provability is not some\r\nspecial kind of provability---in inconsistent theories, there are\r\n!!{sentence}s that are provable but not Rosser provable---this may be\r\nconfusing. To avoid the confusion, you could instead read it as\r\n``$y$ is shmovable.'')"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "ORProv",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Roughly, $\\ORProv[\\Th{T}](y)$ says ``there is a proof of $y$ in $\\Th{T}$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "and there is no shorter refutation of~$y$.''  Assuming $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "ORProv",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "consistent, $\\ORProv[\\Th{T}](y)$ is true of the same numbers as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "OProv",
+                  "Th",
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$; but from the point of view of \\emph{provability}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in~$\\Th{T}$ (and we now know that there is a difference between truth"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "and provability!) the two have different properties. If $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\emph{in}consistent, then the two do \\emph{not} hold of the same"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "ORProv",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "numbers!{} ($\\ORProv[\\Th{T}](y)$ is often read as ``$y$ is Rosser"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 43,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 43,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 45,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 46,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 47,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv[\\Th{T}](y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 54,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U05",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:55-64",
+      "discourse_role": "Rosser fixed point and proof objective",
+      "proof_disposition": "proof_setup",
+      "concepts": [
+        "ROSSER.SENTENCE",
+        "LEMMA.FIXED_POINT",
+        "NONDERIVABILITY",
+        "THEORY.CONSISTENCY"
+      ],
+      "semantic_core": "Use the fixed-point lemma to construct R_T equivalent over Q to its own non-Rosser-provability, and announce that consistency suffices to make both R_T and its negation underivable.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "55-64",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nBy the fixed-point lemma, there is a formula $!R_\\Th{T}$ such that\r\n\\begin{equation}\r\n  \\Th{Q} \\Proves !R_\\Th{T} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_\\Th{T}}).\r\n  \\ollabel{RT}\r\n\\end{equation}\r\nIn contrast to the proof of \\olref[1in]{thm:first-incompleteness},\r\nhere we claim that if $\\Th{T}$ is consistent, $\\Th{T}$ doesn't !!{derive}\r\n$!R_\\Th{T}$, and $\\Th{T}$ also doesn't !!{derive} $\\lnot !R_\\Th{T}$. (In\r\nother words, we don't need the assumption of $\\omega$-consistency.)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "By the fixed-point lemma, there is a formula $!R_\\Th{T}$ such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{equation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "liff",
+                  "lnot",
+                  "ORProv",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\Th{Q} \\Proves !R_\\Th{T} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_\\Th{T}})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\ollabel{RT}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{equation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "In contrast to the proof of \\olref[1in]{thm:first-incompleteness},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "here we claim that if $\\Th{T}$ is consistent, $\\Th{T}$ doesn't !!{derive}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "Th",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!R_\\Th{T}$, and $\\Th{T}$ also doesn't !!{derive} $\\lnot !R_\\Th{T}$. (In"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "omega"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "other words, we don't need the assumption of $\\omega$-consistency.)"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 56,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!R_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": "57-60",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{equation}\r\n  \\Th{Q} \\Proves !R_\\Th{T} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_\\Th{T}}).\r\n  \\ollabel{RT}\r\n\\end{equation}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 62,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 62,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 63,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!R_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 63,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 63,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !R_\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 64,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\omega$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U06",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:65-83",
+      "discourse_role": "non-derivability of the Rosser sentence",
+      "proof_disposition": "proof_argument",
+      "concepts": [
+        "THEOREM.ROSSER",
+        "PROOF.CONTRADICTION",
+        "BOUNDED.QUANTIFICATION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Assume a coded proof n of R_T; consistency excludes every refutation and therefore all refutations with code below n, Q verifies the bounded Rosser condition, and the fixed point yields the negation, contradicting consistency. The frozen prose uses bare T once for the theory.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "65-83",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nFirst, let's show that $\\Th{T} \\Proves/ !R_{\\Th{T}}$.  Suppose it did, so\r\nthere is !!a{derivation} of~$!R_{\\Th{T}}$ from~$T$; let $n$ be its G\\\"odel\r\nnumber. Then $\\Th{Q} \\Proves \\OPrf[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, since\r\n$\\OPrf[\\Th{T}]$ represents $\\Prf[\\Th{T}]$ in~$\\Th{Q}$. Also, for each $k < n$,\r\n$k$ is not the G\\\"odel number of !!a{derivation} of $\\lnot !R_{\\Th{T}}$, since $\\Th{T}$ is\r\nconsistent. So for each $k < n$, $\\Th{Q} \\Proves \\lnot\r\n\\ORefut[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$. By \\olref[req][min]{lem:less-nsucc},\r\n$\\Th{Q} \\Proves \\lforall[z][(z < \\num{n} \\lif \\lnot \\ORefut[\\Th{T}](z,\r\n  \\gn{!R_{\\Th{T}}}))]$. Thus,\r\n\\[\r\n\\Th{Q} \\Proves \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land \\lforall[z][(z\r\n    < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],\r\n\\]\r\nbut that's just $\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$. By \\olref{RT}, $\\Th{Q}\r\n\\Proves \\lnot !R_{\\Th{T}}$. Since $\\Th{T}$ extends $\\Th{Q}$, also $\\Th{T}\r\n\\Proves \\lnot !R_{\\Th{T}}$. We've assumed that $\\Th{T} \\Proves !R_{\\Th{T}}$, so\r\n$\\Th{T}$ would be inconsistent, contrary to the assumption of the\r\ntheorem."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "First, let's show that $\\Th{T} \\Proves/ !R_{\\Th{T}}$.  Suppose it did, so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "Th",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "there is !!a{derivation} of~$!R_{\\Th{T}}$ from~$T$; let $n$ be its G\\\"odel"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "OPrf",
+                  "num",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "number. Then $\\Th{Q} \\Proves \\OPrf[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "OPrf",
+                  "Th",
+                  "Prf"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\OPrf[\\Th{T}]$ represents $\\Prf[\\Th{T}]$ in~$\\Th{Q}$. Also, for each $k < n$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "\"",
+                  "lnot",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$k$ is not the G\\\"odel number of !!a{derivation} of $\\lnot !R_{\\Th{T}}$, since $\\Th{T}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "consistent. So for each $k < n$, $\\Th{Q} \\Proves \\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "num",
+                  "gn",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORefut[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$. By \\olref[req][min]{lem:less-nsucc},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lforall",
+                  "num",
+                  "lif",
+                  "lnot",
+                  "ORefut"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{Q} \\Proves \\lforall[z][(z < \\num{n} \\lif \\lnot \\ORefut[\\Th{T}](z,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "gn",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\gn{!R_{\\Th{T}}}))]$. Thus,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lexists",
+                  "OPrf",
+                  "gn",
+                  "land",
+                  "lforall"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Th{Q} \\Proves \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land \\lforall[z][(z"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "lif",
+                  "lnot",
+                  "ORefut",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "    < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "ORProv",
+                  "Th",
+                  "gn",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "but that's just $\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$. By \\olref{RT}, $\\Th{Q}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "Proves",
+                  "lnot",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Proves \\lnot !R_{\\Th{T}}$. Since $\\Th{T}$ extends $\\Th{Q}$, also $\\Th{T}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "Proves",
+                  "lnot",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Proves \\lnot !R_{\\Th{T}}$. We've assumed that $\\Th{T} \\Proves !R_{\\Th{T}}$, so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$ would be inconsistent, contrary to the assumption of the"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 66,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 67,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 67,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 67,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 68,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves \\OPrf[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 69,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 69,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Prf[\\Th{T}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 69,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 69,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$k < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 70,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 71,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$k < n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": "71-72",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves \\lnot\r\n\\ORefut[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": "73-74",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves \\lforall[z][(z < \\num{n} \\lif \\lnot \\ORefut[\\Th{T}](z,\r\n  \\gn{!R_{\\Th{T}}}))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": "75-78",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\Th{Q} \\Proves \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land \\lforall[z][(z\r\n    < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": "79-80",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}\r\n\\Proves \\lnot !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 80,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 80,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": "80-81",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}\r\n\\Proves \\lnot !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 81,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 82,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0316-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction and semantic effect are isolated in the root adverse ledger."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0316-U07",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:84-95",
+      "discourse_role": "setup for non-derivability of the negation",
+      "proof_disposition": "proof_argument",
+      "concepts": [
+        "THEOREM.ROSSER",
+        "REFUTATION.PREDICATE",
+        "PROOF.REDUCTION",
+        "ROSSER.PROVABILITY"
+      ],
+      "semantic_core": "Assume a refutation code n for R_T and reduce the desired contradiction to proving in Q that R_T is not Rosser-provable.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-95",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nNow, let's show that $\\Th{T} \\Proves/ \\lnot !R_{\\Th{T}}$. Again, suppose it\r\ndid, and suppose $n$ is the G\\\"odel number of !!a{derivation}\r\nof~$\\lnot !R_{\\Th{T}}$. Then $\\Refut[\\Th{T}](n, \\Gn{!R_{\\Th{T}}})$ holds, and since\r\n$\\ORefut[\\Th{T}]$ represents $\\Refut[\\Th{T}]$ in $\\Th{Q}$, $\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$. We'll again show that $\\Th{T}$ would\r\nthen be inconsistent because it would also !!{derive}~$!R_{\\Th{T}}$.  Since\r\n\\begin{align*}\r\n\\Th{Q} & \\Proves !R_{\\Th{T}} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}}), \r\n\\intertext{and since $\\Th{T}$ extends~$\\Th{Q}$, it suffices to show that}\r\n\\Th{Q} & \\Proves \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}}).\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Now, let's show that $\\Th{T} \\Proves/ \\lnot !R_{\\Th{T}}$. Again, suppose it"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "did, and suppose $n$ is the G\\\"odel number of !!a{derivation}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "lnot",
+                  "Th",
+                  "Refut",
+                  "Gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "of~$\\lnot !R_{\\Th{T}}$. Then $\\Refut[\\Th{T}](n, \\Gn{!R_{\\Th{T}}})$ holds, and since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "Refut",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\ORefut[\\Th{T}]$ represents $\\Refut[\\Th{T}]$ in $\\Th{Q}$, $\\Th{Q} \\Proves"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "num",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$. We'll again show that $\\Th{T}$ would"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "then be inconsistent because it would also !!{derive}~$!R_{\\Th{T}}$.  Since"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "liff",
+                  "lnot",
+                  "ORProv",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Th{Q} & \\Proves !R_{\\Th{T}} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}}), "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "intertext",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\intertext{and since $\\Th{T}$ extends~$\\Th{Q}$, it suffices to show that}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lnot",
+                  "ORProv",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Th{Q} & \\Proves \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 85,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ \\lnot !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 86,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Refut[\\Th{T}](n, \\Gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 88,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\ORefut[\\Th{T}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 88,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Refut[\\Th{T}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 88,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": "88-89",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 89,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 90,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": "91-95",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{align*}\r\n\\Th{Q} & \\Proves !R_{\\Th{T}} \\liff \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}}), \r\n\\intertext{and since $\\Th{T}$ extends~$\\Th{Q}$, it suffices to show that}\r\n\\Th{Q} & \\Proves \\lnot \\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}}).\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U08",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:96-104",
+      "discourse_role": "logical form of non-Rosser-provability",
+      "proof_disposition": "proof_argument",
+      "concepts": [
+        "ROSSER.PROVABILITY",
+        "LOGICAL.EQUIVALENCE",
+        "QUANTIFIER.NEGATION"
+      ],
+      "semantic_core": "Rewrite the negation of existential Rosser provability as a universal claim that every proof code has a smaller refutation code.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U08-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "96-104",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "The !!{sentence} $\\lnot\r\n\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$, i.e.,\r\n\\begin{align*}\r\n  \\lnot & \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land\r\n    \\lforall[z][(z < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],\r\n  \\intertext{is logically equivalent to}\r\n  & \\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif\r\n    \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])].\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "The !!{sentence} $\\lnot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "ORProv",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$, i.e.,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "lnot",
+                  "lexists",
+                  "OPrf",
+                  "Th",
+                  "gn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\lnot & \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "lforall",
+                  "lif",
+                  "lnot",
+                  "ORefut",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "    \\lforall[z][(z < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "intertext"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\intertext{is logically equivalent to}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "lforall",
+                  "OPrf",
+                  "Th",
+                  "gn",
+                  "lif"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  & \\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "lexists",
+                  "land",
+                  "ORefut",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "    \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": "96-97",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot\r\n\\ORProv[\\Th{T}](\\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": "98-104",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{align*}\r\n  \\lnot & \\lexists[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\land\r\n    \\lforall[z][(z < x \\lif \\lnot \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])],\r\n  \\intertext{is logically equivalent to}\r\n  & \\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif\r\n    \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])].\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U09",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:105-122",
+      "discourse_role": "bounded arithmetic argument for the refutation case",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "THEOREM.ROSSER",
+        "PROOF.BOUNDED_ARITHMETIC",
+        "ORDER.TRICHOTOMY",
+        "UNIVERSAL.GENERALIZATION"
+      ],
+      "semantic_core": "For an arbitrary alleged proof code x, use the already established absence of standard proof codes, bounded order facts, and the known refutation code n to produce a smaller refutation, universally generalize, and close the Rosser proof.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "105-122",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "We argue informally using logic, making use of facts about what\r\n$\\Th{Q}$ !!{derive}s. Suppose $x$ is arbitrary and $\\OPrf[\\Th{T}](x,\r\n\\gn{!R_{\\Th{T}}})$. We already know that $\\Th{T} \\Proves/ !R_{\\Th{T}}$, and so for\r\nevery $k$, $\\Th{Q} \\Proves \\lnot \\OPrf[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$. Thus,\r\nfor every $k$ it follows that $\\eq/[x][\\num{k}]$. In particular, we\r\nhave (a) that $\\eq/[x][\\num{n}]$.  We also have $\\lnot(\\eq[x][\\num{0}]\r\n\\lor \\eq[x][\\num{1}] \\lor \\dots \\lor \\eq[x][\\num{n-1}])$ and so by\r\n\\olref[req][min]{lem:less-nsucc}, (b) $\\lnot(x < \\num{n})$. By\r\n\\olref[req][min]{lem:trichotomy}, $\\num{n} < x$. Since $\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, we have $\\num{n} < x \\land\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, and from that $\\lexists[z][(z < x\r\n\\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))]$. Since $x$ was arbitrary we get, as\r\nrequired, that\r\n\\[\r\n\\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif\r\n  \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])].\r\n\\]\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "Th",
+                  "OPrf"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{Q}$ !!{derive}s. Suppose $x$ is arbitrary and $\\OPrf[\\Th{T}](x,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "gn",
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\gn{!R_{\\Th{T}}})$. We already know that $\\Th{T} \\Proves/ !R_{\\Th{T}}$, and so for"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "lnot",
+                  "OPrf",
+                  "num",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "every $k$, $\\Th{Q} \\Proves \\lnot \\OPrf[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$. Thus,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "eq",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "for every $k$ it follows that $\\eq/[x][\\num{k}]$. In particular, we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "eq",
+                  "num",
+                  "lnot"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "have (a) that $\\eq/[x][\\num{n}]$.  We also have $\\lnot(\\eq[x][\\num{0}]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "lor",
+                  "eq",
+                  "num",
+                  "dots"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\lor \\eq[x][\\num{1}] \\lor \\dots \\lor \\eq[x][\\num{n-1}])$ and so by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "olref",
+                  "lnot",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olref[req][min]{lem:less-nsucc}, (b) $\\lnot(x < \\num{n})$. By"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "olref",
+                  "num",
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olref[req][min]{lem:trichotomy}, $\\num{n} < x$. Since $\\Th{Q} \\Proves"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "num",
+                  "gn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, we have $\\num{n} < x \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "ORefut",
+                  "Th",
+                  "num",
+                  "gn",
+                  "lexists"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$, and from that $\\lexists[z][(z < x"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "land",
+                  "ORefut",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))]$. Since $x$ was arbitrary we get, as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "lforall",
+                  "OPrf",
+                  "Th",
+                  "gn",
+                  "lif"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "lexists",
+                  "land",
+                  "ORefut",
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 106,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 106,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": "106-107",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\OPrf[\\Th{T}](x,\r\n\\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 107,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves/ !R_{\\Th{T}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves \\lnot \\OPrf[\\Th{T}](\\num{k}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 109,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\eq/[x][\\num{k}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 110,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\eq/[x][\\num{n}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": "110-111",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot(\\eq[x][\\num{0}]\r\n\\lor \\eq[x][\\num{1}] \\lor \\dots \\lor \\eq[x][\\num{n-1}])$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 112,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lnot(x < \\num{n})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 113,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\num{n} < x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": "113-114",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": "114-115",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\num{n} < x \\land\r\n\\ORefut[\\Th{T}](\\num{n}, \\gn{!R_{\\Th{T}}})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": "115-116",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[z][(z < x\r\n\\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 116,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": "118-121",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\lforall[x][(\\OPrf[\\Th{T}](x,\\gn{!R_{\\Th{T}}}) \\lif\r\n  \\lexists[z][(z < x \\land \\ORefut[\\Th{T}](z,\\gn{!R_{\\Th{T}}}))])].\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U10",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:123-134",
+      "discourse_role": "computable inseparability problem",
+      "proof_disposition": "exercise_unproved",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "COMPUTABLE.INSEPARABILITY",
+        "PROVABILITY.SET",
+        "REFUTABILITY.SET"
+      ],
+      "semantic_core": "Define computable inseparability and ask for a proof that the sets of T-provable and T-refutable sentence codes are computably inseparable.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U10-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "123-134",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nTwo sets $A$ and $B$ of natural numbers are said to be\r\n\\emph{computably inseparable} if there is no !!{decidable} set~$X$\r\nsuch that $A \\subseteq X$ and $B \\subseteq \\Complement{X}$\r\n($\\Complement{X}$ is the complement, $\\Nat \\setminus X$, of~$X$). Let\r\n$\\Th{T}$ be a consistent !!{axiomatizable} extension of $\\Th{Q}$.\r\nSuppose $A$ is the set of G\\\"odel numbers of !!{sentence}s provable\r\nin~$\\Th{T}$ and $B$ the set of G\\\"odel numbers of sentences\r\nrefutable in~$\\Th{T}$. Prove that $A$ and~$B$ are computably\r\ninseparable.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\emph{computably inseparable} if there is no !!{decidable} set~$X$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "subseteq",
+                  "Complement"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "such that $A \\subseteq X$ and $B \\subseteq \\Complement{X}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "Complement",
+                  "Nat",
+                  "setminus"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "($\\Complement{X}$ is the complement, $\\Nat \\setminus X$, of~$X$). Let"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$ be a consistent !!{axiomatizable} extension of $\\Th{Q}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Suppose $A$ is the set of G\\\"odel numbers of !!{sentence}s provable"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "Th",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "in~$\\Th{T}$ and $B$ the set of G\\\"odel numbers of sentences"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "refutable in~$\\Th{T}$. Prove that $A$ and~$B$ are computably"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 125,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 125,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 126,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 127,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$A \\subseteq X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 127,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$B \\subseteq \\Complement{X}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 128,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Complement{X}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 128,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Nat \\setminus X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.111",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 111,
+                "source_lines": 128,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$X$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.112",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 112,
+                "source_lines": 129,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.113",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 113,
+                "source_lines": 129,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.114",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 114,
+                "source_lines": 130,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.115",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 115,
+                "source_lines": 131,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.116",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 116,
+                "source_lines": 131,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.117",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 117,
+                "source_lines": 132,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.118",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 118,
+                "source_lines": 132,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0316.119",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 119,
+                "source_lines": 132,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0316-U11",
+      "source_locator": "content/incompleteness/incompleteness-provability/rosser-thm.tex:135-136",
+      "discourse_role": "document termination",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Rosser's theorem section.",
+      "segments": [
+        {
+          "segment_id": "OLP0316-U11-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0316.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "135-136",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0316.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 11 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-136; every unit carries an explicit proof disposition",
+    "formula_replay": "119 ordered active delimited source math segments retained one-for-one with exact bytes; math opening on comment-only lines is excluded from assertions but retained in reader blocks",
+    "structure_replay": "109 ordered command-bearing source lines retained with active/comment disposition; 109 are active; active topology is environments=7 imports=0 labels=2 references=5 citations=0",
+    "asset_replay": "0 frozen asset dependencies; the ordered dependency list remains bound by the frozen closure row",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0316-SRC-01",
+      "status": "bare_theory_symbol_in_derivation_source",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/incompleteness/incompleteness-provability/rosser-thm.tex",
+        "lines": "66-68"
+      },
+      "original": "a derivation of R_T from T",
+      "rationale": "Throughout the chapter the theory is denoted by \\Th{T}; raw T here breaks the established theory/object notation at the source of a derivation.",
+      "independent_replay": "Turkish lines 68-74 explicitly records the upstream emendation and uses \\Th{T}.",
+      "smallest_correction": "replace bare T with \\Th{T}",
+      "semantic_effect": "Notation defect at a proof-critical theory-membership relation; the intended theory remains inferable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/incompleteness/incompleteness-provability/rosser-thm.tex",
+        "lines": "68-74",
+        "status": "explicit_source_emendation_in_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

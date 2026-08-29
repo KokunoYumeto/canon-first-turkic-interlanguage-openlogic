@@ -1,0 +1,658 @@
+OLP-0679
+
+1. G3c isbat-izlew·kanıt-arama tolıqlıq-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. G3c isbat-izlew·kanıt-arama tolıqlıq-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. G3c isbat-izlew·kanıt-arama tolıqlıq-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. G3c isbat-izlew·kanıt-arama tolıqlıq-i manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. G3c isbat-izlew·kanıt-arama tolıqlıq-i bölim-i aç-il-ir.
+
+6. G3c isbat-izlew·kanıt-arama algoritm-i toqta-sa ama ispat tap-ma-sa, ya sonsuz davam-et-se, başlangıç sekvent ispat-lan-ma-ir. Başarısız dal-dan bir model qurıl-ir: sol birleşim-degi barça formula-lar aqiqi, sağ birleşim-degi-lar yalğan bol-ir. Böylece sekvent barça-modelde-aqiqat·geçerlilik emes; G3c aqıqat-saqlaw·sağlamlıq-i-na göre ispat-i yoq.
+
+6.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+6.F2 ⁦$\Struct M$⁩
+
+6.F3 ⁦$!A \in \Gamma$⁩
+
+6.F4 ⁦$\Sat{M}{!A}$⁩
+
+6.F5 ⁦$! \in \Delta$⁩
+
+6.F6 ⁦$\Sat/{M}{!A}$⁩
+
+6.F7 ⁦$\Gamma$⁩
+
+6.F8 ⁦$\Delta$⁩
+
+6.F9 ⁦$\Struct M$⁩
+
+6.F10 ⁦$\Gamma \Sequent \Delta$⁩
+
+6.F11 ⁦$\Gamma \Sequent \Delta$⁩
+
+7. Model eki formula toplami ve sabit·turaqlı-lar toplami-dan qurıl-ir. Bunlar başarısız arama run-i-degi bir failure dal-dan alın-ir: dal başlangıç end-sekvent-ten başla-ip her mərhələ-da ispat bulun-ma-ğan seçili öncül-ge keçir. Her dügün-de böyle öncül bar, aksi halda algoritm usı dügün iç-in ispat tap-ar edi. Sabit toplami her seçili sekvent-ge bağlı toplamdür.
+
+7.F1 ⁦$\Struct{M}$⁩
+
+7.F2 ⁦$\Theta, \Xi$⁩
+
+7.F3 ⁦$C$⁩
+
+7.F4 ⁦$\Theta, \Xi$⁩
+
+7.F5 ⁦$C$⁩
+
+7.F6 ⁦$\Pi_n \Sequent
+\Lambda_n$⁩
+
+7.F7 ⁦$C_n$⁩
+
+7.F8 ⁦$\Pi_0 \Sequent \Lambda_0$⁩
+
+7.F9 ⁦$\Gamma \Sequent
+\Delta$⁩
+
+7.F10 ⁦$\Pi_{n+1} \Sequent \Lambda_{n+1}$⁩
+
+7.F11 ⁦$\Pi_n
+\Sequent \Lambda_n$⁩
+
+7.F12 ⁦$n+1$⁩
+
+7.F13 ⁦$n$⁩
+
+7.F14 ⁦$C_n$⁩
+
+7.F15 ⁦$\Pi_n
+\Sequent \Delta_n$⁩
+
+8. Algoritm yalnız atom formula-lı üst sekvent-te abort qil-sa, ona barğan sonlu yol failure dal bol-ir. Algoritm heç toqta-ma-sa getdikçe büyük, her dügün-i en fazla eki bala-lı sonsuz daraht·ağaç yaral-ir. König lemma-sı böyle sonlu-dallan-ğan sonsuz daraht-ta sonsuz dal bar de-ir; usı dal nonterminasiya failure dal-i bol-ir.
+
+9. Failure dal-degi sol taraf formula-lar-nın barça dügün-lar üstünden birleşim-i bir sol limit-toplam, sağ taraf-lar-nın birleşim-i bir sağ limit-toplam qilın-ir; indeks-lar ve çoxlu uçraş-lar silin-ir. Dal boyunca toplan-ğan sabit·turaqlı-lar-nın birleşim-i de model term-lar-i iç-in sabit toplami qilın-ir.
+
+9.F1 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+9.F2 ⁦$C_n$⁩
+
+9.F3 ⁦$\Theta = \bigcup_n \Pi_n$⁩
+
+9.F4 ⁦$\Xi = \bigcup_n \Lambda_n$⁩
+
+9.F5 ⁦$C =
+\bigcup_n C_n$⁩
+
+10. Term-model soha·alan·oblıs-i failure dal sabit-lar-i ve sekvent-te uçraş-ğan funksiya belgi-lar-i-dan qurıl-a-bil-etin, deyişken·aylanma taşımay-tın jabıq term-lar toplami bol-ir. Her sabit öz-i-ne, her funksiya term-qurılım-i-na yorumlan-ir. Predikat uzantı-sı sol limit-toplam-dağı atom formula-lar men belgile-il-ir; böylece her jabıq term öz değer-i-ne teñ ve atom predikat aqiqi bol-sa yalnız sol toplam-da bulun-ir.
+
+10.F1 ⁦$\Struct{M}$⁩
+
+10.F2 ⁦$\Domain{M}$⁩
+
+10.F3 ⁦$C$⁩
+
+10.F4 ⁦$\Gamma \Sequent \Delta$⁩
+
+10.F5 ⁦$c \in \Domain{M}$⁩
+
+10.F6 ⁦$\Assign{c}{M} = c$⁩
+
+10.F7 ⁦$f$⁩
+
+10.F8 ⁦$m$⁩
+
+10.F9 ⁦$\Gamma \Sequent \Delta$⁩
+
+10.F10 ⁦$t_1$⁩
+
+10.F11 ⁦$t_m \in \Domain{M}$⁩
+
+10.F12 ⁦$\Assign{f}{M}(t_1, \dots, t_m) =
+f(t_1, \dots, t_n)$⁩
+
+10.F13 ⁦$R$⁩
+
+10.F14 ⁦$m$⁩
+
+10.F15 ⁦$\Gamma \Sequent
+\Delta$⁩
+
+10.F16 ⁦$\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
+\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$⁩
+
+10.F17 ⁦$\Struct{M}$⁩
+
+10.F18 ⁦$\Value{t}{M} = t$⁩
+
+10.F19 ⁦$\Theta$⁩
+
+10.F20 ⁦$\Assign{R}{M}$⁩
+
+10.F21 ⁦$\Sat{M}{R(t_1, \dots, t_n)}$⁩
+
+10.F22 ⁦$R(t_1, \dots, t_n)
+\in \Theta$⁩
+
+11. Aqiqat lemma-sı limit-toplam-lar üstünde iki yön bildir-ir: sol failure-toplam-da bulunan her formula qurılğan term-model-de aqiqi bol-ir; sağ failure-toplam-da bulunan her formula usı model-de yalğan bol-ir. İki iddia formula teränlik·derinlik-i üstüne birlikte induksiya men ispat-lan-ir.
+
+11.F1 ⁦$!A \in \Theta \cup \Xi$⁩
+
+11.F2 ⁦$!A \in \Theta$⁩
+
+11.F3 ⁦$\Sat{M}{!A}$⁩
+
+11.F4 ⁦$!A \in \Xi$⁩
+
+11.F5 ⁦$\Sat/{M}{!A}$⁩
+
+12. Aqiqat lemma-sı formula·formül teränlik·derinlik-i üstüne eyni anda eki induktiv iddia men ispat-lan-ir: sol limit-toplam üzvü iç-in aqiqat, sağ limit-toplam üzvü iç-in yalğanlıq. Atom baza-dan sonra her bağlağıç ve kvantor hal-i daha tömen teränlik iddia-lar-i-na endir-il-ir.
+
+12.F1 ⁦$\depth{!A}$⁩
+
+13. Baza hal-i-da formula atom bol-ir: ya yalğanlıq sabit-i, ya jabıq term-lar qollan-ğan predikat atom-i. Model predikat yorum-i doğrudan sol failure-toplam atom-lar-i-dan qurıl-ğan iç-in aqiqat ve yalğanlıq iddia-lar-i ayrı tekser-il-ir.
+
+13.F1 ⁦$!A$⁩
+
+13.F2 ⁦$!A \ident \lfalse$⁩
+
+13.F3 ⁦$!A
+\ident R(t_1, \dots, t_m)$⁩
+
+14. Failure dal-degi heç sekvent sol-da yalğanlıq taşı-ma-ir; aksi halda G3c aksioma-sı bol-ar edi. Predikat atom-i model-de aqiqi bol-ma-sı tanım gereği usı atom-nın sol limit-toplam-da bulun-ma-sı men teñ. Buna görə sol limit-toplam-dağı atom formula model-de aqiqi bol-ir.
+
+14.F1 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+14.F2 ⁦$\Pi_n$⁩
+
+14.F3 ⁦$\lfalse$⁩
+
+14.F4 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+14.F5 ⁦$\Sat{M}{R(t_1, \dots, t_m)}$⁩
+
+14.F6 ⁦$R(t_1, \dots, t_m) \in
+\Theta$⁩
+
+14.F7 ⁦$\Struct{M}$⁩
+
+14.F8 ⁦$!A \in
+\Theta$⁩
+
+14.F9 ⁦$\Sat{M}{!A}$⁩
+
+15. Bir atom formula hem sol, hem sağ limit-toplam-da bulun-sa, dal-nın bir geç dügün-i-de eki taraf-ta da uçraş-ar ve usı sekvent kimlik aksioma-sı bol-ar edi; failure dal aksioma taşı-ma-ğan iç-in bu mümkin emes. Sağ-dağı atom sol predikat uzantı-sı-na gire-me-ir; model tanım-i-na göre yalğan bol-ir.
+
+15.F1 ⁦$!A$⁩
+
+15.F2 ⁦$!A \in \Pi_n$⁩
+
+15.F3 ⁦$!A \in \Pi_{n+1}$⁩
+
+15.F4 ⁦$!A \in \Lambda_n$⁩
+
+15.F5 ⁦$!A \in \Lambda_{n+1}$⁩
+
+15.F6 ⁦$!A \in \Theta \cap \Xi$⁩
+
+15.F7 ⁦$n$⁩
+
+15.F8 ⁦$!A \in \Pi_n \cap
+\Lambda_n$⁩
+
+15.F9 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+15.F10 ⁦$!A \notin \Theta
+\cap \Xi$⁩
+
+15.F11 ⁦$!A$⁩
+
+15.F12 ⁦$!A \in
+\Xi$⁩
+
+15.F13 ⁦$!A \notin \Theta$⁩
+
+15.F14 ⁦$!A \in \Xi$⁩
+
+15.F15 ⁦$\Sat/{M}{!A}$⁩
+
+15.F16 ⁦$\Struct{M}$⁩
+
+16. Induktiv qadam-da eki aqiqat iddia-sı seçil-gen formula-dan daha tömen teränlik·derinlik-tegi barça formula-lar iç-in faraz-et-il-ir. Sonra seçil-gen formula-nın negizgi bağlağıç ya kvantor biçim-i-ne ve sol ya sağ limit-toplam-da bulun-ma-sı-na göre hal-lar ayrıl-ip model semantika-sı çıxar-il-ir.
+
+16.F1 ⁦$!A$⁩
+
+16.F2 ⁦$!A$⁩
+
+17. Bir indeksli formula failure dal-de bir sekvent-te uçraş-sa, öz indeksi usı sekvent-te en kiçik bol-ğan mərhələ-ge qadar sonrakı sekvent-lar-da qal-ir. Her mərhələ-da en kiçik indeks böyü-gen iç-in bu an mutlaq kel-ir ve algoritm formula-nı ters qayda men azalt-ir. Böylece sol ya sağ limit-toplam-dağı her bileşik formula bir dal dügün-i-de baş formula olaraq işlən-ir.
+
+17.F1 ⁦$!A^i$⁩
+
+17.F2 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+17.F3 ⁦$!A^i$⁩
+
+17.F4 ⁦$\Pi_{n+1} \Sequent \Lambda_{n+1}$⁩
+
+17.F5 ⁦$i$⁩
+
+17.F6 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+17.F7 ⁦$\Pi_n \Sequent \Lambda_n$⁩
+
+17.F8 ⁦$!A^i$⁩
+
+17.F9 ⁦$i$⁩
+
+17.F10 ⁦$n+1$⁩
+
+17.F11 ⁦$!A^i$⁩
+
+17.F12 ⁦$!A \in \Theta$⁩
+
+17.F13 ⁦$n$⁩
+
+17.F14 ⁦$\Pi_n = \Pi_n',
+!A^i$⁩
+
+17.F15 ⁦$i$⁩
+
+17.F16 ⁦$!A \in \Xi$⁩
+
+17.F17 ⁦$n$⁩
+
+17.F18 ⁦$\Lambda_n = \Lambda_n', !A^i$⁩
+
+17.F19 ⁦$i$⁩
+
+18. Bağlam formula sol limit-toplam-da bolsa, algoritm onu sol bağlam qayda-sı men azalt-ip eki bileşen-ni eyni öncül-nın sol taraf-i-na qoy-ir. Bu öncül failure dal-ga seçil-gen iç-in eki bileşen de sol limit-toplam-ga gir-ir. Induksiya onları aqiqi qil-ir; bağlam semantika-sı original formula-nı aqiqi qil-ir.
+
+18.F1 ⁦$!A \in \Theta$⁩
+
+18.F2 ⁦$!A \ident !B \land !C$⁩
+
+18.F3 ⁦$n$⁩
+
+18.F4 ⁦$\Pi_n = \Pi_n', (!B \land !C)^i$⁩
+
+18.F5 ⁦$\Pi_{n+1} \Sequent
+  \Lambda_{n+1}$⁩
+
+18.F6 ⁦$\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$⁩
+
+18.F7 ⁦$!B, !C \in
+  \Theta$⁩
+
+18.F8 ⁦$\Sat{M}{!B}$⁩
+
+18.F9 ⁦$\Sat{M}{!C}$⁩
+
+18.F10 ⁦$\Sat{M}{}$⁩
+
+18.F11 ⁦$\Sat{M}{!B \land !C}$⁩
+
+19. Bağlam formula sağ limit-toplam-da bolsa, sağ bağlam qayda-sı eki öncül yarata-ir ve failure dal ispat-sız olan bir öncül-ni seç-ir; usı öncül-de bileşen-lar-dan biri sağ-da bulun-ir. Induksiya usı bileşen-ni yalğan qil-ir; bağlam semantika-sı original formula-nı yalğan qil-ir.
+
+19.F1 ⁦$!A \in \Xi$⁩
+
+19.F2 ⁦$!A \ident !B \land !C$⁩
+
+19.F3 ⁦$n$⁩
+
+19.F4 ⁦$\Lambda_n = \Lambda_n', !B \land !C$⁩
+
+19.F5 ⁦$\Pi_{n+1} \Sequent
+  \Lambda_{n+1}$⁩
+
+19.F6 ⁦$\Pi_n \Sequent \Lambda'_n, !B \land !C$⁩
+
+19.F7 ⁦$\Lambda_{n+1} = \Lambda_n', !B^k$⁩
+
+19.F8 ⁦$\Lambda_{n+1} = \Lambda_n',
+  !C^k$⁩
+
+19.F9 ⁦$!B \in \Xi$⁩
+
+19.F10 ⁦$!C \in \Xi$⁩
+
+19.F11 ⁦$\Sat/{M}{!B}$⁩
+
+19.F12 ⁦$\Sat/{M}{!C}$⁩
+
+19.F13 ⁦$\Sat{M}{}$⁩
+
+19.F14 ⁦$\Sat/{M}{!B \land !C}$⁩
+
+20. Terslew, ayırıw ve şartlı formula hal-lar-i-da uyğun G3c sol ya sağ qayda-sı failure öncül-lar-i-na qollan-ir. Dal seçimi gerekli bileşen-lar-ni sol aqiqat ya sağ yalğan limit-toplam-ga qoy-ir; tömen teränlik induksiya iddia-lar-i ve bağlağıç semantika-sı original formula iç-in iki aqiqat yön-i-ni ber-ir.
+
+20.F1 ⁦$!A \ident \lnot !B$⁩
+
+20.F2 ⁦$!A \ident !B \lor !C$⁩
+
+20.F3 ⁦$!A \ident !B \lif !C$⁩
+
+21. Varlıqsallıq formula sol limit-toplam-da bolsa, algoritm sol varlıqsallıq qayda-sı men bir taze sabit örnek-i-ni sol taraf-ga qos-ir. Usı öncül failure dal-da qal-ğan iç-in örnek sol limit-toplam-da bulun-ir ve sabit term-model soha-sı-na gir-ir. Induksiya örnek-ni aqiqi qil-ir; buna görə varlıqsallıq formula aqiqi bol-ir.
+
+21.F1 ⁦$!A \in \Theta$⁩
+
+21.F2 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+21.F3 ⁦$n$⁩
+
+21.F4 ⁦$\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$⁩
+
+21.F5 ⁦$\Pi_{n+1}
+  \Sequent \Lambda_{n+1}$⁩
+
+21.F6 ⁦$\Pi_{n+1} = \Pi_n', !B(c)^k$⁩
+
+21.F7 ⁦$c$⁩
+
+21.F8 ⁦$!B(c) \in \Theta$⁩
+
+21.F9 ⁦$c \in C$⁩
+
+21.F10 ⁦$\Sat{M}{!B(c)}$⁩
+
+21.F11 ⁦$\Sat{M}{}$⁩
+
+21.F12 ⁦$\Sat{M}{\lexists[x][!B(x)]}$⁩
+
+22. Varlıqsallıq formula sağ limit-toplam-da bolsa, qayda onu yeni indeks men sağ-da saqla-ip sabit toplami-dan qurıl-ğan her jabıq term-ni adil sıra-da bir-bir örnekle-ir. Failure dal sonsuz davam-et-se her term örnegi sağ limit-toplam-ga gir-ir; induksiya barça örnek-lar-ni yalğan qil-ir, dolayısıyla varlıqsallıq formula yalğan bol-ir.
+
+22.F1 ⁦$!A \in \Xi$⁩
+
+22.F2 ⁦$!A \ident \lexists[x][!B(x)]$⁩
+
+22.F3 ⁦$n$⁩
+
+22.F4 ⁦$\Lambda_n = \Lambda_n', \lexists[x][!B(x)]^i$⁩
+
+22.F5 ⁦$\lexists[x][!B(x)]$⁩
+
+22.F6 ⁦$\lexists[x][!B(x)]$⁩
+
+22.F7 ⁦$\lexists[x][!B(x)]$⁩
+
+22.F8 ⁦$t \in
+  \Domain{M}$⁩
+
+22.F9 ⁦$C_n$⁩
+
+22.F10 ⁦$\lexists[x][!B(x)]$⁩
+
+22.F11 ⁦$t \in \Domain{M}$⁩
+
+22.F12 ⁦$!B(t) \in \Lambda_n$⁩
+
+22.F13 ⁦$n$⁩
+
+22.F14 ⁦$!B(t) \in \Xi$⁩
+
+22.F15 ⁦$\Sat/{M}{!B(t)}$⁩
+
+22.F16 ⁦$t \in
+  \Domain{M}$⁩
+
+22.F17 ⁦$\Sat{M}{}$⁩
+
+22.F18 ⁦$\Sat/{M}{\lexists[x][!B(x)]}$⁩
+
+23. Barçalıq kvantor hal-lar-i varlıqsallıq hal-lar-i-na dual işlen-ir: sol-da adil term örnekleri barça soha element-lar-i iç-in aqiqat-ni, sağ-da taze sabit örnegi bir qarşı-örnek-ni təmin-et-ir. Induksiya örnek formula-lar-dan kvantor formula-sı-nın aqiqat ya yalğanlıq-i-na keçir.
+
+23.F1 ⁦$!A \ident \lforall[x][!B(x)]$⁩
+
+24. G3c isbat-izlew·kanıt-arama algoritm-i tamamlayıcı bol-ir: arama ispat tap-ma-dan abort qil-sa ya heç toqta-ma-sa, failure dal-dan başlangıç sekvent-ni yalğan qil-ğan term-model qurıl-ir. Demek başlangıç sekvent barça-modelde-aqiqat·geçerlilik emes ve aqıqat-saqlaw·sağlamlıq sebebi men G3c ispat-i yoq.
+
+24.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+25. Abort ya nonterminasiya failure dal ber-ir; usı dal-dan qurılğan model-de başlangıç sol kontekst-tegi her formula aqiqi, sağ kontekst-tegi her formula yalğan bol-ir, aqiqat lemma-sı bunu təmin-et-ir. Buna görə sekvent geçerli emes. G3c yalnız geçerli sekvent-lar-ni ispat-la-ğan iç-in başlangıç sekvent ispat-lan-ma-ir.
+
+25.F1 ⁦$\Struct{M}$⁩
+
+25.F2 ⁦$!A \in \Gamma$⁩
+
+25.F3 ⁦$\Sat{M}{!A}$⁩
+
+25.F4 ⁦$!A \in \Delta$⁩
+
+25.F5 ⁦$\Sat/{M}{!A}$⁩
+
+25.F6 ⁦$\Pi_0 = \Gamma$⁩
+
+25.F7 ⁦$\Lambda_0 =
+  \Delta$⁩
+
+25.F8 ⁦$\Gamma \subseteq \Theta$⁩
+
+25.F9 ⁦$\Delta \subseteq \Xi$⁩
+
+25.F10 ⁦$\Gamma \Sequent \Delta$⁩
+
+25.F11 ⁦$\Gamma \Sequent \Delta$⁩
+
+26. G3c tamamlayıcı bol-ir: eger bir sekvent barça-modelde-aqiqat·geçerlilik bolsa, G3c içinde onun sonlu ispat·delil-i bar bol-ir. Bu netije başarısız arama-nın mutlaq bir qarşı-model ber-gen-i haqındağı qarşıt yön-den kel-ir.
+
+26.F1 ⁦$\Gamma \Sequent \Delta$⁩
+
+26.F2 ⁦$\Log{G3c} \Proves \Gamma \Sequent \Delta$⁩
+
+27. Qarşıt önerme ispat-lan-ir. Başlangıç sekvent-nın G3c ispat-i yoq dep faraz-et-il-se, arama tapacaq ispat bulun-ma-ğan iç-in algoritm ya abort qil-ir ya sonsuz davam-et-ir. Arama tamamlılığı usı halda sekvent-nın geçerli emes ekan-i-ni ber-ir; bunun qarşıt-i geçerlilik-ten ispat-lanabilirlik-ni çıkar-ir.
+
+27.F1 ⁦$\Log{G3c} \Proves/ \Gamma
+  \Sequent \Delta$⁩
+
+27.F2 ⁦$\Gamma \Sequent \Delta$⁩
+
+28. G3c isbat-izlew·kanıt-arama tolıqlıq-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct M$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\Sat{M}{!A}$⁩
+⁦$! \in \Delta$⁩
+⁦$\Sat/{M}{!A}$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Struct M$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\Theta, \Xi$⁩
+⁦$C$⁩
+⁦$\Theta, \Xi$⁩
+⁦$C$⁩
+⁦$\Pi_n \Sequent
+\Lambda_n$⁩
+⁦$C_n$⁩
+⁦$\Pi_0 \Sequent \Lambda_0$⁩
+⁦$\Gamma \Sequent
+\Delta$⁩
+⁦$\Pi_{n+1} \Sequent \Lambda_{n+1}$⁩
+⁦$\Pi_n
+\Sequent \Lambda_n$⁩
+⁦$n+1$⁩
+⁦$n$⁩
+⁦$C_n$⁩
+⁦$\Pi_n
+\Sequent \Delta_n$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$C_n$⁩
+⁦$\Theta = \bigcup_n \Pi_n$⁩
+⁦$\Xi = \bigcup_n \Lambda_n$⁩
+⁦$C =
+\bigcup_n C_n$⁩
+⁦$\Struct{M}$⁩
+⁦$\Domain{M}$⁩
+⁦$C$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$c \in \Domain{M}$⁩
+⁦$\Assign{c}{M} = c$⁩
+⁦$f$⁩
+⁦$m$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$t_1$⁩
+⁦$t_m \in \Domain{M}$⁩
+⁦$\Assign{f}{M}(t_1, \dots, t_m) =
+f(t_1, \dots, t_n)$⁩
+⁦$R$⁩
+⁦$m$⁩
+⁦$\Gamma \Sequent
+\Delta$⁩
+⁦$\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
+\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Value{t}{M} = t$⁩
+⁦$\Theta$⁩
+⁦$\Assign{R}{M}$⁩
+⁦$\Sat{M}{R(t_1, \dots, t_n)}$⁩
+⁦$R(t_1, \dots, t_n)
+\in \Theta$⁩
+⁦$!A \in \Theta \cup \Xi$⁩
+⁦$!A \in \Theta$⁩
+⁦$\Sat{M}{!A}$⁩
+⁦$!A \in \Xi$⁩
+⁦$\Sat/{M}{!A}$⁩
+⁦$\depth{!A}$⁩
+⁦$!A$⁩
+⁦$!A \ident \lfalse$⁩
+⁦$!A
+\ident R(t_1, \dots, t_m)$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$\Pi_n$⁩
+⁦$\lfalse$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$\Sat{M}{R(t_1, \dots, t_m)}$⁩
+⁦$R(t_1, \dots, t_m) \in
+\Theta$⁩
+⁦$\Struct{M}$⁩
+⁦$!A \in
+\Theta$⁩
+⁦$\Sat{M}{!A}$⁩
+⁦$!A$⁩
+⁦$!A \in \Pi_n$⁩
+⁦$!A \in \Pi_{n+1}$⁩
+⁦$!A \in \Lambda_n$⁩
+⁦$!A \in \Lambda_{n+1}$⁩
+⁦$!A \in \Theta \cap \Xi$⁩
+⁦$n$⁩
+⁦$!A \in \Pi_n \cap
+\Lambda_n$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$!A \notin \Theta
+\cap \Xi$⁩
+⁦$!A$⁩
+⁦$!A \in
+\Xi$⁩
+⁦$!A \notin \Theta$⁩
+⁦$!A \in \Xi$⁩
+⁦$\Sat/{M}{!A}$⁩
+⁦$\Struct{M}$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A^i$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$!A^i$⁩
+⁦$\Pi_{n+1} \Sequent \Lambda_{n+1}$⁩
+⁦$i$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$\Pi_n \Sequent \Lambda_n$⁩
+⁦$!A^i$⁩
+⁦$i$⁩
+⁦$n+1$⁩
+⁦$!A^i$⁩
+⁦$!A \in \Theta$⁩
+⁦$n$⁩
+⁦$\Pi_n = \Pi_n',
+!A^i$⁩
+⁦$i$⁩
+⁦$!A \in \Xi$⁩
+⁦$n$⁩
+⁦$\Lambda_n = \Lambda_n', !A^i$⁩
+⁦$i$⁩
+⁦$!A \in \Theta$⁩
+⁦$!A \ident !B \land !C$⁩
+⁦$n$⁩
+⁦$\Pi_n = \Pi_n', (!B \land !C)^i$⁩
+⁦$\Pi_{n+1} \Sequent
+  \Lambda_{n+1}$⁩
+⁦$\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$⁩
+⁦$!B, !C \in
+  \Theta$⁩
+⁦$\Sat{M}{!B}$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$\Sat{M}{}$⁩
+⁦$\Sat{M}{!B \land !C}$⁩
+⁦$!A \in \Xi$⁩
+⁦$!A \ident !B \land !C$⁩
+⁦$n$⁩
+⁦$\Lambda_n = \Lambda_n', !B \land !C$⁩
+⁦$\Pi_{n+1} \Sequent
+  \Lambda_{n+1}$⁩
+⁦$\Pi_n \Sequent \Lambda'_n, !B \land !C$⁩
+⁦$\Lambda_{n+1} = \Lambda_n', !B^k$⁩
+⁦$\Lambda_{n+1} = \Lambda_n',
+  !C^k$⁩
+⁦$!B \in \Xi$⁩
+⁦$!C \in \Xi$⁩
+⁦$\Sat/{M}{!B}$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$\Sat{M}{}$⁩
+⁦$\Sat/{M}{!B \land !C}$⁩
+⁦$!A \ident \lnot !B$⁩
+⁦$!A \ident !B \lor !C$⁩
+⁦$!A \ident !B \lif !C$⁩
+⁦$!A \in \Theta$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$n$⁩
+⁦$\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$⁩
+⁦$\Pi_{n+1}
+  \Sequent \Lambda_{n+1}$⁩
+⁦$\Pi_{n+1} = \Pi_n', !B(c)^k$⁩
+⁦$c$⁩
+⁦$!B(c) \in \Theta$⁩
+⁦$c \in C$⁩
+⁦$\Sat{M}{!B(c)}$⁩
+⁦$\Sat{M}{}$⁩
+⁦$\Sat{M}{\lexists[x][!B(x)]}$⁩
+⁦$!A \in \Xi$⁩
+⁦$!A \ident \lexists[x][!B(x)]$⁩
+⁦$n$⁩
+⁦$\Lambda_n = \Lambda_n', \lexists[x][!B(x)]^i$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$t \in
+  \Domain{M}$⁩
+⁦$C_n$⁩
+⁦$\lexists[x][!B(x)]$⁩
+⁦$t \in \Domain{M}$⁩
+⁦$!B(t) \in \Lambda_n$⁩
+⁦$n$⁩
+⁦$!B(t) \in \Xi$⁩
+⁦$\Sat/{M}{!B(t)}$⁩
+⁦$t \in
+  \Domain{M}$⁩
+⁦$\Sat{M}{}$⁩
+⁦$\Sat/{M}{\lexists[x][!B(x)]}$⁩
+⁦$!A \ident \lforall[x][!B(x)]$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\Sat{M}{!A}$⁩
+⁦$!A \in \Delta$⁩
+⁦$\Sat/{M}{!A}$⁩
+⁦$\Pi_0 = \Gamma$⁩
+⁦$\Lambda_0 =
+  \Delta$⁩
+⁦$\Gamma \subseteq \Theta$⁩
+⁦$\Delta \subseteq \Xi$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Log{G3c} \Proves \Gamma \Sequent \Delta$⁩
+⁦$\Log{G3c} \Proves/ \Gamma
+  \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta$⁩

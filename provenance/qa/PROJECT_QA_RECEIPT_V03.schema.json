@@ -1,0 +1,546 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "PROJECT_QA_RECEIPT_V03.schema.json",
+  "title": "Canon-first Turkic interlanguage final project QA receipt V03",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "receipt_id",
+    "stage",
+    "result",
+    "claim_boundary",
+    "generation",
+    "input_bindings",
+    "cursor_anchor",
+    "authority",
+    "semantic_core",
+    "corpus",
+    "predecessor_choice_evidence",
+    "successor_choice_evidence",
+    "architecture",
+    "governance",
+    "validation_replays",
+    "privacy_security",
+    "release_chain",
+    "gates",
+    "errors",
+    "document_payload_sha256"
+  ],
+  "properties": {
+    "$schema": {"const": "PROJECT_QA_RECEIPT_V03.schema.json"},
+    "schema_version": {"const": "canon-first-turkic-project-qa-receipt-v03-v1"},
+    "receipt_id": {"const": "CANON-FIRST-TURKIC-PROJECT-QA-V03"},
+    "stage": {"enum": ["PASS_READY_FOR_PUBLICATION", "PASS_PUBLISHED_AND_ANONYMOUSLY_VERIFIED"]},
+    "result": {"const": "PASS"},
+    "claim_boundary": {"type": "string", "minLength": 200},
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "builder_path",
+        "validator_path",
+        "schema_path",
+        "canonical_json",
+        "exact_declared_paths_only",
+        "project_root_recursion",
+        "legacy_cursor_read",
+        "symlinks_accepted",
+        "ready_receipt_is_immutable_archive_member",
+        "published_receipt_is_additive"
+      ],
+      "properties": {
+        "builder_path": {"const": "06_tests/PROJECT_QA_RECEIPT_V03.builder.py"},
+        "validator_path": {"const": "06_tests/PROJECT_QA_RECEIPT_V03.validator.py"},
+        "schema_path": {"const": "06_tests/PROJECT_QA_RECEIPT_V03.schema.json"},
+        "canonical_json": {"const": "sort-keys-utf8-no-ascii-escapes-compact-lf-v1"},
+        "exact_declared_paths_only": {"const": true},
+        "project_root_recursion": {"const": false},
+        "legacy_cursor_read": {"const": false},
+        "symlinks_accepted": {"const": false},
+        "ready_receipt_is_immutable_archive_member": {"const": true},
+        "published_receipt_is_additive": {"const": true}
+      }
+    },
+    "input_bindings": {
+      "type": "array",
+      "minItems": 35,
+      "items": {"$ref": "#/$defs/binding"}
+    },
+    "cursor_anchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["binding", "schema_version", "checkpoint", "logbook_path", "logbook_lines", "logbook_sha256_at_cursor_update"],
+      "properties": {
+        "binding": {"$ref": "#/$defs/binding"},
+        "schema_version": {"const": "turkic-canon-first-rebuild-cursor-v2"},
+        "checkpoint": {"type": "string", "pattern": "^CHECKPOINT-[0-9]{8}T[0-9]{6}Z$"},
+        "logbook_path": {"const": "00_control/TURKIC_CANON_FIRST_REBUILD_LOGBOOK.jsonl"},
+        "logbook_lines": {"type": "integer", "minimum": 1},
+        "logbook_sha256_at_cursor_update": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "semantic_authority",
+        "publication_id",
+        "pointer",
+        "bundle",
+        "content_set_sha256",
+        "records",
+        "sources",
+        "gaps",
+        "service_canons",
+        "decision_weights",
+        "unilateral_vetoes",
+        "turkish_role",
+        "precedent_role"
+      ],
+      "properties": {
+        "semantic_authority": {"const": "FROZEN_ENGLISH_OPEN_LOGIC_BYTES_ONLY"},
+        "publication_id": {"const": "turkic-global-canon-20260822-v3"},
+        "pointer": {"$ref": "#/$defs/binding"},
+        "bundle": {"$ref": "#/$defs/binding"},
+        "content_set_sha256": {"$ref": "#/$defs/sha256"},
+        "records": {"const": 875},
+        "sources": {"const": 874},
+        "gaps": {"const": 1},
+        "service_canons": {"const": ["CANON-UZ", "CANON-KK", "CANON-KY", "CANON-AZ", "CANON-TK", "CANON-UG"]},
+        "decision_weights": {"const": [1, 1, 1, 1, 1, 1]},
+        "unilateral_vetoes": {"const": 0},
+        "turkish_role": {"const": "WITNESS_ONLY_ZERO_WEIGHT_NEVER_PIVOT_DEFAULT_VETO_OR_TIE_BREAK"},
+        "precedent_role": {"const": "EVIDENCE_ONLY_ZERO_WEIGHT_NO_NORMATIVE_SELECTION_OR_TIE_BREAK_AUTHORITY"}
+      }
+    },
+    "semantic_core": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "records",
+        "semantic_units",
+        "tokens",
+        "typed_checks",
+        "typed_errors",
+        "semantic_bytes",
+        "formula_tokens",
+        "formula_literal_bytes",
+        "formula_inventory_sha256",
+        "formula_byte_replay",
+        "structure_replay",
+        "frozen_source_byte_replay",
+        "typed_validator"
+      ],
+      "properties": {
+        "records": {"const": 642},
+        "semantic_units": {"const": 5276},
+        "tokens": {"const": 83335},
+        "typed_checks": {"const": 116387},
+        "typed_errors": {"const": 0},
+        "semantic_bytes": {"const": 52112944},
+        "formula_tokens": {"const": 33441},
+        "formula_literal_bytes": {"const": 662436},
+        "formula_inventory_sha256": {"$ref": "#/$defs/sha256"},
+        "formula_byte_replay": {"const": "PASS"},
+        "structure_replay": {"const": "PASS"},
+        "frozen_source_byte_replay": {"const": "PASS"},
+        "typed_validator": {"$ref": "#/$defs/replay"}
+      }
+    },
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manifest",
+        "manifest_payload_sha256",
+        "tree_sha256",
+        "files",
+        "bytes",
+        "olp_records",
+        "semantic_units",
+        "base_script_surfaces",
+        "sparse_variant_olps",
+        "sparse_variant_script_surfaces",
+        "script_profiles",
+        "script_profiles_are_linguistic_interlanguages",
+        "formula_bytes_preserved",
+        "utf8_nfc_bidi_script_dependency_checks",
+        "deterministic_rebuild",
+        "validator"
+      ],
+      "properties": {
+        "manifest": {"$ref": "#/$defs/binding"},
+        "manifest_payload_sha256": {"$ref": "#/$defs/sha256"},
+        "tree_sha256": {"$ref": "#/$defs/sha256"},
+        "files": {"const": 3277},
+        "bytes": {"const": 36118857},
+        "olp_records": {"const": 642},
+        "semantic_units": {"const": 5276},
+        "base_script_surfaces": {"const": 1926},
+        "sparse_variant_olps": {"const": 22},
+        "sparse_variant_script_surfaces": {"const": 66},
+        "script_profiles": {"const": ["Latn", "Cyrl", "Arab"]},
+        "script_profiles_are_linguistic_interlanguages": {"const": false},
+        "formula_bytes_preserved": {"const": true},
+        "utf8_nfc_bidi_script_dependency_checks": {"const": "PASS"},
+        "deterministic_rebuild": {"const": "PASS_BYTE_IDENTICAL"},
+        "validator": {"$ref": "#/$defs/replay"}
+      }
+    },
+    "predecessor_choice_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "ledger_decision_groups",
+        "ledger_occurrence_links",
+        "closure_source_receipts",
+        "closure_overlays",
+        "canon_closed_decisions",
+        "canon_open_decisions",
+        "observed_opposition_slots",
+        "unknown_slots",
+        "all_six_equal",
+        "unknown_nonblocking",
+        "human_dependent_gates",
+        "validator",
+        "hostile_tests"
+      ],
+      "properties": {
+        "scope": {"const": "OLP-0001..OLP-0113"},
+        "ledger_decision_groups": {"const": 27752},
+        "ledger_occurrence_links": {"const": 160820},
+        "closure_source_receipts": {"const": 781},
+        "closure_overlays": {"const": 27752},
+        "canon_closed_decisions": {"const": 3212},
+        "canon_open_decisions": {"const": 24540},
+        "observed_opposition_slots": {"const": 1},
+        "unknown_slots": {"const": 141557},
+        "all_six_equal": {"const": true},
+        "unknown_nonblocking": {"const": true},
+        "human_dependent_gates": {"const": 0},
+        "validator": {"$ref": "#/$defs/replay"},
+        "hostile_tests": {"$ref": "#/$defs/replay"}
+      }
+    },
+    "successor_choice_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "inventory_records",
+        "inventory_occurrences",
+        "raw_source_bytes",
+        "complete_disjoint_primary_partition",
+        "ledger_decision_groups",
+        "ledger_occurrence_links",
+        "every_record_exactly_one_decision",
+        "every_occurrence_exactly_one_link",
+        "closure_six_canon_slots",
+        "all_tokenizable_queries_actually_searched_all_six_lanes",
+        "cache_absence_creates_unknown",
+        "negative_requires_complete_lane_and_query_coverage",
+        "unknown_nonblocking",
+        "blocking_decisions",
+        "human_dependent_gates",
+        "inventory_validator",
+        "inventory_hostile_tests",
+        "ledger_validator",
+        "ledger_hostile_tests",
+        "closure_validator",
+        "closure_hostile_tests"
+      ],
+      "properties": {
+        "scope": {"const": "OLP-0114..OLP-0642"},
+        "inventory_records": {"type": "integer", "minimum": 1},
+        "inventory_occurrences": {"type": "integer", "minimum": 1},
+        "raw_source_bytes": {"type": "integer", "minimum": 1},
+        "complete_disjoint_primary_partition": {"const": true},
+        "ledger_decision_groups": {"type": "integer", "minimum": 1},
+        "ledger_occurrence_links": {"type": "integer", "minimum": 1},
+        "every_record_exactly_one_decision": {"const": true},
+        "every_occurrence_exactly_one_link": {"const": true},
+        "closure_six_canon_slots": {"type": "integer", "minimum": 6, "multipleOf": 6},
+        "all_tokenizable_queries_actually_searched_all_six_lanes": {"const": true},
+        "cache_absence_creates_unknown": {"const": false},
+        "negative_requires_complete_lane_and_query_coverage": {"const": true},
+        "unknown_nonblocking": {"const": true},
+        "blocking_decisions": {"const": 0},
+        "human_dependent_gates": {"const": 0},
+        "inventory_validator": {"$ref": "#/$defs/replay"},
+        "inventory_hostile_tests": {"$ref": "#/$defs/replay"},
+        "ledger_validator": {"$ref": "#/$defs/replay"},
+        "ledger_hostile_tests": {"$ref": "#/$defs/replay"},
+        "closure_validator": {"$ref": "#/$defs/replay"},
+        "closure_hostile_tests": {"$ref": "#/$defs/replay"}
+      }
+    },
+    "architecture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "study",
+        "corpus_overlay",
+        "candidates_compared",
+        "selected_candidate",
+        "linguistic_interlanguage_count",
+        "script_profile_count",
+        "smallest_canon_supported_option_selected",
+        "rules",
+        "validator",
+        "hostile_tests"
+      ],
+      "properties": {
+        "study": {"$ref": "#/$defs/binding"},
+        "corpus_overlay": {"$ref": "#/$defs/binding"},
+        "candidates_compared": {"const": ["H1_ONE_LINGUISTIC_INTERLANGUAGE", "H2_TWO_ALIGNED_INTERLANGUAGES", "H3_THREE_ALIGNED_INTERLANGUAGES", "H4_SPARSE_ADAPTIVE_VARIANTS"]},
+        "selected_candidate": {"enum": ["H1_ONE_LINGUISTIC_INTERLANGUAGE", "H2_TWO_ALIGNED_INTERLANGUAGES", "H3_THREE_ALIGNED_INTERLANGUAGES", "H4_SPARSE_ADAPTIVE_VARIANTS"]},
+        "linguistic_interlanguage_count": {"type": "integer", "minimum": 1, "maximum": 3},
+        "script_profile_count": {"const": 3},
+        "smallest_canon_supported_option_selected": {"const": true},
+        "rules": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unknown_subsets_create_arms",
+            "support_unknown_partitions_create_clusters",
+            "unsurfaced_future_alternatives_create_arms",
+            "scripts_create_interlanguages",
+            "h2_exact_surface_arms",
+            "h3_exact_surface_arms",
+            "recurrence_minimum_distinct_subjects",
+            "recurring_identical_clean_canon_partition_required",
+            "sparse_exact_opposition_preserved_reversibly"
+          ],
+          "properties": {
+            "unknown_subsets_create_arms": {"const": false},
+            "support_unknown_partitions_create_clusters": {"const": false},
+            "unsurfaced_future_alternatives_create_arms": {"const": false},
+            "scripts_create_interlanguages": {"const": false},
+            "h2_exact_surface_arms": {"const": 2},
+            "h3_exact_surface_arms": {"const": 3},
+            "recurrence_minimum_distinct_subjects": {"const": 2},
+            "recurring_identical_clean_canon_partition_required": {"const": true},
+            "sparse_exact_opposition_preserved_reversibly": {"const": true}
+          }
+        },
+        "validator": {"$ref": "#/$defs/replay"},
+        "hostile_tests": {"$ref": "#/$defs/replay"}
+      }
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "human_review_required",
+        "human_measurement_required",
+        "community_or_expert_action_required",
+        "publication_waits_for_human",
+        "hold_states",
+        "unknown_evidence",
+        "source_volume_weight",
+        "demographic_weight",
+        "state_or_prestige_weight",
+        "tooling_weight",
+        "family_label_weight",
+        "turkish_similarity_weight"
+      ],
+      "properties": {
+        "human_review_required": {"const": false},
+        "human_measurement_required": {"const": false},
+        "community_or_expert_action_required": {"const": false},
+        "publication_waits_for_human": {"const": false},
+        "hold_states": {"const": []},
+        "unknown_evidence": {"const": "EXPLICIT_ZERO_WEIGHT_NONIMPUTED_NONBLOCKING"},
+        "source_volume_weight": {"const": 0},
+        "demographic_weight": {"const": 0},
+        "state_or_prestige_weight": {"const": 0},
+        "tooling_weight": {"const": 0},
+        "family_label_weight": {"const": 0},
+        "turkish_similarity_weight": {"const": 0}
+      }
+    },
+    "validation_replays": {
+      "type": "array",
+      "minItems": 13,
+      "items": {"$ref": "#/$defs/replay"}
+    },
+    "privacy_security": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exact_bound_files_scanned",
+        "absolute_private_paths_found",
+        "credential_values_found",
+        "task_or_session_transcripts_in_release",
+        "symlinks_followed",
+        "legacy_cursor_read",
+        "project_root_recursive_scan",
+        "credential_recorded"
+      ],
+      "properties": {
+        "exact_bound_files_scanned": {"const": true},
+        "absolute_private_paths_found": {"const": 0},
+        "credential_values_found": {"const": 0},
+        "task_or_session_transcripts_in_release": {"const": 0},
+        "symlinks_followed": {"const": false},
+        "legacy_cursor_read": {"const": false},
+        "project_root_recursive_scan": {"const": false},
+        "credential_recorded": {"const": false}
+      }
+    },
+    "release_chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v01", "ready_receipt_binding", "evidence_release", "evidence_publication", "next_machine_action"],
+      "properties": {
+        "v01": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "release_receipt",
+            "publication_receipt",
+            "concept_doi",
+            "version_doi",
+            "record_id",
+            "public_file_count",
+            "anonymous_downloads_per_file",
+            "public_bytes_hashes_exact",
+            "doi_resolution_verified",
+            "credential_recorded"
+          ],
+          "properties": {
+            "release_receipt": {"$ref": "#/$defs/binding"},
+            "publication_receipt": {"$ref": "#/$defs/binding"},
+            "concept_doi": {"const": "10.5281/zenodo.22104592"},
+            "version_doi": {"const": "10.5281/zenodo.22104593"},
+            "record_id": {"const": 22104593},
+            "public_file_count": {"const": 2},
+            "anonymous_downloads_per_file": {"type": "integer", "minimum": 2},
+            "public_bytes_hashes_exact": {"const": true},
+            "doi_resolution_verified": {"const": true},
+            "credential_recorded": {"const": false}
+          }
+        },
+        "ready_receipt_binding": {
+          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/binding"}]
+        },
+        "evidence_release": {
+          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/evidenceRelease"}]
+        },
+        "evidence_publication": {
+          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/evidencePublication"}]
+        },
+        "next_machine_action": {"enum": ["PUBLISH_EVIDENCE_RELEASE_IMMEDIATELY_WITHOUT_HUMAN_HOLD", "NONE_PUBLICATION_COMPLETE"]}
+      }
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 18,
+      "items": {"$ref": "#/$defs/gate"}
+    },
+    "errors": {"const": []},
+    "document_payload_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"stage": {"const": "PASS_READY_FOR_PUBLICATION"}}},
+      "then": {
+        "properties": {
+          "release_chain": {
+            "properties": {
+              "ready_receipt_binding": {"type": "null"},
+              "evidence_release": {"type": "null"},
+              "evidence_publication": {"type": "null"},
+              "next_machine_action": {"const": "PUBLISH_EVIDENCE_RELEASE_IMMEDIATELY_WITHOUT_HUMAN_HOLD"}
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "release_chain": {
+            "properties": {
+              "ready_receipt_binding": {"$ref": "#/$defs/binding"},
+              "evidence_release": {"$ref": "#/$defs/evidenceRelease"},
+              "evidence_publication": {"$ref": "#/$defs/evidencePublication"},
+              "next_machine_action": {"const": "NONE_PUBLICATION_COMPLETE"}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256", "role"],
+      "properties": {
+        "path": {"type": "string", "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9_. -]+(?:/[A-Za-z0-9_. -]+)*$"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "role": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]+$"}
+      }
+    },
+    "replay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "tool_path", "command_template", "exit_code", "pass_marker", "result"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]+$"},
+        "tool_path": {"type": "string", "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"},
+        "command_template": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "exit_code": {"const": 0},
+        "pass_marker": {"const": true},
+        "result": {"const": "PASS"}
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "status", "evidence_sha256"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]+$"},
+        "status": {"const": "PASS"},
+        "evidence_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "evidenceRelease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["receipt", "state", "segment_count", "segment_set_sha256", "all_crcs", "all_source_hashes", "two_build_identity", "privacy_scan", "ready_receipt_archived_exact"],
+      "properties": {
+        "receipt": {"$ref": "#/$defs/binding"},
+        "state": {"const": "PASS_READY_FOR_IMMEDIATE_PUBLICATION"},
+        "segment_count": {"const": 3},
+        "segment_set_sha256": {"$ref": "#/$defs/sha256"},
+        "all_crcs": {"const": "PASS"},
+        "all_source_hashes": {"const": "PASS"},
+        "two_build_identity": {"const": "PASS"},
+        "privacy_scan": {"const": "PASS"},
+        "ready_receipt_archived_exact": {"const": true}
+      }
+    },
+    "evidencePublication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["receipt", "concept_doi", "version_doi", "record_id", "published_file_count", "inherited_files_preserved", "anonymous_downloads_per_file", "public_filenames_bytes_hashes_exact", "doi_resolution_verified", "credential_recorded"],
+      "properties": {
+        "receipt": {"$ref": "#/$defs/binding"},
+        "concept_doi": {"const": "10.5281/zenodo.22104592"},
+        "version_doi": {"type": "string", "pattern": "^10\\.5281/zenodo\\.[0-9]+$"},
+        "record_id": {"type": "integer", "minimum": 1},
+        "published_file_count": {"type": "integer", "minimum": 5},
+        "inherited_files_preserved": {"const": true},
+        "anonymous_downloads_per_file": {"type": "integer", "minimum": 2},
+        "public_filenames_bytes_hashes_exact": {"const": true},
+        "doi_resolution_verified": {"const": true},
+        "credential_recorded": {"const": false}
+      }
+    }
+  }
+}

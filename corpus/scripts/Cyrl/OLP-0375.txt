@@ -1,0 +1,151 @@
+ОЛП-0375
+
+1. Арифметик функция-лар-ның ламбда анықлама-лары бөлим-и-ни ач; донмуш баб метадата-сы бир сөз-ни хата-лы яз-ар.
+
+2. Варис функция-сы ламбда менен анықлан-а билир деп билдир.
+
+3. Жҳуржҳ нумерал-ы-ның итератор-ы-на бир артық қулланым қос-ган терм-ни қур ве нумерал н үстиндеги амел-и-ни варис нумерал-ы-на бета-редуксийа ет.
+
+4. Варис терм-и-ни Жҳуржҳ сыфыр-ы-на қулланым-ы-ның бета адым-лары-н Жҳуржҳ бир-и-не қадар ачық гөстер.
+
+5. Алтернатив варис терм-и-ниң доғру-лық-ы-н тексер.
+
+6. Қос-ув функция-сы ламбда менен анықлан-а билир деп билдир.
+
+7. Қос-ув үчүн ҳем итератор композисийа-сы-на ҳем варис-ни қайта итерасийа ет-ив-ге дайалы еки терм бер ве онлар-ны н-арты-м Жҳуржҳ нумерал-ы-на индир. Донмуш изаҳ-да бир ийе–фиил уйушма хата-сы бар.
+
+8. Көбейт-ув-ны м-қат итератор-ны н кез итерасийа ет-ив менен анықла.
+
+9. Ич-иче Жҳуржҳ итерасийа-сы ф-ни ҳер бири м қулланым-лы н блок-та қуллан-ар ве н-көбейт-м нумерал-ы-н бер-ер деп изаҳла.
+
+10. Ета-редуксийа етил-ген даҳа қысқа көбейт-ув терм-и-ни қайд ет, амма ета редуксийа изаҳ етил-ген-ге қадар ону қуллан-ма.
+
+11. Көбейт-ув-ны анықла-в нийет-индеги алтернатив ехержисе терм-и-ни бер. Донмуш беден б-ни гөз арды ет-ер ве қос-ув-ны а арқалу там а кез итерасийа ет-ер; бөйлеже нийет етил-ген функция-ны темсил ет-мейди.
+
+12. Дәреже-ге көтер-ив-ни експонент нумерал-ы-ны темел нумерал-ы-на доғрудан қулланым-ы менен, алтернатив оларақ көбейт-ув-ны итерасийа ет-ив менен анықла.
+
+13. Алдындаки ве қырқыл-ган айырма-ны қур-уғ үчүн сыра-лы-жүп код-лары-н мотивле; донмуш жүмле сай уйушма хата-сы-н сақла-йар. Сонра документ-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\Succ$⁩
+⁦\begin{align*}
+  \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
+  \intertext{Given our conventions, this is short for}
+  \fn{Succ} & \ident \lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]].
+  \intertext{$\fn{Succ}$ is a function that accepts as argument a
+    number~$a$, and evaluates to another function, $\lambd[fx][f ({a}
+      f x)]$. That function is not itself a Church numeral. However,
+    if the argument $a$ is a Church numeral, it reduces to one. Consider:}
+   (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
+   \lambd[fx][f ({\num{n}} f x)].
+   \intertext{The embedded term $\num{n}fx$ is a redex, since
+     $\num{n}$ is $\lambd[fx][f^nx]$. So $\num{n}fx \redone f^nx$ and
+     so, for the entire term we have}
+   \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
+\end{align*}⁩
+⁦$\fn{Succ}$⁩
+⁦$a$⁩
+⁦$\lambd[fx][f ({a}
+      f x)]$⁩
+⁦$a$⁩
+⁦$\num{n}fx$⁩
+⁦$\num{n}$⁩
+⁦$\lambd[fx][f^nx]$⁩
+⁦$\num{n}fx \redone f^nx$⁩
+⁦$\num{n+1}$⁩
+⁦$\fn{Succ}$⁩
+⁦$\num{0}$⁩
+⁦$\lambd[fx][x]$⁩
+⁦\begin{align*}
+    \fn{Succ}\, \num{0} & \ident (\lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]])(\lambd[f][\lambd[x][x]])\\
+    & \redone \lambd[f][\lambd[x][(f (({(\lambd[f][\lambd[x][x]])} f) x))]] \\
+    & \redone \lambd[f][\lambd[x][(f ({(\lambd[x][x])} x))]] \\
+    & \redone \lambd[f][\lambd[x][(f x)]] \ident \num{1}\\
+  \end{align*}⁩
+⁦\begin{align*}
+    \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
+  \end{align*}⁩
+⁦$\Add$⁩
+⁦\begin{align*}
+  \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
+\intertext{or, alternatively,}
+  \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
+\intertext{The first addition works as follows: $\fn{Add}$ first
+  accept two numbers ${a}$ and ${b}$. The result is a function that
+  accepts $f$ and $x$ and returns $af(bfx)$. If $a$ and $b$ are Church
+  numerals $\num{n}$ and $\num{m}$, this reduces to $f^{n+m}(x)$,
+  which is identical to $f^{n}(f^{m}(x))$. Or, slowly:}
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+\intertext{The second representation of addition $\fn{Add'}$ works
+  differently: Applied to two Church numerals $\num{n}$ and
+  $\num{m}$,}
+\fn{Add}' \num n \,\num m
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
+\intertext{But $\num{n} f x$ always reduces to $f^n(x)$. So,}
+  \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
+\end{align*}⁩
+⁦$\fn{Add}$⁩
+⁦${a}$⁩
+⁦${b}$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$af(bfx)$⁩
+⁦$a$⁩
+⁦$b$⁩
+⁦$\num{n}$⁩
+⁦$\num{m}$⁩
+⁦$f^{n+m}(x)$⁩
+⁦$f^{n}(f^{m}(x))$⁩
+⁦$\fn{Add'}$⁩
+⁦$\num{n}$⁩
+⁦$\num{m}$⁩
+⁦$\num{n} f x$⁩
+⁦$f^n(x)$⁩
+⁦$\fn{Succ}$⁩
+⁦$n$⁩
+⁦$m$⁩
+⁦$n+m$⁩
+⁦$\num{n+m}$⁩
+⁦\[
+  \fn{Mult} \ident \lambd[ab][\lambd[fx][a (b f) x]]
+  \]⁩
+⁦$\fn{Mult}$⁩
+⁦$\num{n}$⁩
+⁦$\num{m}$⁩
+⁦$\fn{Mult} \, \num{n} \, \num{m}$⁩
+⁦$\lambd[fx][\num{n}(\num{m}\, f)x]$⁩
+⁦$\num{m} f$⁩
+⁦$f$⁩
+⁦$m$⁩
+⁦$\num{n} (\num{m} f) x$⁩
+⁦$f$⁩
+⁦$m$⁩
+⁦$n$⁩
+⁦$x$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$n\cdot
+  m$⁩
+⁦$\num{nm}$⁩
+⁦$\eta$⁩
+⁦\[
+  \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
+\]⁩
+⁦$\eta$⁩
+⁦\[
+  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
+\]⁩
+⁦$\lambd$⁩
+⁦\[
+  \fn{Exp} \ident \lambd[be][e b].
+\]⁩
+⁦$b$⁩
+⁦$e$⁩
+⁦$e f$⁩
+⁦$f^e$⁩
+⁦\[
+  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\]⁩

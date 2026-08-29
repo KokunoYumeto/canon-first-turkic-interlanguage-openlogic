@@ -1,0 +1,62 @@
+OLP-0380
+
+1. Regular minimizasiya bölim-i-ni aç.
+
+2. Total genel-rekursiv funksiya-lar-nıñ nece yaratıl-gan-ı-n esle ve lambda anıqlan-a bilir-lik-ni regular minimizasiya astında kapalı-lıq-qa indir.
+
+3. Lambda menen anıqlan-a bilir f-den regular minimizasiya arqalu alın-gan en kiçik-sıfır funksiya-sı da lambda menen anıqlan-a bilir dep bildir.
+
+4. Öz-i-ne yönelt-gen izlew funksional-ı-n anıqla ve onuñ sabit noqta-sı-n sıfır-dan başlat. Donmuş qurul-ıw yalış hedef at-ı-n ve izlew term-i-nde eksik qavs-nı saqla-yar.
+
+5. Izlew-niñ sıfır ve varis hal-ları-n bildir ve regular-lıq-tan netice bar-lıq-ı-n çıqar. Donmuş isbat lemma-daki g ornı-na yeniden h-ni qullan-ar.
+
+6. Temel funksiya-lar ve üç kapalı-lıq netice-si üstinde struktural induksiya menen bütün genel-rekursiv funksiya-lar lambda menen anıqlan-a bilir dep neticelendir.
+
+7. Minimizasiya bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$\Proj{n}{i}$⁩
+⁦$f(x_1, \dots, x_k, y)$⁩
+⁦$g$⁩
+⁦\[
+  g(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
+  \]⁩
+⁦$F$⁩
+⁦$\lambda$⁩
+⁦$f(\vec x, y)$⁩
+⁦$h$⁩
+⁦\begin{align*}
+    \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
+        \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, \vec{x} (\fn{Succ}\, y)]]\\
+    H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
+  \end{align*}⁩
+⁦$Y$⁩
+⁦$\fn{Search}$⁩
+⁦$y$⁩
+⁦$f\, \vec x\, y$⁩
+⁦$y$⁩
+⁦$\fn{Succ}\, y$⁩
+⁦$(Y \, \fn{Search}) F
+  \num{n_1}\dots\num{n_k}\,\num{0}$⁩
+⁦$m$⁩
+⁦$f(n_1,
+  \dots, n_k, m) = 0$⁩
+⁦\begin{align*}
+    (Y \, \fn{Search}) F \num{n_1}
+    \dots\num{n_k}\, \num{m} & \red \num{m}
+    \intertext{if $f(n_1, \dots,
+      n_k, m) = 0$, or}
+    & \red (Y \, \fn{Search}) F\, \num{n_1} \dots\num{n_k}\, \num{m+1}
+    \intertext{otherwise. Since $f$ is regular, $f(n_1, \dots, n_k, y)
+      = 0$ for some $y$, and so}
+    (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
+    & \red \num{h(n_1, \dots, n_k)}.
+    \end{align*}⁩
+⁦$f(n_1, \dots,
+      n_k, m) = 0$⁩
+⁦$f$⁩
+⁦$f(n_1, \dots, n_k, y)
+      = 0$⁩
+⁦$y$⁩

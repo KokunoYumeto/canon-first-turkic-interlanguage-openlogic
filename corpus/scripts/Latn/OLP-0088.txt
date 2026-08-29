@@ -1,0 +1,74 @@
+Bölim: Türetim-lər
+
+1. FOL/PL bölim kimlik-i
+Bu ortaq bölim həm ⁦FOL⁩, həm ⁦PL⁩ qurulum-ı üçün “Türetim-lər” başlıq-ı-nı daşı-yar. ⁦FOL⁩ qol-ı dəqiq ⁦\olfileid{fol}{ntd}{der}⁩ kimlik-i-ni, ⁦PL⁩ qol-ı isə dəqiq ⁦\olfileid{pl}{ntd}{der}⁩ kimlik-i-ni seç-er. Oxucu üçün məna ortaq qal-ar; mantıq kapsam-lar-ı qarışdırıl-mas.
+
+2. Türetim-lər-in induktiv quruluş-ı
+Təbii türetim-lər fərz-lər ve çıxarım qa'de-lər-i-dən induktiv olaraq qurul-ar. Tək bir fərz öz başı-na türetim-dir. Daha böyük türetim isə bir, iki yaki üç əvvəlki türetim-in ardı-na doğru bir çıxarım əlavə et-mek bilen yaran-ar. Beləliklə hər ağaç-ın necə qurul-duğu son addım-a qədər izlənə bilir.
+
+3. Rəsmi türetim ve türetile-bilirlik tanım-ı
+⁦$!A$⁩ cümlə-si-nin ⁦$\Gamma$⁩ fərz-lər-i-dən türetim-i sonlu bir cümlə ağaç-ı-dır. Üst cümlə-lər ya ⁦$\Gamma$⁩ içində-dir, ya da ağaç-dakı bir çıxarım tərəfindən boşaltıl-mış-dır. Ən alt cümlə ⁦$!A$⁩-dır. Alt-dakı ⁦$!A$⁩ xaric hər cümlə, nəticə-si birbaşa onun altında duran doğru bir çıxarım-ın premis-i-dir. Buna görə ⁦$!A$⁩ türetim-in nəticə-si, ⁦$\Gamma$⁩ isə boşaltıl-ma-mış fərz-lər dəst-i-dir. Belə bir ağaç varsa ⁦$\Gamma \Proves !A$⁩ yazıl-ar. Bütün fərz-lər boşaltıl-mış-sa ⁦$\Proves !A$⁩ yazıl-ar.
+
+4. Fərz ağaç-lar-ı ve birləşim giriş-i
+Hər fərz tək düyün-lü doğru türetim-dir; bu yüzden ⁦$!A$⁩ ve ⁦$!B$⁩ ayrı-ayrı türetim ola bilir. İki-ni ⁦\Intro{\land}⁩ bilen birleştir-mek ⁦$!A \land !B$⁩ nəticə-si-ni ber-er. Qa'de şematik olduğu üçün ⁦$!A$⁩, ⁦$!B$⁩ yerine ⁦$!C$⁩, ⁦$!D$⁩ qoyul-ar-sa ⁦$!C \land !D$⁩ alın-ar. Premis rollar-ı tərs çevril-se ⁦$!D \land !C$⁩ də doğru türetim-dir. Bu üç ağaç-ın heç biri birləşim-in kommutativlik isbat-ı kimi şişirdil-mes; onlar qa'de tətbiq-i-nin dəqiq örnək-lər-i-dir.
+
+5. Şərtli giriş ve işaretli boşaltma
+⁦\Intro{\lif}⁩ qa'de-si bir şərtli cümlə çıxar-ar ve onun ön-hissə-si-ne eyni olan fərz-lər-i boşalt-mağa izin ber-er. İlk ağaç-da işaretli ⁦$!C$⁩ fərz-i ⁦$!D$⁩ bilen ⁦$!C \land !D$⁩ ber-er; son addım ⁦$!C \lif (!C \land !D)$⁩ çıxar-ar ve ⁦$!C$⁩-ni boşalt-ar. Buna görə ⁦$!D \Proves !C \lif (!C \land !D)$⁩. İkinci ağaç-da işaretli ⁦$!D$⁩ boşaltıl-ar, son addım ⁦$!D \lif (!C \land !D)$⁩ çıxar-ar ve ⁦$!C \Proves !D \lif (!C \land !D)$⁩ alın-ar. Mənbə-dəki ⁦\Discharge{!C}{1}⁩ ve ⁦\Discharge{!D}{1}⁩ işaret-lər-i hansı fərz-in hansı addım-da bağlan-dığı-nı göstər-er.
+
+6. Sıfır fərz boşalt-maq da izinli-dir
+Fərz boşalt-maq məcburiyyət deyil, yalnız izin-dir. Buna görə boşaltıl-acaq uyğun fərz ağaç-da yox-sa belə, boşaltma-yı izinli qıl-an qa'de tətbiq edilə bilir. Mənbə-nin son ağaç-ı yalnız ⁦$!B$⁩ fərz-i-dən başla-yar ve heç ⁦$!A$⁩ fərz-i olmadan ⁦\Intro{\lif}⁩ bilen ⁦$!A \lif !B$⁩ çıxar-ar. Burada sıfır ⁦$!A$⁩ fərz-i boşaltıl-ar; bu addım qanuni-dir ve yeni gizli premis icad et-mes.
+
+7. Bölim son-ı
+Türetim-lər bölim-i beş tam ağaç-dan sonra bit-er ve qaynaq dəqiq ⁦\end{document}⁩ bilen bağlan-ar. Son sətir yeni iddia, fərz yaki isbat əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves
+!A$⁩
+⁦$!A$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\Intro{\land}$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!D$⁩
+⁦$!C \land !D$⁩
+⁦$!C$⁩
+⁦$!D$⁩
+⁦$!C \land !D$⁩
+⁦$!D$⁩
+⁦$!A$⁩
+⁦$!C$⁩
+⁦$!B$⁩
+⁦$!D$⁩
+⁦$!C$⁩
+⁦$!D \land !C$⁩
+⁦$\Intro{\lif}$⁩
+⁦$\Discharge{!C}{1}$⁩
+⁦$!D$⁩
+⁦$!C \land !D$⁩
+⁦$!C \lif (!C \land !D)$⁩
+⁦$!C$⁩
+⁦$\Discharge{!D}{1}$⁩
+⁦$!C \land !D$⁩
+⁦$!D \lif (!C \land !D)$⁩
+⁦$!D \Proves !C \lif (!C \land !D)$⁩
+⁦$!C \Proves !D \lif (!C \land !D)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩

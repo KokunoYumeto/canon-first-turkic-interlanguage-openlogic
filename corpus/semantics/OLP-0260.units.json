@@ -1,0 +1,1499 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0260",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/turing-machines/machines-computations/disciplined-machines.tex",
+    "source_sha256": "a58be19fe04f48aa1e0941f4c9a3f59fc6e5ae7673e96987062cda5dcccf6a0f",
+    "source_bytes": 4226,
+    "manifest_source_lines": 97,
+    "numbered_source_span": "1-96; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/turing-machines/machines-computations/disciplined-machines.tex",
+    "turkish_sha256": "ff30dd099a5e58cab6a971ac901c552f00c4c35a10d8dbb62e044e1a524690e9",
+    "turkish_bytes": 4211,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0260-U01",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "MACHINE.DISCIPLINED",
+        "MACHINE.TURING"
+      ],
+      "semantic_core": "Open the section defining disciplined Turing machines.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: turing-machines\r\n% Chapter: machines-computations\r\n% Section: well-behaved-machines\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{tur}{mac}{dis}\r\n\\olsection{Disciplined Machines}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{tur}{mac}{dis}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Disciplined Machines}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0260-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0260-U02",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:12-25",
+      "discourse_role": "discipline constraints motivation",
+      "concepts": [
+        "MACHINE.HALTING_STATE",
+        "MACHINE.END_MARKER",
+        "MACHINE.HEAD_POSITION"
+      ],
+      "semantic_core": "Motivate restrictions requiring a single halt state, preservation of the tape-end marker, no left move from square zero, and halting on square one.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-25",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\nIn section \\olref[hal]{sec}, we considered Turing machines that have a\r\nsingle, designated halting state~$h$---such machines are guaranteed to\r\nhalt, if they halt at all, in state~$h$.  In this way, machines with a\r\nsingle halting state are more ``disciplined'' than we allow Turing\r\nmachines in general to be.  There are other restrictions we might\r\nimpose on the behavior of Turing machines.  For instance, we also have\r\nnot prohibited Turing machines from ever erasing the tape-end marker\r\non square~$0$, or to attempt to move left from square~$0$. (Our\r\ndefinition states that the head simply stays on square~$0$ in this\r\ncase; other definitions have the machine halt.) It is likewise\r\nsometimes desirable to be able to assume that a Turing machine, if\r\nit halts at all, halts on square~$1$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "In section \\olref[hal]{sec}, we considered Turing machines that have a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0260-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0260-U03",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:26-35",
+      "discourse_role": "disciplined-machine definition",
+      "concepts": [
+        "MACHINE.DISCIPLINED",
+        "DEFINITION.FORMAL",
+        "MACHINE.HALT"
+      ],
+      "semantic_core": "A machine is disciplined exactly when it has one designated halt state, halts over square one, preserves the end marker on square zero, and never attempts to move left there.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "26-35",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\\ollabel{defn:disciplined}\r\nA Turing machine~$M$ is \\emph{disciplined} iff\r\n\\begin{enumerate}\r\n    \\item it has a designated single halting state~$h$,\r\n    \\item it halts, if it halts at all, while scanning square~$1$,\r\n    \\item it never erases the $\\TMendtape$ symbol on square~$0$, and\r\n    \\item it never attempts to move left from square~$0$.\r\n\\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{defn}\\ollabel{defn:disciplined}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "A Turing machine~$M$ is \\emph{disciplined} iff"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item it has a designated single halting state~$h$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item it halts, if it halts at all, while scanning square~$1$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "item",
+                  "TMendtape"
+                ]
+              },
+              "literal": "    \\item it never erases the $\\TMendtape$ symbol on square~$0$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "    \\item it never attempts to move left from square~$0$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMendtape$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0260-U04",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:36-50",
+      "discourse_role": "normalization to disciplined form",
+      "concepts": [
+        "MACHINE.NORMALIZATION",
+        "MACHINE.OUTPUT",
+        "FUNCTION.TRANSITION",
+        "EXERCISE.CONSTRUCTION"
+      ],
+      "semantic_core": "Explain how to redirect undefined transitions to a new halt state and outline how any machine can be normalized to halt at square one while preserving its halting behavior and output. The reader is left to work out how to enforce the remaining discipline conditions.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-50",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nWe have already discussed that any Turing machine can be changed into\r\none with the same behavior but with a designated halting state. This is\r\ndone simply by adding a new state~$h$, and adding an instruction\r\n$\\delta(q, \\sigma) = \\tuple{h, \\sigma, N}$ for any pair\r\n$\\tuple{q,\\sigma}$ where the original $\\delta$~is undefined.  It is\r\ntrue, although tedious to prove, that any Turing machine~$M$ can be\r\nturned into a disciplined Turing machine~$M'$ which halts on the same\r\ninputs and produces the same output. For instance, if the Turing\r\nmachine halts and is not on square~$1$, we can add some instructions\r\nto make the head move left until it finds the tape-end marker, then\r\nmove one square to the right, then halt.  We'll leave you to think\r\nabout how the other conditions can be dealt with.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "delta",
+                  "sigma",
+                  "tuple",
+                  "sigma"
+                ]
+              },
+              "literal": "$\\delta(q, \\sigma) = \\tuple{h, \\sigma, N}$ for any pair"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "tuple",
+                  "sigma",
+                  "delta"
+                ]
+              },
+              "literal": "$\\tuple{q,\\sigma}$ where the original $\\delta$~is undefined.  It is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q, \\sigma) = \\tuple{h, \\sigma, N}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{q,\\sigma}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0260-U05",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:51-77",
+      "discourse_role": "disciplined addition-machine example",
+      "concepts": [
+        "EXAMPLE.ADDITION_MACHINE",
+        "MACHINE.DISCIPLINED",
+        "ASSET.TIKZ",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Display a proposed disciplined addition machine whose cleanup path returns to the end marker, moves right to square one, and enters h. The frozen diagram repeats the earlier adder's erroneous first-state stroke transition to q_1 instead of looping at q_0, so it does not compute the stated addition function; that defect is separately ledgered.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-77",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\n    In \\olref{fig:adder-disc}, we turn the addition machine\r\n    from \\olref[una]{ex:adder} into a disciplined machine.\r\n    \\begin{figure}\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]         (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n  \\node[state]         (C) [below right of=B] {$q_2$};\r\n  \\node[state]         (D) [below left of=C] {$q_3$};\r\n  \\node[state]         (H) [left of=D] {$h$};\r\n\r\n  \\path (A) edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMstay}} (B)\r\n           edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n        (B) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n            edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (C)\r\n        (C) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMleft}} (D)\r\n        (D) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (D)\r\n        edge node {\\TMtrans{\\TMendtape}{\\TMendtape}{\\TMright}} (H);\r\n\\end{tikzpicture}\r\n\\]\\caption{A disciplined addition machine}\r\n\\ollabel{fig:adder-disc}\r\n\\end{figure}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "    In \\olref{fig:adder-disc}, we turn the addition machine"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "    from \\olref[una]{ex:adder} into a disciplined machine."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "begin",
+                  "["
+                ]
+              },
+              "literal": "    \\begin{figure}\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "tikzstyle"
+                ]
+              },
+              "literal": "  \\tikzstyle{every state}=[fill=none,draw=black,text=black]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[initial,state]         (A)              {$q_0$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (B) [right of=A] {$q_1$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (C) [below right of=B] {$q_2$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (D) [below left of=C] {$q_3$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (H) [left of=D] {$h$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "path",
+                  "TMtrans",
+                  "TMblank",
+                  "TMstroke",
+                  "TMstay"
+                ]
+              },
+              "literal": "  \\path (A) edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMstay}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "           edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "        (B) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMblank",
+                  "TMleft"
+                ]
+              },
+              "literal": "            edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (C)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMblank",
+                  "TMleft"
+                ]
+              },
+              "literal": "        (C) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMleft}} (D)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMstroke",
+                  "TMleft"
+                ]
+              },
+              "literal": "        (D) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (D)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "TMtrans",
+                  "TMendtape",
+                  "TMendtape",
+                  "TMright"
+                ]
+              },
+              "literal": "        edge node {\\TMtrans{\\TMendtape}{\\TMendtape}{\\TMright}} (H);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tikzpicture}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "]",
+                  "caption"
+                ]
+              },
+              "literal": "\\]\\caption{A disciplined addition machine}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{fig:adder-disc}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{figure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "55-74",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]         (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n  \\node[state]         (C) [below right of=B] {$q_2$};\r\n  \\node[state]         (D) [below left of=C] {$q_3$};\r\n  \\node[state]         (H) [left of=D] {$h$};\r\n\r\n  \\path (A) edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMstay}} (B)\r\n           edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n        (B) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n            edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (C)\r\n        (C) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMleft}} (D)\r\n        (D) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (D)\r\n        edge node {\\TMtrans{\\TMendtape}{\\TMendtape}{\\TMright}} (H);\r\n\\end{tikzpicture}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$q_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$q_3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0260-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0260-U06",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:78-84",
+      "discourse_role": "disciplining proposition",
+      "concepts": [
+        "PROPOSITION.NORMAL_FORM",
+        "FUNCTION.COMPUTABLE",
+        "MACHINE.DISCIPLINED"
+      ],
+      "semantic_core": "For every Turing machine M there is a disciplined M' with the same halting outputs and the same divergence behavior; hence disciplined machines compute every Turing-computable numeric function.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "78-84",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\\ollabel{prop:disciplined} For every Turing machine~$M$,\r\nthere is a disciplined Turing machine~$M'$ which halts with output~$O$\r\nif $M$~halts with output~$O$, and does not halt if $M$~does not halt.\r\nIn particular, any function $f\\colon\\Nat^n \\to \\Nat$ computable by a\r\nTuring machine is also computable by a disciplined Turing machine.\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{prop}\\ollabel{prop:disciplined} For every Turing machine~$M$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "colon",
+                  "Nat",
+                  "to",
+                  "Nat"
+                ]
+              },
+              "literal": "In particular, any function $f\\colon\\Nat^n \\to \\Nat$ computable by a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$M'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$O$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$O$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$f\\colon\\Nat^n \\to \\Nat$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0260-U07",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:85-88",
+      "discourse_role": "successor-machine construction problem",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "FUNCTION.SUCCESSOR",
+        "MACHINE.DISCIPLINED"
+      ],
+      "semantic_core": "Construct a disciplined machine computing f(x)=x+1.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U07-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "85-88",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\\label{tur:mac:dis:prob:disc-succ}\r\nGive a disciplined machine that computes $f(x) = x+1$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "begin",
+                  "label"
+                ]
+              },
+              "literal": "\\begin{prob}\\label{tur:mac:dis:prob:disc-succ}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x) = x+1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0260-U08",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:89-94",
+      "discourse_role": "copier-machine construction problem",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "MACHINE.COPIER",
+        "STRING.CONCATENATION"
+      ],
+      "semantic_core": "Construct a disciplined machine mapping unary n to two copies of the unary block separated by one blank.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U08-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "89-94",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\begin{prob}\\label{tur:mac:dis:prob:copier}\r\nFind a disciplined machine which, when started on input $\\TMstroke^n$\r\nproduces output $\\TMstroke^n \\concat \\TMblank \\concat \\TMstroke^n$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "begin",
+                  "label"
+                ]
+              },
+              "literal": "\\begin{prob}\\label{tur:mac:dis:prob:copier}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "Find a disciplined machine which, when started on input $\\TMstroke^n$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "TMstroke",
+                  "concat",
+                  "TMblank",
+                  "concat",
+                  "TMstroke"
+                ]
+              },
+              "literal": "produces output $\\TMstroke^n \\concat \\TMblank \\concat \\TMstroke^n$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0260.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 93,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke^n \\concat \\TMblank \\concat \\TMstroke^n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0260-U09",
+      "source_locator": "content/turing-machines/machines-computations/disciplined-machines.tex:95-96",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the disciplined-machines document.",
+      "segments": [
+        {
+          "segment_id": "OLP0260-U09-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0260.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "95-96",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0260.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 9 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-96",
+    "formula_replay": "35 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "53 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0260-SRC-01",
+      "status": "stale_section_slug_metadata",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
+        "lines": "1-10"
+      },
+      "original": "Section: well-behaved-machines",
+      "rationale": "The file path, displayed title, and tur/mac/dis identifier classify this unit as disciplined-machines; well-behaved-machines is an inconsistent stale section slug.",
+      "independent_replay": "Turkish lines 1-10 retains the same stale section comment while translating the displayed title as Disciplined Machines.",
+      "smallest_correction": "replace Section: well-behaved-machines with Section: disciplined-machines",
+      "semantic_effect": "The frozen source comment misclassifies the section slug; reader-facing mathematics is unaffected.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/disciplined-machines.tex",
+        "lines": "1-10",
+        "status": "same_metadata_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0260-SRC-02",
+      "status": "faulty_parallel_construction",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
+        "lines": "18-20"
+      },
+      "original": "have not prohibited Turing machines from ever erasing ... or to attempt to move left",
+      "rationale": "The coordinated complements of prohibited mix from plus a gerund with an infinitive.",
+      "independent_replay": "Turkish lines 18-20 independently coordinates erasing the marker and attempting to move left with parallel nominal complements.",
+      "smallest_correction": "replace or to attempt with or attempting",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/disciplined-machines.tex",
+        "lines": "18-20",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0260-SRC-03",
+      "status": "disciplined_adder_repeats_wrong_first_state_transition",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
+        "lines": "66-68"
+      },
+      "original": "The q_0 stroke transition is drawn to target q_1 rather than returning to q_0.",
+      "rationale": "The addition algorithm must scan the entire first unary block in q_0 before replacing the separator. As drawn, the first stroke moves immediately to q_1, so the machine reaches the first separator in q_1 and erases a stroke from the first block instead of joining the two input blocks. This repeats the defect already visible in the source adder that the example claims to discipline.",
+      "independent_replay": "The defect follows from the frozen English transition graph and the stated unary-addition specification; no witness language is required.",
+      "smallest_correction": "Change the target of the q_0 stroke transition on line 67 from (B) to (A).",
+      "semantic_effect": "The displayed cleanup path is disciplined, but the full machine does not compute the claimed addition function on ordinary nonzero inputs.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/disciplined-machines.tex",
+        "status": "not_required_for_detection",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    }
+  ]
+}

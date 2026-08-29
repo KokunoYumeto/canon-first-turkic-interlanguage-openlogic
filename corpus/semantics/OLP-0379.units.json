@@ -1,0 +1,3264 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0379",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+    "source_sha256": "02f6f79ac6fba17035dc7cc4f4f658ecfeb16204cf0ec496e4d54f55613477e0",
+    "source_bytes": 7097,
+    "manifest_source_lines": 177,
+    "numbered_source_span": "1-176; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/lambda-calculus/lambda-definability/fixpoints.tex",
+    "turkish_sha256": "e2fbbe21c125dbfbe8c4c75e9e2e33402c695212fd8bd93ec2222c9fc5b9d77d",
+    "turkish_bytes": 6994,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0379-U01",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "COMBINATOR.FIXED_POINT"
+      ],
+      "semantic_core": "Open fixed points.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: lambda-calculus\r\n% Chapter: lambda-definability\r\n% Section: fixpoints\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{lam}{ldf}{fp}\r\n\r\n\\olsection{Fixpoints}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{lam}{ldf}{fp}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Fixpoints}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U02",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:12-31",
+      "discourse_role": "recursive factorial motivation",
+      "concepts": [
+        "FUNCTION.FACTORIAL",
+        "RECURSION.SELF_REFERENCE",
+        "LAMBDA.PURE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Explain why self-referential factorial is not a direct lambda-term definition and contrast eliminable named abbreviations, while retaining an invalid multiplication example with a raw zero.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-31",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSuppose we wanted to define the factorial function by recursion as a\r\nterm $\\fn{Fac}$ with the following property:\r\n\\[\r\n\\fn{Fac} \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num 1 (\\fn{Mult}\\, n (\\fn{Fac}(\\fn{Pred} \\, n)))]\r\n\\]\r\nThat is, the factorial of $n$ is $1$ if $n = 0$, and $n$ times the\r\nfactorial of $n-1$ otherwise.  Of course, we cannot define the term\r\n$\\fn{Fac}$ this way since $\\fn{Fac}$ itself occurs in the right-hand\r\nside. Such recursive definitions involving self-reference\r\nare not part of the lambda calculus. Defining a term, e.g., by\r\n\\[\r\n\\fn{Mult} \\ident \\lambd[ab][a (\\fn{Add}\\, a) 0]\r\n\\]\r\nonly involves previously defined terms in the right-hand side, such as\r\n$\\fn{Add}$. We can always remove $\\fn{Add}$ by replacing it with its\r\ndefining term.  This would give the term $\\fn{Mult}$ as a pure lambda\r\nterm; if $\\fn{Add}$ itself involved defined terms (as, e.g.,\r\n$\\fn{Add}'$ does), we could continue this process and finally arrive at\r\na pure lambda term."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "term $\\fn{Fac}$ with the following property:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lambd",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "\\fn{Fac} \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num 1 (\\fn{Mult}\\, n (\\fn{Fac}(\\fn{Pred} \\, n)))]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Fac}$ this way since $\\fn{Fac}$ itself occurs in the right-hand"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lambd",
+                  ","
+                ]
+              },
+              "literal": "\\fn{Mult} \\ident \\lambd[ab][a (\\fn{Add}\\, a) 0]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Add}$. We can always remove $\\fn{Add}$ by replacing it with its"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "defining term.  This would give the term $\\fn{Mult}$ as a pure lambda"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "term; if $\\fn{Add}$ itself involved defined terms (as, e.g.,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Add}'$ does), we could continue this process and finally arrive at"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "15-17",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Fac} \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num 1 (\\fn{Mult}\\, n (\\fn{Fac}(\\fn{Pred} \\, n)))]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$n = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$n-1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "23-25",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Mult} \\ident \\lambd[ab][a (\\fn{Add}\\, a) 0]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Add}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Add}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Mult}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Add}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Add}'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0379-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0379-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0379-U03",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:32-46",
+      "discourse_role": "failed finite unfolding",
+      "concepts": [
+        "FUNCTION.FACTORIAL",
+        "RECURSION.UNFOLDING",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Substitute the recursive factorial expression into itself once and explain why repeated textual unfolding never eliminates the name, while retaining a prematurely closed abstraction.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "32-46",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nHowever this is not true in the case of recursive definitions like the\r\none of $\\fn{Fac}$ above. If we replace the occurrence of $\\fn{Fac}$ on\r\nthe right-hand side with the definition of $\\fn{Fac}$ itself, we get:\r\n\\begin{align*}\r\n  \\fn{Fac} & \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num{1}] \\\\\r\n    & \\qquad (\\fn{Mult}\\, n\r\n  ((\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult}\\, n\\, (\\fn{Fac}\r\n    (\\fn{Pred}\\, n)))]) (\\fn{Pred}\\, n)))\r\n\\end{align*}\r\nand we still haven't gotten rid of $\\fn{Fac}$ on the right-hand\r\nside. Clearly, if we repeat this process, the definition keeps growing\r\nlonger and the process never results in a pure lambda term. Thus this\r\nway of defining factorial (or more generally recursive functions)\r\nis not feasible."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "one of $\\fn{Fac}$ above. If we replace the occurrence of $\\fn{Fac}$ on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "the right-hand side with the definition of $\\fn{Fac}$ itself, we get:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lambd",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "  \\fn{Fac} & \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num{1}] \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "qquad",
+                  "fn",
+                  ","
+                ]
+              },
+              "literal": "    & \\qquad (\\fn{Mult}\\, n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lambd",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  ((\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult}\\, n\\, (\\fn{Fac}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "fn",
+                  ","
+                ]
+              },
+              "literal": "    (\\fn{Pred}\\, n)))]) (\\fn{Pred}\\, n)))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "and we still haven't gotten rid of $\\fn{Fac}$ on the right-hand"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "36-41",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\fn{Fac} & \\ident \\lambd[n][\\fn{IsZero}\\, n\\, \\num{1}] \\\\\r\n    & \\qquad (\\fn{Mult}\\, n\r\n  ((\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult}\\, n\\, (\\fn{Fac}\r\n    (\\fn{Pred}\\, n)))]) (\\fn{Pred}\\, n)))\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0379-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0379-U04",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:47-59",
+      "discourse_role": "factorial functional and fixed point",
+      "concepts": [
+        "FUNCTION.FACTORIAL",
+        "COMBINATOR.FIXED_POINT",
+        "LAMBDA.BETA_EQUIVALENCE"
+      ],
+      "semantic_core": "Abstract recursive use into a functional Fac-prime and define a fixed point as a term beta-equivalent to its functional image.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "47-59",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe recursive definition does tell us something, though: If $f$ were a\r\nterm representing the factorial function, then the term\r\n\\[\r\n\\fn{Fac}' \\ident \\lambd[g][\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult} \\, n\\, (g (\\fn{Pred} n)))]]\r\n\\]\r\napplied to the term $f$, i.e., $\\fn{Fac}'\\,f$, also represents the\r\nfactorial function.  That is, if we regard $\\fn{Fac}'$ as a function\r\naccepting a function and returning a function, the value of\r\n$\\fn{Fac'}\\, f$ is just~$f$, provided $f$ is the factorial. A\r\nfunction~$f$ with the property that $\\fn{Fac}' \\, f \\equal[\\beta] f$ is called\r\na \\emph{fixpoint} of $\\fn{Fac}'$. So, the factorial is a fixpoint of\r\n$\\fn{Fac}'$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "fn",
+                  "ident",
+                  "lambd",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "\\fn{Fac}' \\ident \\lambd[g][\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult} \\, n\\, (g (\\fn{Pred} n)))]]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "fn",
+                  ","
+                ]
+              },
+              "literal": "applied to the term $f$, i.e., $\\fn{Fac}'\\,f$, also represents the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "factorial function.  That is, if we regard $\\fn{Fac}'$ as a function"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "fn",
+                  ","
+                ]
+              },
+              "literal": "$\\fn{Fac'}\\, f$ is just~$f$, provided $f$ is the factorial. A"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "fn",
+                  ",",
+                  "equal",
+                  "beta"
+                ]
+              },
+              "literal": "function~$f$ with the property that $\\fn{Fac}' \\, f \\equal[\\beta] f$ is called"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "emph",
+                  "fn"
+                ]
+              },
+              "literal": "a \\emph{fixpoint} of $\\fn{Fac}'$. So, the factorial is a fixpoint of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Fac}'$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "50-52",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Fac}' \\ident \\lambd[g][\\lambd[n][\\fn{IsZero} \\, n \\, \\num 1\\, (\\fn{Mult} \\, n\\, (g (\\fn{Pred} n)))]]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}'\\,f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac'}\\, f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}' \\, f \\equal[\\beta] f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}'$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U05",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:60-71",
+      "discourse_role": "Turing fixed-point combinator definition",
+      "concepts": [
+        "COMBINATOR.TURING_Y",
+        "LAMBDA.SELF_APPLICATION",
+        "DEFINITION"
+      ],
+      "semantic_core": "Define the Turing fixed-point combinator by self-application.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "60-71",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThere are terms in the lambda calculus that compute the fixpoints of a\r\ngiven term, and these terms can then be used to turn a term like\r\n$\\fn{Fac}'$ into the definition of the factorial. \r\n\r\n\\begin{defn}\r\n  \\ollabel{defn:Turing-Y}\r\n  The \\emph{Y-combinator} is the term:\r\n  \\[\r\n  Y \\ident (\\lambd[ux][x(uux)])(\\lambd[ux][x(uux)]).\r\n  \\]\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Fac}'$ into the definition of the factorial. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "  \\ollabel{defn:Turing-Y}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  The \\emph{Y-combinator} is the term:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "  \\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "ident",
+                  "lambd"
+                ]
+              },
+              "literal": "  Y \\ident (\\lambd[ux][x(uux)])(\\lambd[ux][x(uux)])."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "  \\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 63,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "68-70",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  Y \\ident (\\lambd[ux][x(uux)])(\\lambd[ux][x(uux)]).\r\n  \\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U06",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:72-87",
+      "discourse_role": "fixed-point theorem and proof",
+      "concepts": [
+        "THEOREM",
+        "COMBINATOR.FIXED_POINT",
+        "PROOF.CONSTRUCTION"
+      ],
+      "semantic_core": "Reduce Yg to g(Yg) and infer beta equivalence from their common reduct.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "72-87",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\r\n  $Y$ has the property that $Yg \\red g(Yg)$ for any term $g$. Thus,\r\n  $Yg$ is always a fixpoint of~$g$.\r\n\\end{thm}\r\n\r\n\\begin{proof}\r\n  Let's abbreviate $(\\lambd[ux][x(uux)])$ by~$U$, so that $Y \\ident UU$. Then\r\n  \\begin{align*}\r\n    Y g &\\ident (\\lambd[ux][x(uux)])U\\,g \\\\\r\n    &\\red (\\lambd[x][x(UUx)])g\\\\\r\n    & \\red g(UUg) \\ident g(Yg).\r\n  \\end{align*}\r\n  Since $g(Yg)$ and $Yg$ both reduce to $g(Yg)$, $g(Yg) \\equal[\\beta]\r\n  Yg$, so $Yg$ is a fixpoint of~$g$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "red"
+                ]
+              },
+              "literal": "  $Y$ has the property that $Yg \\red g(Yg)$ for any term $g$. Thus,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "lambd",
+                  "ident"
+                ]
+              },
+              "literal": "  Let's abbreviate $(\\lambd[ux][x(uux)])$ by~$U$, so that $Y \\ident UU$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  ",",
+                  "\\"
+                ]
+              },
+              "literal": "    Y g &\\ident (\\lambd[ux][x(uux)])U\\,g \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "red",
+                  "lambd",
+                  "\\"
+                ]
+              },
+              "literal": "    &\\red (\\lambd[x][x(UUx)])g\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "red",
+                  "ident"
+                ]
+              },
+              "literal": "    & \\red g(UUg) \\ident g(Yg)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "equal",
+                  "beta"
+                ]
+              },
+              "literal": "  Since $g(Yg)$ and $Yg$ both reduce to $g(Yg)$, $g(Yg) \\equal[\\beta]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$Y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg \\red g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\lambd[ux][x(uux)])$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$Y \\ident UU$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": "80-84",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n    Y g &\\ident (\\lambd[ux][x(uux)])U\\,g \\\\\r\n    &\\red (\\lambd[x][x(UUx)])g\\\\\r\n    & \\red g(UUg) \\ident g(Yg).\r\n  \\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "85-86",
+                "delimiter": "inline"
+              },
+              "literal": "$g(Yg) \\equal[\\beta]\r\n  Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U07",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:88-100",
+      "discourse_role": "infinite unfolding intuition",
+      "concepts": [
+        "LAMBDA.DIVERGENCE",
+        "COMBINATOR.FIXED_POINT",
+        "LAMBDA.ITERATION"
+      ],
+      "semantic_core": "Display the endless nested g unfolding and interpret one additional application as making no difference to an infinite iteration.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "88-100",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOf course, since $Yg$ is a redex, the reduction can continue indefinitely:\r\n\\begin{align*}\r\n  Y g &\\red g (Y g) \\\\\r\n    &\\red g (g (Y g)) \\\\\r\n    &\\red g(g (g (Y g)))\\\\\r\n    &\\ldots\r\n\\end{align*}\r\nSo we can think of $Yg$ as $g$ applied to itself infinitely many\r\ntimes. If we apply~$g$ to it one additional time, we---so to\r\nspeak---aren't doing anything extra; $g$~applied to~$g$ applied\r\ninfinitely many times to~$Yg$ is still $g$~applied to~$Yg$ infinitely\r\nmany times."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "red",
+                  "\\"
+                ]
+              },
+              "literal": "  Y g &\\red g (Y g) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "red",
+                  "\\"
+                ]
+              },
+              "literal": "    &\\red g (g (Y g)) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "red",
+                  "\\"
+                ]
+              },
+              "literal": "    &\\red g(g (g (Y g)))\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "ldots"
+                ]
+              },
+              "literal": "    &\\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": "90-95",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  Y g &\\red g (Y g) \\\\\r\n    &\\red g (g (Y g)) \\\\\r\n    &\\red g(g (g (Y g)))\\\\\r\n    &\\ldots\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 98,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U08",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:101-107",
+      "discourse_role": "alternative normalizing paths",
+      "concepts": [
+        "LAMBDA.REDUCTION_STRATEGY",
+        "LAMBDA.NORMAL_FORM",
+        "THEOREM.CHURCH_ROSSER"
+      ],
+      "semantic_core": "Warn that the displayed infinite reduction path does not exclude a different path ending in normal form.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U08-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "101-107",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nNote that the above sequence of $\\beta$-reduction steps starting\r\nwith~$Yg$ is infinite. So if we apply $Yg$ to some term, i.e.,\r\nconsider $(Yg)N$, that term will also reduce to infinitely many\r\ndifferent terms, namely $(g(Yg))N$, $(g(g(Yg)))N$, \\dots. It is\r\nnevertheless possible that some \\emph{other} sequence of reduction\r\nsteps does terminate in a normal form."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "Note that the above sequence of $\\beta$-reduction steps starting"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "different terms, namely $(g(Yg))N$, $(g(g(Yg)))N$, \\dots. It is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "nevertheless possible that some \\emph{other} sequence of reduction"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$(Yg)N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$(g(Yg))N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$(g(g(Yg)))N$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U09",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:108-137",
+      "discourse_role": "factorial fixed-point computation",
+      "concepts": [
+        "FUNCTION.FACTORIAL",
+        "COMBINATOR.FIXED_POINT",
+        "PROOF.EXAMPLE"
+      ],
+      "semantic_core": "Use the fixed point to unfold factorial at three down to zero and assemble the multiplication expression, dependent on the chapter arithmetic realizers.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "108-137",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nTake the factorial for instance. Define $\\fn{Fac}$ as $Y\\, \\fn{Fac}'$\r\n(i.e., a fixpoint of $\\fn{Fac'}$). Then:\r\n\\begin{align*}\r\n  \\fn{Fac}\\,\\num 3\r\n  &\\red Y\\, \\fn{Fac}' \\, \\num 3 \\\\\r\n  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 3 \\\\\r\n  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,\r\n      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 3\\\\\r\n  & \\red \\fn{IsZero} \\, \\num 3\\, \\num 1\\,\r\n      (\\fn{Mult}\\, \\num 3\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 3))) \\\\\r\n  &\\red  \\fn{Mult}\\, \\num 3 \\, (\\fn{Fac} \\, \\num 2).\r\n  \\intertext{Similarly,}\r\n  \\fn{Fac}\\,\\num 2\r\n  &\\red  \\fn{Mult}\\, \\num 2 \\, (\\fn{Fac} \\, \\num 1) \\\\\r\n  \\fn{Fac}\\,\\num 1\r\n  &\\red  \\fn{Mult}\\, \\num 1 \\, (\\fn{Fac} \\, \\num 0)\r\n  \\intertext{but}\r\n  \\fn{Fac}\\,\\num 0\r\n  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 0 \\\\\r\n  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,\r\n      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 0\\\\\r\n  & \\red \\fn{IsZero} \\, \\num 0\\, \\num 1\\,\r\n      (\\fn{Mult}\\, \\num 0\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 0))).\\\\\r\n  &\\red \\num 1.\r\n  \\intertext{So together}\r\n  \\fn{Fac}\\,\\num 3\r\n  &\\red  \\fn{Mult}\\, \\num 3 \\,\r\n  (\\fn{Mult} \\, \\num 2\\, (\\fn{Mult} \\, \\num 1\\, \\num 1)).\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "fn",
+                  ","
+                ]
+              },
+              "literal": "Take the factorial for instance. Define $\\fn{Fac}$ as $Y\\, \\fn{Fac}'$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "(i.e., a fixpoint of $\\fn{Fac'}$). Then:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  \\fn{Fac}\\,\\num 3"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "red",
+                  ",",
+                  "fn",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "  &\\red Y\\, \\fn{Fac}' \\, \\num 3 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 3 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 3\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  & \\red \\fn{IsZero} \\, \\num 3\\, \\num 1\\,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "      (\\fn{Mult}\\, \\num 3\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 3))) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  &\\red  \\fn{Mult}\\, \\num 3 \\, (\\fn{Fac} \\, \\num 2)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "  \\intertext{Similarly,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  \\fn{Fac}\\,\\num 2"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "  &\\red  \\fn{Mult}\\, \\num 2 \\, (\\fn{Fac} \\, \\num 1) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  \\fn{Fac}\\,\\num 1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  &\\red  \\fn{Mult}\\, \\num 1 \\, (\\fn{Fac} \\, \\num 0)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "  \\intertext{but}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  \\fn{Fac}\\,\\num 0"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 0 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 0\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  & \\red \\fn{IsZero} \\, \\num 0\\, \\num 1\\,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num",
+                  "\\"
+                ]
+              },
+              "literal": "      (\\fn{Mult}\\, \\num 0\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 0))).\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "red",
+                  "num"
+                ]
+              },
+              "literal": "  &\\red \\num 1."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 133,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "  \\intertext{So together}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  \\fn{Fac}\\,\\num 3"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "red",
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  &\\red  \\fn{Mult}\\, \\num 3 \\,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "fn",
+                  ",",
+                  "num"
+                ]
+              },
+              "literal": "  (\\fn{Mult} \\, \\num 2\\, (\\fn{Mult} \\, \\num 1\\, \\num 1))."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 109,
+                "delimiter": "inline"
+              },
+              "literal": "$Y\\, \\fn{Fac}'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": "111-137",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\fn{Fac}\\,\\num 3\r\n  &\\red Y\\, \\fn{Fac}' \\, \\num 3 \\\\\r\n  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 3 \\\\\r\n  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,\r\n      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 3\\\\\r\n  & \\red \\fn{IsZero} \\, \\num 3\\, \\num 1\\,\r\n      (\\fn{Mult}\\, \\num 3\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 3))) \\\\\r\n  &\\red  \\fn{Mult}\\, \\num 3 \\, (\\fn{Fac} \\, \\num 2).\r\n  \\intertext{Similarly,}\r\n  \\fn{Fac}\\,\\num 2\r\n  &\\red  \\fn{Mult}\\, \\num 2 \\, (\\fn{Fac} \\, \\num 1) \\\\\r\n  \\fn{Fac}\\,\\num 1\r\n  &\\red  \\fn{Mult}\\, \\num 1 \\, (\\fn{Fac} \\, \\num 0)\r\n  \\intertext{but}\r\n  \\fn{Fac}\\,\\num 0\r\n  &\\red \\fn{Fac}' (Y \\,\\fn{Fac}') \\, \\num 0 \\\\\r\n  &\\ident (\\lambd[x][\\lambd[n][\\fn{IsZero} \\, n\\, \\num 1\\,\r\n      (\\fn{Mult}\\, n\\, (x (\\fn{Pred}\\, n)))]]) \\, \\fn{Fac} \\, \\num 0\\\\\r\n  & \\red \\fn{IsZero} \\, \\num 0\\, \\num 1\\,\r\n      (\\fn{Mult}\\, \\num 0\\, (\\fn{Fac} (\\fn{Pred}\\, \\num 0))).\\\\\r\n  &\\red \\num 1.\r\n  \\intertext{So together}\r\n  \\fn{Fac}\\,\\num 3\r\n  &\\red  \\fn{Mult}\\, \\num 3 \\,\r\n  (\\fn{Mult} \\, \\num 2\\, (\\fn{Mult} \\, \\num 1\\, \\num 1)).\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U10",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:138-155",
+      "discourse_role": "general recursive-equation construction",
+      "concepts": [
+        "RECURSION.GENERAL",
+        "COMBINATOR.FIXED_POINT",
+        "LAMBDA.SUBSTITUTION"
+      ],
+      "semantic_core": "Apply Y to the abstraction of an arbitrary recursive body and reduce applications to capture-avoiding substitution of the constructed fixed point.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U10-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "138-155",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWhat goes for $\\fn{Fac'}$ goes for any recursive definition. Suppose we\r\nhave a recursive equation\r\n\\begin{align*}\r\ng\\,x_1\\dots x_n & \\equal[\\beta] N\r\n\\intertext{where $N$ may contain~$g$ and $x_1$, \\dots,~$x_n$. Then there is\r\nalways a term~$G \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])$ such\r\nthat}\r\nG\\,x_1 \\dots x_n & \\equal[\\beta] \\Subst{N}{G}{g}.\r\n\\intertext{For by the fixpoint theorem,}\r\nG \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]]) & \\red \\lambd[g][\\lambd[x_1\\dots x_n][N]](Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])\\\\\r\n& \\ident (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G\r\n\\intertext{and consequently}\r\nG\\,x_1 \\dots x_n \r\n& \\red (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G\\,x_1\\dots x_n\\\\\r\n& \\red (\\lambd[x_1\\dots x_n][\\Subst{N}{G}{g}])\\,x_1\\dots x_n\\\\\r\n  & \\red \\Subst{N}{G}{g}.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "What goes for $\\fn{Fac'}$ goes for any recursive definition. Suppose we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 142,
+                "commands": [
+                  ",",
+                  "dots",
+                  "equal",
+                  "beta"
+                ]
+              },
+              "literal": "g\\,x_1\\dots x_n & \\equal[\\beta] N"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "intertext",
+                  "dots"
+                ]
+              },
+              "literal": "\\intertext{where $N$ may contain~$g$ and $x_1$, \\dots,~$x_n$. Then there is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "dots"
+                ]
+              },
+              "literal": "always a term~$G \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])$ such"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 146,
+                "commands": [
+                  ",",
+                  "dots",
+                  "equal",
+                  "beta",
+                  "Subst"
+                ]
+              },
+              "literal": "G\\,x_1 \\dots x_n & \\equal[\\beta] \\Subst{N}{G}{g}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 147,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "\\intertext{For by the fixpoint theorem,}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "dots",
+                  "red",
+                  "\\"
+                ]
+              },
+              "literal": "G \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]]) & \\red \\lambd[g][\\lambd[x_1\\dots x_n][N]](Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 149,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "dots",
+                  ","
+                ]
+              },
+              "literal": "& \\ident (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "intertext"
+                ]
+              },
+              "literal": "\\intertext{and consequently}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  ",",
+                  "dots"
+                ]
+              },
+              "literal": "G\\,x_1 \\dots x_n "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "red",
+                  "lambd",
+                  "dots",
+                  ",",
+                  "\\"
+                ]
+              },
+              "literal": "& \\red (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G\\,x_1\\dots x_n\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "red",
+                  "lambd",
+                  "dots",
+                  "Subst",
+                  ",",
+                  "\\"
+                ]
+              },
+              "literal": "& \\red (\\lambd[x_1\\dots x_n][\\Subst{N}{G}{g}])\\,x_1\\dots x_n\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "red",
+                  "Subst"
+                ]
+              },
+              "literal": "  & \\red \\Subst{N}{G}{g}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Fac'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": "141-155",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\ng\\,x_1\\dots x_n & \\equal[\\beta] N\r\n\\intertext{where $N$ may contain~$g$ and $x_1$, \\dots,~$x_n$. Then there is\r\nalways a term~$G \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])$ such\r\nthat}\r\nG\\,x_1 \\dots x_n & \\equal[\\beta] \\Subst{N}{G}{g}.\r\n\\intertext{For by the fixpoint theorem,}\r\nG \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]]) & \\red \\lambd[g][\\lambd[x_1\\dots x_n][N]](Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])\\\\\r\n& \\ident (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G\r\n\\intertext{and consequently}\r\nG\\,x_1 \\dots x_n \r\n& \\red (\\lambd[g][\\lambd[x_1\\dots x_n][N]])\\,G\\,x_1\\dots x_n\\\\\r\n& \\red (\\lambd[x_1\\dots x_n][\\Subst{N}{G}{g}])\\,x_1\\dots x_n\\\\\r\n  & \\red \\Subst{N}{G}{g}.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$N$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$x_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 143,
+                "delimiter": "inline"
+              },
+              "literal": "$x_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 144,
+                "delimiter": "inline"
+              },
+              "literal": "$G \\ident (Y \\lambd[g][\\lambd[x_1\\dots x_n][N]])$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0379-U11",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:156-173",
+      "discourse_role": "Church fixed-point combinator comparison",
+      "concepts": [
+        "COMBINATOR.CURRY_Y",
+        "COMBINATOR.TURING_Y",
+        "LAMBDA.BETA_EQUIVALENCE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Define Church's combinator and show beta equivalence through a common reduct, while retaining an un-subscripted Y in the comparison claim.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U11-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "156-173",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe $Y$ combinator of \\olref{defn:Turing-Y} is due to Alan\r\nTuring. Alonzo Church had proposed a different version which we'll\r\ncall~$Y_C$:\r\n\\[\r\nY_C \\ident \\lambd[g][(\\lambd[x][g(xx)])(\\lambd[x][g(xx)])].\r\n\\]\r\nChurch's combinator is a bit weaker than Turing's in that $Yg\r\n\\equal[\\beta] g(Yg)$ but not $Yg \\bred g(Yg)$. Let $V$ be the term\r\n$\\lambd[x][g(xx)]$, so that $Y_C \\ident \\lambd[g][VV]$. Then\r\n\\begin{align*}\r\n  VV & \\ident (\\lambd[x][g(xx)])V \\red g(VV)\r\n  \\text{ and thus}\\\\\r\n  Y_C g & \\ident (\\lambd[g][VV])g \\red VV \\red g(VV), \\text{ but also}\\\\\r\n  g(Y_C g) & \\ident g((\\lambd[g][VV])g) \\red g(VV).\r\n\\end{align*}\r\nIn other words, $Y_Cg$ and $g(Y_Cg)$ reduce to a common term $g(VV)$; so $Y_Cg\r\n\\equal[\\beta] g(Y_Cg)$. This is often enough for applications."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "The $Y$ combinator of \\olref{defn:Turing-Y} is due to Alan"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "ident",
+                  "lambd"
+                ]
+              },
+              "literal": "Y_C \\ident \\lambd[g][(\\lambd[x][g(xx)])(\\lambd[x][g(xx)])]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "equal",
+                  "beta",
+                  "bred"
+                ]
+              },
+              "literal": "\\equal[\\beta] g(Yg)$ but not $Yg \\bred g(Yg)$. Let $V$ be the term"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "lambd",
+                  "ident"
+                ]
+              },
+              "literal": "$\\lambd[x][g(xx)]$, so that $Y_C \\ident \\lambd[g][VV]$. Then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 167,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "red"
+                ]
+              },
+              "literal": "  VV & \\ident (\\lambd[x][g(xx)])V \\red g(VV)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  \\text{ and thus}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 169,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "red",
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  Y_C g & \\ident (\\lambd[g][VV])g \\red VV \\red g(VV), \\text{ but also}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "ident",
+                  "lambd",
+                  "red"
+                ]
+              },
+              "literal": "  g(Y_C g) & \\ident g((\\lambd[g][VV])g) \\red g(VV)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 171,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 173,
+                "commands": [
+                  "equal",
+                  "beta"
+                ]
+              },
+              "literal": "\\equal[\\beta] g(Y_Cg)$. This is often enough for applications."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$Y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 159,
+                "delimiter": "inline"
+              },
+              "literal": "$Y_C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": "160-162",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nY_C \\ident \\lambd[g][(\\lambd[x][g(xx)])(\\lambd[x][g(xx)])].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": "163-164",
+                "delimiter": "inline"
+              },
+              "literal": "$Yg\r\n\\equal[\\beta] g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg \\bred g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$V$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][g(xx)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 165,
+                "delimiter": "inline"
+              },
+              "literal": "$Y_C \\ident \\lambd[g][VV]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": "166-171",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n  VV & \\ident (\\lambd[x][g(xx)])V \\red g(VV)\r\n  \\text{ and thus}\\\\\r\n  Y_C g & \\ident (\\lambd[g][VV])g \\red VV \\red g(VV), \\text{ but also}\\\\\r\n  g(Y_C g) & \\ident g((\\lambd[g][VV])g) \\red g(VV).\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$Y_Cg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$g(Y_Cg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$g(VV)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0379.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": "172-173",
+                "delimiter": "inline"
+              },
+              "literal": "$Y_Cg\r\n\\equal[\\beta] g(Y_Cg)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0379-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0379-U12",
+      "source_locator": "content/lambda-calculus/lambda-definability/fixpoints.tex:174-176",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the fixed-point section, retaining the final blank source line.",
+      "segments": [
+        {
+          "segment_id": "OLP0379-U12-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0379.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "174-176",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0379.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 175,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 12 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-176",
+    "formula_replay": "89 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "121 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "4 theorem/proof dispositions recorded without upgrading sketches, roadmaps, delegated checks, or unproved statements",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:6|defn:1|document:1|proof:1|thm:1",
+      "import_count": 0,
+      "label_count": 1,
+      "reference_count": 1,
+      "citation_count": 0,
+      "math_segment_count": 89,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 36,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 41,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 65,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 71,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 73,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 76,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 78,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 80,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 84,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 87,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 90,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 95,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 111,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 137,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 141,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 155,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 166,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 171,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 175,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 66,
+          "literal": "\\ollabel{defn:Turing-Y}",
+          "line_literal": "  \\ollabel{defn:Turing-Y}"
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 157,
+          "literal": "\\olref{defn:Turing-Y}",
+          "line_literal": "The $Y$ combinator of \\olref{defn:Turing-Y} is due to Alan"
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 121,
+      "ordered_math_segment_count": 89
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0379-P01",
+      "claim": "Yg reduces to g(Yg) and is a fixed point of g",
+      "status": "proof_present",
+      "source_lines": "73-87",
+      "disposition": "The U abbreviation gives the advertised reduction and common-reduct beta equivalence."
+    },
+    {
+      "claim_id": "OLP0379-P02",
+      "claim": "The fixed-point construction computes factorial",
+      "status": "worked_example_dependent_on_ledgered_arithmetic_term",
+      "source_lines": "109-137",
+      "disposition": "The zero/successor unfolding is displayed; chapter-wide correctness still depends on using a valid multiplication realizer."
+    },
+    {
+      "claim_id": "OLP0379-P03",
+      "claim": "Every recursive lambda equation has a fixed-point solution",
+      "status": "proof_present",
+      "source_lines": "139-155",
+      "disposition": "The Y construction is explicitly reduced to capture-avoiding substitution of G for g."
+    },
+    {
+      "claim_id": "OLP0379-P04",
+      "claim": "Church's Y_C yields a beta-equivalent fixed point",
+      "status": "proof_present_with_notation_defect",
+      "source_lines": "157-173",
+      "disposition": "Both sides reduce to the common term g(VV); the comparison sentence incorrectly drops the C subscript, which is ledgered."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0379-SRC-01",
+      "status": "multiplication_example_ignores_b",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "23-25"
+      },
+      "original": "Mult = lambda a b. a (Add a) 0",
+      "rationale": "The body never contains b, so it cannot define binary multiplication; it iterates addition-by-a exactly a times.",
+      "independent_replay": "Turkish lines 23-25 retain the repeated a and omitted b.",
+      "smallest_correction": "replace the inner a with b, or iterate Add a by b, consistently with the valid multiplication definition",
+      "semantic_effect": "The example offered as an eliminable named definition actually computes a squared rather than a times b.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "23-25",
+        "status": "same_formula_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0379-SRC-02",
+      "status": "raw_zero_not_a_pure_lambda_term",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "23-30"
+      },
+      "original": "the displayed Mult body ends in literal 0, then the prose says expansion yields a pure lambda term",
+      "rationale": "The chapter represents zero by a Church numeral; an unexplained literal 0 is not a variable-bound pure lambda subterm.",
+      "independent_replay": "Turkish lines 23-30 independently replace 0 with the Church numeral macro.",
+      "smallest_correction": "replace literal 0 with numeral-zero before claiming the result can be expanded to a pure lambda term",
+      "semantic_effect": "The displayed example does not meet its own pure-term criterion.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "23-30",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0379-SRC-03",
+      "status": "factorial_unfolding_closes_abstraction_before_else_branch",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "36-41"
+      },
+      "original": "lambda n [IsZero n numeral-one] is closed before the following Mult branch",
+      "rationale": "The closing abstraction bracket immediately after the true branch leaves the false branch outside the body, so the display is not the one-step substitution instance described in the prose.",
+      "independent_replay": "Turkish lines 34-39 retain the same premature closing bracket and split.",
+      "smallest_correction": "move the closing abstraction bracket to after the Mult branch and keep both selector branches inside the body",
+      "semantic_effect": "The frozen unfolded term is not beta-equivalent to the recursive factorial body being expanded.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "34-39",
+        "status": "same_malformed_formula_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0379-SRC-04",
+      "status": "Church_combinator_comparison_drops_subscript",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "163-170"
+      },
+      "original": "Church's combinator is weaker in that Yg is beta-equivalent to g(Yg) but not Yg beta-reduces to g(Yg)",
+      "rationale": "The paragraph has just introduced Y_C, and its following derivation concerns Y_C; un-subscripted Y denotes Turing's combinator, for which the preceding theorem explicitly proves the direct reduction.",
+      "independent_replay": "Turkish lines 158-166 independently use Y_C in both comparison clauses.",
+      "smallest_correction": "replace every un-subscripted Y occurrence in the comparison sentence by Y_C",
+      "semantic_effect": "As written, the claimed failure directly contradicts the proved property of Turing's Y.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/lambda-calculus/lambda-definability/fixpoints.tex",
+        "lines": "158-166",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

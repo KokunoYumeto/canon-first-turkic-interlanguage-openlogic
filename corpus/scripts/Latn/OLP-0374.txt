@@ -1,0 +1,84 @@
+OLP-0374
+
+1. Lambda anıqlan-a bilir-lik haqqındaki tafsilat-lı kiriş bölim-i-ni aç.
+
+2. Lambda sintaksis-i obyekt domen-i-ni sabitle-me-den ve natural san-lar-nı ata-ma-dan funksiya-lar-nı ve onlar-nıñ qullanım-ları-n temsil et-gen tip-siz sistem-dir.
+
+3. Her natural san üçün bir Church numeral term-i-ni tanıt ve bu kodla-w-nı Alonzo Church-ge nisbet et.
+
+4. n numeral-ı-n, f-ni x üstinde tam n kez iterasiya et-gen abstraksiya dep anıqla ve sıfır menen üç hal-ı-n göster.
+
+5. Church numeral-ı-n eki-argument-li iterator dep yorumla ve her böyle term-niñ normal biçim-de eken-i-ni bildir; donmuş izah-daki manba qüsur-u-n saqla.
+
+6. F term-i-ni bir numeral-ge qullan-uwnı san-sal hesaplama dep yorumla; Church–Rosser normal-biçim yeke-lik-i sebep-i menen başqa bir numeral normal çıqış-ı mümkin degil.
+
+7. Temsil et-gen term-ge lambda anıqlama-sı, temsil etil-gen funksiya-ga lambda menen anıqlan-a bilir de ve anıqlama-nı çoq-argument-li hem qısmi funksiya-lar-ga keñeyt-iw-ni bildir.
+
+8. Temsilçi term anıqlan-gan kod kir-iw-ler-i-ni kod çıqış-ı-na indir-meli, anıqlan-ma-gan kir-iw-ler-de normal biçim-ge iye bolma-malı. Donmuş tip yazım-ı qısmi funksiya-nı total oq menen zıt biçim-de göster-er.
+
+9. Tek-argument-li sabit ve kimlik funksiya-ları-nıñ lambda temsil-ler-i-ni ber; sonra hesaplan-a bilir-lik menen lambda anıqlan-a bilir-lik arasındaki eki yön-ü bildir. Donmuş metin grammatika xata-sı-n ve tüşiril-gen alt-indeks-ni saqla-yar.
+
+10. Kiriş dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$n \in
+\Nat$⁩
+⁦$\lambd$⁩
+⁦$\num n$⁩
+⁦$n$⁩
+⁦$n \in \Nat$⁩
+⁦$\num{n}$⁩
+⁦$n$⁩
+⁦\[
+    \num{n} \ident \lambd[fx][f^n(x)]
+  \]⁩
+⁦$f^n(x)$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$n$⁩
+⁦$\num{0}$⁩
+⁦$\lambd[fx][x]$⁩
+⁦$\num{3}$⁩
+⁦$\lambd[fx][f(f(f\,x))]$⁩
+⁦$\num n$⁩
+⁦$f$⁩
+⁦$x$⁩
+⁦$f^n(x)$⁩
+⁦$\lambd$⁩
+⁦$F$⁩
+⁦$F\, \num n$⁩
+⁦$\num m$⁩
+⁦$m$⁩
+⁦$F$⁩
+⁦$f\colon \Nat \to \Nat$⁩
+⁦$f(n) = m$⁩
+⁦$F\, \num n \red \num m$⁩
+⁦$F\, \num n \red \num m$⁩
+⁦$F \, \num n$⁩
+⁦$f\colon \Nat \to \Nat$⁩
+⁦$F$⁩
+⁦$f$⁩
+⁦$F$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$f\colon \Nat^k \to \Nat$⁩
+⁦$F$⁩
+⁦$f$⁩
+⁦$n_0$⁩
+⁦$n_{k-1}$⁩
+⁦\[
+F \, \num{n_0} \, \num{n_1} \dots \num{n_{k-1}} \red \num{f(n_0, n_1, \dots,
+  n_{k-1})}
+\]⁩
+⁦$f(n_0, \dots, n_{k-1})$⁩
+⁦$F \, \num{n_0} \,
+\num{n_1} \dots \num{n_{k-1}}$⁩
+⁦$C_k \ident
+\lambd[x][\num{k}]$⁩
+⁦$c_k\colon \Nat \to
+\Nat$⁩
+⁦$c(n) = k$⁩
+⁦$C_k \, \num n \ident
+(\lambd[x][\num{k}])\num n \redone \num{k}$⁩
+⁦$n$⁩
+⁦$\lambd[x][x]$⁩

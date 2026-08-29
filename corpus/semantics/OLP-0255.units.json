@@ -1,0 +1,4355 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0255",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/turing-machines/machines-computations/representing-tms.tex",
+    "source_sha256": "e38cb6c2fa1059639fe3c8ebd00400a185526a9b17a2dd5dd4b1e9da0a927fa4",
+    "source_bytes": 13199,
+    "manifest_source_lines": 298,
+    "numbered_source_span": "1-297; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/turing-machines/machines-computations/representing-tms.tex",
+    "turkish_sha256": "ae2c3d5c91a5d2227f57b4e7b34af2c4a65d42d3e72a36553f6acdcbd5a04b94",
+    "turkish_bytes": 12706,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0255-U01",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "MACHINE.TURING",
+        "REPRESENTATION"
+      ],
+      "semantic_core": "Open representations of Turing machines.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: turing-machines\r\n% Chapter: machines-computations\r\n% Section: representing-tms\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{tur}{mac}{rep}\r\n\\olsection{Representing Turing Machines}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{tur}{mac}{rep}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Representing Turing Machines}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U02",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:12-37",
+      "discourse_role": "state-diagram representation",
+      "concepts": [
+        "MACHINE.STATE_DIAGRAM",
+        "FUNCTION.TRANSITION",
+        "ASSET.TIKZ"
+      ],
+      "semantic_core": "Explain states as nodes and instructions as labeled arrows, then map a simple diagram to its transition function.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-37",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\nTuring machines can be represented visually by \\emph{state diagrams}. \r\nThe diagrams are composed of\r\nstate cells connected by arrows. Unsurprisingly, each state cell represents\r\na state of the machine. Each arrow represents an instruction that can be\r\ncarried out from that state, with the specifics of the instruction written above\r\nor below the appropriate arrow. Consider the following machine, which has \r\nonly two internal states, $q_0$ and $q_1$, and one instruction:\r\n\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]   (A)              {$q_0$};\r\n  \\node[state]   (B) [right of=A] {$q_1$};\r\n\r\n  \\path (A) edge  node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (B);\r\n\\end{tikzpicture}\r\n\\]\r\nRecall that the Turing machine has a read/write head and a tape with\r\nthe input written on it. The instruction can be read as \\emph{if\r\nreading a~$\\TMblank$ in state $q_0$, write a~$\\TMstroke$, move right,\r\nand move to state $q_1$}. This is equivalent to the transition\r\nfunction mapping $\\tuple{q_0, \\TMblank}$ to $\\tuple{q_1, \\TMstroke,\r\n\\TMright}$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "Turing machines can be represented visually by \\emph{state diagrams}. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "tikzstyle"
+                ]
+              },
+              "literal": "  \\tikzstyle{every state}=[fill=none,draw=black,text=black]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[initial,state]   (A)              {$q_0$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]   (B) [right of=A] {$q_1$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "path",
+                  "TMtrans",
+                  "TMblank",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "  \\path (A) edge  node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (B);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tikzpicture}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "the input written on it. The instruction can be read as \\emph{if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "TMblank",
+                  "TMstroke"
+                ]
+              },
+              "literal": "reading a~$\\TMblank$ in state $q_0$, write a~$\\TMstroke$, move right,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "tuple",
+                  "TMblank",
+                  "TMstroke"
+                ]
+              },
+              "literal": "function mapping $\\tuple{q_0, \\TMblank}$ to $\\tuple{q_1, \\TMstroke,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "TMright"
+                ]
+              },
+              "literal": "\\TMright}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": "20-30",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]   (A)              {$q_0$};\r\n  \\node[state]   (B) [right of=A] {$q_1$};\r\n\r\n  \\path (A) edge  node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (B);\r\n\\end{tikzpicture}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{q_0, \\TMblank}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "35-36",
+                "delimiter": "inline"
+              },
+              "literal": "$\\tuple{q_1, \\TMstroke,\r\n\\TMright}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U03",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:38-64",
+      "discourse_role": "even-machine diagram and transitions",
+      "concepts": [
+        "MACHINE.TURING",
+        "LANGUAGE.PARITY",
+        "FUNCTION.TRANSITION"
+      ],
+      "semantic_core": "Define a two-state machine that halts exactly on an even-length block of strokes and list its transition function.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "38-64",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\n\\emph{Even Machine}: The following Turing machine halts if, and only\r\nif, there are an even number of $\\TMstroke$'s on the tape (under the\r\nassumption that all $\\TMstroke$'s come before the first $\\TMblank$ on\r\nthe tape).\r\n\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]         (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n\r\n  \\path (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n        (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)\r\n            edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);\r\n\\end{tikzpicture}\r\n\\]\r\n\r\nThe state diagram corresponds to the following transition function:\r\n\\begin{align*}\r\n\\delta(q_0, \\TMstroke) & = \\tuple{q_1, \\TMstroke, \\TMright},\\\\\r\n\\delta(q_1, \\TMstroke) & = \\tuple{q_0, \\TMstroke, \\TMright},\\\\\r\n\\delta(q_1, \\TMblank)  & = \\tuple{q_1, \\TMblank, \\TMright}\r\n\\end{align*}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{Even Machine}: The following Turing machine halts if, and only"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "if, there are an even number of $\\TMstroke$'s on the tape (under the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "TMstroke",
+                  "TMblank"
+                ]
+              },
+              "literal": "assumption that all $\\TMstroke$'s come before the first $\\TMblank$ on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "tikzstyle"
+                ]
+              },
+              "literal": "  \\tikzstyle{every state}=[fill=none,draw=black,text=black]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[initial,state]         (A)              {$q_0$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (B) [right of=A] {$q_1$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "path",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "  \\path (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "        (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "            edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tikzpicture}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "delta",
+                  "TMstroke",
+                  "tuple",
+                  "TMright",
+                  "\\"
+                ]
+              },
+              "literal": "\\delta(q_0, \\TMstroke) & = \\tuple{q_1, \\TMstroke, \\TMright},\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "delta",
+                  "TMstroke",
+                  "tuple",
+                  "TMright",
+                  "\\"
+                ]
+              },
+              "literal": "\\delta(q_1, \\TMstroke) & = \\tuple{q_0, \\TMstroke, \\TMright},\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "delta",
+                  "TMblank",
+                  "tuple",
+                  "TMright"
+                ]
+              },
+              "literal": "\\delta(q_1, \\TMblank)  & = \\tuple{q_1, \\TMblank, \\TMright}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": "44-56",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state]         (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n\r\n  \\path (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n        (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)\r\n            edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);\r\n\\end{tikzpicture}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "59-63",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\n\\delta(q_0, \\TMstroke) & = \\tuple{q_1, \\TMstroke, \\TMright},\\\\\r\n\\delta(q_1, \\TMstroke) & = \\tuple{q_0, \\TMstroke, \\TMright},\\\\\r\n\\delta(q_1, \\TMblank)  & = \\tuple{q_1, \\TMblank, \\TMright}\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U04",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:65-80",
+      "discourse_role": "configuration-trace setup",
+      "concepts": [
+        "MACHINE.CONFIGURATION",
+        "COMPUTATION.TRACE",
+        "MACHINE.TAPE"
+      ],
+      "semantic_core": "Explain configurations as snapshots of tape, state, and head position, and announce traces for four- and three-stroke inputs.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "65-80",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nThe above machine halts only when the input is an even number of strokes.\r\nOtherwise, the machine (theoretically) continues to operate indefinitely. \r\nFor any machine and input, it is possible to trace through the \r\n\\emph{configurations} of the machine in order to determine the output. \r\nWe will give a formal definition of configurations later. For now,\r\nwe can intuitively think of configurations as a series of diagrams showing the \r\nstate of the machine at any point in time during operation.\r\nConfigurations show the content of the tape, the state of the machine and the\r\nlocation of the read/write head.\r\n\r\nLet us trace through the configurations of the even machine if it is\r\nstarted with an input of four $\\TMstroke$'s. In this case, we expect that the\r\nmachine will halt.  We will then run the machine on an input of three\r\n$\\TMstroke$'s, where the machine will run forever."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{configurations} of the machine in order to determine the output. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "started with an input of four $\\TMstroke$'s. In this case, we expect that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "$\\TMstroke$'s, where the machine will run forever."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U05",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:81-113",
+      "discourse_role": "accepting four-stroke trace",
+      "concepts": [
+        "COMPUTATION.TRACE",
+        "MACHINE.HALT",
+        "LANGUAGE.PARITY"
+      ],
+      "semantic_core": "Trace the even machine across four strokes until q_0 scans blank with no instruction and the machine accepts.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "81-113",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe machine starts in state~$q_0$, scanning the leftmost~$\\TMstroke$.\r\nWe can represent the initial state of the machine as follows:\r\n\\[\r\n\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]\r\nThe above configuration is straightforward. As can be seen, the\r\nmachine starts in state one, scanning the leftmost~$\\TMstroke$. This\r\nis represented by a subscript of the state name on the\r\nfirst~$\\TMstroke$. The applicable instruction at this point is\r\n$\\delta(q_0, \\TMstroke) = \\tuple{q_1, \\TMstroke, \\TMright}$, and so\r\nthe machine moves right on the tape and changes to state~$q_1$.\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]\r\nSince the machine is now in state~$q_1$ scanning a~$\\TMstroke$, we have to\r\n``follow'' the instruction $\\delta(q_1, \\TMstroke) = \\tuple{q_0,\r\n  \\TMstroke, \\TMright}$. This results in the configuration\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMstroke \\TMblank \\ldots\r\n\\]\r\nAs the machine continues, the rules are applied again in the same\r\norder, resulting in the following two configurations:\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke_1 \\TMblank \\ldots\r\n\\]\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke \\TMblank_0 \\ldots\r\n\\]\r\nThe machine is now in state~$q_0$ scanning a~$\\TMblank$. Based on the\r\ntransition diagram, we can easily see that there is no instruction to be\r\ncarried out, and thus the machine has halted. This means that the input\r\nhas been accepted."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "The machine starts in state~$q_0$, scanning the leftmost~$\\TMstroke$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMstroke \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "machine starts in state one, scanning the leftmost~$\\TMstroke$. This"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "first~$\\TMstroke$. The applicable instruction at this point is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "delta",
+                  "TMstroke",
+                  "tuple",
+                  "TMright"
+                ]
+              },
+              "literal": "$\\delta(q_0, \\TMstroke) = \\tuple{q_1, \\TMstroke, \\TMright}$, and so"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMstroke \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "Since the machine is now in state~$q_1$ scanning a~$\\TMstroke$, we have to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "delta",
+                  "TMstroke",
+                  "tuple"
+                ]
+              },
+              "literal": "``follow'' the instruction $\\delta(q_1, \\TMstroke) = \\tuple{q_0,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "  \\TMstroke, \\TMright}$. This results in the configuration"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMstroke \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke_1 \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke \\TMblank_0 \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "The machine is now in state~$q_0$ scanning a~$\\TMblank$. Based on the"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "84-86",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_0, \\TMstroke) = \\tuple{q_1, \\TMstroke, \\TMright}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "93-95",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": "97-98",
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_1, \\TMstroke) = \\tuple{q_0,\r\n  \\TMstroke, \\TMright}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "99-101",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMstroke \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": "104-106",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke_1 \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "107-109",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMstroke \\TMblank_0 \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 110,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0255-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0255-U06",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:114-139",
+      "discourse_role": "nonhalting three-stroke trace",
+      "concepts": [
+        "COMPUTATION.DIVERGENCE",
+        "MACHINE.CONFIGURATION",
+        "LANGUAGE.PARITY"
+      ],
+      "semantic_core": "Trace three strokes until q_1 scans blanks forever and the machine never accepts.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "114-139",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSuppose next we start the machine with an input of three\r\n$\\TMstroke$'s. The first few configurations are similar, as the same\r\ninstructions are carried out, with only a small difference of the tape\r\ninput:\r\n\\[\r\n\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMblank \\ldots\r\n\\]\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMblank \\ldots\r\n\\]\r\n\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMblank_1 \\ldots\r\n\\]\r\nThe machine has now traversed past all the $\\TMstroke$'s, and is\r\nreading a~$\\TMblank$ in state~$q_1$. As shown in the diagram, there is\r\nan instruction of the form $\\delta(q_1, \\TMblank) =\\tuple{q_1,\r\n\\TMblank, \\TMright}$. Since the tape is filled with $\\TMblank$\r\nindefinitely to the right, the machine will continue to execute this\r\ninstruction \\emph{forever}, staying in state~$q_1$ and moving ever\r\nfurther to the right. The machine will never halt, and does not accept\r\nthe input.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "$\\TMstroke$'s. The first few configurations are similar, as the same"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMblank \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "TMendtape",
+                  "TMstroke",
+                  "TMblank",
+                  "ldots"
+                ]
+              },
+              "literal": "\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMblank_1 \\ldots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "The machine has now traversed past all the $\\TMstroke$'s, and is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "reading a~$\\TMblank$ in state~$q_1$. As shown in the diagram, there is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 133,
+                "commands": [
+                  "delta",
+                  "TMblank",
+                  "tuple"
+                ]
+              },
+              "literal": "an instruction of the form $\\delta(q_1, \\TMblank) =\\tuple{q_1,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "\\TMblank, \\TMright}$. Since the tape is filled with $\\TMblank$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "instruction \\emph{forever}, staying in state~$q_1$ and moving ever"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 116,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": "119-121",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke_0 \\TMstroke \\TMstroke \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "122-124",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke_1 \\TMstroke \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": "125-127",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke_0 \\TMblank \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "128-130",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\TMendtape \\TMstroke \\TMstroke \\TMstroke \\TMblank_1 \\ldots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 131,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 132,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 132,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "133-134",
+                "delimiter": "inline"
+              },
+              "literal": "$\\delta(q_1, \\TMblank) =\\tuple{q_1,\r\n\\TMblank, \\TMright}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 134,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U07",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:140-148",
+      "discourse_role": "total-transition nonhalting observation",
+      "concepts": [
+        "FUNCTION.TRANSITION",
+        "MACHINE.NONHALTING",
+        "FUNCTION.TOTAL"
+      ],
+      "semantic_core": "Adding an outgoing instruction for every state-symbol pair makes the transition program total and prevents instruction-exhaustion halting.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "140-148",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nIt is important to note that not all machines will halt. If halting\r\nmeans that the machine runs out of instructions to execute, then we\r\ncan create a machine that never halts simply by ensuring that there is\r\nan outgoing arrow for each symbol at each state. The even machine can\r\nbe modified to run indefinitely by adding an instruction for scanning a\r\n$\\TMblank$ at~$q_0$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 147,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "$\\TMblank$ at~$q_0$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 147,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U08",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:149-166",
+      "discourse_role": "modified even-machine diagram",
+      "concepts": [
+        "ASSET.TIKZ",
+        "MACHINE.STATE_DIAGRAM",
+        "MACHINE.NONHALTING"
+      ],
+      "semantic_core": "Display the even machine with the missing q_0 blank loop added.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U08-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "149-166",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\n\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state] (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n\r\n  \\path\r\n  (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n      edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (A)\r\n  (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)\r\n      edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);\r\n\\end{tikzpicture}\r\n\\]\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 154,
+                "commands": [
+                  "tikzstyle"
+                ]
+              },
+              "literal": "  \\tikzstyle{every state}=[fill=none,draw=black,text=black]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 156,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[initial,state] (A)              {$q_0$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (B) [right of=A] {$q_1$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 159,
+                "commands": [
+                  "path"
+                ]
+              },
+              "literal": "  \\path"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "  (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 161,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "      edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (A)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "  (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 163,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "      edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tikzpicture}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 165,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": "151-165",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state] (A)              {$q_0$};\r\n  \\node[state]         (B) [right of=A] {$q_1$};\r\n\r\n  \\path\r\n  (A) edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (B)\r\n      edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (A)\r\n  (B) edge [loop above] node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (B)\r\n      edge [bend left] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (A);\r\n\\end{tikzpicture}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 156,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 157,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U09",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:167-180",
+      "discourse_role": "machine-table representation",
+      "concepts": [
+        "MACHINE.TABLE",
+        "FUNCTION.TRANSITION",
+        "MACHINE.HALT"
+      ],
+      "semantic_core": "Represent states and tape symbols as table axes; missing table cells expose possible halting points.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U09-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "167-180",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nMachine tables are another way of representing Turing\r\nmachines. Machine tables have the tape alphabet displayed on the\r\n$x$-axis, and the set of machine states across the $y$-axis. Inside the\r\ntable, at the intersection of each state and symbol, is written the\r\nrest of the instruction---the new state, new symbol, and direction of\r\nmovement. Machine tables make it easy to determine in what state, and\r\nfor what symbol, the machine halts. Whenever there is a gap in the\r\ntable is a possible point for the machine to halt. Unlike state\r\ndiagrams and instruction sets, where the points at which the machine\r\nhalts are not always immediately obvious, any halting points are\r\nquickly identified by finding the gaps in the machine table.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 180,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 171,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0255-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0255-U10",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:181-199",
+      "discourse_role": "even-machine table",
+      "concepts": [
+        "MACHINE.TABLE",
+        "LANGUAGE.PARITY",
+        "EXAMPLE.COMPUTATION"
+      ],
+      "semantic_core": "Give the machine table for the even machine and identify its q_0-on-blank halting gap.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U10-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "181-199",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nThe machine table for the even machine is:\r\n\\[\r\n\\centering\r\n\\begin{tabular}{lllll}\r\n\\cline{2-4}\r\n\\multicolumn{1}{l|}{}      & \\multicolumn{1}{c|}{$\\TMblank$}                \r\n& \\multicolumn{1}{c|}{$\\TMstroke$}     & \\multicolumn{1}{c|}{$\\TMendtape$}   &  \\\\ \\cline{1-4}\r\n\\multicolumn{1}{|l|}{$q_0$} & \\multicolumn{1}{l|}{}                          \r\n& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_1}{\\TMright}} & \r\n\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}\r\n\\multicolumn{1}{|l|}{$q_1$} & \\multicolumn{1}{l|}{\\TMtrans{\\TMblank}{q_1}{\\TMright}} \r\n& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_0}{\\TMright}} & \r\n\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}\r\n\\end{tabular}\r\n\\]\r\nAs we can see, the machine halts when scanning a~$\\TMblank$ in state~$q_0$.\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 182,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 184,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 185,
+                "commands": [
+                  "centering"
+                ]
+              },
+              "literal": "\\centering"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.108",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 186,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tabular}{lllll}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.109",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 187,
+                "commands": [
+                  "cline"
+                ]
+              },
+              "literal": "\\cline{2-4}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.110",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "multicolumn",
+                  "TMblank"
+                ]
+              },
+              "literal": "\\multicolumn{1}{l|}{}      & \\multicolumn{1}{c|}{$\\TMblank$}                "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.111",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "multicolumn",
+                  "TMstroke",
+                  "TMendtape",
+                  "\\",
+                  "cline"
+                ]
+              },
+              "literal": "& \\multicolumn{1}{c|}{$\\TMstroke$}     & \\multicolumn{1}{c|}{$\\TMendtape$}   &  \\\\ \\cline{1-4}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.112",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 190,
+                "commands": [
+                  "multicolumn"
+                ]
+              },
+              "literal": "\\multicolumn{1}{|l|}{$q_0$} & \\multicolumn{1}{l|}{}                          "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.113",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 191,
+                "commands": [
+                  "multicolumn",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_1}{\\TMright}} & "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.114",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "multicolumn",
+                  "phantom",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright",
+                  "\\",
+                  "cline"
+                ]
+              },
+              "literal": "\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.115",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 193,
+                "commands": [
+                  "multicolumn",
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "\\multicolumn{1}{|l|}{$q_1$} & \\multicolumn{1}{l|}{\\TMtrans{\\TMblank}{q_1}{\\TMright}} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.116",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "multicolumn",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_0}{\\TMright}} & "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.117",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 195,
+                "commands": [
+                  "multicolumn",
+                  "phantom",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright",
+                  "\\",
+                  "cline"
+                ]
+              },
+              "literal": "\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.118",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tabular}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.119",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 197,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.120",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 198,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "As we can see, the machine halts when scanning a~$\\TMblank$ in state~$q_0$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.121",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 199,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": "184-197",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\centering\r\n\\begin{tabular}{lllll}\r\n\\cline{2-4}\r\n\\multicolumn{1}{l|}{}      & \\multicolumn{1}{c|}{$\\TMblank$}                \r\n& \\multicolumn{1}{c|}{$\\TMstroke$}     & \\multicolumn{1}{c|}{$\\TMendtape$}   &  \\\\ \\cline{1-4}\r\n\\multicolumn{1}{|l|}{$q_0$} & \\multicolumn{1}{l|}{}                          \r\n& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_1}{\\TMright}} & \r\n\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}\r\n\\multicolumn{1}{|l|}{$q_1$} & \\multicolumn{1}{l|}{\\TMtrans{\\TMblank}{q_1}{\\TMright}} \r\n& \\multicolumn{1}{l|}{\\TMtrans{\\TMstroke}{q_0}{\\TMright}} & \r\n\\multicolumn{1}{l|}{\\phantom{\\TMtrans{\\TMstroke}{q_1}{\\TMright}}} &  \\\\ \\cline{1-4}\r\n\\end{tabular}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 188,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMendtape$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 193,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 198,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 198,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U11",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:200-207",
+      "discourse_role": "doubler motivation",
+      "concepts": [
+        "MACHINE.DOUBLER",
+        "FUNCTION.NUMERIC",
+        "MACHINE.OUTPUT"
+      ],
+      "semantic_core": "Introduce a machine that replaces an n-stroke input by a 2n-stroke output.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U11-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "200-207",
+                "ordinal": 11,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nSo far we have only considered machines that read and accept input.\r\nHowever, Turing machines have the capacity to both read and write. An\r\nexample of such a machine (although there are many, many examples) is\r\na \\emph{doubler}. A doubler, when started with a block of~$n$\r\n$\\TMstroke$'s on the tape, outputs a block of~$2n$ $\\TMstroke$'s.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.122",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 201,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.123",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 205,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "a \\emph{doubler}. A doubler, when started with a block of~$n$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.124",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 206,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "$\\TMstroke$'s on the tape, outputs a block of~$2n$ $\\TMstroke$'s."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.125",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 207,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 205,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$2n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 206,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U12",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:208-255",
+      "discourse_role": "doubler strategy and diagram",
+      "concepts": [
+        "MACHINE.DOUBLER",
+        "ALGORITHM.STRATEGY",
+        "ASSET.TIKZ"
+      ],
+      "semantic_core": "Erase each input stroke, use a blank separator, append two output strokes, return for the next input, and bind the resulting state diagram.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U12-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "208-255",
+                "ordinal": 12,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\n  \\ollabel{ex:doubler} Before building a doubler machine, it is\r\n  important to come up with a \\emph{strategy} for solving the problem.\r\n  Since the machine (as we have formulated it) cannot remember how\r\n  many $\\TMstroke$'s it has read, we need to come up with a way to\r\n  keep track of all the $\\TMstroke$'s on the tape. One such way is to\r\n  separate the output from the input with a~$\\TMblank$. The machine\r\n  can then erase the first $\\TMstroke$ from the input, traverse over\r\n  the rest of the input, leave a $\\TMblank$, and write two new\r\n  $\\TMstroke$'s.  The machine will then go back and find the second\r\n  $\\TMstroke$ in the input, and double that one as well. For each one\r\n  $\\TMstroke$ of input, it will write two $\\TMstroke$'s of output.  By\r\n  erasing the input as the machine goes, we can guarantee that no\r\n  $\\TMstroke$ is missed or doubled twice. When the entire input is\r\n  erased, there will be $2n$ $\\TMstroke$'s left on the tape. The state\r\n  diagram of the resulting Turing machine is depicted in\r\n  \\olref{fig:doubler}.\r\n  \\begin{figure}\r\n\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state] (1)              {$q_0$};\r\n  \\node[state]         (2) [right of=1] {$q_1$};\r\n  \\node[state]         (3) [right of=2] {$q_2$};\r\n  \\node[state]         (4) [below of=3] {$q_3$};\r\n  \\node[state]         (5) [left of=4]  {$q_4$};\r\n  \\node[state]         (6) [left of=5]  {$q_5$};\r\n\r\n  \\path (1) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMright}} (2)\r\n    (2) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (2)\r\n      edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (3)\r\n    (3) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (3)\r\n        edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (4)\r\n    (4) edge [loop below] node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMleft}} (4)\r\n        edge node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)\r\n    (5) edge [loop below]  node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)\r\n        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (6)\r\n    (6) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (6)\r\n        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (1);\r\n\\end{tikzpicture}\r\n\\]\r\n\\caption{A doubler machine}\r\n\\ollabel{fig:doubler}\r\n\\end{figure}\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.126",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 209,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.127",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 210,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "  \\ollabel{ex:doubler} Before building a doubler machine, it is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.128",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 211,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  important to come up with a \\emph{strategy} for solving the problem."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.129",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 213,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  many $\\TMstroke$'s it has read, we need to come up with a way to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.130",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 214,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  keep track of all the $\\TMstroke$'s on the tape. One such way is to"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.131",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 215,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "  separate the output from the input with a~$\\TMblank$. The machine"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.132",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 216,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  can then erase the first $\\TMstroke$ from the input, traverse over"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.133",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 217,
+                "commands": [
+                  "TMblank"
+                ]
+              },
+              "literal": "  the rest of the input, leave a $\\TMblank$, and write two new"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.134",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 218,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  $\\TMstroke$'s.  The machine will then go back and find the second"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.135",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 219,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  $\\TMstroke$ in the input, and double that one as well. For each one"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.136",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 220,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  $\\TMstroke$ of input, it will write two $\\TMstroke$'s of output.  By"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.137",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 222,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  $\\TMstroke$ is missed or doubled twice. When the entire input is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.138",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 223,
+                "commands": [
+                  "TMstroke"
+                ]
+              },
+              "literal": "  erased, there will be $2n$ $\\TMstroke$'s left on the tape. The state"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.139",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 225,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  \\olref{fig:doubler}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.140",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 226,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{figure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.141",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 227,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.142",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 228,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.143",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 230,
+                "commands": [
+                  "tikzstyle"
+                ]
+              },
+              "literal": "  \\tikzstyle{every state}=[fill=none,draw=black,text=black]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.144",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 232,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[initial,state] (1)              {$q_0$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.145",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 233,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (2) [right of=1] {$q_1$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.146",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 234,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (3) [right of=2] {$q_2$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.147",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 235,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (4) [below of=3] {$q_3$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.148",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 236,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (5) [left of=4]  {$q_4$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.149",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 237,
+                "commands": [
+                  "node"
+                ]
+              },
+              "literal": "  \\node[state]         (6) [left of=5]  {$q_5$};"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.150",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 239,
+                "commands": [
+                  "path",
+                  "TMtrans",
+                  "TMstroke",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "  \\path (1) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMright}} (2)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.151",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 240,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "    (2) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (2)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.152",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 241,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "      edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (3)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.153",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 242,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "    (3) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (3)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.154",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 243,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMstroke",
+                  "TMright"
+                ]
+              },
+              "literal": "        edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (4)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.155",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 244,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMstroke",
+                  "TMleft"
+                ]
+              },
+              "literal": "    (4) edge [loop below] node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMleft}} (4)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.156",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 245,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMleft"
+                ]
+              },
+              "literal": "        edge node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.157",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 246,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMleft"
+                ]
+              },
+              "literal": "    (5) edge [loop below]  node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.158",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 247,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMleft"
+                ]
+              },
+              "literal": "        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (6)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.159",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 248,
+                "commands": [
+                  "TMtrans",
+                  "TMstroke",
+                  "TMleft"
+                ]
+              },
+              "literal": "    (6) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (6)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.160",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 249,
+                "commands": [
+                  "TMtrans",
+                  "TMblank",
+                  "TMright"
+                ]
+              },
+              "literal": "        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (1);"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.161",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 250,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tikzpicture}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.162",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 251,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.163",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 252,
+                "commands": [
+                  "caption"
+                ]
+              },
+              "literal": "\\caption{A doubler machine}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.164",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 253,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{fig:doubler}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.165",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 254,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{figure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.166",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 255,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 213,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 214,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 215,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 216,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 217,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMblank$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 218,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 219,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 220,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 220,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 222,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 223,
+                "delimiter": "inline"
+              },
+              "literal": "$2n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 223,
+                "delimiter": "inline"
+              },
+              "literal": "$\\TMstroke$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": "227-251",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,\r\n                    semithick]\r\n  \\tikzstyle{every state}=[fill=none,draw=black,text=black]\r\n\r\n  \\node[initial,state] (1)              {$q_0$};\r\n  \\node[state]         (2) [right of=1] {$q_1$};\r\n  \\node[state]         (3) [right of=2] {$q_2$};\r\n  \\node[state]         (4) [below of=3] {$q_3$};\r\n  \\node[state]         (5) [left of=4]  {$q_4$};\r\n  \\node[state]         (6) [left of=5]  {$q_5$};\r\n\r\n  \\path (1) edge node {\\TMtrans{\\TMstroke}{\\TMblank}{\\TMright}} (2)\r\n    (2) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (2)\r\n      edge node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (3)\r\n    (3) edge [loop above] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMright}} (3)\r\n        edge node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMright}} (4)\r\n    (4) edge [loop below] node {\\TMtrans{\\TMblank}{\\TMstroke}{\\TMleft}} (4)\r\n        edge node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)\r\n    (5) edge [loop below]  node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (5)\r\n        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMleft}} (6)\r\n    (6) edge [loop below] node {\\TMtrans{\\TMstroke}{\\TMstroke}{\\TMleft}} (6)\r\n        edge              node {\\TMtrans{\\TMblank}{\\TMblank}{\\TMright}} (1);\r\n\\end{tikzpicture}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 232,
+                "delimiter": "inline"
+              },
+              "literal": "$q_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 233,
+                "delimiter": "inline"
+              },
+              "literal": "$q_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 234,
+                "delimiter": "inline"
+              },
+              "literal": "$q_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 235,
+                "delimiter": "inline"
+              },
+              "literal": "$q_3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 236,
+                "delimiter": "inline"
+              },
+              "literal": "$q_4$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 237,
+                "delimiter": "inline"
+              },
+              "literal": "$q_5$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0255-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0255-U13",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:256-260",
+      "discourse_role": "doubler trace exercise",
+      "concepts": [
+        "EXERCISE.TRACE",
+        "MACHINE.DOUBLER",
+        "MACHINE.CONFIGURATION"
+      ],
+      "semantic_core": "Trace the doubler on an arbitrary input.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U13-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.13",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "256-260",
+                "ordinal": 13,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nChoose an arbitrary input and trace through the configurations of the\r\ndoubler machine in \\olref[tur][mac][rep]{ex:doubler}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.167",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 257,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.168",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 259,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "doubler machine in \\olref[tur][mac][rep]{ex:doubler}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.169",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 260,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U14",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:261-270",
+      "discourse_role": "balanced ordered blocks exercise",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "LANGUAGE.ANBN",
+        "MACHINE.ACCEPTANCE"
+      ],
+      "semantic_core": "Design a machine accepting exactly A^n B^n inputs and rejecting unequal or interleaved strings by divergence.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U14-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.14",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "261-270",
+                "ordinal": 14,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nDesign a Turing-machine with alphabet $\\{\\TMendtape,\\TMblank, A, B\\}$\r\nthat accepts, i.e., halts on, any string of $A$'s and $B$'s where the\r\nnumber of $A$'s is the same as the number of $B$'s \\emph{and} all the\r\n$A$'s precede all the $B$'s, and rejects, i.e., does not halt on, any\r\nstring where the number of $A$'s is not equal to the number of~$B$'s or\r\nthe $A$'s do not precede all the~$B$'s. (E.g., the machine should accept\r\n$AABB$, and $AAABBB$, but reject both $AAB$ and $AABBAABB$.)\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.170",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 262,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.171",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 263,
+                "commands": [
+                  "{",
+                  "TMendtape",
+                  "TMblank",
+                  "}"
+                ]
+              },
+              "literal": "Design a Turing-machine with alphabet $\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.172",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 265,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "number of $A$'s is the same as the number of $B$'s \\emph{and} all the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.173",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 270,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 263,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 264,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 264,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 265,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 265,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 266,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 266,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 267,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 267,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 268,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 268,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 269,
+                "delimiter": "inline"
+              },
+              "literal": "$AABB$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 269,
+                "delimiter": "inline"
+              },
+              "literal": "$AAABBB$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 269,
+                "delimiter": "inline"
+              },
+              "literal": "$AAB$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 269,
+                "delimiter": "inline"
+              },
+              "literal": "$AABBAABB$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U15",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:271-277",
+      "discourse_role": "string duplication exercise",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "STRING.DUPLICATION",
+        "MACHINE.OUTPUT"
+      ],
+      "semantic_core": "Design a machine that maps any A-B string alpha to alpha concatenated with itself.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U15-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.15",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "271-277",
+                "ordinal": 15,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nDesign a Turing-machine with alphabet $\\{\\TMendtape,\\TMblank, A, B\\}$\r\nthat takes as input any string $\\alpha$ of $A$'s and $B$'s and\r\nduplicates them to produce an output of the form $\\alpha\\alpha$. (E.g.\r\ninput $ABBA$ should result in output $ABBAABBA$).\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.174",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 272,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.175",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 273,
+                "commands": [
+                  "{",
+                  "TMendtape",
+                  "TMblank",
+                  "}"
+                ]
+              },
+              "literal": "Design a Turing-machine with alphabet $\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.176",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 274,
+                "commands": [
+                  "alpha"
+                ]
+              },
+              "literal": "that takes as input any string $\\alpha$ of $A$'s and $B$'s and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.177",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 275,
+                "commands": [
+                  "alpha"
+                ]
+              },
+              "literal": "duplicates them to produce an output of the form $\\alpha\\alpha$. (E.g."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.178",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 277,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 273,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 274,
+                "delimiter": "inline"
+              },
+              "literal": "$\\alpha$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 274,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 274,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 275,
+                "delimiter": "inline"
+              },
+              "literal": "$\\alpha\\alpha$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 276,
+                "delimiter": "inline"
+              },
+              "literal": "$ABBA$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 276,
+                "delimiter": "inline"
+              },
+              "literal": "$ABBAABBA$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U16",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:278-286",
+      "discourse_role": "alphabetical-order recognizer exercise",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "LANGUAGE.ORDERED_BLOCKS",
+        "MACHINE.HALT"
+      ],
+      "semantic_core": "Design a machine that preserves its input and halts exactly when every A precedes every B.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U16-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.16",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "278-286",
+                "ordinal": 16,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n\\emph{Alphabetical?:} Design a Turing-machine with alphabet\r\n$\\{\\TMendtape,\\TMblank, A, B\\}$ that when given as input a finite\r\nsequence of $A$'s and $B$'s checks to see if all the $A$'s appear to\r\nthe left of all the $B$'s or not. The machine should leave the input\r\nstring on the tape, and either halt if the string is\r\n``alphabetical'', or loop forever if the string is not.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.179",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 279,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.180",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 280,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{Alphabetical?:} Design a Turing-machine with alphabet"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.181",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 281,
+                "commands": [
+                  "{",
+                  "TMendtape",
+                  "TMblank",
+                  "}"
+                ]
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$ that when given as input a finite"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.182",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 286,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 281,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 282,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 282,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.111",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 111,
+                "source_lines": 282,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.112",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 112,
+                "source_lines": 283,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0255-U17",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:287-295",
+      "discourse_role": "alphabetizer exercise",
+      "concepts": [
+        "EXERCISE.DESIGN",
+        "STRING.PERMUTATION",
+        "MACHINE.OUTPUT"
+      ],
+      "semantic_core": "Design a machine that rearranges an A-B string so all As precede all Bs.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U17-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.17",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "287-295",
+                "ordinal": 17,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n\\emph{Alphabetizer:} Design a Turing-machine with alphabet\r\n$\\{\\TMendtape,\\TMblank, A, B\\}$ that takes as input a finite sequence\r\nof $A$'s and $B$'s rearranges them so that all the $A$'s are to the\r\nleft of all the~$B$'s. (e.g., the sequence $BABAA$ should become the\r\nsequence $AAABB$, and the sequence $ABBABB$ should become the sequence\r\n$AABBBB$).\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.183",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 288,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.184",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 289,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{Alphabetizer:} Design a Turing-machine with alphabet"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.185",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 290,
+                "commands": [
+                  "{",
+                  "TMendtape",
+                  "TMblank",
+                  "}"
+                ]
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$ that takes as input a finite sequence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.186",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 295,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.113",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 113,
+                "source_lines": 290,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{\\TMendtape,\\TMblank, A, B\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.114",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 114,
+                "source_lines": 291,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.115",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 115,
+                "source_lines": 291,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.116",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 116,
+                "source_lines": 291,
+                "delimiter": "inline"
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.117",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 117,
+                "source_lines": 292,
+                "delimiter": "inline"
+              },
+              "literal": "$B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.118",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 118,
+                "source_lines": 292,
+                "delimiter": "inline"
+              },
+              "literal": "$BABAA$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.119",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 119,
+                "source_lines": 293,
+                "delimiter": "inline"
+              },
+              "literal": "$AAABB$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.120",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 120,
+                "source_lines": 293,
+                "delimiter": "inline"
+              },
+              "literal": "$ABBABB$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0255.121",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 121,
+                "source_lines": 294,
+                "delimiter": "inline"
+              },
+              "literal": "$AABBBB$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0255-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0255-U18",
+      "source_locator": "content/turing-machines/machines-computations/representing-tms.tex:296-297",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the representation document.",
+      "segments": [
+        {
+          "segment_id": "OLP0255-U18-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0255.18",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "296-297",
+                "ordinal": 18,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0255.187",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 297,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 18 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-297",
+    "formula_replay": "121 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "187 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0255-SRC-01",
+      "status": "q0_mislabeled_as_state_one",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "82-91"
+      },
+      "original": "the machine starts in state one ... TMstroke_0",
+      "rationale": "The subscript and following transition identify q_0, conventionally state zero, not state one.",
+      "independent_replay": "Turkish lines 84-88 retains the phrase first state while the formulas show q_0.",
+      "smallest_correction": "replace state one with state q_0 or state zero",
+      "semantic_effect": "The worked trace verbally assigns the wrong current state.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "84-88",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0255-SRC-02",
+      "status": "missing_clause_in_machine_table_explanation",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "169-178"
+      },
+      "original": "Whenever there is a gap in the table is a possible point for the machine to halt.",
+      "rationale": "The sentence combines a whenever-clause and predicate without a subject for the main clause.",
+      "independent_replay": "Turkish lines 165-168 independently says every table gap is a possible halting point.",
+      "smallest_correction": "replace with Every gap in the table is a possible point for the machine to halt",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "165-168",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0255-SRC-03",
+      "status": "redundant_quantifier_in_doubler_strategy",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "216-223"
+      },
+      "original": "For each one stroke of input",
+      "rationale": "Each and one redundantly quantify the same singular input stroke.",
+      "independent_replay": "Turkish line 208 independently says for each input stroke.",
+      "smallest_correction": "delete one",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "204-211",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0255-SRC-04",
+      "status": "missing_conjunction_in_alphabetizer_prompt",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "288-294"
+      },
+      "original": "takes as input a finite sequence of As and Bs rearranges them",
+      "rationale": "The two coordinated verb phrases require and before rearranges.",
+      "independent_replay": "Turkish lines 275-278 independently coordinates taking the input and rearranging it.",
+      "smallest_correction": "insert and before rearranges",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/machines-computations/representing-tms.tex",
+        "lines": "275-278",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

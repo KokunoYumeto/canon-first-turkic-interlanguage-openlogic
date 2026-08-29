@@ -1,0 +1,46 @@
+Bölim: Tableau-lar-da önerme türetile-bilirlig-i
+
+1. Ortaq bölim kimlik-i ve tamamlıq üçün maqsad
+Bu bölim həm ⁦FOL⁩, həm ⁦PL⁩ oxucu yol-u-na aiddir. ⁦FOL⁩ qol-u ⁦\olfileid{fol}{tab}{ppr}⁩, qarşı qol isə ⁦\olfileid{pl}{tab}{ppr}⁩ kimlik-i-ni seç-er. Bölim, tableau türetile-bilirlik bağıntı-sı ⁦$\Proves$⁩-niñ önerme bağlayıcı-lar-ı üçün yetərli olduğunu göstər-er. Məsələn ⁦$!A \land !B \Proves !A$⁩ ve modus ponens biçim-i ⁦$!A, !A \lif !B \Proves !B$⁩ tamamlıq isbat-ı-da lazım olacaq-dır.
+
+2. Birleşim üçün üç türetile-bilirlik fakt-ı
+⁦prop:provability-land⁩ önerme-si üç fakt saqla-yar: ⁦$!A \land !B \Proves !A$⁩, ⁦$!A \land !B \Proves !B$⁩, ve ⁦$!A, !B \Proves !A \land !B$⁩. İlk eki fakt-da mənfi maqsad, müsbət birleşim men birlik-də alın-ar. ⁦$\TRule{\True}{\land}$⁩, müsbət birleşim-dən ⁦$\sFmla{\True}{!A}$⁩ ve ⁦$\sFmla{\True}{!B}$⁩-ni eyni budaq-a qoş-ar; uyğun mənfi fərz budaq-ı qapat-ar. Üçüncü fakt-da ⁦$\sFmla{\False}{!A \land !B}$⁩, ⁦$\TRule{\False}{\land}$⁩ men eki budaq-a ayrıl-ar; biri mənfi ⁦$!A$⁩, digər-i mənfi ⁦$!B$⁩ al-ar ve müsbət fərz-lär-ə qarşı qapan-ar. Dondurulmuş qaynaq dört müsbət düyün-də işarə ve düstur arqument-lər-i-ni yanlış iç-içə qoy-ar. ⁦OLP0107-SRC-01⁩ onları saqla-yar; oxucu yalnız doğru ⁦$\sFmla{\True}{\formula{A}}$⁩ ve ⁦$\sFmla{\True}{\formula{B}}$⁩ biçim-lər-i-ni qullan-ar.
+
+3. Ayrışım üçün tutarsızlıq ve kirgizme fakt-lar-ı
+⁦prop:provability-lor⁩ əvvəl ⁦$\{!A \lor !B, \lnot !A, \lnot !B\}$⁩ toplu-su-nuñ tutarsız olduğunu göstər-er. Müsbət inkar qa'de-lär-i mənfi ⁦$!A$⁩ ve mənfi ⁦$!B$⁩ ber-er; müsbət ayrışım eki budaq-a ayrıl-ip bir budaq-a müsbət ⁦$!A$⁩, digəri-ne müsbət ⁦$!B$⁩ qoş-ar ve hər eki-si qapan-ar. Sonra ⁦$!A \Proves !A \lor !B$⁩ ve ⁦$!B \Proves !A \lor !B$⁩ göstəril-er. Hər halda mənfi ayrışım ⁦$\TRule{\False}{\lor}$⁩ men eyni budaq-da mənfi ⁦$!A$⁩ ve mənfi ⁦$!B$⁩ ber-er; uyğun müsbət fərz qapanış yaradar. Dondurulmuş qaynaq dört mənfi düyün-də eyni arqument qüsur-u-nu təkrarlar. ⁦OLP0107-SRC-02⁩ bunu saqla-yar; oxucu ⁦$\sFmla{\False}{\formula{A}}$⁩ ve ⁦$\sFmla{\False}{\formula{B}}$⁩ biçim-lər-i-ni qullan-ar.
+
+4. Koşul, modus ponens ve sağ yön-lü fakt-lar
+⁦prop:provability-lif⁩ üç fakt saqla-yar. Birincisi ⁦$!A, !A \lif !B \Proves !B$⁩-dir. Mənfi ⁦$!B$⁩, müsbət ⁦$!A \lif !B$⁩ ve müsbət ⁦$!A$⁩ men başlan-ar; ⁦$\TRule{\True}{\lif}$⁩ budaq-lar-ı mənfi ⁦$!A$⁩ ve müsbət ⁦$!B$⁩ men dərhal qapat-ar. İkinci-si ⁦$\lnot !A \Proves !A \lif !B$⁩-dir. Mənfi koşul qa'de-si müsbət ⁦$!A$⁩ ve mənfi ⁦$!B$⁩ ber-er; müsbət inkar mənfi ⁦$!A$⁩ ber-ip budaq-ı qapat-ar. Üçüncü-si ⁦$!B \Proves !A \lif !B$⁩-dir; eyni mənfi koşul genişletmə-si-niñ mənfi ⁦$!B$⁩ düyün-ü başlanğıc müsbət ⁦$!B$⁩ men qapan-ar. Bu üç tableau modus ponens-i ve koşul-uñ eki sağ yön-lü nəticə-si-ni ayrı saqla-yar.
+
+5. Sənəd son-ı
+Önerme tableau türetile-bilirlig-i bölim-i dəqiq ⁦\end{document}⁩ işaret-i men qapan-ar. Bu son birim yeni iddia, tableau, düstur yaki qapanış addım-ı əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$\Proves$⁩
+⁦$!A \land !B \Proves !A$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$!A \land !B \Proves
+    !A$⁩
+⁦$!A \land !B \Proves !B$⁩
+⁦$!A, !B \Proves !A \land
+    !B$⁩
+⁦$\{\sFmla{\False}{!A}, \sFmla{\True}{!A \land !B}\}$⁩
+⁦$\{\sFmla{\False}{!B}, \sFmla{\True}{!A \land !B}\}$⁩
+⁦$\{\sFmla{\True}{!A},
+      \sFmla{\True}{!B}, \sFmla{\False}{!A \land !B}\}$⁩
+⁦$\{!A \lor !B, \lnot !A, \lnot !B\}$⁩
+⁦$!A \Proves !A \lor !B$⁩
+⁦$!B \Proves !A \lor !B$⁩
+⁦$\{\sFmla{\True}{!A \lor !B},
+    \sFmla{\True}{\lnot !A}, \sFmla{\True}{\lnot !B}\}$⁩
+⁦$\{\sFmla{\False}{!A \lor !B}, \sFmla{\True}{!A}\}$⁩
+⁦$\{\sFmla{\False}{!A \lor !B}, \sFmla{\True}{!B}\}$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$\lnot !A \Proves !A \lif !B$⁩
+⁦$!B \Proves !A \lif !B$⁩
+⁦$\{\sFmla{\False}{!B}, \sFmla{\True}{!A \lif !B},
+      \sFmla{\True}{!A}\}$⁩
+⁦$\{\sFmla{\False}{!A \lif !B},
+      \sFmla{\True}{\lnot !A}\}$⁩
+⁦$\{\sFmla{\False}{!A \lif !B},
+      \sFmla{\True}{!B}\}$⁩

@@ -1,0 +1,675 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0209",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/recursive-functions.tex",
+    "source_sha256": "567feffca9844be257c54e521e882775439f227be7b8277ddfdae9fe5333e45e",
+    "source_bytes": 1046,
+    "manifest_source_lines": 58,
+    "numbered_source_span": "1-57; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/recursive-functions.tex",
+    "turkish_sha256": "025fc1995d5c06577116f9d55491233307de3053782e1caae4490fce0ce0d04a",
+    "turkish_bytes": 1039,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0209-U01",
+      "source_locator": "content/computability/recursive-functions/recursive-functions.tex:1-8",
+      "discourse_role": "chapter metadata and heading",
+      "concepts": [
+        "DOCUMENT.CHAPTER",
+        "RECURSIVE_FUNCTION"
+      ],
+      "semantic_core": "Declare the Recursive Functions chapter.",
+      "segments": [
+        {
+          "segment_id": "OLP0209-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0209.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-8",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n\r\n\\documentclass[../../../include/open-logic-chapter]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olchapter{cmp}{rec}{Recursive Functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 4,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-chapter]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 6,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 8,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "\\olchapter{cmp}{rec}{Recursive Functions}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0209-U02",
+      "source_locator": "content/computability/recursive-functions/recursive-functions.tex:9-15",
+      "discourse_role": "editorial provenance and independent-use scope",
+      "concepts": [
+        "DOCUMENT.EDITORIAL",
+        "SOURCE.PROVENANCE",
+        "ARITHMETIZATION.SYNTAX"
+      ],
+      "semantic_core": "Credit Jeremy Avigad notes revised and expanded by Richard Zach, note the presence of exercises, and permit independent inclusion as a basis for arithmetization of syntax.",
+      "segments": [
+        {
+          "segment_id": "OLP0209-U02-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0209.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "9-15",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{editorial}\r\n  These are Jeremy Avigad's notes on recursive functions, revised and\r\n  expanded by Richard Zach. This chapter does contain some exercises,\r\n  and can be included independently to provide the basis for a\r\n  discussion of arithmetization of syntax.\r\n\\end{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{editorial}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0209-U03",
+      "source_locator": "content/computability/recursive-functions/recursive-functions.tex:16-53",
+      "discourse_role": "ordered recursive-functions imports",
+      "concepts": [
+        "DOCUMENT.IMPORT",
+        "PRIMITIVE_RECURSION",
+        "GENERAL_RECURSION"
+      ],
+      "semantic_core": "Import, in frozen order, Introduction; Primitive Recursion; Composition; Primitive Recursion Functions; Primitive Recursion Notations; Primitive Recursive Functions are Computable; Examples; Primitive Recursive Relations; Bounded Minimization; Primes; Sequences; Trees; Other Recursions; Non-Primitive-Recursive Functions; Partial Functions; Normal Form; the Halting Problem; and General Recursive Functions.",
+      "segments": [
+        {
+          "segment_id": "OLP0209-U03-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0209.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "16-53",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\r\n\\olimport{introduction}\r\n\r\n\\olimport{primitive-recursion}\r\n\r\n\\olimport{composition}\r\n\r\n\\olimport{pr-functions}\r\n\r\n\\olimport{notation-pr-functions}\r\n\r\n\\olimport{pr-functions-computable}\r\n\r\n\\olimport{examples}\r\n\r\n\\olimport{pr-relations}\r\n\r\n\\olimport{bounded-minimization}\r\n\r\n\\olimport{primes}\r\n\r\n\\olimport{sequences}\r\n\r\n\\olimport{trees}\r\n\r\n\\olimport{other-recursions}\r\n\r\n\\olimport{non-pr-functions}\r\n\r\n\\olimport{partial-functions}\r\n\r\n\\olimport{normal-form}\r\n\r\n\\olimport{halting-problem}\r\n\r\n\\olimport{general-recursive-functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{introduction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{primitive-recursion}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{composition}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{pr-functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{notation-pr-functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{pr-functions-computable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{examples}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{pr-relations}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{bounded-minimization}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{primes}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{sequences}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{trees}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{other-recursions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{non-pr-functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{partial-functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{normal-form}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{halting-problem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{general-recursive-functions}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0209-U04",
+      "source_locator": "content/computability/recursive-functions/recursive-functions.tex:54-57",
+      "discourse_role": "chapter hook and close",
+      "concepts": [
+        "DOCUMENT.HOOK",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Run the chapter-end hook and close the Recursive Functions chapter driver.",
+      "segments": [
+        {
+          "segment_id": "OLP0209-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0209.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-57",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\OLEndChapterHook\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "OLEndChapterHook"
+                ]
+              },
+              "literal": "\\OLEndChapterHook"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0209.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "chapter_driver",
+      "reader_reachable": true,
+      "environment_counts": "document:1|editorial:1",
+      "import_count": 18,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 6,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 10,
+          "event": "begin",
+          "name": "editorial",
+          "literal": "\\begin{editorial}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 15,
+          "event": "end",
+          "name": "editorial",
+          "literal": "\\end{editorial}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 57,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [
+        {
+          "occurrence": 1,
+          "source_line": 19,
+          "requested": "introduction",
+          "literal": "\\olimport{introduction}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 21,
+          "requested": "primitive-recursion",
+          "literal": "\\olimport{primitive-recursion}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 23,
+          "requested": "composition",
+          "literal": "\\olimport{composition}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 25,
+          "requested": "pr-functions",
+          "literal": "\\olimport{pr-functions}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 27,
+          "requested": "notation-pr-functions",
+          "literal": "\\olimport{notation-pr-functions}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 29,
+          "requested": "pr-functions-computable",
+          "literal": "\\olimport{pr-functions-computable}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 31,
+          "requested": "examples",
+          "literal": "\\olimport{examples}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 33,
+          "requested": "pr-relations",
+          "literal": "\\olimport{pr-relations}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 35,
+          "requested": "bounded-minimization",
+          "literal": "\\olimport{bounded-minimization}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 37,
+          "requested": "primes",
+          "literal": "\\olimport{primes}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 39,
+          "requested": "sequences",
+          "literal": "\\olimport{sequences}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 41,
+          "requested": "trees",
+          "literal": "\\olimport{trees}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 43,
+          "requested": "other-recursions",
+          "literal": "\\olimport{other-recursions}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 45,
+          "requested": "non-pr-functions",
+          "literal": "\\olimport{non-pr-functions}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 47,
+          "requested": "partial-functions",
+          "literal": "\\olimport{partial-functions}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 49,
+          "requested": "normal-form",
+          "literal": "\\olimport{normal-form}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 51,
+          "requested": "halting-problem",
+          "literal": "\\olimport{halting-problem}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 53,
+          "requested": "general-recursive-functions",
+          "literal": "\\olimport{general-recursive-functions}"
+        }
+      ],
+      "resolved_imports_ordered": [
+        "content/computability/recursive-functions/introduction.tex",
+        "content/computability/recursive-functions/primitive-recursion.tex",
+        "content/computability/recursive-functions/composition.tex",
+        "content/computability/recursive-functions/pr-functions.tex",
+        "content/computability/recursive-functions/notation-pr-functions.tex",
+        "content/computability/recursive-functions/pr-functions-computable.tex",
+        "content/computability/recursive-functions/examples.tex",
+        "content/computability/recursive-functions/pr-relations.tex",
+        "content/computability/recursive-functions/bounded-minimization.tex",
+        "content/computability/recursive-functions/primes.tex",
+        "content/computability/recursive-functions/sequences.tex",
+        "content/computability/recursive-functions/trees.tex",
+        "content/computability/recursive-functions/other-recursions.tex",
+        "content/computability/recursive-functions/non-pr-functions.tex",
+        "content/computability/recursive-functions/partial-functions.tex",
+        "content/computability/recursive-functions/normal-form.tex",
+        "content/computability/recursive-functions/halting-problem.tex",
+        "content/computability/recursive-functions/general-recursive-functions.tex"
+      ],
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 25,
+      "ordered_math_segment_count": 0
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-57",
+    "formula_replay": "0 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "25 ordered structural lines retain all source command-bearing lines; 4 environment boundary events, 18 active imports, 0 labels, 0 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": []
+}

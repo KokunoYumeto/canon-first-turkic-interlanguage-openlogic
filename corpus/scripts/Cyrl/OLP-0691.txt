@@ -1,0 +1,633 @@
+ОЛП-0691
+
+1. Файл үст-билги-си Ингилиз оторите кимлик-ин сақла-ир.
+
+2. Алт-файл бағланыш-лар-ы бу бөлүм қурылым-ин белги-ле-ир.
+
+3. Окур ичерик бөлүг-и мында башла-ир.
+
+4. Қысқарту·редукция файл кимлик-и.
+
+5. Қысқарту·редукция.
+
+6. Табиий чыкарым-да киргизив-ереже артынча жоқ-етүв-ереже келсе, бу қысқартыв-мүмкин доланыш-тыр. Бирлешме киргизив-и ве жоқ-етүв-и бир-бир-ин бекар-ет-ир: жоқ-етүв нәтиже-си ҳер дефе қурулган бирлешме-нин бир бирлешен-и-дир, киргизив өнжүл-лар-ы исе ики бирлешен-нин испат-лар-ы-дыр. Буна гөрә қайсы бирлешен керек болса, бирлешме-ни қурып сонра жоқ-етүв йерине онун өз испат-ы доғрудан қоллан-ил-ир.
+
+6.Ф1 ⁦$\Intro{\land}$⁩
+
+6.Ф2 ⁦$\Elim{\land}$⁩
+
+6.Ф3 ⁦$\Elim{\land}$⁩
+
+6.Ф4 ⁦$\Intro{\land}$⁩
+
+6.Ф5 ⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!A_1$}
+  \AxiomC{}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!A_2$}
+  \RightLabel{$\Intro{\land}$}
+  \BinaryInfC{$!A_1 \land !A_2$}
+  \RightLabel{$\Elim{\land}_i$}
+  \UnaryInfC{$!A_i$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta_i$}
+  \DeduceC{$!A_i$}
+  \DisplayProof
+\end{gather*}⁩
+
+6.Ф6 ⁦$\delta_1$⁩
+
+6.Ф7 ⁦$!A_1$⁩
+
+6.Ф8 ⁦$\delta_2$⁩
+
+6.Ф9 ⁦$!A_2$⁩
+
+6.Ф10 ⁦$\Intro{\land}$⁩
+
+6.Ф11 ⁦$!A_1 \land !A_2$⁩
+
+6.Ф12 ⁦$\Elim{\land}_i$⁩
+
+6.Ф13 ⁦$!A_i$⁩
+
+6.Ф14 ⁦$\delta_i$⁩
+
+6.Ф15 ⁦$!A_i$⁩
+
+7. Айны қысқартыв бағы испат-терм-лар-да бар: сол испат-терм бир адым-да сағ испат-терм-ге қысқар-ир. Типтелген ламбда-есап-та бу, чарпым тип-и үчүн бета-қысқартыв қайда-сы-дыр.
+
+7.Ф1 ⁦$N_1$⁩
+
+7.Ф2 ⁦$\delta_1$⁩
+
+7.Ф3 ⁦$N_2$⁩
+
+7.Ф4 ⁦$\delta_2$⁩
+
+7.Ф5 ⁦\[
+  \proj{i}{\pair{N_1, N_2}} \redone N_i
+\]⁩
+
+8. Табиий чыкарым-да қысқартыв-га ачык киргизив–жоқ-етүв чифт-и кесим деп атал-ир. Типтелген ламбда-есап-та қысқартыв ишарет-инин сол-ундакы терм редех, сағындакы терм редужтум-дур. Тип-сиз ламбда-есап йалныз (λх.Н)Қ қолланыв-ин редех сайар; типтелген синтаксис исе чифт, пройексийа, инжексийа, хал-сечим ве аборт терм-лар-ы үчүн де уйғун редех бичим-лар-ын ичер-ир.
+
+8.Ф1 ⁦$\redone$⁩
+
+8.Ф2 ⁦$(\lambd[x][N])Q$⁩
+
+8.Ф3 ⁦$\pair{N}{M}$⁩
+
+8.Ф4 ⁦$\proj{i}{N}$⁩
+
+8.Ф5 ⁦$\inj{i}{!A}{N}$⁩
+
+8.Ф6 ⁦$\dcase{N}{x_1}{M_1}{x_2}{M_2}$⁩
+
+8.Ф7 ⁦$\abort{!A}{N}$⁩
+
+9. Айырма үчүн де қысқартыв бар. δ испат-ынын терм-и М, сечилен δ_и қол-испат-ынын терм-и Н_и болса, инжексийа үстүндеки хал-сечим бир аддым-да Н_и ичинде х_и-нин барча сербест орун-лар-ына М-ни қойған терм-ге қысқар-ир. Бу топлам тип-лар-ы үчүн бета-қысқартыв қайда-сы-дыр; алмаштырыв бағлы орун-лар-а эмес, йалныз сербест х_и орун-лар-ына қоллан-ир.
+
+9.Ф1 ⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\delta_i$}
+  \DeduceC{$!C$}
+  \DisplayProof
+\end{gather*}⁩
+
+9.Ф2 ⁦$\delta$⁩
+
+9.Ф3 ⁦$!A_i$⁩
+
+9.Ф4 ⁦$\Intro{\lor}$⁩
+
+9.Ф5 ⁦$!A_1 \lor !A_2$⁩
+
+9.Ф6 ⁦$\Discharge{!A_1}{x_1}$⁩
+
+9.Ф7 ⁦$\delta_1$⁩
+
+9.Ф8 ⁦$!C$⁩
+
+9.Ф9 ⁦$\Discharge{!A_2}{x_2}$⁩
+
+9.Ф10 ⁦$\delta_2$⁩
+
+9.Ф11 ⁦$!C$⁩
+
+9.Ф12 ⁦$\Elim{\lor}$⁩
+
+9.Ф13 ⁦$!C$⁩
+
+9.Ф14 ⁦$\delta$⁩
+
+9.Ф15 ⁦$!A_i$⁩
+
+9.Ф16 ⁦$\delta_i$⁩
+
+9.Ф17 ⁦$!C$⁩
+
+9.Ф18 ⁦\begin{gather*}
+  \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone \Subst{N_i}{M}{x_i}
+\end{gather*}⁩
+
+9.Ф19 ⁦$M$⁩
+
+9.Ф20 ⁦$\delta$⁩
+
+9.Ф21 ⁦$N_i$⁩
+
+9.Ф22 ⁦$\delta_i$⁩
+
+9.Ф23 ⁦$\Subst{M}{N_i}{x}$⁩
+
+9.Ф24 ⁦$x$⁩
+
+9.Ф25 ⁦$M$⁩
+
+9.Ф26 ⁦$N_i$⁩
+
+10. Функция тип-и қысқартыв-ы, кошуллу киргизив артынча жоқ-етүв доланыш-ин кетир-ир. Испат-терм қатлам-ында бу сырадан бета-қысқартыв-дыр.
+
+10.Ф1 ⁦$\Intro\lif$⁩
+
+10.Ф2 ⁦$\Elim\lif$⁩
+
+10.Ф3 ⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{$\Discharge{!A}{x}$}
+  \RightLabel{$\delta$}
+  \DeduceC{$!B$}
+  \DischargeRule{$\Intro{\lif}$}{x}
+  \UnaryInfC{$!A \lif !B$}
+  \AxiomC{}
+  \RightLabel{$\delta'$}
+  \DeduceC{$!A$}
+  \RightLabel{$\Elim{\lif}$}
+  \BinaryInfC{$!B$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta'$}
+  \DeduceC{$!A$}
+  \RightLabel{$\delta$}
+  \DeduceC{$!B$}
+  \DisplayProof
+\end{gather*}⁩
+
+10.Ф4 ⁦$\Discharge{!A}{x}$⁩
+
+10.Ф5 ⁦$\delta$⁩
+
+10.Ф6 ⁦$!B$⁩
+
+10.Ф7 ⁦$\Intro{\lif}$⁩
+
+10.Ф8 ⁦$!A \lif !B$⁩
+
+10.Ф9 ⁦$\delta'$⁩
+
+10.Ф10 ⁦$!A$⁩
+
+10.Ф11 ⁦$\Elim{\lif}$⁩
+
+10.Ф12 ⁦$!B$⁩
+
+10.Ф13 ⁦$\delta'$⁩
+
+10.Ф14 ⁦$!A$⁩
+
+10.Ф15 ⁦$\delta$⁩
+
+10.Ф16 ⁦$!B$⁩
+
+10.Ф17 ⁦\begin{gather*}
+  (\lambd[\typeof{x}{!A}][N]M)
+  \redone \Subst{N}{M}{x}
+\end{gather*}⁩
+
+11. Қысқартыв чеврим-лар-на ек оларак йер-деғиштирме чеврим-лар-ы бар. Айырма жоқ-етүв-и артынча башқа жоқ-етүв келсе, сон ереже ҳер қол ичине көчүрүл-ир; терм-қайда-сы айны йөн-ни сақла-ир.
+
+11.Ф1 ⁦\begin{multline*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \\
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C_i$}
+  \DisplayProof
+\end{multline*}⁩
+
+11.Ф2 ⁦$\delta$⁩
+
+11.Ф3 ⁦$!A_i$⁩
+
+11.Ф4 ⁦$\Intro{\lor}$⁩
+
+11.Ф5 ⁦$!A_1 \lor !A_2$⁩
+
+11.Ф6 ⁦$\Discharge{!A_1}{x_1}$⁩
+
+11.Ф7 ⁦$\delta_1$⁩
+
+11.Ф8 ⁦$!C_1 \land !C_2$⁩
+
+11.Ф9 ⁦$\Discharge{!A_2}{x_2}$⁩
+
+11.Ф10 ⁦$\delta_2$⁩
+
+11.Ф11 ⁦$!C_1 \land !C_2$⁩
+
+11.Ф12 ⁦$\Elim{\lor}$⁩
+
+11.Ф13 ⁦$!C_1 \land !C_2$⁩
+
+11.Ф14 ⁦$!C_i$⁩
+
+11.Ф15 ⁦$\delta$⁩
+
+11.Ф16 ⁦$!A_i$⁩
+
+11.Ф17 ⁦$\Intro{\lor}$⁩
+
+11.Ф18 ⁦$!A_1 \lor !A_2$⁩
+
+11.Ф19 ⁦$\Discharge{!A_1}{x_1}$⁩
+
+11.Ф20 ⁦$\delta_1$⁩
+
+11.Ф21 ⁦$!C_1 \land !C_2$⁩
+
+11.Ф22 ⁦$!C_i$⁩
+
+11.Ф23 ⁦$\Discharge{!A_2}{x_2}$⁩
+
+11.Ф24 ⁦$\delta_2$⁩
+
+11.Ф25 ⁦$!C_1 \land !C_2$⁩
+
+11.Ф26 ⁦$!C_i$⁩
+
+11.Ф27 ⁦$\Elim{\lor}$⁩
+
+11.Ф28 ⁦$!C_i$⁩
+
+11.Ф29 ⁦$\delta$⁩
+
+11.Ф30 ⁦$\delta_1$⁩
+
+11.Ф31 ⁦$\delta_2$⁩
+
+11.Ф32 ⁦$M$⁩
+
+11.Ф33 ⁦$N_1$⁩
+
+11.Ф34 ⁦$N_2$⁩
+
+11.Ф35 ⁦$\lambd$⁩
+
+11.Ф36 ⁦\[
+  \proj{i}{\dcase{M}{x_1}{N_1}{x_2}{N_2}} \redone 
+\dcase{M}{x_1}{\proj{i}{N_1}}{x_2}{\proj{i}{N_2}}
+\]⁩
+
+12. Доланыш йалныз испат сон-ында эмес, ҳер алт-испат ичинде де қысқарт-ил-ир. Айныча бета-қысқартыв ҳер алт-терм-ге қоллан-ир; бир-адымлы бағы ве онун рефлексивті-гечишли тизим-и айры белгилен-ир.
+
+12.Ф1 ⁦$\beta$⁩
+
+12.Ф2 ⁦$\lambd$⁩
+
+12.Ф3 ⁦$N$⁩
+
+12.Ф4 ⁦$M$⁩
+
+12.Ф5 ⁦$N \redone
+N'$⁩
+
+12.Ф6 ⁦$N$⁩
+
+12.Ф7 ⁦$M$⁩
+
+12.Ф8 ⁦$N'$⁩
+
+12.Ф9 ⁦$M'$⁩
+
+12.Ф10 ⁦$M \redone M'$⁩
+
+12.Ф11 ⁦$M = M_1
+\redone M_2 \redone M_2 \redone \dots \redone M_k = M'$⁩
+
+12.Ф12 ⁦$k=1$⁩
+
+12.Ф13 ⁦$M = M'$⁩
+
+12.Ф14 ⁦$M \red M'$⁩
+
+13. Хеч бир алт-испат-та чеврим қоллан-маса испат нормал-дыр. Хеч бир алт-терм қысқар-маса терм нормал-дыр; бөйле терм нормал бичим деп де атал-ир.
+
+13.Ф1 ⁦$\lambd$⁩
+
+13.Ф2 ⁦$\lambd$⁩
+
+14. Окур ичерик бөлүг-и мында бит-ир.
+
+Там формула қайта-йазым:
+⁦$\Intro{\land}$⁩
+⁦$\Elim{\land}$⁩
+⁦$\Elim{\land}$⁩
+⁦$\Intro{\land}$⁩
+⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!A_1$}
+  \AxiomC{}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!A_2$}
+  \RightLabel{$\Intro{\land}$}
+  \BinaryInfC{$!A_1 \land !A_2$}
+  \RightLabel{$\Elim{\land}_i$}
+  \UnaryInfC{$!A_i$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta_i$}
+  \DeduceC{$!A_i$}
+  \DisplayProof
+\end{gather*}⁩
+⁦$\delta_1$⁩
+⁦$!A_1$⁩
+⁦$\delta_2$⁩
+⁦$!A_2$⁩
+⁦$\Intro{\land}$⁩
+⁦$!A_1 \land !A_2$⁩
+⁦$\Elim{\land}_i$⁩
+⁦$!A_i$⁩
+⁦$\delta_i$⁩
+⁦$!A_i$⁩
+⁦$N_1$⁩
+⁦$\delta_1$⁩
+⁦$N_2$⁩
+⁦$\delta_2$⁩
+⁦\[
+  \proj{i}{\pair{N_1, N_2}} \redone N_i
+\]⁩
+⁦$\redone$⁩
+⁦$(\lambd[x][N])Q$⁩
+⁦$\pair{N}{M}$⁩
+⁦$\proj{i}{N}$⁩
+⁦$\inj{i}{!A}{N}$⁩
+⁦$\dcase{N}{x_1}{M_1}{x_2}{M_2}$⁩
+⁦$\abort{!A}{N}$⁩
+⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\delta_i$}
+  \DeduceC{$!C$}
+  \DisplayProof
+\end{gather*}⁩
+⁦$\delta$⁩
+⁦$!A_i$⁩
+⁦$\Intro{\lor}$⁩
+⁦$!A_1 \lor !A_2$⁩
+⁦$\Discharge{!A_1}{x_1}$⁩
+⁦$\delta_1$⁩
+⁦$!C$⁩
+⁦$\Discharge{!A_2}{x_2}$⁩
+⁦$\delta_2$⁩
+⁦$!C$⁩
+⁦$\Elim{\lor}$⁩
+⁦$!C$⁩
+⁦$\delta$⁩
+⁦$!A_i$⁩
+⁦$\delta_i$⁩
+⁦$!C$⁩
+⁦\begin{gather*}
+  \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone \Subst{N_i}{M}{x_i}
+\end{gather*}⁩
+⁦$M$⁩
+⁦$\delta$⁩
+⁦$N_i$⁩
+⁦$\delta_i$⁩
+⁦$\Subst{M}{N_i}{x}$⁩
+⁦$x$⁩
+⁦$M$⁩
+⁦$N_i$⁩
+⁦$\Intro\lif$⁩
+⁦$\Elim\lif$⁩
+⁦\begin{gather*}
+  \bottomAlignProof
+  \AxiomC{$\Discharge{!A}{x}$}
+  \RightLabel{$\delta$}
+  \DeduceC{$!B$}
+  \DischargeRule{$\Intro{\lif}$}{x}
+  \UnaryInfC{$!A \lif !B$}
+  \AxiomC{}
+  \RightLabel{$\delta'$}
+  \DeduceC{$!A$}
+  \RightLabel{$\Elim{\lif}$}
+  \BinaryInfC{$!B$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \quad
+  \AxiomC{}
+  \RightLabel{$\delta'$}
+  \DeduceC{$!A$}
+  \RightLabel{$\delta$}
+  \DeduceC{$!B$}
+  \DisplayProof
+\end{gather*}⁩
+⁦$\Discharge{!A}{x}$⁩
+⁦$\delta$⁩
+⁦$!B$⁩
+⁦$\Intro{\lif}$⁩
+⁦$!A \lif !B$⁩
+⁦$\delta'$⁩
+⁦$!A$⁩
+⁦$\Elim{\lif}$⁩
+⁦$!B$⁩
+⁦$\delta'$⁩
+⁦$!A$⁩
+⁦$\delta$⁩
+⁦$!B$⁩
+⁦\begin{gather*}
+  (\lambd[\typeof{x}{!A}][N]M)
+  \redone \Subst{N}{M}{x}
+\end{gather*}⁩
+⁦\begin{multline*}
+  \bottomAlignProof
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \DisplayProof\bottomAlignProof
+  \quad
+  \redone
+  \\
+  \AxiomC{}
+  \RightLabel{$\delta$}
+  \DeduceC{$!A_i$}
+  \RightLabel{$\Intro{\lor}$}
+  \UnaryInfC{$!A_1 \lor !A_2$}
+  \AxiomC{$\Discharge{!A_1}{x_1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \AxiomC{$\Discharge{!A_2}{x_2}$}
+  \RightLabel{$\delta_2$}
+  \DeduceC{$!C_1 \land !C_2$}
+  \RightLabel{\Elim{\land}[i]}
+  \UnaryInfC{$!C_i$}
+  \DischargeRule{$\Elim{\lor}$}{x_1,x_2}
+  \TrinaryInfC{$!C_i$}
+  \DisplayProof
+\end{multline*}⁩
+⁦$\delta$⁩
+⁦$!A_i$⁩
+⁦$\Intro{\lor}$⁩
+⁦$!A_1 \lor !A_2$⁩
+⁦$\Discharge{!A_1}{x_1}$⁩
+⁦$\delta_1$⁩
+⁦$!C_1 \land !C_2$⁩
+⁦$\Discharge{!A_2}{x_2}$⁩
+⁦$\delta_2$⁩
+⁦$!C_1 \land !C_2$⁩
+⁦$\Elim{\lor}$⁩
+⁦$!C_1 \land !C_2$⁩
+⁦$!C_i$⁩
+⁦$\delta$⁩
+⁦$!A_i$⁩
+⁦$\Intro{\lor}$⁩
+⁦$!A_1 \lor !A_2$⁩
+⁦$\Discharge{!A_1}{x_1}$⁩
+⁦$\delta_1$⁩
+⁦$!C_1 \land !C_2$⁩
+⁦$!C_i$⁩
+⁦$\Discharge{!A_2}{x_2}$⁩
+⁦$\delta_2$⁩
+⁦$!C_1 \land !C_2$⁩
+⁦$!C_i$⁩
+⁦$\Elim{\lor}$⁩
+⁦$!C_i$⁩
+⁦$\delta$⁩
+⁦$\delta_1$⁩
+⁦$\delta_2$⁩
+⁦$M$⁩
+⁦$N_1$⁩
+⁦$N_2$⁩
+⁦$\lambd$⁩
+⁦\[
+  \proj{i}{\dcase{M}{x_1}{N_1}{x_2}{N_2}} \redone 
+\dcase{M}{x_1}{\proj{i}{N_1}}{x_2}{\proj{i}{N_2}}
+\]⁩
+⁦$\beta$⁩
+⁦$\lambd$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$N \redone
+N'$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$N'$⁩
+⁦$M'$⁩
+⁦$M \redone M'$⁩
+⁦$M = M_1
+\redone M_2 \redone M_2 \redone \dots \redone M_k = M'$⁩
+⁦$k=1$⁩
+⁦$M = M'$⁩
+⁦$M \red M'$⁩
+⁦$\lambd$⁩
+⁦$\lambd$⁩

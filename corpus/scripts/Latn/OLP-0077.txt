@@ -1,0 +1,155 @@
+Bölim: İspat-teoriyalıq tüşünçe-lär
+
+1. Koşul-lı bölim kimligi ve editorial qüsur
+Qaynaq koşul-lı iki file kimlik-i ber-er: ⁦FOL⁩ tag-i açık iken ⁦\olfileid{fol}{seq}{ptn}⁩, başqa halda ⁦\olfileid{pl}{seq}{ptn}⁩. Bölim başlıq-ı «İspat-teoriyalıq tüşünçe-lär»-dir. Import yaki asset yoxdur; bir aktif branch kontrol-ı bu iki kimlik-ni ayır-ar.
+Editorial qeyd, ispatlana-bilir-lik ilişki-si ve tutarlı-lıq tarif-lär-i-ni «natural deduction» üçün topla-dı dep yaz-ar. Amma file sequent-calculus chapter-ı içində-dir, iki kimlik-də ⁦seq⁩ var ve matematik gövde ⁦$\Log{LK}$⁩ türetim-i-ni qullan-ar. Bu sebep men ⁦OLP0077-SRC-01⁩ açık source qüsur-dur. En kiçi düzetiş «natural deduction» yerine «sequent calculus» demek-dir. Frozen İngilizce söz-lär audit-te exact qal-ar; bu draft düzetiş-ni gizli olaraq source-ga yaz-mas.
+
+2. Semantik ve ispat-teoriyalıq tüşünçe-lär
+Daha əvvəl keçerli-lik, netice-beriş ve ödənile-bilir-lik kimi önemli semantik tüşünçe-lär tarif edil-di. İndi bunlar-ga uyğun ispat-teoriyalıq tüşünçe-lär tarif edil-er. Bunlar cümle-lär-niñ struktur-lar-da ödənilme-si-ne göre deyil, belirli sekvent-lär-niñ türetile-bilir yaki türetile-mes olma-sı-na göre tarif edil-er. Bu iki türlü tüşünçe-niñ bir-biri-ne uyğun gelme-si önemli bir keşif-dir. Bu uyğunluq seslilik ve tamamlıq teorem-lär-i-niñ mazmun-ı-dır.
+
+3. Teorem tarif-i
+Bir ⁦$!A$⁩ cümle-si, eger ⁦$\Log{LK}$⁩ içinde boş öncül-lü ⁦$\quad \Sequent !A$⁩ sekvent-i-niñ bir türetim-i var bolsa, teorem-dir. ⁦$!A$⁩ teorem bolsa ⁦$\Proves !A$⁩ yazıl-ar; teorem deyil bolsa ⁦$\Proves/ !A$⁩ yazıl-ar. Bu işaret-lär sırası men ispatlana-bilir-lik ve ispatlana-mas-lıq ayrı saqlan-ar.
+
+4. Bir cümle-niñ bir set-den türetile-bilir-lig-i
+⁦$!A$⁩ cümle-si cümle-lär set-i ⁦$\Gamma$⁩-dan türetile-bilir, yəni ⁦$\Gamma \Proves !A$⁩, ancaq ve ancaq şöyle: sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ alt-set-i ve ⁦$\Gamma_0$⁩ içində-ki cümle-lär-den qurul-an bir ⁦$\Gamma_0'$⁩ sıra-sı var, ve ⁦$\Log{LK}$⁩, ⁦$\Gamma_0' \Sequent !A$⁩ sekvent-i-ni türet-er. ⁦$!A$⁩, ⁦$\Gamma$⁩-dan türetile-mes bolsa ⁦$\Gamma \Proves/ !A$⁩ yazıl-ar.
+Sol kontraksiya, zayıflatma ve mübadilə qa'de-lär-i sebep-i men ⁦$\Gamma_0'$⁩-da-kı cümle-lär-niñ sıra-sı ve tekrar sanı önemli deyil. ⁦$\Gamma_0' \Sequent !A$⁩ türetile-bilir bolsa, eyni cümle-lär-ni içeren her ⁦$\Gamma_0'' \Sequent !A$⁩ da türetile-bilir. Mesela ⁦$\Gamma_0 = \{!B, !C\}$⁩ iken hem ⁦$\Gamma_0' = \tuple{!B, !B, !C}$⁩ hem ⁦$\Gamma_0'' = \tuple{!C, !C, !B}$⁩ yalnız bu set-de-ki cümle-lär-ni içer-er.
+Qaynaq bunu exact ağaç men göster-er. ⁦$!B, !B, !C \fCenter !A$⁩-dan ⁦\LeftR{\Contraction}⁩ men ⁦$!B, !C \fCenter !A$⁩ alın-ar; ⁦\LeftR{\Exchange}⁩ men ⁦$!C, !B \fCenter !A$⁩ alın-ar; sonra ⁦\LeftR{\Weakening}⁩ men ⁦$!C, !C, !B \fCenter !A$⁩ alın-ar. Bundan sonra sonlu set ⁦$\Gamma_0$⁩ üçün ⁦$\Gamma_0 \Sequent !A$⁩ deyil-kende, öncül-ni ⁦$\Gamma_0$⁩ cümle-lär-i-den qurul-an her sıra dep oku-rız; gerek-li kontraksiya, mübadilə ve zayıflatma addım-lär-i gizli daxil sayıl-ar.
+
+5. Tutarlı-lıq ve tutarsız-lıq
+Cümle-lär set-i ⁦$\Gamma$⁩ tutarsız-dır ancaq ve ancaq sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ alt-set-i var ve ⁦$\Log{LK}$⁩ boş netice-li ⁦$\Gamma_0 \Sequent \quad$⁩ sekvent-i-ni türet-er. ⁦$\Gamma$⁩ tutarsız deyil bolsa, yəni her sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ üçün ⁦$\Log{LK}$⁩, ⁦$\Gamma_0 \Sequent \quad$⁩ sekvent-i-ni türet-mes bolsa, ⁦$\Gamma$⁩ tutarlı-dır.
+
+6. Refleksiv-lik
+⁦\ollabel{prop:reflexivity}⁩ etiket-li önerme şöyle-dir: ⁦$!A \in \Gamma$⁩ bolsa, ⁦$\Gamma \Proves !A$⁩. İspat kısa-dır. ⁦$!A \Sequent !A$⁩ ilkin sekvent-i türetile-bilir ve ⁦$\{!A\} \subseteq \Gamma$⁩-dır. Bu sebep men tarif-te gerek-en sonlu şahid set-i ⁦$\{!A\}$⁩ olur. Bu sonuç ⁦OLP0077-P01⁩ altında ⁦proved⁩ olaraq saqlan-ar.
+
+7. Monoton-luq
+⁦\ollabel{prop:monotonicity}⁩ etiket-li önerme: ⁦$\Gamma \subseteq \Delta$⁩ ve ⁦$\Gamma \Proves !A$⁩ bolsa, ⁦$\Delta \Proves !A$⁩. Gerçekten, ⁦$\Gamma \Proves !A$⁩ üçün sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ şahid-i ve ⁦$\Gamma_0 \Sequent !A$⁩ türetim-i var. ⁦$\Gamma \subseteq \Delta$⁩ olduq-u üçün eyni ⁦$\Gamma_0$⁩, ⁦$\Delta$⁩-nıñ da sonlu alt-set-i-dir. Eyni türetim bu kez ⁦$\Delta \Proves !A$⁩-nı göster-er. Sonuç ⁦OLP0077-P01⁩ altında ⁦proved⁩ qal-ar.
+
+8. Keçiş-lik ve tekrarlı bileşim
+⁦\ollabel{prop:transitivity}⁩ etiket-li önerme: ⁦$\Gamma \Proves !A$⁩ ve ⁦$\{!A\} \cup \Delta \Proves !B$⁩ bolsa, ⁦$\Gamma \cup \Delta \Proves !B$⁩.
+Birinci varsayım-dan sonlu ⁦$\Gamma_0 \subseteq \Gamma$⁩ ve ⁦$\Gamma_0 \Sequent !A$⁩ türetim-i ⁦$\pi_0$⁩ var. İkinci varsayım-dan sonlu ⁦$\Delta_0 \subseteq \Delta$⁩ ve ⁦$!A, \Delta_0 \Sequent !B$⁩ türetim-i ⁦$\pi_1$⁩ var. Qaynaq bu iki türetim-ni ⁦\Cut⁩ men birleşdir-er: ⁦$\Gamma_0 \fCenter !A$⁩ ve ⁦$!A, \Delta_0 \fCenter !B$⁩ üst-den ⁦$\Gamma_0, \Delta_0 \fCenter !B$⁩ alın-ar. ⁦$\Gamma_0 \cup \Delta_0 \subseteq \Gamma \cup \Delta$⁩ olduq-u üçün bu, ⁦$\Gamma \cup \Delta \Proves !B$⁩-nı göster-er.
+Özel halda ⁦$\Gamma \Proves !A$⁩ ve ⁦$!A \Proves !B$⁩ bolsa, ⁦$\Gamma \Proves !B$⁩. Daha umumiy halda ⁦$!A_1, \dots, !A_n \Proves !B$⁩ ve her ⁦$i$⁩ üçün ⁦$\Gamma \Proves !A_i$⁩ bolsa, tekrar bileşim men ⁦$\Gamma \Proves !B$⁩. Keçiş-lik ve bu iki netice ⁦OLP0077-P01⁩ altında ⁦proved⁩ olaraq saqlan-ar.
+
+9. Tutarsız-lıq-dan her cümle-niñ türetim-i
+⁦\ollabel{prop:incons}⁩ etiket-li önerme ⁦$\Gamma$⁩-nıñ tutarsız olma-sı-nı, her ⁦$!A$⁩ cümle-si üçün ⁦$\Gamma \Proves {!A}$⁩ olma-sı men denk say-ar. Qaynaq ispat yer-i-ne yalnız «Exercise.» yaz-ar ve sonra ⁦\olref[fol][seq][ptn]{prop:incons}⁩ önerme-si-ni ispat et-mek üçün ayrıca problem ber-er. Buna göre ⁦OLP0077-P02⁩ disposition-ı ⁦exercise_unproved⁩-dır. Draft bu equivalence-ni ispatlan-mış dep yükselt-mes ve yeni çözüm icad et-mes.
+
+10. Türetim ve tutarlı-lıq üçün sonlu-luq
+⁦\ollabel{prop:proves-compact}⁩ etiket-li sonlu-luq önerme-si iki qısım-dır.
+1) ⁦$\Gamma \Proves !A$⁩ bolsa, sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ var ve ⁦$\Gamma_0 \Proves !A$⁩. İspat birbaşa tarif-den gel-er: ⁦$\Gamma \Proves !A$⁩ üçün ⁦$\Gamma_0 \Sequent !A$⁩ türetim-i olan sonlu bir şahid ⁦$\Gamma_0$⁩ zaten var; buna göre ⁦$\Gamma_0 \Proves !A$⁩.
+2) ⁦$\Gamma$⁩-nıñ her sonlu alt-set-i tutarlı bolsa, ⁦$\Gamma$⁩ tutarlı-dır. Qaynaq qarşıt yön-ni göster-er: ⁦$\Gamma$⁩ tutarsız bolsa, sonlu bir ⁦$\Gamma_0 \subseteq \Gamma$⁩ var ve ⁦$\Log{LK}$⁩, ⁦$\Gamma_0 \Sequent \quad$⁩-nı türet-er; demek ki ⁦$\Gamma$⁩-nıñ bu sonlu alt-set-i tutarsız-dır.
+Her iki qısım ⁦OLP0077-P01⁩ altında ⁦proved⁩ olaraq saqlan-ar. Qaynaq exact ⁦\end{document}⁩ men document-ni qapan-ar.
+
+Tam formula qayta-yazım:
+⁦$!A$⁩
+⁦$\Log{LK}$⁩
+⁦$\quad \Sequent !A$⁩
+⁦$\Proves
+!A$⁩
+⁦$!A$⁩
+⁦$\Proves/ !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_0'$⁩
+⁦$\Gamma_0$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0' \Sequent !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves/ !A$⁩
+⁦$\Gamma_0'$⁩
+⁦$\Gamma_0' \Sequent !A$⁩
+⁦$\Gamma_0'' \Sequent !A$⁩
+⁦$\Gamma_0''$⁩
+⁦$\Gamma_0'$⁩
+⁦$\Gamma_0 = \{!B, !C\}$⁩
+⁦$\Gamma_0' = \tuple{!B, !B, !C}$⁩
+⁦$\Gamma_0'' =
+\tuple{!C, !C, !B}$⁩
+⁦$\Gamma_0$⁩
+⁦$!B, !B, !C \fCenter !A$⁩
+⁦$!B, !C \fCenter !A$⁩
+⁦$!C, !B \fCenter !A$⁩
+⁦$!C, !C, !B \fCenter !A$⁩
+⁦$\Gamma_0$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\Gamma_0$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A \Sequent !A$⁩
+⁦$\{!A\}
+\subseteq \Gamma$⁩
+⁦$\Gamma \subseteq \Delta$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Delta
+\Proves !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0
+\subseteq \Gamma$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\Gamma \subseteq \Delta$⁩
+⁦$\Gamma_0$⁩
+⁦$\Delta$⁩
+⁦$\Gamma_0
+\Sequent !A$⁩
+⁦$\Delta \Proves !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\{!A\} \cup \Delta \Proves
+!B$⁩
+⁦$\Gamma \cup \Delta \Proves !B$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\pi_0$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\{!A\}
+\cup \Delta \Proves !B$⁩
+⁦$\Delta_0
+\subseteq \Delta$⁩
+⁦$\pi_1$⁩
+⁦$!A, \Delta_0
+\Sequent !B$⁩
+⁦$\pi_0$⁩
+⁦$\Gamma_0 \fCenter !A$⁩
+⁦$\pi_1$⁩
+⁦$!A, \Delta_0 \fCenter !B$⁩
+⁦$\Gamma_0, \Delta_0 \fCenter !B$⁩
+⁦$\Gamma_0 \cup \Delta_0 \subseteq \Gamma \cup \Delta$⁩
+⁦$\Gamma \cup \Delta \Proves !B$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!A
+\Proves !B$⁩
+⁦$\Gamma \Proves !B$⁩
+⁦$!A_1,
+\dots, !A_n \Proves !B$⁩
+⁦$\Gamma \Proves !A_i$⁩
+⁦$i$⁩
+⁦$\Gamma \Proves !B$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves {!A}$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0
+    \subseteq \Gamma$⁩
+⁦$\Gamma_0 \Proves !A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_0
+      \Sequent !A$⁩
+⁦$\Gamma_0
+      \Proves !A$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Log{LK}$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Gamma_0$⁩
+⁦$\Gamma$⁩

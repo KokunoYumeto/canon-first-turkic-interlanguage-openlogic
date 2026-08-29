@@ -1,0 +1,163 @@
+OLP-0213
+
+1. Başlanğıç rekursiv funksiya-lar-nı tanımla-yan bölüm açıl-ar. Dondurul-muş İngiliz başlıq rekursiv söz-i gərək olan yerdə rekursiya söz-i-ni qullan-ar.
+
+2. Funksiya-lar-nı başlanğıç rekursiya ve kompozisiya men qurma-nıñ formal təkrar-ı elan edil-er.
+
+3. k en-az bir olmaq üzär-ä, k-yer-li f ve k-artı-eki-yer-li g veril-sä, k-artı-bir-yer-li h standart negiz ve ardıl eşitlik-lär-i men tanımlan-ar.
+
+4. k-yer-li f ve k say-da n-yer-li iç funksiya veril-sä, n-yer-li h eyni-zamanlı kompozisiya men tanımlan-ar.
+
+5. Ardıl, hər proyeksiya ve tek-yer-li sabit-sıfır funksiya başlanğıç rekursiv funksiya-lar-nıñ ilk negiz-lär-i olaraq alın-ar.
+
+6. Başlanğıç rekursiv funksiya-lar sıfır, ardıl ve proyeksiya-lar-ı içe al-an, kompozisiya ve başlanğıç rekursiya altında qapalı en-kiçik induktiv üret-ilmiş sınıf olaraq tanımlan-ar.
+
+7. Eyni sınıf negiz funksiya-lar-nıñ en-kiçik qapanış-ı olaraq ve hər biri tek yeni kompozisiya yaki başlanğıç-rekursiya quruluş-ı ekle-yän sonlu märhələ-lär-iñ birləşim-i olaraq yenidən yazıl-ar. Dondurul-muş märhələ-tasvir cümle-si qapanış-dan aldın son nöqtä-ni burax-ar.
+
+8. Toplama-nıñ başlanğıç rekursiv olduğu, negiz üçün ayniyat proyeksiya-sı ve adım üçün üçüncü proyeksiya men ardıl-nıñ kompozisiya-sı qullanıl-araq ispatlan-ar.
+
+9. Çarpma-nıñ başlanğıç rekursiv olduğu iddia edil-er ve ispat məşq olaraq belgilen-er.
+
+10. Məşq çarpma rekursiya-sı-nı gərəkli şema-da yazmaq-nı ve onun negiz ve adım funksiya-lar-ı-nıñ başlanğıç rekursiv olduğu-nı ispat et-mäk-ni talab et-er.
+
+11. k sıfır olan yasaqlı rekursiya, bir yardımçı parametr eklemäk, sabit-lär men ekiqatlama-nı kompozisiya-dan qurmaq ve sonra tek-yer-li h-ni kompozisiya men geri almaq üzär-indän onarıl-ar; h-niñ başlanğıç rekursiv olduğu nəticä-si çıxarıl-ar.
+
+12. Başlanğıç rekursiv funksiya-lar bölüm-i qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$f$⁩
+⁦$k$⁩
+⁦$k\ge 1$⁩
+⁦$g$⁩
+⁦$(k+2)$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$(k+1)$⁩
+⁦$h$⁩
+⁦\begin{align*}
+    h(x_0,\dots,x_{k-1},0) & =  f(x_0,\dots,x_{k-1}) \\
+    h(x_0,\dots,x_{k-1},y+1) & = g(x_0,\dots,x_{k-1}, y, h(x_0,\dots,x_{k-1}, y))
+  \end{align*}⁩
+⁦$f$⁩
+⁦$k$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$k$⁩
+⁦$n$⁩
+⁦$f$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$n$⁩
+⁦$h$⁩
+⁦\[
+  h(x_0, \dots, x_{n-1}) =
+  f(g_0(x_0, \dots, x_{n-1}), \dots, g_{k-1}(x_0, \dots, x_{n-1})).
+  \]⁩
+⁦$\Succ$⁩
+⁦\[
+\Proj{n}{i}(x_0,\dots,x_{n-1}) = x_i,
+\]⁩
+⁦$n$⁩
+⁦$i < n$⁩
+⁦$\Zero(x) = 0$⁩
+⁦$\Nat^n$⁩
+⁦$\Nat$⁩
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$\Proj{n}{i}$⁩
+⁦$f$⁩
+⁦$k$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$n$⁩
+⁦$f$⁩
+⁦$g_0$⁩
+⁦$g_{k-1}$⁩
+⁦$f$⁩
+⁦$k$⁩
+⁦$g$⁩
+⁦$k+2$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$\Proj{n}{j}$⁩
+⁦$S_0$⁩
+⁦$\Zero$⁩
+⁦$\Succ$⁩
+⁦$0$⁩
+⁦$S_i$⁩
+⁦$S_{i+1}$⁩
+⁦$S_i$⁩
+⁦\[
+S = \bigcup_{i \in \Nat} S_i
+\]⁩
+⁦$\Add$⁩
+⁦$\Add(x,y) = x+y$⁩
+⁦$\Add$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦\begin{align*}
+  \Add(x_0, 0) & = f(x_0) = x_0\\
+  \Add(x_0, y+1) & = g(x_0, y, \Add(x_0, y)) =
+  \Succ(\Add(x_0, y))
+\end{align*}⁩
+⁦$\Add$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$f(x_0) = x_0 = \Proj{1}{0}(x_0)$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$g(x_0, y, z)$⁩
+⁦\[
+g(x_0, y, z) = \Succ(z).
+\]⁩
+⁦$g$⁩
+⁦$g$⁩
+⁦$\Succ$⁩
+⁦$\Succ$⁩
+⁦$g$⁩
+⁦$g$⁩
+⁦\[
+g(x_0, y, z) = \Succ(\Proj{3}{2}(x_0, y, z))
+\]⁩
+⁦$\Succ$⁩
+⁦$\Proj{3}{2}$⁩
+⁦$g$⁩
+⁦$\Mult(x,y) = x \cdot y$⁩
+⁦$\Mult$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦\begin{align*}
+h(0) & =  1 \\
+h(y+1) & =  2 \cdot h(y).
+\end{align*}⁩
+⁦$k=0$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$h'$⁩
+⁦\begin{align*}
+h'(x_0, 0) & =  f(x_0) = 1 \\
+h'(x_0, y+1) & =  g(x_0, y, h'(x_0, y)) = 2 \cdot h'(x_0, y).
+\end{align*}⁩
+⁦$f(x_0) = 1$⁩
+⁦$\Succ$⁩
+⁦$\Zero$⁩
+⁦$f(x_0) = \Succ(\Zero(x_0))$⁩
+⁦$g$⁩
+⁦$g'(z) = 2 \cdot z$⁩
+⁦\begin{align*}
+g(x_0, y, z) & = g'(\Proj{3}{2}(x_0, y, z))
+\intertext{and $g'$ in turn can be defined by composition as}
+g'(z) & = \Mult(g''(z), \Proj{1}{0}(z))
+\intertext{and}
+g''(z) & = \Succ(f(z)),
+\end{align*}⁩
+⁦$g'$⁩
+⁦$f$⁩
+⁦$f(z) = \Succ(\Zero(z))$⁩
+⁦$h'$⁩
+⁦$h(y) =
+h'(\Proj{1}{0}(y),\Proj{1}{0}(y))$⁩
+⁦$h$⁩
+⁦$h$⁩

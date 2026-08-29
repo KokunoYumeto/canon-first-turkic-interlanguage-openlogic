@@ -1,0 +1,380 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0620",
+  "artifact_status": "typed semantic micro-units with exact frozen-source replay; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/history/history.tex",
+    "source_sha256": "f259aecdfd4ba07957fd0604ae81411ac215b6312f3c4008e4743636c0e4a06c",
+    "source_bytes": 233,
+    "manifest_source_lines": 16,
+    "numbered_source_span": "1-15; source has a terminal newline",
+    "turkish_path": "locale/tr/content/history/history.tex",
+    "turkish_sha256": "43142d3ec0ddaf5a29e3c45a9773a6460fe6aa0652b60d1ecb7dcb6ec545f07d",
+    "turkish_bytes": 220,
+    "semantic_authority": "Only exact frozen English SRC.TEXT, SRC.STRUCT, SRC.MATH, SRC.IMPORT, and SRC.ASSET tokens are source authority; typed frames are auditable interpretations; Turkish is contrast only."
+  },
+  "register_version": "semantic-extraction-v2-exact-source; canonical register not applied",
+  "semantic_policy": {
+    "schema": "history-typed-semantics-v1",
+    "embedded_blueprint_sha256": "1fe0cb4a78b5b319182cbec43dd651c0ab248abbd98d3a390bba423970b50318",
+    "typed_frames_are_source_authority": false,
+    "english_exact_stream_is_semantic_authority": true,
+    "turkish_is_contrast_only": true,
+    "proof_dispositions_complete": true,
+    "all_units_have_explicit_logical_force": true
+  },
+  "source_topology": {
+    "closure_part_range": "OLP-0620..OLP-0639",
+    "part_root": "OLP-0620",
+    "next_closure_id": "OLP-0640",
+    "next_source_path": "content/reference/reference.tex",
+    "ordered_import_edges": [
+      {
+        "from_olp_id": "OLP-0620",
+        "ordinal": 1,
+        "source_line": 9,
+        "literal": "\\olimport[biographies]{biographies}",
+        "to_olp_id": "OLP-0621",
+        "resolved_source_path": "content/history/biographies/biographies.tex"
+      },
+      {
+        "from_olp_id": "OLP-0620",
+        "ordinal": 2,
+        "source_line": 11,
+        "literal": "\\olimport[set-theory]{set-theory}",
+        "to_olp_id": "OLP-0633",
+        "resolved_source_path": "content/history/set-theory/set-theory.tex"
+      }
+    ],
+    "active_import_count": 2,
+    "active_branch_count": 0,
+    "active_asset_count": 0
+  },
+  "units": [
+    {
+      "unit_id": "OLP0620-U01",
+      "source_locator": "content/history/history.tex:1-8",
+      "discourse_role": "part metadata and heading",
+      "concepts": [
+        "DOCUMENT.PART",
+        "HISTORY"
+      ],
+      "semantic_core": "Declare the History part.",
+      "semantic_frame": {
+        "schema": "typed-semantic-frame-v1",
+        "semantic_type": "metadata",
+        "logical_force": "structural",
+        "proposition": "Declare the History part.",
+        "concept_arguments": [
+          "DOCUMENT.PART",
+          "HISTORY"
+        ],
+        "exact_formula_carrier_role": "ordered_source_math_segment",
+        "source_authority": false
+      },
+      "proof_disposition": {
+        "status": "not_applicable",
+        "source_span": "1-8",
+        "exact_source_preserved": true,
+        "source_defect_count": 0
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0620-U01-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0620.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-8",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "% Part: history\r\n\r\n\\documentclass[../../include/open-logic-part]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olpart{his}{History}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 3,
+                "commands": [
+                  "documentclass"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\documentclass[../../include/open-logic-part]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "olpart"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olpart{his}{History}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Frozen Turkish inspected only as independent contrast; exact English remains authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0620-U02",
+      "source_locator": "content/history/history.tex:9-12",
+      "discourse_role": "ordered chapter imports",
+      "concepts": [
+        "DOCUMENT.IMPORT_GRAPH",
+        "HISTORY"
+      ],
+      "semantic_core": "Import Biographies and History and Mythology of Set Theory in reader order.",
+      "semantic_frame": {
+        "schema": "typed-semantic-frame-v1",
+        "semantic_type": "metadata",
+        "logical_force": "structural",
+        "proposition": "Import Biographies and History and Mythology of Set Theory in reader order.",
+        "concept_arguments": [
+          "DOCUMENT.IMPORT_GRAPH",
+          "HISTORY"
+        ],
+        "exact_formula_carrier_role": "ordered_source_math_segment",
+        "source_authority": false
+      },
+      "proof_disposition": {
+        "status": "not_applicable",
+        "source_span": "9-12",
+        "exact_source_preserved": true,
+        "source_defect_count": 0
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0620-U02-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0620.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "9-12",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\\olimport[biographies]{biographies}\r\n\r\n\\olimport[set-theory]{set-theory}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olimport"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olimport[biographies]{biographies}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olimport"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olimport[set-theory]{set-theory}"
+            },
+            {
+              "token_id": "SRC.IMPORT.OLP0620.001",
+              "role": "ordered_source_import",
+              "features": {
+                "source_line": 9,
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "starred": false,
+                "optional_path": "biographies",
+                "operand": "biographies",
+                "resolved_source_path": "content/history/biographies/biographies.tex",
+                "resolved_olp_id": "OLP-0621"
+              },
+              "literal": "\\olimport[biographies]{biographies}"
+            },
+            {
+              "token_id": "SRC.IMPORT.OLP0620.002",
+              "role": "ordered_source_import",
+              "features": {
+                "source_line": 11,
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "starred": false,
+                "optional_path": "set-theory",
+                "operand": "set-theory",
+                "resolved_source_path": "content/history/set-theory/set-theory.tex",
+                "resolved_olp_id": "OLP-0633"
+              },
+              "literal": "\\olimport[set-theory]{set-theory}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Frozen Turkish inspected only as independent contrast; exact English remains authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0620-U03",
+      "source_locator": "content/history/history.tex:13-15",
+      "discourse_role": "part hook and termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Run the part-end hook and close the part.",
+      "semantic_frame": {
+        "schema": "typed-semantic-frame-v1",
+        "semantic_type": "driver",
+        "logical_force": "structural",
+        "proposition": "Run the part-end hook and close the part.",
+        "concept_arguments": [
+          "DOCUMENT.END"
+        ],
+        "exact_formula_carrier_role": "ordered_source_math_segment",
+        "source_authority": false
+      },
+      "proof_disposition": {
+        "status": "not_applicable",
+        "source_span": "13-15",
+        "exact_source_preserved": true,
+        "source_defect_count": 0
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0620-U03-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0620.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-15",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\\OLEndPartHook\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "OLEndPartHook"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\OLEndPartHook"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0620.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Frozen Turkish inspected only as independent contrast; exact English remains authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; exact source and formula strings remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "byte-identical replay across 3 contiguous units",
+    "formula_replay": "0 ordered active source math segments; typed frames and proof dispositions complete",
+    "structure_replay": "7 command-bearing lines; resolved imports=2; branches=0; assets=0 with layout_semantic=true; environments=1; labels=0; references=0; citations=0",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

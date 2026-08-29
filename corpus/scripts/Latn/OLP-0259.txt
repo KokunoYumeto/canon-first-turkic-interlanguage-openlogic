@@ -1,0 +1,58 @@
+OLP-0259
+
+1. Turing maşina-ları üçün açıq toqta-w durum-ları bölim-i-ni aç.
+
+2. Q durum toplam-ı içinde belgilen-gen h durum-ı-n alternativ toqta-w konvensiya-sı kibi tanıt; ehtiyac-da onı qəbul ve red toqta-w durum-ları-na ayır.
+
+3. Çift-lik maşina-sı-n q_0 boş simvol üstinde belgilen-gen h toqta-w durum-ı-na kir-ecek biçim-de deyiştir ve çift giriş-lər-ni açıq qəbul et.
+
+4. Tek giriş-deki boş-simvol halqa-ilmek-i-ni q_1-den r red durum-ı-na ötüş menen almaştır; çift giriş-lər h-ge kirme-ge devam et-sin.
+
+5. Ayrı qəbul ve red durum-ları netice-ni aydınlaşdıra bilir, amma hesab güc-i qosmaz; Toqta-w Problem-i isbat-ı üçün intuitiv bol-gan anıqlanma-gan-ötüş toqta-w konvensiya-sı-n saqla.
+
+6. Toqta-w durum-ları dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$h$⁩
+⁦$h \in Q$⁩
+⁦$h$⁩
+⁦$q_0$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial, state]         (A)                     {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [below of=A] {$h$};
+
+  \path (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (B)
+  	    edge node {\TMtrans{\TMblank}{\TMblank}{N}} (C)
+        (B) edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{R}} (B)
+            edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$h$⁩
+⁦$r$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]         (A)                     {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [below of=A] {$h$};
+  \node[state]         (D) [below of=B] {$r$};
+
+  \path (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (B)
+  	    edge node {\TMtrans{\TMblank}{\TMblank}{N}} (C)
+        (B) edge node {\TMtrans{\TMblank}{\TMblank}{N}} (D)
+            edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$h$⁩
+⁦$r$⁩

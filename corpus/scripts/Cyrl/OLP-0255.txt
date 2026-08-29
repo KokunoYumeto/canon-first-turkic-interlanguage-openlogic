@@ -1,0 +1,258 @@
+ОЛП-0255
+
+1. Туринг машина-лары-ны темсил ет-ув бөлим-и-ни ач.
+
+2. Дурум-лар-ны дүғүм-лер, талимат-лар-ны етикет-ли оқ-лар киби гөстер ве саде диақрам-ны онун өтүш функция-сы-на дөнүштүр.
+
+3. Там чифт узун-луқ-лы чызық блок-ы-нда тоқта-ган еки-дурум-лы машина-ны анықла ве онун өтүш функция-сы-н тиз.
+
+4. Конфиқурасийа-ны шерит, дурум ве баш позисийа-сы-ның анлық гөрүнүш-и деп изаҳла; дөрд ве үч чызық-лы гириш-лер үчүн ҳесаб из-лер-и-ни таныт.
+
+5. Чифт-лик машина-сы-ны дөрд чызық үстинден қ_0 бош символ-ны оқы-п талимат тапма-ган-ға ве қәбул ет-ген-ге қадар излә. Донмуш изаҳ қ_0-ни йанлыш оларақ биринчи дурум деп ата-йар.
+
+6. Үч чызық-лы гириш-ни қ_1 бош символ-лар үстинде сон-суз ҳарекет ет-ген-ге қадар излә; машина ҳич вахт қәбул етмез.
+
+7. Ҳер дурум–символ чифт-и үчүн чыхыш талимат-ы қос-ув өтүш проқрам-ы-н тотал қыл-ар ве талимат бит-үв-и арқалу тоқта-в-ны имкансыз қыл-ар деп билдир.
+
+8. Чифт-лик машина-сы-ны қ_0 үстинде бош-символ ҳалқа-илмек-и қосыл-ган бичим-де диақрам-да гөстер.
+
+9. Дурум-лар-ны ве шерит символ-лары-ны жедвел ексен-лер-и киби гөстер; бош жедвел ҳүжре-лер-и мүмкин тоқта-в ноқталары-н билдир-син. Донмуш изаҳ бу ҳөкм-ни бағла-ган жүмле парча-сы-н түшүр-ер.
+
+10. Чифт-лик машина-сы-ның жедвел-и-ни бер ве қ_0 менен бош символ кесишим-и-ндеки тоқта-в бош-луқ-ы-н анықла.
+
+11. Ҳер гириш чызық-ы үчүн еки чыхыш чызық-ы яз-ган ики-қатлаштырыжы машина-ны таныт.
+
+12. Ҳер гириш чызық-ы-н сил, бош айырыжы қуллан, еки чыхыш чызық-ы қос ве сонракы гириш-ге қайт; алын-ган дурум диақрам-ы-н бағла. Донмуш стратегийа жүмле-си бир квантор сөз-и-ни артық қайтала-йар.
+
+13. Ики-қатлаштырыжы-ны иҳтийари гириш үстинде конфиқурасийа-лар арқалу излә-ув-ны тапшырық ет.
+
+14. Өнже йалныз А-лар, сонра ейни сай-да Б-лар бол-ган дизим-лер-ни қәбул ет-ген, сай-лар тең болма-са я символ-лар қарыш-са тоқта-ма-ган машина қур-ув-ны тапшырық ет.
+
+15. Иҳтийари А–Б дизим-и алфа-ны өз-и менен бирлештир-ил-ген дизим-ге дөнүштүр-ген машина қур-ув-ны тапшырық ет.
+
+16. Гириш-и дейиштирме-ден сақла-ган ве там бөтүн А-лар бөтүн Б-лар-дан алдын кел-се тоқта-ган машина қур-ув-ны тапшырық ет.
+
+17. А–Б дизим-и-ндеки бөтүн А-лар-ны бөтүн Б-лар-дан алдын йерләшдир-ген машина қур-ув-ны тапшырық ет. Донмуш сорав ейлем-лер арасйнда лазым бағлавыч-ны түшүр-ер.
+
+18. Туринг машина темсил-лер-и документ-и-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]   (A)              {$q_0$};
+  \node[state]   (B) [right of=A] {$q_1$};
+
+  \path (A) edge  node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (B);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$\TMblank$⁩
+⁦$q_0$⁩
+⁦$\TMstroke$⁩
+⁦$q_1$⁩
+⁦$\tuple{q_0, \TMblank}$⁩
+⁦$\tuple{q_1, \TMstroke,
+\TMright}$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]         (A)              {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+
+  \path (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+        (B) edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (B)
+            edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦\begin{align*}
+\delta(q_0, \TMstroke) & = \tuple{q_1, \TMstroke, \TMright},\\
+\delta(q_1, \TMstroke) & = \tuple{q_0, \TMstroke, \TMright},\\
+\delta(q_1, \TMblank)  & = \tuple{q_1, \TMblank, \TMright}
+\end{align*}⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$q_0$⁩
+⁦$\TMstroke$⁩
+⁦\[
+\TMendtape \TMstroke_0 \TMstroke \TMstroke \TMstroke \TMblank \ldots
+\]⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\delta(q_0, \TMstroke) = \tuple{q_1, \TMstroke, \TMright}$⁩
+⁦$q_1$⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke_1 \TMstroke \TMstroke \TMblank \ldots
+\]⁩
+⁦$q_1$⁩
+⁦$\TMstroke$⁩
+⁦$\delta(q_1, \TMstroke) = \tuple{q_0,
+  \TMstroke, \TMright}$⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke \TMstroke_0 \TMstroke \TMblank \ldots
+\]⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke \TMstroke \TMstroke_1 \TMblank \ldots
+\]⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke \TMstroke \TMstroke \TMblank_0 \ldots
+\]⁩
+⁦$q_0$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦\[
+\TMendtape \TMstroke_0 \TMstroke \TMstroke \TMblank \ldots
+\]⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke_1 \TMstroke \TMblank \ldots
+\]⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke \TMstroke_0 \TMblank \ldots
+\]⁩
+⁦\[
+\TMendtape \TMstroke \TMstroke \TMstroke \TMblank_1 \ldots
+\]⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$q_1$⁩
+⁦$\delta(q_1, \TMblank) =\tuple{q_1,
+\TMblank, \TMright}$⁩
+⁦$\TMblank$⁩
+⁦$q_1$⁩
+⁦$\TMblank$⁩
+⁦$q_0$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state] (A)              {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+
+  \path
+  (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+      edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (A)
+  (B) edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (B)
+      edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦\[
+\centering
+\begin{tabular}{lllll}
+\cline{2-4}
+\multicolumn{1}{l|}{}      & \multicolumn{1}{c|}{$\TMblank$}                
+& \multicolumn{1}{c|}{$\TMstroke$}     & \multicolumn{1}{c|}{$\TMendtape$}   &  \\ \cline{1-4}
+\multicolumn{1}{|l|}{$q_0$} & \multicolumn{1}{l|}{}                          
+& \multicolumn{1}{l|}{\TMtrans{\TMstroke}{q_1}{\TMright}} & 
+\multicolumn{1}{l|}{\phantom{\TMtrans{\TMstroke}{q_1}{\TMright}}} &  \\ \cline{1-4}
+\multicolumn{1}{|l|}{$q_1$} & \multicolumn{1}{l|}{\TMtrans{\TMblank}{q_1}{\TMright}} 
+& \multicolumn{1}{l|}{\TMtrans{\TMstroke}{q_0}{\TMright}} & 
+\multicolumn{1}{l|}{\phantom{\TMtrans{\TMstroke}{q_1}{\TMright}}} &  \\ \cline{1-4}
+\end{tabular}
+\]⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMendtape$⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$\TMblank$⁩
+⁦$q_0$⁩
+⁦$n$⁩
+⁦$\TMstroke$⁩
+⁦$2n$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMblank$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$\TMstroke$⁩
+⁦$2n$⁩
+⁦$\TMstroke$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state] (1)              {$q_0$};
+  \node[state]         (2) [right of=1] {$q_1$};
+  \node[state]         (3) [right of=2] {$q_2$};
+  \node[state]         (4) [below of=3] {$q_3$};
+  \node[state]         (5) [left of=4]  {$q_4$};
+  \node[state]         (6) [left of=5]  {$q_5$};
+
+  \path (1) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMright}} (2)
+    (2) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (2)
+      edge node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (3)
+    (3) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (3)
+        edge node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (4)
+    (4) edge [loop below] node {\TMtrans{\TMblank}{\TMstroke}{\TMleft}} (4)
+        edge node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (5)
+    (5) edge [loop below]  node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (5)
+        edge              node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (6)
+    (6) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (6)
+        edge              node {\TMtrans{\TMblank}{\TMblank}{\TMright}} (1);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$q_2$⁩
+⁦$q_3$⁩
+⁦$q_4$⁩
+⁦$q_5$⁩
+⁦$\{\TMendtape,\TMblank, A, B\}$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$AABB$⁩
+⁦$AAABBB$⁩
+⁦$AAB$⁩
+⁦$AABBAABB$⁩
+⁦$\{\TMendtape,\TMblank, A, B\}$⁩
+⁦$\alpha$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$\alpha\alpha$⁩
+⁦$ABBA$⁩
+⁦$ABBAABBA$⁩
+⁦$\{\TMendtape,\TMblank, A, B\}$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$\{\TMendtape,\TMblank, A, B\}$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$BABAA$⁩
+⁦$AAABB$⁩
+⁦$ABBABB$⁩
+⁦$AABBBB$⁩

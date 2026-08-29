@@ -1,0 +1,3391 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0410",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex",
+    "source_sha256": "adacd15035d83e6b193aef874044156015bf168e67966833d5cdb5c064bdce1d",
+    "source_bytes": 3526,
+    "manifest_source_lines": 108,
+    "numbered_source_span": "1-107; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex",
+    "turkish_sha256": "c969419e41353ecb23db05da9dee4aff731157e22b43b3f6d7f046beb69c7c47",
+    "turkish_bytes": 3603,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0410-U01",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "MODAL_LOGIC.LANGUAGE"
+      ],
+      "semantic_core": "Open the basic modal-language section.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: normal-modal-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: language-modal-logic\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{nml}{syn}{lan}\r\n\r\n\\olsection{The Language of Basic Modal Logic}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{nml}{syn}{lan}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Language of Basic Modal Logic}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0410-U02",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:12-29",
+      "discourse_role": "primitive vocabulary",
+      "concepts": [
+        "LANGUAGE.VOCABULARY",
+        "PROPOSITIONAL_VARIABLE",
+        "MODAL_OPERATOR.BOX",
+        "MODAL_OPERATOR.DIAMOND",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Keep the denumerable propositional-variable set unconditionally. Independently, `prvFalse` and `prvTrue` add the falsity and truth constants; `prvNot`, `prvAnd`, `prvOr`, `prvIf`, and `prvIff` add their respective propositional connectives; and `prvBox` and `prvDiamond` add box and diamond. Retain the erroneous plural suffix on denumerable.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U02-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-29",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{defn}\r\nThe basic language of modal logic contains\r\n\\begin{enumerate}\r\n  \\tagitem{prvFalse}{The propositional constant for !!{falsity}~$\\lfalse$.}{}\r\n  \\tagitem{prvTrue}{The propositional constant for !!{truth}~$\\ltrue$.}{}\r\n  \\item A !!{denumerable}s set of !!{propositional variable}s: $\\Obj\r\n    p_0$, $\\Obj p_1$, $\\Obj p_2$, \\dots\r\n  \\item The propositional connectives: \\startycommalist\r\n  \\iftag{prvNot}{\\ycomma $\\lnot$ (negation)}{}%\r\n  \\iftag{prvAnd}{\\ycomma $\\land$ (conjunction)}{}%\r\n  \\iftag{prvOr}{\\ycomma $\\lor$ (disjunction)}{}%\r\n  \\iftag{prvIf}{\\ycomma $\\lif$ (!!{conditional})}{}%\r\n  \\iftag{prvIff}{\\ycomma $\\liff$ (!!{biconditional})}{}.\r\n  \\tagitem{prvBox}{The modal operator $\\Box$.}{}\r\n  \\tagitem{prvDiamond}{The modal operator $\\Diamond$.}{}\r\n\\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "tagitem",
+                  "lfalse"
+                ]
+              },
+              "literal": "  \\tagitem{prvFalse}{The propositional constant for !!{falsity}~$\\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "tagitem",
+                  "ltrue"
+                ]
+              },
+              "literal": "  \\tagitem{prvTrue}{The propositional constant for !!{truth}~$\\ltrue$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "  \\item A !!{denumerable}s set of !!{propositional variable}s: $\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "Obj",
+                  "dots"
+                ]
+              },
+              "literal": "    p_0$, $\\Obj p_1$, $\\Obj p_2$, \\dots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "item",
+                  "startycommalist"
+                ]
+              },
+              "literal": "  \\item The propositional connectives: \\startycommalist"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "iftag",
+                  "ycomma",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\iftag{prvNot}{\\ycomma $\\lnot$ (negation)}{}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "iftag",
+                  "ycomma",
+                  "land"
+                ]
+              },
+              "literal": "  \\iftag{prvAnd}{\\ycomma $\\land$ (conjunction)}{}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "iftag",
+                  "ycomma",
+                  "lor"
+                ]
+              },
+              "literal": "  \\iftag{prvOr}{\\ycomma $\\lor$ (disjunction)}{}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "iftag",
+                  "ycomma",
+                  "lif"
+                ]
+              },
+              "literal": "  \\iftag{prvIf}{\\ycomma $\\lif$ (!!{conditional})}{}%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "iftag",
+                  "ycomma",
+                  "liff"
+                ]
+              },
+              "literal": "  \\iftag{prvIff}{\\ycomma $\\liff$ (!!{biconditional})}{}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "tagitem",
+                  "Box"
+                ]
+              },
+              "literal": "  \\tagitem{prvBox}{The modal operator $\\Box$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "tagitem",
+                  "Diamond"
+                ]
+              },
+              "literal": "  \\tagitem{prvDiamond}{The modal operator $\\Diamond$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": "18-19",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj\r\n    p_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\land$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lor$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$\\liff$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "16",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvFalse}{The propositional constant for !!{falsity}~$\\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "17",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvTrue}{The propositional constant for !!{truth}~$\\ltrue$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.003",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "21",
+                "ordinal": 3,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvNot}{\\ycomma $\\lnot$ (negation)}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.004",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "22",
+                "ordinal": 4,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvAnd}{\\ycomma $\\land$ (conjunction)}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.005",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "23",
+                "ordinal": 5,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvOr}{\\ycomma $\\lor$ (disjunction)}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.006",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "24",
+                "ordinal": 6,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvIf",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvIf}{\\ycomma $\\lif$ (!!{conditional})}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.007",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "25",
+                "ordinal": 7,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvIff",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvIff}{\\ycomma $\\liff$ (!!{biconditional})}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.008",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "26",
+                "ordinal": 8,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvBox",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvBox}{The modal operator $\\Box$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.009",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "27",
+                "ordinal": 9,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvDiamond",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvDiamond}{The modal operator $\\Diamond$.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.001",
+          "condition_operand": "prvFalse",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "16",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.002",
+          "condition_operand": "prvTrue",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "17",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.003",
+          "condition_operand": "prvNot",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "21",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.004",
+          "condition_operand": "prvAnd",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "22",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.005",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "23",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.006",
+          "condition_operand": "prvIf",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "24",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.007",
+          "condition_operand": "prvIff",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "25",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.008",
+          "condition_operand": "prvBox",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "26",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.009",
+          "condition_operand": "prvDiamond",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "27",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U03",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:30-40",
+      "discourse_role": "atomic formula clauses",
+      "concepts": [
+        "FORMULA.INDUCTIVE_DEFINITION",
+        "FORMULA.ATOMIC",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Always admit every propositional variable as an atomic formula; `prvFalse` independently admits falsity and `prvTrue` independently admits truth as atomic formulas.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U03-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "30-40",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{defn}\r\n\\emph{!!^{formula}s} of the basic modal language are inductively\r\n  defined as follows:\r\n\\begin{enumerate}\r\n\\tagitem{prvFalse}{$\\lfalse$ is an atomic !!{formula}.}{}\r\n\r\n\\tagitem{prvTrue}{$\\ltrue$ is an atomic !!{formula}.}{}\r\n\r\n\\item Every !!{propositional variable} $\\Obj p_i$ is an (atomic) !!{formula}.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "\\emph{!!^{formula}s} of the basic modal language are inductively"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "tagitem",
+                  "lfalse"
+                ]
+              },
+              "literal": "\\tagitem{prvFalse}{$\\lfalse$ is an atomic !!{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "tagitem",
+                  "ltrue"
+                ]
+              },
+              "literal": "\\tagitem{prvTrue}{$\\ltrue$ is an atomic !!{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item Every !!{propositional variable} $\\Obj p_i$ is an (atomic) !!{formula}."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_i$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.010",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "35",
+                "ordinal": 10,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvFalse}{$\\lfalse$ is an atomic !!{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.011",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "37",
+                "ordinal": 11,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvTrue}{$\\ltrue$ is an atomic !!{formula}.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.010",
+          "condition_operand": "prvFalse",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "35",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.011",
+          "condition_operand": "prvTrue",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "37",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U04",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:41-54",
+      "discourse_role": "propositional formation clauses",
+      "concepts": [
+        "FORMULA.INDUCTIVE_DEFINITION",
+        "CONNECTIVE.PROPOSITIONAL",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Condition formula closure separately: `prvNot` adds negation, while `prvAnd`, `prvOr`, `prvIf`, and `prvIff` add conjunction, disjunction, conditional, and biconditional.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U04-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-54",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\tagitem{prvNot}{If $!A$ is !!a{formula}, then $\\lnot !A$ is\r\n  !!a{formula}.}{}\r\n\r\n\\tagitem{prvAnd}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\land\r\n  !B)$ is !!a{formula}.}{}\r\n\r\n\\tagitem{prvOr}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lor !B)$\r\n  is !!a{formula}.}{}\r\n\r\n\\tagitem{prvIf}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lif !B)$\r\n  is !!a{formula}.}{}\r\n\r\n\\tagitem{prvIff}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\liff !B)$\r\n  is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "tagitem",
+                  "lnot"
+                ]
+              },
+              "literal": "\\tagitem{prvNot}{If $!A$ is !!a{formula}, then $\\lnot !A$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "tagitem",
+                  "land"
+                ]
+              },
+              "literal": "\\tagitem{prvAnd}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "tagitem",
+                  "lor"
+                ]
+              },
+              "literal": "\\tagitem{prvOr}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lor !B)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "tagitem",
+                  "lif"
+                ]
+              },
+              "literal": "\\tagitem{prvIf}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lif !B)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "tagitem",
+                  "liff"
+                ]
+              },
+              "literal": "\\tagitem{prvIff}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\liff !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "44-45",
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\land\r\n  !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\lor !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\lif !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\liff !B)$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.012",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "41-42",
+                "ordinal": 12,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvNot}{If $!A$ is !!a{formula}, then $\\lnot !A$ is\r\n  !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.013",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "44-45",
+                "ordinal": 13,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvAnd}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\land\r\n  !B)$ is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.014",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "47-48",
+                "ordinal": 14,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvOr}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lor !B)$\r\n  is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.015",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "50-51",
+                "ordinal": 15,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvIf",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvIf}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lif !B)$\r\n  is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.016",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "53-54",
+                "ordinal": 16,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvIff",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvIff}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\liff !B)$\r\n  is !!a{formula}.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.012",
+          "condition_operand": "prvNot",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "41-42",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.013",
+          "condition_operand": "prvAnd",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "44-45",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.014",
+          "condition_operand": "prvOr",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "47-48",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.015",
+          "condition_operand": "prvIf",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "50-51",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.016",
+          "condition_operand": "prvIff",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "53-54",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U05",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:55-60",
+      "discourse_role": "modal formation clauses",
+      "concepts": [
+        "FORMULA.INDUCTIVE_DEFINITION",
+        "MODAL_OPERATOR.BOX",
+        "MODAL_OPERATOR.DIAMOND",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "`prvBox` adds closure under box, and `prvDiamond` independently adds closure under diamond.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U05-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "55-60",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\tagitem{prvBox}{If $!A$ is !!a{formula}, then $\\Box !A$ is\r\n  !!a{formula}.}{}\r\n\r\n\\tagitem{prvDiamond}{If $!A$ is !!a{formula}, then $\\Diamond !A$ is\r\n  !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "tagitem",
+                  "Box"
+                ]
+              },
+              "literal": "\\tagitem{prvBox}{If $!A$ is !!a{formula}, then $\\Box !A$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "tagitem",
+                  "Diamond"
+                ]
+              },
+              "literal": "\\tagitem{prvDiamond}{If $!A$ is !!a{formula}, then $\\Diamond !A$ is"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond !A$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.017",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "56-57",
+                "ordinal": 17,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvBox",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvBox}{If $!A$ is !!a{formula}, then $\\Box !A$ is\r\n  !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.018",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "59-60",
+                "ordinal": 18,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvDiamond",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvDiamond}{If $!A$ is !!a{formula}, then $\\Diamond !A$ is\r\n  !!a{formula}.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.017",
+          "condition_operand": "prvBox",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "56-57",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.018",
+          "condition_operand": "prvDiamond",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "59-60",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U06",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:61-64",
+      "discourse_role": "least-closure clause",
+      "concepts": [
+        "FORMULA.INDUCTIVE_DEFINITION",
+        "DEFINITION.LEAST_CLOSURE",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Under `limitClause`, exclude every expression not generated by the displayed formation clauses; without that tag, the explicit limiting sentence is absent.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "61-64",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}\r\n\\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "tagitem"
+                ]
+              },
+              "literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.019",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "62",
+                "ordinal": 19,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "limitClause",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.019",
+          "condition_operand": "limitClause",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "62",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U07",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:65-71",
+      "discourse_role": "defined-operator block",
+      "concepts": [
+        "DOCUMENT.BRANCH",
+        "OPERATOR.DEFINED"
+      ],
+      "semantic_core": "Open the conditional block that defines nonprimitive operators by abbreviation.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "65-71",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defBox,defDiamond}\r\n\\begin{defn}\r\nFormulas constructed using the defined operators are to be understood\r\nas follows:\r\n\r\n\\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defBox,defDiamond}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defBox,defDiamond}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defBox,defDiamond}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0410-U08",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:72-80",
+      "discourse_role": "defined truth constants",
+      "concepts": [
+        "TRUTH_CONSTANT.TRUE",
+        "TRUTH_CONSTANT.FALSE",
+        "ABBREVIATION",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Under `defTrue`, define truth as not-falsity when `prvFalse` is active and otherwise as A-or-not-A for a fixed atom A. Independently, under `defFalse`, define falsity as not-truth when `prvTrue` is active and otherwise as A-and-not-A for a fixed atom A.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U08-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "72-80",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\tagitem{defTrue}{$\\ltrue$ abbreviates\r\n  \\iftag{prvFalse}{$\\lnot\\lfalse$}{$(!A \\lor \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}.}{}\r\n\r\n\\tagitem{defFalse}{$\\lfalse$ abbreviates\r\n  \\iftag{prvTrue}{$\\lnot\\ltrue$}{$(!A \\land \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}.}{}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "tagitem",
+                  "ltrue"
+                ]
+              },
+              "literal": "\\tagitem{defTrue}{$\\ltrue$ abbreviates"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "iftag",
+                  "lnot",
+                  "lfalse",
+                  "lor"
+                ]
+              },
+              "literal": "  \\iftag{prvFalse}{$\\lnot\\lfalse$}{$(!A \\lor \\lnot !A)$ for some"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "tagitem",
+                  "lfalse"
+                ]
+              },
+              "literal": "\\tagitem{defFalse}{$\\lfalse$ abbreviates"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "iftag",
+                  "lnot",
+                  "ltrue",
+                  "land"
+                ]
+              },
+              "literal": "  \\iftag{prvTrue}{$\\lnot\\ltrue$}{$(!A \\land \\lnot !A)$ for some"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot\\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\lor \\lnot !A)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot\\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\land \\lnot !A)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.020",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "73-75",
+                "ordinal": 20,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defTrue}{$\\ltrue$ abbreviates\r\n  \\iftag{prvFalse}{$\\lnot\\lfalse$}{$(!A \\lor \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.021",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "74-75",
+                "ordinal": 21,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvFalse}{$\\lnot\\lfalse$}{$(!A \\lor \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.022",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "77-79",
+                "ordinal": 22,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defFalse}{$\\lfalse$ abbreviates\r\n  \\iftag{prvTrue}{$\\lnot\\ltrue$}{$(!A \\land \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.023",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "78-79",
+                "ordinal": 23,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvTrue}{$\\lnot\\ltrue$}{$(!A \\land \\lnot !A)$ for some\r\n    fixed atomic !!{formula}~$!A$}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.020",
+          "condition_operand": "defTrue",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "73-75",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.021",
+          "condition_operand": "prvFalse",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "74",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.021",
+          "condition_operand": "prvFalse",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "74-75",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.022",
+          "condition_operand": "defFalse",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "77-79",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.023",
+          "condition_operand": "prvTrue",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "78",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.023",
+          "condition_operand": "prvTrue",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "78-79",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U09",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:81-89",
+      "discourse_role": "defined Boolean connectives",
+      "concepts": [
+        "CONNECTIVE.NEGATION",
+        "CONNECTIVE.DISJUNCTION",
+        "CONNECTIVE.CONJUNCTION",
+        "ABBREVIATION",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Under `defNot`, define negation by conditional and falsity. Under `defOr`, use not-(not-A and not-B) when `prvAnd` is active and otherwise use not-A conditional B. Under `defAnd`, use not-(not-A or not-B) when `prvOr` is active and otherwise use not-(A conditional not-B).",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U09-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "81-89",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\tagitem{defNot}{$\\lnot !A$ abbreviates $!A \\lif \\lfalse$.}{}\r\n\r\n\\tagitem{defOr}{$!A \\lor !B$ abbreviates\r\n  \\iftag{prvAnd}{$\\lnot(\\lnot !A \\land \\lnot !B)$}{$\\lnot !A \\lif\r\n    !B$}.}{}\r\n\r\n\\tagitem{defAnd}{$!A \\land !B$ abbreviates\r\n  \\iftag{prvOr}{$\\lnot(\\lnot !A \\lor \\lnot !B)$}{$\\lnot (!A \\lif\r\n    \\lnot !B)$}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "tagitem",
+                  "lnot",
+                  "lif",
+                  "lfalse"
+                ]
+              },
+              "literal": "\\tagitem{defNot}{$\\lnot !A$ abbreviates $!A \\lif \\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "tagitem",
+                  "lor"
+                ]
+              },
+              "literal": "\\tagitem{defOr}{$!A \\lor !B$ abbreviates"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "iftag",
+                  "lnot",
+                  "land",
+                  "lif"
+                ]
+              },
+              "literal": "  \\iftag{prvAnd}{$\\lnot(\\lnot !A \\land \\lnot !B)$}{$\\lnot !A \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "tagitem",
+                  "land"
+                ]
+              },
+              "literal": "\\tagitem{defAnd}{$!A \\land !B$ abbreviates"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "iftag",
+                  "lnot",
+                  "lor",
+                  "lif"
+                ]
+              },
+              "literal": "  \\iftag{prvOr}{$\\lnot(\\lnot !A \\lor \\lnot !B)$}{$\\lnot (!A \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "    \\lnot !B)$}.}{}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\lif \\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\lor !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot(\\lnot !A \\land \\lnot !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": "84-85",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A \\lif\r\n    !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\land !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot(\\lnot !A \\lor \\lnot !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": "88-89",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot (!A \\lif\r\n    \\lnot !B)$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.024",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "81",
+                "ordinal": 24,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defNot}{$\\lnot !A$ abbreviates $!A \\lif \\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.025",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "83-85",
+                "ordinal": 25,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defOr}{$!A \\lor !B$ abbreviates\r\n  \\iftag{prvAnd}{$\\lnot(\\lnot !A \\land \\lnot !B)$}{$\\lnot !A \\lif\r\n    !B$}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.026",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "84-85",
+                "ordinal": 26,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvAnd}{$\\lnot(\\lnot !A \\land \\lnot !B)$}{$\\lnot !A \\lif\r\n    !B$}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.027",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "87-89",
+                "ordinal": 27,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defAnd}{$!A \\land !B$ abbreviates\r\n  \\iftag{prvOr}{$\\lnot(\\lnot !A \\lor \\lnot !B)$}{$\\lnot (!A \\lif\r\n    \\lnot !B)$}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.028",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "88-89",
+                "ordinal": 28,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvOr}{$\\lnot(\\lnot !A \\lor \\lnot !B)$}{$\\lnot (!A \\lif\r\n    \\lnot !B)$}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.024",
+          "condition_operand": "defNot",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "81",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.025",
+          "condition_operand": "defOr",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "83-85",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.026",
+          "condition_operand": "prvAnd",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "84",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.026",
+          "condition_operand": "prvAnd",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "84-85",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.027",
+          "condition_operand": "defAnd",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "87-89",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.028",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "88",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.028",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "88-89",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U10",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:90-95",
+      "discourse_role": "defined conditional and biconditional",
+      "concepts": [
+        "CONNECTIVE.CONDITIONAL",
+        "CONNECTIVE.BICONDITIONAL",
+        "ABBREVIATION",
+        "PROOF.SOURCE_DEFECT",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Under `defIf`, use not-A or B when `prvOr` is active and otherwise not-(A and not-B); retain the unmatched closing parenthesis in the frozen `prvOr` branch. Independently, `defIff` defines the biconditional as the conjunction of both directed conditionals.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U10-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "90-95",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\tagitem{defIf}{$!A \\lif !B$ abbreviates\r\n  \\iftag{prvOr}{$\\lnot !A \\lor !B)$}{$\\lnot (!A \\land \\lnot !B)$}.}{}\r\n\r\n\\tagitem{defIff}{$!A \\liff !B$ abbreviates $(!A \\lif !B) \\land (!B\r\n  \\lif !A)$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "tagitem",
+                  "lif"
+                ]
+              },
+              "literal": "\\tagitem{defIf}{$!A \\lif !B$ abbreviates"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "iftag",
+                  "lnot",
+                  "lor",
+                  "land"
+                ]
+              },
+              "literal": "  \\iftag{prvOr}{$\\lnot !A \\lor !B)$}{$\\lnot (!A \\land \\lnot !B)$}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "tagitem",
+                  "liff",
+                  "lif",
+                  "land"
+                ]
+              },
+              "literal": "\\tagitem{defIff}{$!A \\liff !B$ abbreviates $(!A \\lif !B) \\land (!B"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "  \\lif !A)$.}{}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 91,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\lif !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A \\lor !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot (!A \\land \\lnot !B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\liff !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": "94-95",
+                "delimiter": "inline"
+              },
+              "literal": "$(!A \\lif !B) \\land (!B\r\n  \\lif !A)$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.029",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "91-92",
+                "ordinal": 29,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defIf",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defIf}{$!A \\lif !B$ abbreviates\r\n  \\iftag{prvOr}{$\\lnot !A \\lor !B)$}{$\\lnot (!A \\land \\lnot !B)$}.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.030",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "92",
+                "ordinal": 30,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvOr}{$\\lnot !A \\lor !B)$}{$\\lnot (!A \\land \\lnot !B)$}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.031",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "94-95",
+                "ordinal": 31,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defIff",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defIff}{$!A \\liff !B$ abbreviates $(!A \\lif !B) \\land (!B\r\n  \\lif !A)$.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0410-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.029",
+          "condition_operand": "defIf",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "91-92",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.030",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "92",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.030",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "92",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.031",
+          "condition_operand": "defIff",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "94-95",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U11",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:96-102",
+      "discourse_role": "modal dual definitions and branch closure",
+      "concepts": [
+        "MODAL_OPERATOR.BOX",
+        "MODAL_OPERATOR.DIAMOND",
+        "MODALITY.DUALITY",
+        "DOCUMENT.BRANCH",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "`defBox` independently defines box as not-diamond-not; `defDiamond` independently defines diamond as not-box-not; then the conditional definition block closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U11-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "96-102",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\tagitem{defBox}{$\\Box !A$ abbreviates $\\lnot\\Diamond\\lnot !A$. }{}\r\n\r\n\\tagitem{defDiamond}{$\\Diamond !A$ abbreviates $\\lnot\\Box\\lnot !A$.}{}\r\n\\end{tagenumerate}\r\n\\end{defn}\r\n\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "tagitem",
+                  "Box",
+                  "lnot",
+                  "Diamond"
+                ]
+              },
+              "literal": "\\tagitem{defBox}{$\\Box !A$ abbreviates $\\lnot\\Diamond\\lnot !A$. }{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "tagitem",
+                  "Diamond",
+                  "lnot",
+                  "Box"
+                ]
+              },
+              "literal": "\\tagitem{defDiamond}{$\\Diamond !A$ abbreviates $\\lnot\\Box\\lnot !A$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tagenumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{tagblock}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot\\Diamond\\lnot !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot\\Box\\lnot !A$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.032",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "97",
+                "ordinal": 32,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defBox",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defBox}{$\\Box !A$ abbreviates $\\lnot\\Diamond\\lnot !A$. }{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0410.033",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "99",
+                "ordinal": 33,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "defDiamond",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{defDiamond}{$\\Diamond !A$ abbreviates $\\lnot\\Box\\lnot !A$.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.032",
+          "condition_operand": "defBox",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "97",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0410.033",
+          "condition_operand": "defDiamond",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "99",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0410-U12",
+      "source_locator": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:103-107",
+      "discourse_role": "modal-free formula definition",
+      "concepts": [
+        "FORMULA.MODAL_FREE",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Call a formula modal-free exactly when it contains neither box nor diamond, then close the document.",
+      "segments": [
+        {
+          "segment_id": "OLP0410-U12-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0410.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "103-107",
+                "ordinal": 12,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\nIf !!a{formula}~$!A$ does not contain $\\Box$ or $\\Diamond$, we say it\r\nis \\emph{modal-free}.\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "Box",
+                  "Diamond"
+                ]
+              },
+              "literal": "If !!a{formula}~$!A$ does not contain $\\Box$ or $\\Diamond$, we say it"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "is \\emph{modal-free}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0410.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Box$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0410.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Diamond$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 12 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-107",
+    "formula_replay": "61 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "61 ordered structural lines retain all source command-bearing lines; exact active environments, imports, labels, references, citations, comments, branch controls, tables, assets, and document boundaries are inventoried; exact active branches=33",
+    "proof_command_replay": "0 ordered proof-tree command events retain rule-tree topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "2 proof, theorem, exercise, and semantic dispositions recorded without upgrading omitted arguments",
+    "mathematical_audit": "2 independent semantic and proof audits record exact verification scope and every detected mismatch",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defn:3|document:1|enumerate:2|tagblock:1|tagenumerate:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 61,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 15,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 28,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 29,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 31,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 34,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 63,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 64,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 66,
+          "event": "begin",
+          "name": "tagblock",
+          "literal": "\\begin{tagblock}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 67,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 71,
+          "event": "begin",
+          "name": "tagenumerate",
+          "literal": "\\begin{tagenumerate}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 100,
+          "event": "end",
+          "name": "tagenumerate",
+          "literal": "\\end{tagenumerate}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 101,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 102,
+          "event": "end",
+          "name": "tagblock",
+          "literal": "\\end{tagblock}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 107,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: normal-modal-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: syntax-and-semantics"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: language-modal-logic"
+        }
+      ],
+      "ordered_branch_control_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 16,
+          "literal": "\\tagitem",
+          "line_literal": "  \\tagitem{prvFalse}{The propositional constant for !!{falsity}~$\\lfalse$.}{}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 17,
+          "literal": "\\tagitem",
+          "line_literal": "  \\tagitem{prvTrue}{The propositional constant for !!{truth}~$\\ltrue$.}{}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 21,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvNot}{\\ycomma $\\lnot$ (negation)}{}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 22,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvAnd}{\\ycomma $\\land$ (conjunction)}{}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 23,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvOr}{\\ycomma $\\lor$ (disjunction)}{}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 24,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvIf}{\\ycomma $\\lif$ (!!{conditional})}{}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 25,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvIff}{\\ycomma $\\liff$ (!!{biconditional})}{}."
+        },
+        {
+          "occurrence": 8,
+          "source_line": 26,
+          "literal": "\\tagitem",
+          "line_literal": "  \\tagitem{prvBox}{The modal operator $\\Box$.}{}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 27,
+          "literal": "\\tagitem",
+          "line_literal": "  \\tagitem{prvDiamond}{The modal operator $\\Diamond$.}{}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 35,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvFalse}{$\\lfalse$ is an atomic !!{formula}.}{}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 37,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvTrue}{$\\ltrue$ is an atomic !!{formula}.}{}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 41,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvNot}{If $!A$ is !!a{formula}, then $\\lnot !A$ is"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 44,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvAnd}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\land"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 47,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvOr}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lor !B)$"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 50,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvIf}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\lif !B)$"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 53,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvIff}{If $!A$ and $!B$ are !!{formula}s, then $(!A \\liff !B)$"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 56,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvBox}{If $!A$ is !!a{formula}, then $\\Box !A$ is"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 59,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{prvDiamond}{If $!A$ is !!a{formula}, then $\\Diamond !A$ is"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 62,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 66,
+          "literal": "\\begin{tagblock}",
+          "line_literal": "\\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defBox,defDiamond}"
+        },
+        {
+          "occurrence": 21,
+          "source_line": 71,
+          "literal": "\\begin{tagenumerate}",
+          "line_literal": "\\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defBox,defDiamond}"
+        },
+        {
+          "occurrence": 22,
+          "source_line": 73,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defTrue}{$\\ltrue$ abbreviates"
+        },
+        {
+          "occurrence": 23,
+          "source_line": 74,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvFalse}{$\\lnot\\lfalse$}{$(!A \\lor \\lnot !A)$ for some"
+        },
+        {
+          "occurrence": 24,
+          "source_line": 77,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defFalse}{$\\lfalse$ abbreviates"
+        },
+        {
+          "occurrence": 25,
+          "source_line": 78,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvTrue}{$\\lnot\\ltrue$}{$(!A \\land \\lnot !A)$ for some"
+        },
+        {
+          "occurrence": 26,
+          "source_line": 81,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defNot}{$\\lnot !A$ abbreviates $!A \\lif \\lfalse$.}{}"
+        },
+        {
+          "occurrence": 27,
+          "source_line": 83,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defOr}{$!A \\lor !B$ abbreviates"
+        },
+        {
+          "occurrence": 28,
+          "source_line": 84,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvAnd}{$\\lnot(\\lnot !A \\land \\lnot !B)$}{$\\lnot !A \\lif"
+        },
+        {
+          "occurrence": 29,
+          "source_line": 87,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defAnd}{$!A \\land !B$ abbreviates"
+        },
+        {
+          "occurrence": 30,
+          "source_line": 88,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvOr}{$\\lnot(\\lnot !A \\lor \\lnot !B)$}{$\\lnot (!A \\lif"
+        },
+        {
+          "occurrence": 31,
+          "source_line": 91,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defIf}{$!A \\lif !B$ abbreviates"
+        },
+        {
+          "occurrence": 32,
+          "source_line": 92,
+          "literal": "\\iftag",
+          "line_literal": "  \\iftag{prvOr}{$\\lnot !A \\lor !B)$}{$\\lnot (!A \\land \\lnot !B)$}.}{}"
+        },
+        {
+          "occurrence": 33,
+          "source_line": 94,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defIff}{$!A \\liff !B$ abbreviates $(!A \\lif !B) \\land (!B"
+        },
+        {
+          "occurrence": 34,
+          "source_line": 97,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defBox}{$\\Box !A$ abbreviates $\\lnot\\Diamond\\lnot !A$. }{}"
+        },
+        {
+          "occurrence": 35,
+          "source_line": 99,
+          "literal": "\\tagitem",
+          "line_literal": "\\tagitem{defDiamond}{$\\Diamond !A$ abbreviates $\\lnot\\Box\\lnot !A$.}{}"
+        }
+      ],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 61,
+      "ordered_math_segment_count": 61
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0410-P01",
+      "claim": "The displayed clauses define the least set of basic modal formulas",
+      "status": "inductive_definition_complete_relative_to_active_tags",
+      "source_lines": "13-64",
+      "disposition": "Every primitive atom and active connective has a constructor and the limit clause excludes all other strings."
+    },
+    {
+      "claim_id": "OLP0410-P02",
+      "claim": "The displayed abbreviations preserve the intended Boolean and modal operators",
+      "status": "definitions_audited_with_one_ledgered_typographical_defect",
+      "source_lines": "66-102",
+      "disposition": "Boolean truth tables verify the propositional expansions and semantic negation verifies box-diamond duality."
+    }
+  ],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0410-M01",
+      "source_lines": "13-64",
+      "subject": "Basic modal formula grammar",
+      "status": "verified_constructor_coverage",
+      "method": "Compare primitive vocabulary with every inductive formation clause and the limit clause.",
+      "result": "Every active symbol has the expected arity and formation rule."
+    },
+    {
+      "audit_id": "OLP0410-M02",
+      "source_lines": "72-99",
+      "subject": "Defined Boolean and modal operators",
+      "status": "verified_by_truth_tables_and_quantifier_duality",
+      "method": "Evaluate all Boolean input rows and apply classical negation to universal and existential successor conditions.",
+      "result": "All intended abbreviations are extensionally correct after removing the ledgered unmatched parenthesis."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0410-SRC-01",
+      "status": "unmatched_formula_parenthesis",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex",
+        "lines": "92"
+      },
+      "original": "\\lnot A \\lor B)",
+      "rationale": "The displayed abbreviation has a closing parenthesis with no matching opening parenthesis.",
+      "independent_replay": "Turkish lines 91-93 independently give the same disjunction without the unmatched parenthesis.",
+      "smallest_correction": "remove the unmatched closing parenthesis after B",
+      "semantic_effect": "The frozen mathematical surface is syntactically unbalanced although the intended conditional definition is clear.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex",
+        "lines": "91-93",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

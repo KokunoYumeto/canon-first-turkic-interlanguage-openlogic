@@ -1,0 +1,850 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0144",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0144"
+    },
+    "source_path": "content/first-order-logic/introduction/sentences.tex",
+    "source_sha256": "e02b1d562648ce99867d653622b5c8bcb4cd4eeb9e02d335fa59715e193b3cc9",
+    "source_bytes": 2790,
+    "manifest_source_lines": 59,
+    "numbered_source_span": "1-58; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/introduction/sentences.tex",
+    "turkish_sha256": "114a404ff2686d44621b3dc8194479051f303b38198674bc9f42d9a2a2f53007",
+    "turkish_bytes": 2931,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0144-U01",
+      "source_locator": "content/first-order-logic/introduction/sentences.tex:1-18",
+      "discourse_role": "from assignment-relative formulas to sentences",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "SEMANTICS.SATISFACTION",
+        "VARIABLE.ASSIGNMENT",
+        "SENTENCE"
+      ],
+      "semantic_core": "The section asks how to recover assignment-independent sentences from the assignment-relative satisfaction sketch.",
+      "segments": [
+        {
+          "segment_id": "OLP0144-U01-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0144.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-18",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: introduction\r\n% Section: sentences\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{int}{snt}\r\n\r\n\\olsection{\\usetoken{P}{sentence}}\r\n\r\nOk, now we have a (sketch of a) definition of satisfaction (``true\r\nin'') for !!{structure}s and !!{formula}s. But it needs this\r\nadditional bit---!!a{variable} assignment---and what we wanted is a\r\ndefinition of !!{sentence}s. How do we get rid of assignments, and\r\nwhat are !!{sentence}s?\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{int}{snt}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{\\usetoken{P}{sentence}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0144-U02",
+      "source_locator": "content/first-order-logic/introduction/sentences.tex:19-28",
+      "discourse_role": "free and bound variables",
+      "concepts": [
+        "VARIABLE.FREE",
+        "VARIABLE.BOUND",
+        "QUANTIFIER.SCOPE",
+        "SENTENCE"
+      ],
+      "semantic_core": "A quantifier binds its variable throughout its scope; unmatched variable occurrences are free. Sentences are formulas with no free variables.",
+      "segments": [
+        {
+          "segment_id": "OLP0144-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0144.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "19-28",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "You probably remember a discussion in your first introduction to\r\nformal logic about the relation between !!{variable}s and quantifiers.\r\nA quantifier is always followed by !!a{variable}, and then in the part\r\nof the !!{sentence} to which that quantifier applies (its ``scope''),\r\nwe understand that the !!{variable} is ``bound'' by that quantifier.\r\nIn !!{formula}s it was not required that every !!{variable} has a\r\nmatching quantifier, and !!{variable}s without matching quantifiers\r\nare ``free'' or ``unbound.''  We will take !!{sentence}s to be all\r\nthose !!{formula}s that have no free !!{variable}s.\r\n"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0144-U03",
+      "source_locator": "content/first-order-logic/introduction/sentences.tex:29-52",
+      "discourse_role": "inductive free-occurrence clauses",
+      "concepts": [
+        "INDUCTIVE.DEFINITION",
+        "VARIABLE.FREE",
+        "NEGATION",
+        "CONJUNCTION",
+        "EXISTENTIAL.QUANTIFIER"
+      ],
+      "semantic_core": "Free occurrences are defined structurally: atomic occurrences are free; negation preserves them; conjunction combines those of both conjuncts; ∃x binds every x occurrence in its scope, while ∃y with y≠x preserves the free x occurrences of its body.",
+      "segments": [
+        {
+          "segment_id": "OLP0144-U03-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0144.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "29-52",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "Again, the intuitive idea of when an occurrence of !!a{variable} in\r\n!!a{formula}~$!A$ is bound, which quantifier binds it, and when it is\r\nfree, is not difficult to get. You may have learned a method for\r\ntesting this, perhaps involving counting parentheses.  We have to\r\ninsist on a precise definition---and because we have defined\r\n!!{formula}s by induction, we can give a definition of the free and\r\nbound occurrences of !!a{variable}~$x$ in !!a{formula}~$!A$ also by\r\ninduction.  E.g., it might look like this for our simplified language:\r\n\\begin{enumerate}\r\n  \\item If $!A$ is atomic, all occurrences of $x$ in it are free (that\r\n  is, the occurrence of $x$ in~$\\Atom{\\Obj P}{x}$ is free).\r\n  \\item If $!A$ is of the form $\\lnot !B$, then an occurrence of~$x$\r\n  in~$\\lnot !B$ is free iff the corresponding occurrence of~$x$ is\r\n  free in~$!B$ (that is, the free occurrences of variables in~$\r\n  !B$ are exactly the corresponding occurrences in~$\\lnot !B$).\r\n  \\item If $!A$ is of the form $(!B \\land !C)$, then an occurrence of~$x$\r\n  in~$(!B \\land !C)$ is free iff the corresponding occurrence of~$x$ is\r\n  free in~$!B$ or in~$!C$.\r\n  \\item If $!A$ is of the form $\\lexists[x][!B]$, then no occurrence\r\n  of $x$ in~$!A$ is free; if it is of the form $\\lexists[y][!B]$ where\r\n  $y$ is a different !!{variable} than~$x$, then an occurrence of~$x$\r\n  in $\\lexists[y][!B]$ is free iff the corresponding occurrence of~$x$\r\n  is free in~$!B$.\r\n\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item If $!A$ is atomic, all occurrences of $x$ in it are free (that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "  is, the occurrence of $x$ in~$\\Atom{\\Obj P}{x}$ is free)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "item",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\item If $!A$ is of the form $\\lnot !B$, then an occurrence of~$x$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "  in~$\\lnot !B$ is free iff the corresponding occurrence of~$x$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "  !B$ are exactly the corresponding occurrences in~$\\lnot !B$)."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "item",
+                  "land"
+                ]
+              },
+              "literal": "  \\item If $!A$ is of the form $(!B \\land !C)$, then an occurrence of~$x$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "land"
+                ]
+              },
+              "literal": "  in~$(!B \\land !C)$ is free iff the corresponding occurrence of~$x$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "item",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\item If $!A$ is of the form $\\lexists[x][!B]$, then no occurrence"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "  of $x$ in~$!A$ is free; if it is of the form $\\lexists[y][!B]$ where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "  in $\\lexists[y][!B]$ is free iff the corresponding occurrence of~$x$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "42-43",
+                "delimiter": "inline"
+              },
+              "literal": "$\r\n  !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\land !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\land !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[y][!B]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[y][!B]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0144.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0144-U04",
+      "source_locator": "content/first-order-logic/introduction/sentences.tex:53-58",
+      "discourse_role": "sentence definition",
+      "concepts": [
+        "SENTENCE",
+        "FORMULA",
+        "VARIABLE.FREE"
+      ],
+      "semantic_core": "A sentence is any formula without free variable occurrences; the document then closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0144-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0144.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "53-58",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\nOnce we have a precise definition of free and bound occurrences of\r\nvariables, we can simply say: !!a{sentence} is any !!{formula} without\r\nfree occurrences of !!{variable}s.\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0144.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-58",
+    "formula_replay": "33 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "17 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1|enumerate:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 33,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 37,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 52,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 58,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: introduction",
+          "line_literal": "% Chapter: introduction"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: sentences",
+          "line_literal": "% Section: sentences"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 17,
+      "ordered_math_segment_count": 33
+    }
+  },
+  "proof_disposition_inventory": [],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0144-M01",
+      "source_lines": "1-58",
+      "subject": "Free occurrence, binding, and sentencehood",
+      "status": "verified_inductively",
+      "method": "Check each atomic, negation, conjunction, and existential clause for free occurrences and apply the definition of sentencehood.",
+      "result": "The clauses define free occurrence structurally, and sentences are exactly formulas with no free occurrences."
+    }
+  ],
+  "source_defects": []
+}

@@ -1,0 +1,3074 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0031",
+  "artifact_status": "typed semantic micro-units with exact frozen-source replay and explicitly non-authoritative legacy normalization; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+    "source_sha256": "345a39184e28af727e378d5b5883b5e7d2e1c27cd729329376d19426ddaed484",
+    "source_bytes": 4171,
+    "manifest_source_lines": 116,
+    "numbered_source_span": "1-115; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+    "turkish_sha256": "98292c56e44af8e32c1aa5842e283bf07758e62bef3cdfe8300eee56c5957788",
+    "turkish_bytes": 4849,
+    "semantic_authority": "Only exact frozen English SRC.TEXT, SRC.STRUCT, SRC.MATH, SRC.IMPORT, SRC.BRANCH, and SRC.ASSET tokens are source authority; every NORM token is a preserved non-authoritative interpretation; Turkish is contrast only."
+  },
+  "register_version": "semantic-extraction-v2-exact-source; canonical register not applied",
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment",
+      "ordered_source_import",
+      "ordered_source_branch_guard",
+      "ordered_source_asset"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "legacy_token_count": 18,
+    "legacy_token_payload_sha256": "880417cd5238c9afd6b56c186e64cb9ec5e9ba7f716860a53b6c8502abbbc11b",
+    "embedded_blueprint_sha256": "27211a1da6d4a0ea03987e77ab2a2f594bc360c2e2a67e71a68ca60d4c2d0c48",
+    "formulas_dispositions_scopes": "All legacy formula, logical-force, scope, and disposition fields are retained byte-for-byte inside their NORM token payload apart from additive normalization provenance."
+  },
+  "units": [
+    {
+      "unit_id": "OLP0031-U01",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:1-49",
+      "discourse_role": "heading and derivation of Cantor's arithmetic pairing formula",
+      "concepts": [
+        "MATH.PAIRING_FUNCTION",
+        "MATH.CANTOR_ZIGZAG",
+        "MATH.TRIANGULAR_NUMBER",
+        "MATH.INVERSE_FUNCTION",
+        "MATH.CODE"
+      ],
+      "semantic_core": "The inverse of the zig-zag enumeration assigns a natural-number code to each pair. Moving one row down and one column left increases the cell value by one; the first row contains triangular numbers. Combining these observations yields g(n,m)=((n+m+1)(n+m))/2+n, so (1,2) receives code 7. Such inverses of pair enumerations are called pairing functions.",
+      "normalization_provenance": {
+        "legacy_source_span": "10-49",
+        "exact_source_partition": "1-49",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U01-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-49",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "% Part:sets-functions-relations\r\n% Chapter: size-of-sets\r\n% Section: pairing\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sfr}{siz}{pai}\r\n\\olsection{Pairing Functions and Codes}\r\n\r\n\\begin{explain}\r\nCantor's zig-zag method makes the enumerability of $\\Nat^n$ visually\r\nevident. But let us focus on our array depicting $\\Nat^2$. Following\r\nthe zig-zag line in the array and counting the places, we can check\r\nthat $\\tuple{1,2}$ is associated with the number~$7$. However, it would\r\nbe nice if we could compute this more directly. That is, it would be\r\nnice to have to hand the \\emph{inverse} of the zig-zag enumeration,\r\n$g\\colon \\Nat^2 \\to \\Nat$, such that\r\n\\[\r\ng(\\tuple{0,0}) = 0, \\;\r\ng(\\tuple{0,1}) = 1, \\;\r\ng(\\tuple{1,0}) = 2, \\; \\dots,  \r\ng(\\tuple{1,2}) = 7, \\; \\dots\r\n\\]\r\nThis would enable us to calculate exactly where $\\tuple{n, m}$ will occur\r\nin our enumeration. \r\n\r\nIn fact, we can define $g$ directly by making two observations. First:\r\nif the $n$th row and $m$th column contains value~$v$, then the\r\n$(n+1)$st row and $(m-1)$st column contains value $v + 1$. Second: the\r\nfirst row of our enumeration consists of the triangular numbers,\r\nstarting with $0$, $1$, $3$, $6$, etc. The $k$th triangular number is\r\nthe sum of the natural numbers $< k$, which can be computed as\r\n$k(k+1)/2$. Putting these two observations together, consider this\r\nfunction:\r\n\\[\r\n  g(n,m) = \\frac{(n+m+1)(n+m)}{2} + n\r\n\\]\r\nWe often just write $g(n, m)$ rather that $g(\\tuple{n, m})$, since it\r\nis easier on the eyes. This tells you first to determine the\r\n$(n+m)^\\text{th}$ triangle number, and then add $n$ to it. And\r\nit populates the array in exactly the way we would like. So in\r\nparticular, the pair $\\tuple{1, 2}$ is sent to $\\frac{4 \\times 3}{2} +\r\n1 = 7$. \r\n\r\nThis function $g$ is the \\emph{inverse} of an enumeration of a set of\r\npairs. Such functions are called \\emph{pairing functions}.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olfileid{sfr}{siz}{pai}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olsection{Pairing Functions and Codes}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "Cantor's zig-zag method makes the enumerability of $\\Nat^n$ visually"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "evident. But let us focus on our array depicting $\\Nat^2$. Following"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "tuple"
+                ],
+                "source_authority": true
+              },
+              "literal": "that $\\tuple{1,2}$ is associated with the number~$7$. However, it would"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "nice to have to hand the \\emph{inverse} of the zig-zag enumeration,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "colon",
+                  "Nat",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "$g\\colon \\Nat^2 \\to \\Nat$, such that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "["
+                ],
+                "source_authority": true
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "tuple",
+                  ";"
+                ],
+                "source_authority": true
+              },
+              "literal": "g(\\tuple{0,0}) = 0, \\;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "tuple",
+                  ";"
+                ],
+                "source_authority": true
+              },
+              "literal": "g(\\tuple{0,1}) = 1, \\;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "tuple",
+                  ";",
+                  "dots"
+                ],
+                "source_authority": true
+              },
+              "literal": "g(\\tuple{1,0}) = 2, \\; \\dots,  "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "tuple",
+                  ";",
+                  "dots"
+                ],
+                "source_authority": true
+              },
+              "literal": "g(\\tuple{1,2}) = 7, \\; \\dots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "]"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "tuple"
+                ],
+                "source_authority": true
+              },
+              "literal": "This would enable us to calculate exactly where $\\tuple{n, m}$ will occur"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "["
+                ],
+                "source_authority": true
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "frac"
+                ],
+                "source_authority": true
+              },
+              "literal": "  g(n,m) = \\frac{(n+m+1)(n+m)}{2} + n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "]"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "tuple"
+                ],
+                "source_authority": true
+              },
+              "literal": "We often just write $g(n, m)$ rather that $g(\\tuple{n, m})$, since it"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "text"
+                ],
+                "source_authority": true
+              },
+              "literal": "$(n+m)^\\text{th}$ triangle number, and then add $n$ to it. And"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "tuple",
+                  "frac",
+                  "times"
+                ],
+                "source_authority": true
+              },
+              "literal": "particular, the pair $\\tuple{1, 2}$ is sent to $\\frac{4 \\times 3}{2} +"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "This function $g$ is the \\emph{inverse} of an enumeration of a set of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "pairs. Such functions are called \\emph{pairing functions}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": "13",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "14",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat^2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": "16",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\tuple{1,2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "16",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$7$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "19",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g\\colon \\Nat^2 \\to \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": "20-25",
+                "delimiter": "display",
+                "source_authority": true
+              },
+              "literal": "\\[\r\ng(\\tuple{0,0}) = 0, \\;\r\ng(\\tuple{0,1}) = 1, \\;\r\ng(\\tuple{1,0}) = 2, \\; \\dots,  \r\ng(\\tuple{1,2}) = 7, \\; \\dots\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "26",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\tuple{n, m}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "29",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": "30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$v$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "31",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(n+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "31",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(m-1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "31",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$v + 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": "33",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": "33",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "33",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "33",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$6$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "33",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "34",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$< k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "35",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$k(k+1)/2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "37-39",
+                "delimiter": "display",
+                "source_authority": true
+              },
+              "literal": "\\[\r\n  g(n,m) = \\frac{(n+m+1)(n+m)}{2} + n\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "40",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g(n, m)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": "40",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g(\\tuple{n, m})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": "42",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(n+m)^\\text{th}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "42",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": "44",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\tuple{1, 2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "44-45",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\frac{4 \\times 3}{2} +\r\n1 = 7$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "47",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "NORM.HEADING.OLP0031.01",
+              "role": "section_title",
+              "features": {
+                "source_line": 10,
+                "file_id": "sfr/siz/pai",
+                "legacy_token_id": "SRC.HEADING.OLP0031.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "c0b0fc4b23aee711ad3804ee2fdf926dc088e233223bd48fb200cbeb7dd7f780",
+                  "source_span": "10",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.004"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "Pairing Functions and Codes"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U01-S02",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.01",
+              "role": "inverse_enumeration_signature",
+              "features": {
+                "source_lines": "13-19",
+                "environment": "explain",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.01",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "9786f6bdaafe6ca7eab0b4de780727e765f71cc42db643785d6824eb6641554f",
+                  "source_span": "13-19",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.001",
+                    "SRC.MATH.OLP0031.002",
+                    "SRC.MATH.OLP0031.003",
+                    "SRC.MATH.OLP0031.004",
+                    "SRC.MATH.OLP0031.005"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.006",
+                    "SRC.STRUCT.OLP0031.007",
+                    "SRC.STRUCT.OLP0031.008",
+                    "SRC.STRUCT.OLP0031.009",
+                    "SRC.STRUCT.OLP0031.010"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "g:\\Nat^2\\to\\Nat"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0031.02",
+              "role": "sample_codes",
+              "features": {
+                "source_lines": "20-25",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.02",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "1b40a9ac3f5121838f44fc756a6280c9fab195faa5ddb95ad9a993fb9e8c01e8",
+                  "source_span": "20-25",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.006"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.011",
+                    "SRC.STRUCT.OLP0031.012",
+                    "SRC.STRUCT.OLP0031.013",
+                    "SRC.STRUCT.OLP0031.014",
+                    "SRC.STRUCT.OLP0031.015",
+                    "SRC.STRUCT.OLP0031.016"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "g(0,0)=0,\\;g(0,1)=1,\\;g(1,0)=2,\\;g(1,2)=7"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0031.03",
+              "role": "diagonal_successor_rule",
+              "features": {
+                "source_lines": "29-31",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.03",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "fdce5d78f53ab060804b634b91af2dd6432307110f70bab29d16f5d7eeff1828",
+                  "source_span": "29-31",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.008",
+                    "SRC.MATH.OLP0031.009",
+                    "SRC.MATH.OLP0031.010",
+                    "SRC.MATH.OLP0031.011",
+                    "SRC.MATH.OLP0031.012",
+                    "SRC.MATH.OLP0031.013",
+                    "SRC.MATH.OLP0031.014"
+                  ],
+                  "exact_structure_token_ids": [],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "G[n+1,m-1]=G[n,m]+1"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0031.04",
+              "role": "triangular_number_claim",
+              "features": {
+                "source_lines": "32-35",
+                "source_wording": "sum of natural numbers < k",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.04",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "be1490d217d3611dca9e97b201050ce4e6b445b2eafc7592a3cdd49ce59ce944",
+                  "source_span": "32-35",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.015",
+                    "SRC.MATH.OLP0031.016",
+                    "SRC.MATH.OLP0031.017",
+                    "SRC.MATH.OLP0031.018",
+                    "SRC.MATH.OLP0031.019",
+                    "SRC.MATH.OLP0031.020",
+                    "SRC.MATH.OLP0031.021"
+                  ],
+                  "exact_structure_token_ids": [],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "T_k=k(k+1)/2"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0031.05",
+              "role": "pairing_formula",
+              "features": {
+                "source_lines": "36-39",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.05",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "68545d549b0609d6d888d07b291f38517e77a94caa5689c1538eeebdeec3f9ba",
+                  "source_span": "36-39",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.022"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.018",
+                    "SRC.STRUCT.OLP0031.019",
+                    "SRC.STRUCT.OLP0031.020"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "g(n,m)=\\frac{(n+m+1)(n+m)}2+n"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0031.06",
+              "role": "worked_code",
+              "features": {
+                "source_lines": "40-45",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.06",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "5656ce55850ab32236dca931e6da5123354e059fa455ed053894325017ddb361",
+                  "source_span": "40-45",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.023",
+                    "SRC.MATH.OLP0031.024",
+                    "SRC.MATH.OLP0031.025",
+                    "SRC.MATH.OLP0031.026",
+                    "SRC.MATH.OLP0031.027",
+                    "SRC.MATH.OLP0031.028"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.021",
+                    "SRC.STRUCT.OLP0031.022",
+                    "SRC.STRUCT.OLP0031.023"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "g(1,2)=\\frac{4\\cdot3}{2}+1=7"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish changes '< k' to 'not greater than k', matching the displayed formula."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0031-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source remains exact in SRC streams; the preserved defect is adverse metadata and is not silently substituted."
+        },
+        {
+          "issue_id": "OLP0031-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source remains exact in SRC streams; the preserved defect is adverse metadata and is not silently substituted."
+        }
+      ],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U02",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:50-56",
+      "discourse_role": "definition",
+      "concepts": [
+        "MATH.PAIRING_FUNCTION",
+        "MATH.INJECTION",
+        "MATH.ENCODING",
+        "MATH.CODE"
+      ],
+      "semantic_core": "An arithmetic pairing function for A×B is an injective f:A×B→Nat. It encodes pairs, with f(x,y) the code of (x,y). Surjectivity onto Nat is not required by this definition.",
+      "normalization_provenance": {
+        "legacy_source_span": "51-56",
+        "exact_source_partition": "50-56",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U02-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "50-56",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{defn}[Pairing function] \r\n  A function $f\\colon A \\times B \\to \\Nat$ is an arithmetical\r\n  \\emph{pairing function} if $f$ is injective. We also say that $f$\r\n  \\emph{encodes} $A \\times B$, and that $f(x,y)$ is the\r\n  \\emph{code} for $\\tuple{x,y}$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{defn}[Pairing function] "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "colon",
+                  "times",
+                  "to",
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "  A function $f\\colon A \\times B \\to \\Nat$ is an arithmetical"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\emph{pairing function} if $f$ is injective. We also say that $f$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "emph",
+                  "times"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\emph{encodes} $A \\times B$, and that $f(x,y)$ is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "emph",
+                  "tuple"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\emph{code} for $\\tuple{x,y}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "52",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f\\colon A \\times B \\to \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": "53",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "53",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": "54",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A \\times B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "54",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": "55",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\tuple{x,y}$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.07",
+              "role": "source_definition",
+              "features": {
+                "source_lines": "51-56",
+                "environment": "defn",
+                "surjectivity_required": false,
+                "legacy_token_id": "SRC.FORMULA.OLP0031.07",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "a8804785fe1d9458aad17d20d29501786705f22319032ef866f20dbde957e161",
+                  "source_span": "51-56",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.030",
+                    "SRC.MATH.OLP0031.031",
+                    "SRC.MATH.OLP0031.032",
+                    "SRC.MATH.OLP0031.033",
+                    "SRC.MATH.OLP0031.034",
+                    "SRC.MATH.OLP0031.035"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.027",
+                    "SRC.STRUCT.OLP0031.028",
+                    "SRC.STRUCT.OLP0031.029",
+                    "SRC.STRUCT.OLP0031.030",
+                    "SRC.STRUCT.OLP0031.031",
+                    "SRC.STRUCT.OLP0031.032"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "f:A\\times B\\hookrightarrow\\Nat;\\quad\\operatorname{code}(x,y)=f(x,y)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": [
+        {
+          "id": "OLP0031-UNC-01",
+          "kind": "partial_inverse",
+          "status": "type_domain_explicitly",
+          "detail": "For a merely injective pairing function, the inverse is total only on ran(f), not on all Nat; machine realization must type decoding as f^{-1}:ran(f)->A×B or as a partial Nat-function.",
+          "status_class": "preserved_non_blocking_legacy_analysis_note"
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0031-U03",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:57-64",
+      "discourse_role": "encoding and decoding explanation",
+      "concepts": [
+        "MATH.ENCODING",
+        "MATH.DECODING",
+        "MATH.PARTIAL_INVERSE"
+      ],
+      "semantic_core": "A pairing function represents a pair by a single number; its inverse decodes a number to the represented pair, where defined.",
+      "normalization_provenance": {
+        "legacy_source_span": "58-64",
+        "exact_source_partition": "57-64",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U03-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "57-64",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nWe can use pairing functions to encode, e.g., pairs of natural numbers;\r\nor, in other words, we can represent each \\emph{pair} of elements\r\nusing a \\emph{single} number. Using the inverse of the pairing\r\nfunction, we can \\emph{decode} the number, i.e., find out which\r\npair it represents.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "or, in other words, we can represent each \\emph{pair} of elements"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "using a \\emph{single} number. Using the inverse of the pairing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "function, we can \\emph{decode} the number, i.e., find out which"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{explain}"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.08",
+              "role": "encode_decode_relation",
+              "features": {
+                "source_lines": "58-64",
+                "environment": "explain",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.08",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "0a6812f306de6c19b206f66d48eb93d0ab69a01203dd5e9c8913c363d9a08505",
+                  "source_span": "58-64",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.03",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.033",
+                    "SRC.STRUCT.OLP0031.034",
+                    "SRC.STRUCT.OLP0031.035",
+                    "SRC.STRUCT.OLP0031.036",
+                    "SRC.STRUCT.OLP0031.037"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "(x,y)\\xmapsto{f}c\\xmapsto{f^{-1}}(x,y)\\quad(c\\in\\operatorname{ran}f)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U04",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:65-68",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.RATIONAL_NUMBER",
+        "MATH.ENUMERATION",
+        "MATH.NONNEGATIVE"
+      ],
+      "semantic_core": "Give an enumeration of all nonnegative rational numbers.",
+      "normalization_provenance": {
+        "legacy_source_span": "66-68",
+        "exact_source_partition": "65-68",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U04-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "65-68",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nGive an enumeration of the set of all non-negative rational numbers. \r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.09",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "66-68",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.09",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "c1548471c0ba27f7af18c000594a120490d46f2cd8ae0a057186a56b21194829",
+                  "source_span": "66-68",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.04",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.038",
+                    "SRC.STRUCT.OLP0031.039"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\operatorname{Enumerate}(\\Rat_{\\ge0})"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U05",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:69-73",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.RATIONAL_NUMBER",
+        "MATH.ENUMERABLE_SET",
+        "MATH.INTEGER",
+        "MATH.FRACTION"
+      ],
+      "semantic_core": "Show that all rationals are enumerable, using that every rational has a representation z/m with integer numerator and positive-natural denominator.",
+      "normalization_provenance": {
+        "legacy_source_span": "70-73",
+        "exact_source_partition": "69-73",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U05-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-73",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that $\\Rat$ is !!{enumerable}. Recall that any rational number \r\ncan be written as a fraction $z/m$ with $z \\in \\Int$, $m \\in \\Nat^+$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Rat"
+                ],
+                "source_authority": true
+              },
+              "literal": "Show that $\\Rat$ is !!{enumerable}. Recall that any rational number "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "in",
+                  "Int",
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "can be written as a fraction $z/m$ with $z \\in \\Int$, $m \\in \\Nat^+$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": "71",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Rat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": "72",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$z/m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": "72",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$z \\in \\Int$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "72",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$m \\in \\Nat^+$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.10",
+              "role": "problem_data_and_goal",
+              "features": {
+                "source_lines": "70-73",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.10",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "634940f98b262582cab919bcd00267b33c9431d5feb2253b82eed2b9f1856b7e",
+                  "source_span": "70-73",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.036",
+                    "SRC.MATH.OLP0031.037",
+                    "SRC.MATH.OLP0031.038",
+                    "SRC.MATH.OLP0031.039"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.040",
+                    "SRC.STRUCT.OLP0031.041",
+                    "SRC.STRUCT.OLP0031.042",
+                    "SRC.STRUCT.OLP0031.043"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\Rat=\\Setabs{z/m}{z\\in\\Int,\\;m\\in\\Nat^+}\\quad\\text{is enumerable}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": [
+        {
+          "id": "OLP0031-UNC-02",
+          "kind": "nonunique_representation",
+          "status": "redundancy_allowed",
+          "detail": "Different fractions may denote the same rational; the chapter's main enumeration definition permits repetition, or a later deduplication may be applied.",
+          "status_class": "preserved_non_blocking_legacy_analysis_note"
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0031-U06",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:74-77",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.BINARY_STRING",
+        "MATH.KLEENE_STAR",
+        "MATH.ENUMERATION"
+      ],
+      "semantic_core": "Define an enumeration of all finite binary strings.",
+      "normalization_provenance": {
+        "legacy_source_span": "75-77",
+        "exact_source_partition": "74-77",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U06-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "74-77",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nDefine an enumeration of $\\Bin^*$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Bin"
+                ],
+                "source_authority": true
+              },
+              "literal": "Define an enumeration of $\\Bin^*$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": "76",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Bin^*$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.11",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "75-77",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.11",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "9b4fba7582188d17f39ffc36b721a5f58e2c970714109fcb67c4a96e0c043b4d",
+                  "source_span": "75-77",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.040"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.044",
+                    "SRC.STRUCT.OLP0031.045",
+                    "SRC.STRUCT.OLP0031.046"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\operatorname{Enumerate}(\\Bin^*)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U07",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:78-84",
+      "discourse_role": "problem on truth functions",
+      "concepts": [
+        "LOGIC.TRUTH_FUNCTION",
+        "MATH.BINARY_STRING",
+        "MATH.ENUMERABLE_UNION"
+      ],
+      "semantic_core": "A k-ary truth function maps Bin^k to Bin. Prove that the union over all finite arities of these function sets is enumerable.",
+      "normalization_provenance": {
+        "legacy_source_span": "79-84",
+        "exact_source_partition": "78-84",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U07-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "78-84",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nRecall from your introductory logic course that each possible truth\r\ntable expresses a truth function. In other words, the truth functions\r\nare all functions from $\\Bin^k \\to \\Bin$ for some~$k$. Prove that the\r\nset of all truth functions is enumerable.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "Bin",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "are all functions from $\\Bin^k \\to \\Bin$ for some~$k$. Prove that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "82",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Bin^k \\to \\Bin$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": "82",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$k$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U07-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.12",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "79-84",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.12",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "75bcdea32ea19e3c185c24948f1cc3ee166f95be69b4b1abc81ecdaabb75cafa",
+                  "source_span": "79-84",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.07",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.041",
+                    "SRC.MATH.OLP0031.042"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.047",
+                    "SRC.STRUCT.OLP0031.048",
+                    "SRC.STRUCT.OLP0031.049"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\operatorname{Enumerable}(\\bigcup_{k\\in\\Nat}\\Bin^{\\Bin^k})"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U08",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:85-89",
+      "discourse_role": "problem on finite subsets",
+      "concepts": [
+        "MATH.FINITE_SUBSET",
+        "MATH.ENUMERABLE_SET",
+        "MATH.INFINITE_SET"
+      ],
+      "semantic_core": "Prove that the set of all finite subsets of any infinite enumerable set is enumerable.",
+      "normalization_provenance": {
+        "legacy_source_span": "86-89",
+        "exact_source_partition": "85-89",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U08-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "85-89",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that the set of all finite subsets of an arbitrary infinite\r\n!!{enumerable} set is !!{enumerable}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U08-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.13",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "86-89",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.13",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "d472a584a7c19eb4e93a6f81681f04f157950bd39aae136e676656bf8bcf53fb",
+                  "source_span": "86-89",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.08",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.050",
+                    "SRC.STRUCT.OLP0031.051"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "A\\text{ infinite enumerable}\\Longrightarrow\\operatorname{Enumerable}([A]^{<\\omega})"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U09",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:90-97",
+      "discourse_role": "problem on finite and cofinite subsets",
+      "concepts": [
+        "MATH.COFINITE_SET",
+        "MATH.FINITE_SET",
+        "MATH.POWER_SET",
+        "MATH.ENUMERABLE_SET"
+      ],
+      "semantic_core": "For A⊆Nat, cofinite means Nat∖A is finite. Let I consist exactly of finite and cofinite subsets of Nat; prove I enumerable.",
+      "normalization_provenance": {
+        "legacy_source_span": "91-97",
+        "exact_source_partition": "90-97",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U09-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "90-97",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nA subset of $\\Nat$ is said to be \\emph{cofinite} iff it is the\r\ncomplement of a finite set $\\Nat$; that is, $A \\subseteq \\Nat$ is\r\ncofinite iff $\\Nat\\setminus A$ is finite. Let $I$ be the set whose\r\n!!{element}s are exactly the finite and cofinite subsets of $\\Nat$.\r\nShow that $I$ is !!{enumerable}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "Nat",
+                  "emph"
+                ],
+                "source_authority": true
+              },
+              "literal": "A subset of $\\Nat$ is said to be \\emph{cofinite} iff it is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "Nat",
+                  "subseteq"
+                ],
+                "source_authority": true
+              },
+              "literal": "complement of a finite set $\\Nat$; that is, $A \\subseteq \\Nat$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "Nat",
+                  "setminus"
+                ],
+                "source_authority": true
+              },
+              "literal": "cofinite iff $\\Nat\\setminus A$ is finite. Let $I$ be the set whose"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "!!{element}s are exactly the finite and cofinite subsets of $\\Nat$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": "92",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": "93",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "93",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A \\subseteq \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": "94",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat\\setminus A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "94",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$I$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "95",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": "96",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$I$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U09-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.14",
+              "role": "problem_definition_and_goal",
+              "features": {
+                "source_lines": "91-97",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.14",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "a2476eab99668e1eea813f113746f93abfda5b955d8a3dbd4ef23f03809c8310",
+                  "source_span": "91-97",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.09",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.043",
+                    "SRC.MATH.OLP0031.044",
+                    "SRC.MATH.OLP0031.045",
+                    "SRC.MATH.OLP0031.046",
+                    "SRC.MATH.OLP0031.047",
+                    "SRC.MATH.OLP0031.048",
+                    "SRC.MATH.OLP0031.049"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.052",
+                    "SRC.STRUCT.OLP0031.053",
+                    "SRC.STRUCT.OLP0031.054",
+                    "SRC.STRUCT.OLP0031.055",
+                    "SRC.STRUCT.OLP0031.056",
+                    "SRC.STRUCT.OLP0031.057"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "I=\\Setabs{A\\subseteq\\Nat}{A\\text{ finite}\\lor\\Nat\\setminus A\\text{ finite}}\\quad\\text{is enumerable}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish repairs the malformed complement phrase by saying complement in Nat."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0031-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source remains exact in SRC streams; the preserved defect is adverse metadata and is not silently substituted."
+        }
+      ],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0031-U10",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:98-104",
+      "discourse_role": "hard problem on countable unions",
+      "concepts": [
+        "MATH.COUNTABLE_UNION",
+        "MATH.ENUMERABLE_SET",
+        "FOUNDATIONS.COUNTABLE_CHOICE"
+      ],
+      "semantic_core": "Given a sequence A1,A2,... in which every Ai is enumerable, prove that their union is enumerable; the source marks the problem as hard.",
+      "normalization_provenance": {
+        "legacy_source_span": "99-104",
+        "exact_source_partition": "98-104",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U10-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "98-104",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that the !!{enumerable} union of !!{enumerable} sets is\r\n!!{enumerable}. That is, whenever $A_1$, $A_2$, \\dots{} are sets, and\r\neach $A_i$ is !!{enumerable}, then the union $\\bigcup_{i=1}^\\infty\r\nA_i$ of all of them is also !!{enumerable}. [NB: this is hard!]\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "dots"
+                ],
+                "source_authority": true
+              },
+              "literal": "!!{enumerable}. That is, whenever $A_1$, $A_2$, \\dots{} are sets, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "bigcup",
+                  "infty"
+                ],
+                "source_authority": true
+              },
+              "literal": "each $A_i$ is !!{enumerable}, then the union $\\bigcup_{i=1}^\\infty"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": "101",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": "101",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A_2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": "102",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": "102-103",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\bigcup_{i=1}^\\infty\r\nA_i$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U10-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.15",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "99-104",
+                "environment": "prob",
+                "difficulty_note": "hard",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.15",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "62b5f96a568e36fb44bb3261fbdcba577785f378acca42538d2915a8e2c93d50",
+                  "source_span": "99-104",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.10",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.050",
+                    "SRC.MATH.OLP0031.051",
+                    "SRC.MATH.OLP0031.052",
+                    "SRC.MATH.OLP0031.053"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.058",
+                    "SRC.STRUCT.OLP0031.059",
+                    "SRC.STRUCT.OLP0031.060",
+                    "SRC.STRUCT.OLP0031.061"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "(\\forall i\\in\\PosInt\\;\\operatorname{Enumerable}(A_i))\\Longrightarrow\\operatorname{Enumerable}(\\bigcup_{i=1}^{\\infty}A_i)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish independently adds a countable-choice qualification after this problem."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0031-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source remains exact in SRC streams; the preserved defect is adverse metadata and is not silently substituted."
+        }
+      ],
+      "analysis_notes": [
+        {
+          "id": "OLP0031-UNC-03",
+          "kind": "foundational_dependency",
+          "status": "requires_countable_choice_or_given_enumerations",
+          "detail": "If each Ai's enumerability is only existential, choosing an enumeration for every Ai uses countable choice; no extra choice is needed when those enumerations are supplied as data.",
+          "status_class": "preserved_non_blocking_legacy_analysis_note"
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0031-U11",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:105-109",
+      "discourse_role": "problem about decoding an arbitrary pairing function",
+      "concepts": [
+        "MATH.PAIRING_FUNCTION",
+        "MATH.INVERSE_FUNCTION",
+        "MATH.ENUMERATION",
+        "MATH.RANGE"
+      ],
+      "semantic_core": "The source asks to show that the inverse of an arbitrary injective pairing function f:A×B→Nat is an enumeration of A×B. Literally, f^{-1} has domain ran(f), not generally PosInt, so a valid construction must first enumerate ran(f) and then compose with the inverse, with the empty-product case separate.",
+      "normalization_provenance": {
+        "legacy_source_span": "106-109",
+        "exact_source_partition": "105-109",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U11-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "105-109",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nLet $f \\colon A \\times B \\to \\Nat$ be an arbitrary pairing function.\r\nShow that the inverse of $f$ is an enumeration of $A \\times B$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "colon",
+                  "times",
+                  "to",
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "Let $f \\colon A \\times B \\to \\Nat$ be an arbitrary pairing function."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "times"
+                ],
+                "source_authority": true
+              },
+              "literal": "Show that the inverse of $f$ is an enumeration of $A \\times B$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": "107",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f \\colon A \\times B \\to \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": "108",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": "108",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A \\times B$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U11-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.16",
+              "role": "source_problem_with_safe_typing",
+              "features": {
+                "source_lines": "106-109",
+                "environment": "prob",
+                "source_claim_preserved": true,
+                "legacy_token_id": "SRC.FORMULA.OLP0031.16",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "5cbe8a183f57c77ef2913cfab4dd9fd1a60b68bca582bbf3ebe1a95f6afbca4d",
+                  "source_span": "106-109",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.11",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.054",
+                    "SRC.MATH.OLP0031.055",
+                    "SRC.MATH.OLP0031.056"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.062",
+                    "SRC.STRUCT.OLP0031.063",
+                    "SRC.STRUCT.OLP0031.064",
+                    "SRC.STRUCT.OLP0031.065"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "f:A\\times B\\hookrightarrow\\Nat;\\quad e:\\PosInt\\twoheadrightarrow\\operatorname{ran}(f);\\quad f^{-1}\\circ e:\\PosInt\\twoheadrightarrow A\\times B"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish independently supplies image enumeration, composition, and the empty-product case."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0031-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source remains exact in SRC streams; the preserved defect is adverse metadata and is not silently substituted."
+        }
+      ],
+      "analysis_notes": [
+        {
+          "id": "OLP0031-UNC-04",
+          "kind": "false_as_typed",
+          "status": "source_claim_and_repair_both_preserved",
+          "detail": "The inverse alone is a bijection ran(f)->A×B, not an enumeration under the chapter's PosInt-surjection definition unless ran(f) happens to have the required domain form.",
+          "status_class": "preserved_non_blocking_legacy_analysis_note"
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0031-U12",
+      "source_locator": "content/sets-functions-relations/size-of-sets/pairing.tex:110-115",
+      "discourse_role": "problem on coding triples",
+      "concepts": [
+        "MATH.ENCODING",
+        "MATH.ORDERED_TRIPLE",
+        "MATH.PAIRING_FUNCTION"
+      ],
+      "semantic_core": "Specify an injective natural-number code for triples of naturals, for instance by iterating a pairing function.",
+      "normalization_provenance": {
+        "legacy_source_span": "111-113",
+        "exact_source_partition": "110-115",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0031-U12-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0031.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "110-115",
+                "ordinal": 12,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nSpecify a function that encodes $\\Nat^3$.\r\n\\end{prob}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "Nat"
+                ],
+                "source_authority": true
+              },
+              "literal": "Specify a function that encodes $\\Nat^3$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0031.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 115,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0031.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": "112",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\Nat^3$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0031-U12-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0031.17",
+              "role": "problem_goal",
+              "features": {
+                "source_lines": "111-113",
+                "environment": "prob",
+                "legacy_token_id": "SRC.FORMULA.OLP0031.17",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "75eb21f1669afcc2d803f617240edbfb98dad391983d810eb91b90bce374f52b",
+                  "source_span": "111-113",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0031.12",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0031.057"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0031.066",
+                    "SRC.STRUCT.OLP0031.067",
+                    "SRC.STRUCT.OLP0031.068"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "c:\\Nat^3\\hookrightarrow\\Nat"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; exact source/formula strings remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "byte-identical frozen-source replay across 12 contiguous typed micro-units",
+    "formula_replay": "57 ordered active source math segments plus 18 preserved legacy typed tokens",
+    "structure_replay": "69 ordered command-bearing lines; exact active imports=0; exact active branches=0; exact assets=0; environments=13; labels=0; references=0; citations=0",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0031-SRC-01",
+      "status": "formula_exposition_mismatch",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "32-39"
+      },
+      "original": "The kth triangular number is the sum of the natural numbers < k, which can be computed as k(k+1)/2.",
+      "rationale": "With naturals beginning at 0, the sum of numbers strictly below k is k(k-1)/2; k(k+1)/2 is the sum through k and matches the displayed row 0,1,3,6,... under the source's indexing.",
+      "independent_replay": "Substituting k=2 gives 0+1=1 under '< k' but the formula gives 3. Turkish lines 32-37 says the naturals not greater than k and retains k(k+1)/2.",
+      "smallest_correction": "replace '< k' with '≤ k' (or change the formula and indexing consistently)",
+      "semantic_effect": "The pairing formula itself is correct; only its triangular-number explanation is inconsistent.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "32-37",
+        "status": "independently_corrected_to_not_greater_than_k"
+      },
+      "confidence": "high",
+      "legacy_defect_payload_sha256": "c830da4e61c50b76c8e02e4dce71c472fffb171dc3c9d10eff59f8cd8b6a8bbd",
+      "legacy_source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "32-39"
+      },
+      "linked_unit_ids": [
+        "OLP0031-U01"
+      ]
+    },
+    {
+      "defect_id": "OLP0031-SRC-02",
+      "status": "lexical_omission",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "91-95"
+      },
+      "original": "A subset of Nat is cofinite iff it is the complement of a finite set Nat",
+      "rationale": "The phrase is missing the relation between the finite set and Nat; the following displayed condition correctly defines Nat\\A finite.",
+      "independent_replay": "The next clause gives the correct condition. Turkish lines 88-92 says its complement in Nat is finite.",
+      "smallest_correction": "replace 'a finite set Nat' with 'a finite subset of Nat'",
+      "semantic_effect": "none after the subsequent formula controls",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "88-92",
+        "status": "independently_corrected"
+      },
+      "confidence": "high",
+      "legacy_defect_payload_sha256": "ad62e4eb2be300b4c1d4f7a587c5d134f4f0e1265d1b958e9c769779ceb5113c",
+      "legacy_source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "91-95"
+      },
+      "linked_unit_ids": [
+        "OLP0031-U09"
+      ]
+    },
+    {
+      "defect_id": "OLP0031-SRC-03",
+      "status": "omitted_foundational_dependency",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "99-104"
+      },
+      "original": "Whenever each Ai is enumerable, their countable union is enumerable.",
+      "rationale": "When enumerability is given only existentially, selecting one enumeration for every nonempty Ai requires countable choice; the result is constructive if the enumerations are supplied as data.",
+      "independent_replay": "The standard zig-zag construction needs a sequence of chosen enumeration functions. Turkish lines 103-107 independently adds precisely this qualification.",
+      "smallest_correction": "add 'assuming a chosen enumeration for each Ai (or countable choice)'",
+      "semantic_effect": "Foundational scope only; valid in ZFC and with explicitly supplied enumerations.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "103-107",
+        "status": "foundational_caveat_added"
+      },
+      "confidence": "high",
+      "legacy_defect_payload_sha256": "f0ff388750d63e5b9715863c6fae7be52b071e1fb50a8c2965378f7aa5444a3d",
+      "legacy_source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "99-104"
+      },
+      "linked_unit_ids": [
+        "OLP0031-U10"
+      ]
+    },
+    {
+      "defect_id": "OLP0031-SRC-04",
+      "status": "false_as_typed",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "106-109"
+      },
+      "original": "Let f:A×B→Nat be an arbitrary pairing function. Show that the inverse of f is an enumeration of A×B.",
+      "rationale": "A pairing function is required only to be injective. Its inverse is defined on ran(f), not on all Nat or PosInt, so the inverse itself need not satisfy the chapter's enumeration signature.",
+      "independent_replay": "For a singleton product coded as 0, f^{-1} has domain {0}, not PosInt. Turkish lines 109-114 independently repairs the task by enumerating ran(f), composing with f^{-1}, and separating the empty case.",
+      "smallest_correction": "ask to compose an enumeration of ran(f) with f^{-1}, treating A×B=empty separately",
+      "semantic_effect": "The intended enumerability conclusion is true, but the named function is ill-typed as an enumeration.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "109-114",
+        "status": "independently_repaired"
+      },
+      "confidence": "high",
+      "legacy_defect_payload_sha256": "a3cf99043cab3ca8d3d3b8371c79d69e5505c8560efc882c1ba376480d634c07",
+      "legacy_source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "106-109"
+      },
+      "linked_unit_ids": [
+        "OLP0031-U11"
+      ]
+    },
+    {
+      "defect_id": "OLP0031-SRC-05",
+      "status": "lexical_typo",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "40-42"
+      },
+      "original": "We often just write g(n,m) rather that g(<n,m>)",
+      "rationale": "The comparative construction is 'rather than', not 'rather that'.",
+      "independent_replay": "The sentence contrasts two notations. Turkish lines 39-40 independently renders the intended 'instead of' relation.",
+      "smallest_correction": "replace 'rather that' with 'rather than'",
+      "semantic_effect": "none",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "39-40",
+        "status": "independently_corrected"
+      },
+      "confidence": "high",
+      "legacy_defect_payload_sha256": "55ee0e278f66aa1d44304218173f7417b96ceb6803797501fa8649e1725228cc",
+      "legacy_source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/sets-functions-relations/size-of-sets/pairing.tex",
+        "lines": "40-42"
+      },
+      "linked_unit_ids": [
+        "OLP0031-U01"
+      ]
+    }
+  ]
+}

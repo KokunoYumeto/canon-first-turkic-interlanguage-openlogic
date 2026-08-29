@@ -1,0 +1,608 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0126",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/completeness/completeness.tex",
+    "source_sha256": "35cbcfc7f12046ceabc5c4407c43817d71d3907e9e9d57a1b5928fcbe10c672c",
+    "source_bytes": 695,
+    "manifest_source_lines": 43,
+    "numbered_source_span": "1-42; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/completeness/completeness.tex",
+    "turkish_sha256": "b30a9801a839b3c2877f49d969306749cec35da889c11f256a50406fb0038927",
+    "turkish_bytes": 643,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0126-U01",
+      "source_locator": "content/first-order-logic/completeness/completeness.tex:1-10",
+      "discourse_role": "chapter metadata and FOL/PL chapter branch",
+      "concepts": [
+        "DOCUMENT.CHAPTER",
+        "TAG.FOL",
+        "LOGIC.COMPLETENESS",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Declare the completeness chapter and select the FOL or propositional chapter identity under the FOL tag.",
+      "segments": [
+        {
+          "segment_id": "OLP0126-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0126.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: completeness\r\n\r\n\\documentclass[../../../include/open-logic-chapter]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\iftag{FOL}\r\n      {\\olchapter{fol}{com}{The Completeness Theorem}}\r\n      {\\olchapter{pl}{com}{The Completeness Theorem}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 4,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-chapter]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 6,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 8,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{fol}{com}{The Completeness Theorem}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{pl}{com}{The Completeness Theorem}}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0126.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "8-10",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}\r\n      {\\olchapter{fol}{com}{The Completeness Theorem}}\r\n      {\\olchapter{pl}{com}{The Completeness Theorem}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0126.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "9",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0126.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "10",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0126-U02",
+      "source_locator": "content/first-order-logic/completeness/completeness.tex:11-20",
+      "discourse_role": "ordered imports through Henkin expansion",
+      "concepts": [
+        "DOCUMENT.IMPORT",
+        "PROOF.ROADMAP",
+        "TAG.FOL",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Import the introduction, proof outline, complete-consistent-set results, and the FOL-only Henkin expansion in frozen order.",
+      "segments": [
+        {
+          "segment_id": "OLP0126-U02-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0126.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-20",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\olimport{introduction}\r\n\r\n\\olimport{outline}\r\n\r\n\\olimport{complete-consistent-sets}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{henkin-expansions}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{introduction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{outline}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{complete-consistent-sets}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{henkin-expansions}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0126.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "18-20",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{henkin-expansions}\r\n}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0126.002",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "18-19",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0126-U03",
+      "source_locator": "content/first-order-logic/completeness/completeness.tex:21-30",
+      "discourse_role": "ordered imports through completeness theorem",
+      "concepts": [
+        "DOCUMENT.IMPORT",
+        "MODEL.CONSTRUCTION",
+        "LOGIC.IDENTITY",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Import Lindenbaum extension, model construction, FOL-only identity factoring, and the completeness theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0126-U03-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0126.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "21-30",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\olimport{lindenbaums-lemma}\r\n\r\n\\olimport{construction-of-model}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n}{}\r\n\r\n\\olimport{completeness-thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{lindenbaums-lemma}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{construction-of-model}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{identity}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{completeness-thm}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0126.003",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "26-28",
+                "ordinal": 3,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0126.003",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "26-27",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0126-U04",
+      "source_locator": "content/first-order-logic/completeness/completeness.tex:31-42",
+      "discourse_role": "compactness and Löwenheim–Skolem imports and chapter close",
+      "concepts": [
+        "DOCUMENT.IMPORT",
+        "LOGIC.COMPACTNESS",
+        "MODEL.CARDINALITY",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Import both compactness treatments and the FOL-only downward Löwenheim–Skolem result, then execute the chapter-end hook and close the document.",
+      "segments": [
+        {
+          "segment_id": "OLP0126-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0126.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-42",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\olimport{compactness}\r\n\r\n\\olimport{compactness-direct}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{downward-ls}\r\n}{}\r\n\r\n\\OLEndChapterHook\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{compactness}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{compactness-direct}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{downward-ls}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "OLEndChapterHook"
+                ]
+              },
+              "literal": "\\OLEndChapterHook"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0126.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0126.004",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "36-38",
+                "ordinal": 4,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{downward-ls}\r\n}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0126.004",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "36-37",
+          "source_authority": false
+        }
+      ]
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-42",
+    "formula_replay": "0 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "21 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries; exact active branches=4",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

@@ -1,0 +1,1308 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0231",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/computability-theory/normal-form.tex",
+    "source_sha256": "275b05d5a1731214ddec611571a58c1a0d1587409ae68462852e3cb253a800dc",
+    "source_bytes": 4077,
+    "manifest_source_lines": 100,
+    "numbered_source_span": "1-99; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/computability-theory/normal-form.tex",
+    "turkish_sha256": "7b67713837ad3e5b8cbff2f20707bddb0223edb1650fe89ff4967ef2bcd077bc",
+    "turkish_bytes": 4058,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0231-U01",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.KLEENE_NORMAL_FORM"
+      ],
+      "semantic_core": "Open the computability-theory normal form theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: computability-theory\r\n% Section: normal-form\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{thy}{nfm}\r\n\\olsection{The Normal Form Theorem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{thy}{nfm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Normal Form Theorem}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U02",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:11-25",
+      "discourse_role": "search test and extract motivation",
+      "concepts": [
+        "COMPUTATION.SEARCH",
+        "COMPUTATION.VERIFICATION",
+        "FUNCTION.OUTPUT_EXTRACTION"
+      ],
+      "semantic_core": "Compute f(x) by enumerating possible computation records, testing them against program and input, and extracting the output from a valid record.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U02-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-25",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSuppose we can describe definitions of computable functions, and test if\r\nsome putative description of the complete record of the computation of\r\nthat function on some input is correct. Then it stands to reason that\r\nindependently of the model of computation, we can determine the value\r\nof any computable function~$f$ on any input~$x$ as follows:\r\n\\begin{enumerate}\r\n  \\item Search through all possible descriptions of records of\r\n  computation.\r\n  \\item Test if a given record is the record of a computation of~$f(x)$.\r\n  \\item Extract the value of~$f(x)$ from the correct record if we have\r\n  found it.\r\n\\end{enumerate}\r\nThat this is in fact true is the content of Kleene's normal form\r\ntheorem."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item Search through all possible descriptions of records of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item Test if a given record is the record of a computation of~$f(x)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item Extract the value of~$f(x)$ from the correct record if we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U03",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:26-36",
+      "discourse_role": "normal form theorem",
+      "concepts": [
+        "THEOREM.KLEENE_NORMAL_FORM",
+        "RELATION.PRIMITIVE_RECURSIVE",
+        "SEARCH.UNBOUNDED"
+      ],
+      "semantic_core": "Fixed primitive-recursive T and U represent every unary partial computable function by one indexed unbounded search followed by output extraction.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "26-36",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}[Kleene's Normal Form Theorem]\r\n\\ollabel{thm:normal-form}\r\nThere is a primitive recursive relation~$T(e, x, s)$ and a primitive\r\nrecursive function~$U(s)$, with the following property: if $f$ is any\r\npartial computable function, then for some~$e$,\r\n\\[\r\nf(x) \\simeq U(\\umin{s}{T(e, x, s)})\r\n\\]\r\nfor every~$x$.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}[Kleene's Normal Form Theorem]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{thm:normal-form}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "simeq",
+                  "umin"
+                ]
+              },
+              "literal": "f(x) \\simeq U(\\umin{s}{T(e, x, s)})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$T(e, x, s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$U(s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": "32-34",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nf(x) \\simeq U(\\umin{s}{T(e, x, s)})\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U04",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:37-54",
+      "discourse_role": "proof sketch by coded traces",
+      "concepts": [
+        "COMPUTATION.CODE",
+        "PROOF.SKETCH",
+        "COMPUTABILITY.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Code a function description by e and a complete computation by s; T checks that trace and U returns its result, both primitive recursively.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "37-54",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}[Proof Sketch]\r\nFor any model of computation one can rigorously define a description\r\nof the computable function~$f$ and code such description using a\r\nnatural number~$e$.  One can also rigorously define a notion of\r\n``computation sequence'' which records the process of computing the\r\nfunction with index~$e$ for input~$x$.  Such a computation sequence can\r\nlikewise be coded as a number~$s$.  This can be done in such a way\r\nthat\r\n\\begin{enumerate}\r\n  \\item the relation $T(e, x, s)$, which holds iff a number~$s$ codes the computation\r\n  sequence of the function with index~$e$ on input~$x$, and\r\n  \\item the function $U(s)$ which maps a computation sequence coded\r\n  by~$s$ to the end result of that computation\r\n\\end{enumerate}\r\nare both computable. In fact, the relation~$T$ and the function~$U$\r\nare primitive recursive.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}[Proof Sketch]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item the relation $T(e, x, s)$, which holds iff a number~$s$ codes the computation"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "  \\item the function $U(s)$ which maps a computation sequence coded"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$T(e, x, s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$U(s)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$s$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U05",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:55-68",
+      "discourse_role": "claim boundary and slogan",
+      "concepts": [
+        "PROOF.CLAIM_BOUNDARY",
+        "FUNCTION.TOTAL",
+        "COMPUTATION.SEARCH"
+      ],
+      "semantic_core": "A fully rigorous proof fixes a computation model and verifies its coding; most applications need computable T and total U, remembered as search for a trace and extract its output.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "55-68",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nIn order to give a rigorous proof of the Normal Form Theorem, we would\r\nhave to fix a model of computation and carry out the coding of\r\ndescriptions of computable functions and of computation sequences in\r\ndetail, and verify that the relation~$T$ and function~$U$ are\r\nprimitive recursive.  For most applications, it suffices that $T$\r\nand~$U$ are computable and that $U$~is total.\r\n\r\nIt is probably best to remember the proof of the normal form theorem\r\nin slogan form: $\\umin{s}{T(e, x, s)}$ searches for a computation\r\nsequence of the function with index~$e$ on input~$x$, and $U$ returns\r\nthe output of the computation sequence if one can be found.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "umin"
+                ]
+              },
+              "literal": "in slogan form: $\\umin{s}{T(e, x, s)}$ searches for a computation"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 60,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\umin{s}{T(e, x, s)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U06",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:69-75",
+      "discourse_role": "single minimization normal form",
+      "concepts": [
+        "FUNCTION.PARTIAL_RECURSIVE",
+        "SEARCH.UNBOUNDED",
+        "NORMAL.FORM"
+      ],
+      "semantic_core": "For partial recursive functions, one unbounded minimization suffices in every definition.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "69-75",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIf the model of computation is the partial recursive functions (which\r\nis what Kleene originally used), it shows that only a single use of\r\nunbounded search, i.e., a single $\\umin{y}{f(\\vec x, y)}$ operator is\r\nnecessary for the definition of any function. In this sense it shows\r\nthat any partial recursive function has a normal form.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "umin",
+                  "vec"
+                ]
+              },
+              "literal": "unbounded search, i.e., a single $\\umin{y}{f(\\vec x, y)}$ operator is"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\umin{y}{f(\\vec x, y)}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U07",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:76-83",
+      "discourse_role": "definition of indexed partial functions",
+      "concepts": [
+        "FUNCTION.INDEX",
+        "FUNCTION.ENUMERATION",
+        "THEOREM.KLEENE_NORMAL_FORM"
+      ],
+      "semantic_core": "Fix suitable T and U and define each indexed unary partial computable function by the normal-form equation.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "76-83",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "$T$ and $U$ can be used to define the enumeration $\\cfind{0}$,\r\n$\\cfind{1}$, $\\cfind{2}$, \\dots.  From now on, we will assume that we\r\nhave fixed a suitable choice of $T$ and~$U$, and take the equation\r\n\\[\r\n\\cfind{e}(x) \\simeq U(\\umin{s}{T(e,x,s)})\r\n\\]\r\nto be the \\emph{definition} of $\\cfind{e}$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "cfind"
+                ]
+              },
+              "literal": "$T$ and $U$ can be used to define the enumeration $\\cfind{0}$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "cfind",
+                  "dots"
+                ]
+              },
+              "literal": "$\\cfind{1}$, $\\cfind{2}$, \\dots.  From now on, we will assume that we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "cfind",
+                  "simeq",
+                  "umin"
+                ]
+              },
+              "literal": "\\cfind{e}(x) \\simeq U(\\umin{s}{T(e,x,s)})"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "emph",
+                  "cfind"
+                ]
+              },
+              "literal": "to be the \\emph{definition} of $\\cfind{e}$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\cfind{0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\cfind{1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\cfind{2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$T$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$U$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "79-81",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\cfind{e}(x) \\simeq U(\\umin{s}{T(e,x,s)})\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$\\cfind{e}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U08",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:84-88",
+      "discourse_role": "infinitely many indices theorem",
+      "concepts": [
+        "FUNCTION.INDEX",
+        "CARDINALITY.INFINITE",
+        "THEOREM"
+      ],
+      "semantic_core": "State that every partial computable function has infinitely many indices.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U08-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-88",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "Here is another useful fact:\r\n\r\n\\begin{thm}\r\nEvery partial computable function has infinitely many indices.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U09",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:89-97",
+      "discourse_role": "redundant-program explanation",
+      "concepts": [
+        "PROGRAM.PADDING",
+        "FUNCTION.INDEX",
+        "PROOF.INFORMAL"
+      ],
+      "semantic_core": "Modify a program by inserting harmless work to obtain distinct descriptions and hence distinct indices for the same input-output behavior.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "89-97",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nAgain, this is intuitively clear.  Given any (description of) a\r\ncomputable function, one can come up with a different description\r\nwhich computes the same function (input-output pair) but does so,\r\ne.g., by first doing something that has no effect on the computation\r\n(say, test if $0 = 0$, or count to $5$, etc.).  The index of the\r\naltered description will always be different from the original\r\nindex.  Both are indices of the same function, just computed slightly\r\ndifferently."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$0 = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0231.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 94,
+                "delimiter": "inline"
+              },
+              "literal": "$5$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0231-U10",
+      "source_locator": "content/computability/computability-theory/normal-form.tex:98-99",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the normal-form document.",
+      "segments": [
+        {
+          "segment_id": "OLP0231-U10-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0231.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "98-99",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0231.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 10 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-99",
+    "formula_replay": "44 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "34 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

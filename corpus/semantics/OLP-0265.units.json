@@ -1,0 +1,888 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0265",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/turing-machines/undecidability/introduction.tex",
+    "source_sha256": "885378c9749d0ab5d13ca636dbdba7231490877f9f4052f7f46fda11b36ddcca",
+    "source_bytes": 5192,
+    "manifest_source_lines": 98,
+    "numbered_source_span": "1-97; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/turing-machines/undecidability/introduction.tex",
+    "turkish_sha256": "ff574caa24a11a71a949cdd93f8a5276615df58ec39aafc09de33ba1ec4ba2b0",
+    "turkish_bytes": 5363,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0265-U01",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "THEOREM.UNDECIDABILITY",
+        "COMPUTABILITY"
+      ],
+      "semantic_core": "Open the undecidability introduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: turing-machines \r\n% Chapter: undecidability\r\n% Section: introduction\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{tur}{und}{int} \r\n\\olsection{Introduction}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{tur}{und}{int} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Introduction}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0265-U02",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:12-31",
+      "discourse_role": "apparent versus provable uncomputability",
+      "concepts": [
+        "FUNCTION.COMPUTABILITY",
+        "FUNCTION.FINITE_SUPPORT",
+        "MODEL.COMPUTATION"
+      ],
+      "semantic_core": "Random-looking functions may seem uncomputable, yet if the universe lasts only finitely long then the decay-count function is defined on only finitely many inputs, and any such finite-domain partial function is computable by a finite table or finite machine.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-31",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "It might seem obvious that not every function, even every arithmetical\r\nfunction, can be computable. There are just too many, whose behavior\r\nis too complicated.  Functions defined from the decay of radioactive\r\nparticles, for instance, or other chaotic or random behavior. Suppose\r\nwe start counting 1-second intervals from a given time, and define the\r\nfunction $f(n)$ as the number of particles in the universe that decay\r\nin the $n$-th 1-second interval after that initial moment.  This seems\r\nlike a candidate for a function we cannot ever hope to compute.\r\n\r\nBut it is one thing to not be able to imagine how one would compute\r\nsuch functions, and quite another to actually prove that they are\r\nuncomputable.  In fact, even functions that seem hopelessly\r\ncomplicated may, in an abstract sense, be computable.  For instance,\r\nsuppose the universe is finite in time---some day, in the very distant\r\nfuture the universe will contract into a single point, as some\r\ncosmological theories predict. Then there is only a finite (but\r\nincredibly large) number of seconds from that initial moment for which\r\n$f(n)$ is defined.  And any function which is defined for only finitely\r\nmany inputs is computable: we could list the outputs in one big table,\r\nor code it in one very big Turing machine state transition diagram."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$f(n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$f(n)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0265-U03",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:32-44",
+      "discourse_role": "effective decision functions",
+      "concepts": [
+        "PROBLEM.DECISION",
+        "FUNCTION.CHARACTERISTIC",
+        "DECIDABILITY"
+      ],
+      "semantic_core": "Represent a yes-or-no problem by a Boolean-valued function and call the problem effectively decidable when that function is effectively computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "32-44",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWe are often interested in special cases of functions whose values give\r\nthe answers to yes/no questions.  For instance, the question ``is $n$\r\na prime number?'' is associated with the function\r\n\\[\r\n\\fn{isprime}(n) = \\begin{cases}\r\n  1 & \\text{if $n$ is prime}\\\\\r\n  0 & \\text{otherwise.}\r\n  \\end{cases}\r\n\\]\r\nWe say that a yes/no question can be \\emph{effectively decided}, if\r\nthe associated $1/0$-valued function is effectively computable.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "fn",
+                  "begin"
+                ]
+              },
+              "literal": "\\fn{isprime}(n) = \\begin{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "text",
+                  "\\"
+                ]
+              },
+              "literal": "  1 & \\text{if $n$ is prime}\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "text"
+                ]
+              },
+              "literal": "  0 & \\text{otherwise.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{cases}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "We say that a yes/no question can be \\emph{effectively decided}, if"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "36-41",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{isprime}(n) = \\begin{cases}\r\n  1 & \\text{if $n$ is prime}\\\\\r\n  0 & \\text{otherwise.}\r\n  \\end{cases}\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$1/0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0265-U04",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:45-53",
+      "discourse_role": "fixed-model negative-result method",
+      "concepts": [
+        "PROOF.MODEL_RELATIVE",
+        "THESIS.CHURCH_TURING",
+        "DECIDABILITY.NEGATIVE"
+      ],
+      "semantic_core": "To prove uncomputability or undecidability, fix a computation model, prove a limitation of that model, and invoke the Church-Turing thesis for effective procedures generally.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "45-53",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "To prove mathematically that there are functions which cannot be\r\neffectively computed, or problems that cannot effectively decided, it\r\nis essential to fix a specific model of computation, and show\r\nthat there are functions it cannot compute or problems it cannot\r\ndecide.  We can show, for instance, that not every function can be\r\ncomputed by Turing machines, and not every problem can be decided by\r\nTuring machines.  We can then appeal to the Church--Turing thesis to\r\nconclude that not only are Turing machines not powerful enough to\r\ncompute every function, but no effective procedure can."
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0265-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0265-U05",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:54-64",
+      "discourse_role": "enumeration and cardinality argument",
+      "concepts": [
+        "MACHINE.ENUMERATION",
+        "PROOF.CARDINALITY",
+        "FUNCTION.UNCOMPUTABLE"
+      ],
+      "semantic_core": "Number finite Turing-machine descriptions; because all natural-number functions are not enumerable while machines are enumerable, only countably many such functions are Turing computable.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "54-64",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe key to proving such negative results is the fact that we can\r\nassign numbers to Turing machines themselves.  The easiest way to do\r\nthis is to enumerate them, perhaps by fixing a specific way to write\r\ndown Turing machines and their programs, and then listing them in a\r\nsystematic fashion.  Once we see that this can be done, then the\r\nexistence of Turing-uncomputable functions follows by simple\r\ncardinality considerations: the set of functions from $\\Nat$ to~$\\Nat$ (in\r\nfact, even just from $\\Nat$ to $\\{0, 1\\}$) are !!{nonenumerable}, but\r\nsince we can enumerate all the Turing machines, the set of Turing-computable\r\nfunctions is only !!{denumerable}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "Nat"
+                ]
+              },
+              "literal": "cardinality considerations: the set of functions from $\\Nat$ to~$\\Nat$ (in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "Nat",
+                  "{",
+                  "}"
+                ]
+              },
+              "literal": "fact, even just from $\\Nat$ to $\\{0, 1\\}$) are !!{nonenumerable}, but"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$\\{0, 1\\}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0265-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0265-U06",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:65-84",
+      "discourse_role": "halting problem as a specific negative case",
+      "concepts": [
+        "PROBLEM.HALTING",
+        "PROGRAM.AS_DATA",
+        "THEOREM.HALTING_UNDECIDABLE"
+      ],
+      "semantic_core": "Machine programs can be used as data, but no single machine can always decide whether an indexed machine halts on a given natural-number input.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "65-84",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWe can also define \\emph{specific} functions and problems which we can\r\nprove to be uncomputable and undecidable, respectively.  One such\r\nproblem is the so-called \\emph{Halting Problem.} Turing machines can\r\nbe finitely described by listing their instructions.  Such a\r\ndescription of a Turing machine, i.e., a Turing machine program, can\r\nof course be used as input to another Turing machine.  So we can\r\nconsider Turing machines that decide questions about other Turing\r\nmachines.  One particularly interesting question is this: ``Does the\r\ngiven Turing machine eventually halt when started on input~$n$?''  It\r\nwould be nice if there were a Turing machine that could decide this\r\nquestion: think of it as a quality-control Turing machine which\r\nensures that Turing machines don't get caught in infinite loops and\r\nsuch.  The interesting fact, which Turing proved, is that there cannot\r\nbe such a Turing machine. There cannot be a single Turing machine\r\nwhich, when started on input consisting of a description of a Turing\r\nmachine $M$ and some number~$n$, will always halt with either output\r\n$1$ or $0$ according to whether $M$ machine would have halted when\r\nstarted on input $n$ or not.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "We can also define \\emph{specific} functions and problems which we can"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "problem is the so-called \\emph{Halting Problem.} Turing machines can"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0265-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0265-U07",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:85-95",
+      "discourse_role": "first-order decision problem and history",
+      "concepts": [
+        "LOGIC.FOL",
+        "LOGIC.DECISION_PROBLEM",
+        "HISTORY.CHURCH_TURING"
+      ],
+      "semantic_core": "First-order validity is undecidable; Church and Turing independently established the unsolvability result associated with the decision problem.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "85-95",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "Once we have examples of specific undecidable problems we can use them\r\nto show that other problems are undecidable, too.  For instance, one\r\ncelebrated undecidable problem is the question, ``Is the first-order\r\n!!{formula}~$!A$ valid?''.  There is no Turing machine which, given as\r\ninput a first-order !!{formula}~$!A$, is guaranteed to halt with\r\noutput $1$ or $0$ according to whether $!A$ is valid or not.\r\nHistorically, the question of finding a procedure to effectively solve\r\nthis problem was called simply ``the'' decision problem; and so we say\r\nthat the decision problem is unsolvable.  Turing and Church proved this\r\nresult independently at around the same time, so it is also called the\r\nChurch--Turing Theorem."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 89,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0265.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0265-U08",
+      "source_locator": "content/turing-machines/undecidability/introduction.tex:96-97",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the undecidability introduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0265-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0265.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "96-97",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0265.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-97",
+    "formula_replay": "23 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "16 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0265-SRC-01",
+      "status": "missing_auxiliary_in_decidability_clause",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/introduction.tex",
+        "lines": "45-48"
+      },
+      "original": "problems that cannot effectively decided",
+      "rationale": "The passive infinitive requires the auxiliary be.",
+      "independent_replay": "Turkish lines 43-48 independently states that there are problems to which no effective decision can be given.",
+      "smallest_correction": "insert be after cannot",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/introduction.tex",
+        "lines": "43-48",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0265-SRC-02",
+      "status": "subject_verb_disagreement_in_cardinality_claim",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/introduction.tex",
+        "lines": "61-64"
+      },
+      "original": "the set of functions ... are nonenumerable",
+      "rationale": "The singular head noun set requires is rather than are.",
+      "independent_replay": "Turkish lines 58-61 independently gives the cardinality claim as a grammatical nominal sentence.",
+      "smallest_correction": "replace are with is",
+      "semantic_effect": "Reader-facing number-agreement defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/introduction.tex",
+        "lines": "58-61",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0265-SRC-03",
+      "status": "redundant_machine_noun_after_identifier",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/introduction.tex",
+        "lines": "79-83"
+      },
+      "original": "whether M machine would have halted",
+      "rationale": "The machine identifier already supplies the noun-phrase referent; the following bare noun makes the clause ungrammatical.",
+      "independent_replay": "Turkish lines 74-77 independently uses the grammatical noun phrase for machine M once.",
+      "smallest_correction": "delete machine after M",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/introduction.tex",
+        "lines": "74-77",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

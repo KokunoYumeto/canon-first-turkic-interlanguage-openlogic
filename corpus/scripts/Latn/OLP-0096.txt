@@ -1,0 +1,107 @@
+Bölim: Kimlik men türetim-lär
+
+1. ⁦FOL⁩ kimlig-i ve əlavə qa'de gerek-i
+Bu yalnız ⁦FOL⁩ üçün olan bölim, dəqiq ⁦\olfileid{fol}{ntd}{ide}⁩ kimlig-i men açıl-ar. Başlıq «Kimlik men türetim-lär»-dir.
+Kimlik işaret-i-ni içeren türetim-lär, əvvəlki təbii türetim qa'de-lär-i-ne əlavə çıxarım qa'de-lär-i gerek-dir-er. Bu giriş yalnız həmin gerek-i bildir-er; yeni isbat, formula, şərt, qol yaki qüsur qoş-mas.
+
+2. Kimlik kirgizme-si ve iki çıxarma yön-ü
+Kimlik kirgizme qa'de-si öncül-süz işləy-er: boş üst-dən ⁦\Intro{\eq}⁩ men ⁦$\eq[t][t]$⁩ alın-ar. Deməli qa'de, hər uyğun ⁦$t$⁩ üçün öz-kimlig-i doğrudan türet-er.
+Kimlik çıxarma qa'de-si iki yön-də gösteril-er. ⁦$\eq[t_1][t_2]$⁩ ve ⁦$!A(t_1)$⁩ öncül-lär-i veril-sə, ⁦\Elim{\eq}⁩ men ⁦$!A(t_2)$⁩ alın-ar. Eyni kimlik öncül-i ⁦$\eq[t_1][t_2]$⁩ ve ⁦$!A(t_2)$⁩ men birlikdə veril-sə, tərs əvəz yön-ü ⁦$!A(t_1)$⁩-i ver-er.
+Qaynaq düzen-i kirgizme ağac-ı-nı sol-da, iki çıxarma ağac-ı-nı isə sağ-dakı cədvəl-də üst-üstə saxla-yar. Birinci ağac-da bir boş ⁦\AxiomC⁩ ve bir ⁦\UnaryInfC⁩; hər çıxarma ağac-ı-da iki ⁦\AxiomC⁩ ve bir ⁦\BinaryInfC⁩ vardır. Bu taslaq iki yön-dən heç birini sil-mes yaki yeni yön yarat-mas.
+
+3. Qapalı terim şart-ı ve yansıma
+Yuxarı-dakı qa'de-lär-də ⁦$t$⁩, ⁦$t_1$⁩ ve ⁦$t_2$⁩ qapalı terim-lär-dir. Bu məhdudiyyət bütün üç gösterim üçün saxlan-ar; açıq terim-lär üçün daha geniş bir qa'de iddia edil-mes.
+⁦\Intro{\eq}⁩, ⁦$\eq[t][t]$⁩ biçim-i-ndə hər kimlik cümle-si-ni heç bir fərz olmadan doğrudan türet-me-yə izin ver-er. Bu, kimlig-iñ yansıma-sı-dır ve əvvəlki boş-öncül ağac-ı-nı söz men açıklay-ar.
+
+4. Eyni-lär-i əvəzleme ve Leibniz qa'de-si
+⁦$s$⁩ ve ⁦$t$⁩ qapalı terim-lär olsun. Qaynaq örneg-i ⁦$!A(s), \eq[s][t] \Proves !A(t)$⁩ netice-si-ni ver-er. Göstəril-en ağac önce ⁦$\eq[s][t]$⁩ kimlik öncül-i-ni ve ⁦$!A(s)$⁩ formula öncül-i-ni al-ar; ⁦\Elim{\eq}⁩ ikili çıxarım-ı men ⁦$!A(t)$⁩-ye var-ar.
+Bu netice «eyni-lär-i əvəzleme ilkə-si», yəni Leibniz qa'de-si olaraq tanıl-ar. ⁦OLP0096-P01⁩ bu örneg-i ⁦proved_with_explicit_abbreviation⁩ durum-u altında saxla-yar; bu qısa əvəzleme ağac-ı özü tam basıl-mış-dır.
+
+5. Məşq: kimlig-iñ simmetri-si ve keçiş-i
+Bu birim çözüm ver-me-yən bir məşq-dir. Oxucu ⁦$=$⁩ bağıntı-sı-nıñ həm simmetrik, həm də keçişli olduğunu isbat et-meli-dir.
+İstən-en birinci türetim ⁦$\lforall[x][\lforall[y][(\eq[x][y] \lif \eq[y][x])]]$⁩ formula-sı üçündür. İkinci-si ⁦$\lforall[x][\lforall[y][\lforall[z]((\eq[x][y] \land \eq[y][z]) \lif \eq[x][z])]]$⁩ formula-sı üçündür.
+Her iki hedef ⁦OLP0096-P02⁩ altında ⁦exercise_unproved⁩ qal-ar. Taslaq simmetri yaki keçiş üçün gizli addım, ağac yaki cavab əlavə et-mes.
+
+6. Təklik netice-si ve geriye qurma skelet-i
+İkinci örnek-də ⁦$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$⁩ cümle-si-nden ⁦$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$⁩ cümle-si türetil-er. Öncül, bir nesne-niñ hər ⁦$A$⁩ olan nesne üçün kimlik hedef-i olduğunu; netice isə iki ⁦$A$⁩ nesne-si-niñ eyni olduğunu bildir-er.
+Qaynaq türetim-i geriye doğru qur-ar. ⁦$!A(a) \land !A(b)$⁩ fərz-i altında əvvəl ⁦$\eq[a][b]$⁩ ara hedef-i qoyul-ar. Sonra fərz 1 ⁦\Intro{\lif}⁩ men boşaldıl-ip ⁦$((!A(a) \land !A(b)) \lif \eq[a][b])$⁩ alın-ar; iki ardıcıl ⁦\Intro{\lforall}⁩ addım-ı önce ⁦$\lforall[y][((!A(a) \land !A(y)) \lif \eq[a][y])]$⁩, sonra tam hedef ⁦$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$⁩-i ver-er.
+Bu birim yalnız geriye qurma skelet-i-ni göstər-er. ⁦$\eq[a][b]$⁩ ara hedef-i-niñ iç türetim-i sonraki iki birim-də doldurul-ar.
+
+7. Varlıq çıxarma-sı ve təzə c tanıq-ı
+Əsas fərz varlıq formula-sı olduğu üçün, ⁦$\eq[a][b]$⁩ ara netice-si ⁦\Elim{\lexists}⁩ men alın-ar. Sol öncül ⁦$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$⁩-dir. Sağ alt-türetim-də təzə ⁦$c$⁩ tanıq-ı men ⁦$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$⁩ geçici fərz-i açıl-ar; onun içində fərz 1 olaraq ⁦$\Discharge{!A(a) \land !A(b)}{1}$⁩ saxlan-ar ve ⁦$\eq[a][b]$⁩ türetil-er.
+Fərz 2 varlıq çıxarma-sı-da boşaldıl-dıqdan sonra ⁦$\eq[a][b]$⁩ yenidən alın-ar. Daha sonra eyni skelet qorun-ar: fərz 1 ⁦\Intro{\lif}⁩ men boşaldıl-ar, ardından iki ⁦\Intro{\lforall}⁩ addım-ı əvvəl y-hedef-i-ni, sonra x-ve-y tümel hedef-i-ni ver-er.
+Bu ağac ⁦$c$⁩-ni varlıq çıxarma-sı-nıñ təzə tanıq-ı olaraq tut-ar. Taslaq boşaltma 1 ile boşaltma 2-ni qarışdır-mas ve ağac-dakı ⁦\noLine⁩ birləşme-si-ne yeni məntiq addım-ı anlam-ı yükle-mes.
+
+8. a=c alt-türetim-i, simmetrik qısaltma ve son əvəzleme
+Sağ üst alt-türetim həm ⁦$\eq[a][c]$⁩, həm ⁦$\eq[b][c]$⁩ göstərməli-dir. Qaynaq onların iki ayrı türetim gerek-dir-dig-i-ni açıq de-yər, amma yalnız ⁦$\eq[a][c]$⁩ ağac-ı-nı bas-ar.
+Basıl-an ağac-da ⁦$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$⁩ geçici tümel fərz-i ⁦\Elim{\lforall}⁩ men ⁦$!A(a) \lif \eq[a][c]$⁩ ver-er. ⁦$\Discharge{!A(a) \land !A(b)}{1}$⁩ fərz-i ⁦\Elim{\land}⁩ men ⁦$!A(a)$⁩ ver-er. Bu iki netice ⁦\Elim{\lif}⁩ men birləş-ip ⁦$\eq[a][c]$⁩-ye var-ar.
+⁦$\eq[b][c]$⁩ üçün simmetrik alt-türetim ayrıca gerek-dir, lakin qaynaq onu bas-mas; taslaq da yeni ağac icad et-mes. Qaynaq sonra ⁦$\eq[a][c]$⁩ ve ⁦$\eq[b][c]$⁩-den ⁦\Elim{\eq}⁩ men ⁦$\eq[a][b]$⁩ türetil-dig-i-ni söz men bildir-er, son ağac-ı da bas-mas. ⁦OLP0096-P01⁩ bu səbəb men ⁦proved_with_explicit_abbreviation⁩ qal-ar. ⁦OLP0096-M01⁩ yoxlama-sı ⁦verified_topologically⁩-dir: iki əvəz yön-ü, tümel/varlıq ve boşaltma skelet-i, simmetrik qısaltma ve son əvəzleme hamı-sı uyğun-dur.
+
+9. Məşq-lär: tümel əvəzleme ve varlıq men təklik
+Son məşq iki formula üçün türetim istə-yər ve heç bir çözüm ağac-ı ver-mes.
+Birinci hedef ⁦$\lforall[x][\lforall[y][((\eq[x][y] \land !A(x)) \lif !A(y))]]$⁩-dir: kimlik ve ⁦$A(x)$⁩ birlikdə ⁦$A(y)$⁩-ye götürül-məli-dir.
+İkinci hedef ⁦$\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land !A(z)) \lif \eq[y][z])]] \lif \lexists[x][(!A(x) \land \lforall[y][(!A(y) \lif \eq[y][x])])]$⁩-dir: varlıq ve ən-çox-bir şərt-i-nden, həm ⁦$A$⁩ olan, həm də bütün ⁦$A$⁩-lar üçün təklik tanıq-ı olan bir nesne-niñ varlıq-ı alın-malı-dir.
+Bu iki maddə, əvvəlki simmetri/keçiş məşq maddə-si men birlikdə ⁦OLP0096-P02⁩ altında ⁦exercise_unproved⁩ qal-ar. Taslaq onları ⁦proof_step⁩ yaki tamam isbat olaraq yüksəlt-mes.
+
+10. Sənəd qapanış-ı
+Kimlik bölim-i burada bit-er. Qaynaq dəqiq ⁦\end{document}⁩ men qapan-ar. Bu onuncu birim yeni formula, qa'de, isbat, məşq, içə-alım, qol, varlıq yaki qüsur əlavə et-mes; yalnız 1-124 nömrəli qaynaq sıra-sı-nı tamamla-yar.
+
+Tam formula qayta-yazım:
+⁦$\eq[t][t]$⁩
+⁦$\eq[t_1][t_2]$⁩
+⁦$!A(t_1)$⁩
+⁦$!A(t_2)$⁩
+⁦$\eq[t_1][t_2]$⁩
+⁦$!A(t_2)$⁩
+⁦$!A(t_1)$⁩
+⁦$t$⁩
+⁦$t_1$⁩
+⁦$t_2$⁩
+⁦$\eq[t][t]$⁩
+⁦$s$⁩
+⁦$t$⁩
+⁦$!A(s), \eq[s][t] \Proves !A(t)$⁩
+⁦$\eq[s][t]$⁩
+⁦$!A(s)$⁩
+⁦$\Elim{\eq}$⁩
+⁦$!A(t)$⁩
+⁦$=$⁩
+⁦$\lforall[x][\lforall[y][(\eq[x][y] \lif
+    \eq[y][x])]]$⁩
+⁦$\lforall[x][\lforall[y][\lforall[z]((\eq[x][y]
+    \land \eq[y][z]) \lif \eq[x][z])]]$⁩
+⁦\begin{align*}
+& \lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]
+\intertext{from the !!{sentence}}
+& \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
+\end{align*}⁩
+⁦$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
+\quad \Discharge{!A(a) \land !A(b)}{1}$⁩
+⁦$\eq[a][b]$⁩
+⁦$((!A(a) \land !A(b)) \lif \eq[a][b])$⁩
+⁦$\lforall[y][((!A(a) \land !A(y)) \lif \eq[a][y])]$⁩
+⁦$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$⁩
+⁦$\eq[a][b]$⁩
+⁦$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]$⁩
+⁦$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$⁩
+⁦$\Discharge{!A(a) \land !A(b)}{1}$⁩
+⁦$\eq[a][b]$⁩
+⁦$\eq[a][b]$⁩
+⁦$((!A(a) \land !A(b)) \lif \eq[a][b])$⁩
+⁦$\lforall[y][((!A(a) \land !A(y)) \lif \eq[a][y])]$⁩
+⁦$\lforall[x][\lforall[y][((!A(x) \land !A(y)) \lif \eq[x][y])]]$⁩
+⁦$\eq[a][c]$⁩
+⁦$\eq[b][c]$⁩
+⁦$\eq[a][c]$⁩
+⁦$\Discharge{\lforall[y][(!A(y) \lif \eq[y][c]])}{2}$⁩
+⁦$!A(a) \lif \eq[a][c]$⁩
+⁦$\Discharge{!A(a) \land !A(b)}{1}$⁩
+⁦$!A(a)$⁩
+⁦$\eq[a][c]$⁩
+⁦$\eq[a][c]$⁩
+⁦$\eq[b][c]$⁩
+⁦$\eq[a][b]$⁩
+⁦$\lforall[x][\lforall[y][((\eq[x][y] \land !A(x)) \lif !A(y))]]$⁩
+⁦$\lexists[x][!A(x)] \land \lforall[y][\lforall[z][((!A(y) \land
+    !A(z)) \lif \eq[y][z])]] \lif \lexists[x][(!A(x) \land
+  \lforall[y][(!A(y) \lif \eq[y][x])])]$⁩

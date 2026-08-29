@@ -1,0 +1,271 @@
+OLP-0695
+
+1. Fayl üst-bilgi-si İngiliz otorite kimlik-in saqla-ir.
+
+2. Alt-fayl bağlanış-lar-ı bu bölüm qurılım-in belgi-le-ir.
+
+3. Okur içerik bölüg-i mında başla-ir.
+
+4. İspat-term fayl kimlik-i.
+
+5. İspat-Term-lar-dan İspat-nı Qayta Qurıw.
+
+6. Ters yön-de, N ispat-term-i N2i ispat-ına yalnız term-de serbest geçen her x deyişken-i üçün x:A çift-in taşığan bağlam-ga göre çevril-ir. Misal term qapalı-dır, demek serbest deyişken bağlam-ı kerek emes. Onun dış biçim-i tipli λ-soyutlama olduğu üçün kodlağan ispat yalnız koşullu-kirgiziw ereje-si menen bite alır. Bu son addım ön-tarap-nın A∧B olduğunu ve öncül bağlam-ında x:A∧B bulunma-sı kerek eken-in anıqla-ir; amma ara netije C bu addım-da henüz anıq emes.
+
+6.F1 ⁦$N$⁩
+
+6.F2 ⁦$x : !A$⁩
+
+6.F3 ⁦$x$⁩
+
+6.F4 ⁦\[
+\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]
+\]⁩
+
+6.F5 ⁦$\lambd[\typeof{x}{!A \land !B}][N_1]$⁩
+
+6.F6 ⁦$N$⁩
+
+6.F7 ⁦\[
+  \Axiom$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$
+  \DisplayProof
+  \]⁩
+
+6.F8 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C$⁩
+
+6.F9 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$⁩
+
+6.F10 ⁦$!C$⁩
+
+6.F11 ⁦$!A \land !B$⁩
+
+6.F12 ⁦$x:!A \land !B$⁩
+
+7. Öncül term bir çift olduğu üçün onun kodlağan ispat-ı birleşme-kirgiziw menen bit-ir ve bilinme-gen C, ⁦C₁∧C₂⁩ biçim-in alır. Sol birleşen proyeksiya-2 olduğu üçün birleşme-joq-etüw-2 öncül-i ⁦D∧C₁⁩ biçim-inde; sağ birleşen proyeksiya-1 olduğu üçün birleşme-joq-etüw-1 öncül-i ⁦C₂∧E⁩ biçim-inde bolmalı. En üst term-lar x deyişken-i olduğundan bu sekvent-lar aksioma bolmalı-dır. Aksioma şart-ı D=A, ⁦C₁=B⁩, ⁦C₂=A⁩ ve E=B-ni zorunlu qılar. Böylece bütün ispat qayta qurul-ir ve qapalı term A∧B-den B∧A-ga koşullu tip-in taşır.
+
+7.F1 ⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+
+7.F2 ⁦$!C$⁩
+
+7.F3 ⁦$!C \ident (!C_1 \land !C_2)$⁩
+
+7.F4 ⁦\[
+  \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
+  \Axiom$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
+  \DisplayProof
+  \]⁩
+
+7.F5 ⁦$x : !A\land !B \fCenter \proj{2}{x} : !C_1$⁩
+
+7.F6 ⁦$x : !A\land !B \fCenter \proj{1}{x} : !C_2$⁩
+
+7.F7 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$⁩
+
+7.F8 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$⁩
+
+7.F9 ⁦$\pi_2(x)$⁩
+
+7.F10 ⁦$!D
+\land !C_1$⁩
+
+7.F11 ⁦$!C_2$⁩
+
+7.F12 ⁦$!C_2 \land !E$⁩
+
+7.F13 ⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !D\land !C_1$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
+  \Axiom$x : !A\land !B \fCenter x: !C_2\land !E$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
+  \DisplayProof
+  \]⁩
+
+7.F14 ⁦$x : !A\land !B \fCenter x: !D\land !C_1$⁩
+
+7.F15 ⁦$x : !A\land !B \fCenter \proj{2}{x} : !C_1$⁩
+
+7.F16 ⁦$x : !A\land !B \fCenter x: !C_2\land !E$⁩
+
+7.F17 ⁦$x : !A\land !B \fCenter \proj{1}{x} : !C_2$⁩
+
+7.F18 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$⁩
+
+7.F19 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$⁩
+
+7.F20 ⁦$!C_1$⁩
+
+7.F21 ⁦$!C_2$⁩
+
+7.F22 ⁦$!D$⁩
+
+7.F23 ⁦$!E$⁩
+
+7.F24 ⁦$!D \ident !A$⁩
+
+7.F25 ⁦$!C_1 \ident !B$⁩
+
+7.F26 ⁦$!C_2 \ident !A$⁩
+
+7.F27 ⁦$!E \ident !B$⁩
+
+7.F28 ⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+
+7.F29 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+7.F30 ⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+
+7.F31 ⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+
+7.F32 ⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+
+7.F33 ⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+
+7.F34 ⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩
+
+8. Okur içerik bölüg-i mında bit-ir.
+
+Tam formula qayta-yazım:
+⁦$N$⁩
+⁦$x : !A$⁩
+⁦$x$⁩
+⁦\[
+\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]
+\]⁩
+⁦$\lambd[\typeof{x}{!A \land !B}][N_1]$⁩
+⁦$N$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$⁩
+⁦$!C$⁩
+⁦$!A \land !B$⁩
+⁦$x:!A \land !B$⁩
+⁦$\pair{\proj{2}{x}}{\proj{1}{x}}$⁩
+⁦$!C$⁩
+⁦$!C \ident (!C_1 \land !C_2)$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
+  \Axiom$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter \proj{2}{x} : !C_1$⁩
+⁦$x : !A\land !B \fCenter \proj{1}{x} : !C_2$⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$⁩
+⁦$\pi_2(x)$⁩
+⁦$!D
+\land !C_1$⁩
+⁦$!C_2$⁩
+⁦$!C_2 \land !E$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !D\land !C_1$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
+  \Axiom$x : !A\land !B \fCenter x: !C_2\land !E$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter x: !D\land !C_1$⁩
+⁦$x : !A\land !B \fCenter \proj{2}{x} : !C_1$⁩
+⁦$x : !A\land !B \fCenter x: !C_2\land !E$⁩
+⁦$x : !A\land !B \fCenter \proj{1}{x} : !C_2$⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !C_1 \land !C_2$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$⁩
+⁦$!C_1$⁩
+⁦$!C_2$⁩
+⁦$!D$⁩
+⁦$!E$⁩
+⁦$!D \ident !A$⁩
+⁦$!C_1 \ident !B$⁩
+⁦$!C_2 \ident !A$⁩
+⁦$!E \ident !B$⁩
+⁦\[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{2}{x} : !B$⁩
+⁦$x : !A\land !B \fCenter x: !A\land !B$⁩
+⁦$x : !A\land !B \fCenter \proj{1}{x} : !A$⁩
+⁦$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$⁩
+⁦$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$⁩

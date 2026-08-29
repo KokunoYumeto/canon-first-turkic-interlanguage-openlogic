@@ -1,0 +1,99 @@
+⁦OLP-0005⁩ — Toplam-lar: temel anlayış-lar
+
+⁦OLP0005-U01⁩ — Toplam ve element
+Toplam — bir obyekt dep qaralğan obyekt-lar jıyımı. Toplam-nı qurağan obyekt-lar — onıñ element-lar-i ya üye-lar-i.
+⁦x⁩ — ⁦A⁩ toplam-nıñ elementi: ⁦x ∈ A⁩. Elementi emes: ⁦x ∉ A⁩.
+Elementi yoq toplam — boş toplam; işareti ⁦∅⁩.
+
+⁦OLP0005-U02⁩ — Element-teñlik prinsipi
+Toplam qanday tarif etil-geni, element-lar qanday sıra-da yazıl-ğanı ya bir element neçe kez sanal-ğanı — muhim emes. Yalñız qaysı element-lar bar — muhim.
+⁦A⁩ ve ⁦B⁩ toplam-lar teñligi ancaq ve ancaq ⁦A⁩-nıñ her elementi ⁦B⁩-de, ⁦B⁩-niñ her elementi ⁦A⁩-da. Açıq formula: ⁦A = B ⇔ ∀x (x ∈ A ⇔ x ∈ B)⁩.
+
+⁦OLP0005-U03⁩ — Sıralaw yazımı
+Element-teñlik prinsipi sıralaw yazımı-na izin berir. Obyekt-lar ⁦a₁, …, aₙ⁩ ber-il-se, ⁦{a₁, …, aₙ}⁩ — element-lar-i tam bu obyekt-lar olan bir-tek toplam.
+“Bir-tek” muhim: ayni element-lar-ga iye eki ayrı toplam yoq. Element sıra-sı ve tekrar yazılışı toplam-nı deñiştirmez: ⁦{a, a, b} = {a, b} = {b,a}⁩.
+
+⁦OLP0005-U04⁩ — Sıralaw misal-lar-i
+Misal. Her qandaq obyekt-lar bir toplam-ga jıyılabilir. ⁦Richard⁩-nıñ qarındaş-lar toplamı bir kişi-den ibaret: ⁦S = {Ruth}⁩.
+4-dan kiçik oñ bütün san-lar toplamı ⁦{1, 2, 3}⁩; ol ⁦{3, 2, 1}⁩ ya ⁦{1, 2, 1, 2, 3}⁩ dep de yazılabilir.
+Üç yazım-dağı element-lar ayni; element-teñlik prinsipi boyınça ⁦{1, 2, 3} = {3, 2, 1} = {1, 2, 1, 2, 3}⁩.
+
+⁦OLP0005-U05⁩ — Özellik-men toplam qurma
+Toplam köp kez element-lar-ga ortaq özellik arqalı tarif etil-ir. ⁦{x | φ(x)}⁩ — ⁦φ(x)⁩ özelliğini qanaatlandır-ğan ⁦x⁩-lar toplamı.
+Üyelik şart-i: ⁦x ∈ {y | φ(y)} ⇔ φ(x)⁩. Burada ⁦x⁩ — baylan-ğan deñişken; formula içi-degi ⁦x⁩ atı dışarı-da bir seçil-gen obyekt-ni bildirmez.
+Aldıñğı misal: ⁦S = {x | x — Richard-nıñ qarındaşı}⁩.
+
+⁦OLP0005-U06⁩ — Kemel san misal-i
+San, öz-ine teñ emes ve onı qaldıqsız böletin bölgiç-lar summası-na teñ ise — kemel san. 6-nıñ öz-ine teñ emes oñ bölgiç-lar-i 1, 2 ve 3; ⁦6 = 1 + 2 + 3⁩. 6 — 10-dan kiçik bir-tek oñ kemel bütün san.
+Manba-dağı gösterim: ⁦{6} = {x | x kemel ∧ 0 ≤ x ≤ 10}⁩. Sağ taraf — bu şart-nı qanaatlandır-ğan obyekt-lar toplamı.
+Diqqat: söz sınır-i ⁦x < 10⁩, gösterim sınır-i ⁦0 ≤ x ≤ 10⁩; bu işçi metin eki sınır-nı aynilaştırmaz.
+Manba ⁦{x | φ(x)}⁩ üçün “her zaman yalñız bir toplam” deydi. Qatı mantıq oqılışı: element-teñlik prinsipi yalñız bir-teklik-ni, ⁦∃≤1 S ∀x (x ∈ S ⇔ φ(x))⁩, berir; varlıq iddiası ⁦∃S ∀x (x ∈ S ⇔ φ(x))⁩ üçün ayrım toplam-varlıq prinsipi gerek. Demek, bu prinsip tek başına varlıq-nı isbatlamaz.
+
+⁦OLP0005-U07⁩ — Eki yönlü teñlik isbat-i
+⁦A = B⁩ göstermek üçün eki üyelik yön-i ayrıca: ⁦x ∈ A ⇒ x ∈ B⁩; ⁦y ∈ B ⇒ y ∈ A⁩.
+Eki yön birge, element-teñlik prinsipi boyınça: ⁦[(∀x (x ∈ A ⇒ x ∈ B)) ∧ (∀y (y ∈ B ⇒ y ∈ A))] ⇒ A = B⁩.
+
+⁦OLP0005-U08⁩ — Mesele: boş toplam-nıñ bir-tekligi
+En köp bir boş toplam bar ekenin isbatla: eger ⁦A⁩ ve ⁦B⁩ toplam-lar-nıñ hiçbir elementi yoq ise, ⁦A = B⁩ göster. Qural: ⁦(EMPTY_SET(A) ∧ EMPTY_SET(B)) ⇒ A = B⁩.
+Bu mesele yalñız bir-teklik iddiası; boş toplam bar dep ayrıca iddia etmez.
+
+Tam formula qayta-yazım:
+⁦$x$⁩
+⁦$A$⁩
+⁦$x \in A$⁩
+⁦$x \notin A$⁩
+⁦$\emptyset$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A = B$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$a_{1}$⁩
+⁦$a_{n}$⁩
+⁦$\{a_{1}, \dots, a_{n}\}$⁩
+⁦$a_1, \ldots, a_n$⁩
+⁦\[
+    \{a, a, b\} = \{a, b\} = \{b,a\}.
+  \]⁩
+⁦$S=\{\textrm{Ruth}\}$⁩
+⁦$4$⁩
+⁦$\{1, 2, 3\}$⁩
+⁦$\{3, 2, 1\}$⁩
+⁦$\{1, 2, 1, 2, 3\}$⁩
+⁦$\{1, 2, 3\}$⁩
+⁦$\{3, 2, 1\}$⁩
+⁦$\{1,
+2, 1, 2, 3\}$⁩
+⁦$\Setabs{x}{\phi(x)}$⁩
+⁦$\phi(x)$⁩
+⁦$x$⁩
+⁦$S$⁩
+⁦\[
+S = \Setabs{x}{x \text{ is a sibling of Richard}}.
+\]⁩
+⁦$6$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$3$⁩
+⁦$6 = 1 + 2 + 3$⁩
+⁦$6$⁩
+⁦$10$⁩
+⁦\[
+	\{6\} = \Setabs{x}{x\text{ is perfect and }0 \leq x \leq 10}
+\]⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$0 \leq x \leq 10$⁩
+⁦$x$⁩
+⁦$\phi(x)$⁩
+⁦$\Setabs{x}{\phi(x)}$⁩
+⁦$x$⁩
+⁦$\phi(x)$⁩
+⁦$A = B$⁩
+⁦$x \in A$⁩
+⁦$x \in B$⁩
+⁦$y \in B$⁩
+⁦$y \in A$⁩
+⁦$A$⁩
+⁦$B$⁩
+⁦$A = B$⁩

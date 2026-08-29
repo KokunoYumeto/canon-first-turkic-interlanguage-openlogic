@@ -1,0 +1,59 @@
+⁧ئولپ-0259
+
+1. تۇرىنگ ماشينا-لارى ئۈچۈن ئاچىق توقتا-ۋ دۇرۇم-لارى بۆلۈم-ى-نى ئاچ.
+
+2. ق دۇرۇم توپلام-ى ئىچىندە بەلگىلەن-گەن ھ دۇرۇم-ى-ن ئالتەرناتىۋ توقتا-ۋ كونۋەنسىيا-سى كىبى تانىت؛ ئەھتىياج-دا ئونى قەبۇل ۋە رەد توقتا-ۋ دۇرۇم-لارى-نا ئايىر.
+
+3. چىفت-لىك ماشينا-سى-ن ق_0 بوش سىمۋول ئۈستىندە بەلگىلەن-گەن ھ توقتا-ۋ دۇرۇم-ى-نا كىر-ەجەك بىچىم-دە دەيىشتىر ۋە چىفت گىرىش-لەر-نى ئاچىق قەبۇل ئەت.
+
+4. تەك گىرىش-دەكى بوش-سىمۋول ھالقا-ىلمەك-ى-نى ق_1-دەن ر رەد دۇرۇم-ى-نا ئۆتۈش مەنەن ئالماشتىر؛ چىفت گىرىش-لەر ھ-گە كىرمە-گە دەۋام ئەت-سىن.
+
+5. ئايرى قەبۇل ۋە رەد دۇرۇم-لارى نەتىجە-نى ئايدىنلاشدىرا بىلىر، ئامما ھەساب گۈج-ى قوسماز؛ توقتا-ۋ پروبلەم-ى ئىسبات-ى ئۈچۈن ئىنتۇىتىۋ بول-غان ئانىقلانما-غان-ۆتۈش توقتا-ۋ كونۋەنسىيا-سى-ن ساقلا.
+
+6. توقتا-ۋ دۇرۇم-لارى دوكۇمەنت-ى-نى سونلاندىر.
+
+تام فورمۇلا قايتا-يازىم:
+⁦$h$⁩
+⁦$h \in Q$⁩
+⁦$h$⁩
+⁦$q_0$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial, state]         (A)                     {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [below of=A] {$h$};
+
+  \path (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (B)
+  	    edge node {\TMtrans{\TMblank}{\TMblank}{N}} (C)
+        (B) edge [loop above] node {\TMtrans{\TMblank}{\TMblank}{R}} (B)
+            edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$h$⁩
+⁦$r$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]         (A)                     {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [below of=A] {$h$};
+  \node[state]         (D) [below of=B] {$r$};
+
+  \path (A) edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (B)
+  	    edge node {\TMtrans{\TMblank}{\TMblank}{N}} (C)
+        (B) edge node {\TMtrans{\TMblank}{\TMblank}{N}} (D)
+            edge [bend left] node {\TMtrans{\TMstroke}{\TMstroke}{R}} (A);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$h$⁩
+⁦$r$⁩
+⁩

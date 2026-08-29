@@ -1,0 +1,2183 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0025",
+  "artifact_status": "typed semantic micro-units with exact frozen-source replay and explicitly non-authoritative legacy normalization; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/sets-functions-relations/functions/composition.tex",
+    "source_sha256": "091c7ab9e4d0517b2a62f4ecf10e4eb75f0f83e31e1bbd9c365c4b751b981fee",
+    "source_bytes": 2572,
+    "manifest_source_lines": 68,
+    "numbered_source_span": "1-67; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/sets-functions-relations/functions/composition.tex",
+    "turkish_sha256": "98d2ea5f1a5aba70b678f92bae03b5c733b4925296ca93bdfbd21848ab38800f",
+    "turkish_bytes": 2767,
+    "semantic_authority": "Only exact frozen English SRC.TEXT, SRC.STRUCT, SRC.MATH, SRC.IMPORT, SRC.BRANCH, and SRC.ASSET tokens are source authority; every NORM token is a preserved non-authoritative interpretation; Turkish is contrast only."
+  },
+  "register_version": "semantic-extraction-v2-exact-source; canonical register not applied",
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment",
+      "ordered_source_import",
+      "ordered_source_branch_guard",
+      "ordered_source_asset"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "legacy_token_count": 19,
+    "legacy_token_payload_sha256": "cc877778f2ec6699681a62c045293386eadb30bc2c6d8e4638bcaddc331b51c0",
+    "embedded_blueprint_sha256": "f8a65281f2728ce3ce3ce1e04d7f0eab849d351271dd297412050982bb379ae0",
+    "formulas_dispositions_scopes": "All legacy formula, logical-force, scope, and disposition fields are retained byte-for-byte inside their NORM token payload apart from additive normalization provenance."
+  },
+  "units": [
+    {
+      "unit_id": "OLP0025-U01",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:1-37",
+      "discourse_role": "section heading, conditional motivation and figure",
+      "concepts": [
+        "MATH.FUNCTION_COMPOSITION",
+        "MATH.DOMAIN",
+        "MATH.RANGE",
+        "MATH.RELATIVE_PRODUCT",
+        "PEDAGOGY.FUNCTION_DIAGRAM"
+      ],
+      "semantic_core": "The section Composition of Functions defines sequential application: first f, then g. Composition is possible when ran(f) lies within dom(g). Conditional prose optionally connects this to inverse functions and to relative product. A named diagram traces x in A through y=f(x) in B to z=g(y) in C.",
+      "normalization_provenance": {
+        "legacy_source_span": "10-37",
+        "exact_source_partition": "1-37",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U01-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-37",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "% Part: sets-functions-relations\r\n% Chapter: functions\r\n% Section: composition\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{sfr}{fun}{cmp}\r\n\\olsection{Composition of Functions}\r\n\r\n\\begin{explain}\r\n\\oliflabeldef{sfr:fun:inv:sec}{We saw in \\olref[inv]{sec} that the\r\ninverse~$f^{-1}$ of !!a{bijection}~$f$ is itself a function. Another\r\noperation on functions is composition: w}{W}e can define a new\r\nfunction by composing two functions, $f$ and~$g$, i.e., by first\r\napplying $f$ and then~$g$. Of course, this is only possible if the\r\nranges and domains match, i.e., the range of~$f$ must be a subset of\r\nthe domain of~$g$. \\oliflabeldef{sfr:rel:ops:sec}{This operation on\r\nfunctions is the analogue of the operation of relative product on\r\nrelations from \\olref[rel][ops]{sec}.}{}\r\n\r\nA diagram might help to explain the idea of composition. In\r\n\\olref{fig:composition}, we depict two functions $f \\colon A \\to B$\r\nand $g \\colon B \\to C$ and their composition~$(\\comp{f}{g})$. The\r\nfunction $(\\comp{f}{g}) \\colon A \\to C$ pairs each !!{element} of~$A$\r\nwith !!a{element} of~$C$. We specify which !!{element} of~$C$\r\n!!a{element} of $A$ is paired with as follows: given an input $x \\in\r\nA$, first apply the function $f$ to~$x$, which will output some $f(x)\r\n= y \\in B$, then apply the function $g$ to~$y$, which will output some\r\n$g(f(x)) = g(y) = z \\in C$.\r\n\\begin{figure}\r\n  \\olasset[2\\olphotowidth]{assets/diagrams/composition.tikz}\r\n  \\caption{The composition $g \\circ f$ of two functions $f$ and~$g$.}\r\n  \\ollabel{fig:composition}\r\n\\end{figure}\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olfileid{sfr}{fun}{cmp}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olsection{Composition of Functions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "oliflabeldef",
+                  "olref"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\oliflabeldef{sfr:fun:inv:sec}{We saw in \\olref[inv]{sec} that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "oliflabeldef"
+                ],
+                "source_authority": true
+              },
+              "literal": "the domain of~$g$. \\oliflabeldef{sfr:rel:ops:sec}{This operation on"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "olref"
+                ],
+                "source_authority": true
+              },
+              "literal": "relations from \\olref[rel][ops]{sec}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "olref",
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\olref{fig:composition}, we depict two functions $f \\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "colon",
+                  "to",
+                  "comp"
+                ],
+                "source_authority": true
+              },
+              "literal": "and $g \\colon B \\to C$ and their composition~$(\\comp{f}{g})$. The"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "comp",
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "function $(\\comp{f}{g}) \\colon A \\to C$ pairs each !!{element} of~$A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "in"
+                ],
+                "source_authority": true
+              },
+              "literal": "!!a{element} of $A$ is paired with as follows: given an input $x \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "in"
+                ],
+                "source_authority": true
+              },
+              "literal": "= y \\in B$, then apply the function $g$ to~$y$, which will output some"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "in"
+                ],
+                "source_authority": true
+              },
+              "literal": "$g(f(x)) = g(y) = z \\in C$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{figure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "olasset",
+                  "olphotowidth"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\olasset[2\\olphotowidth]{assets/diagrams/composition.tikz}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "caption",
+                  "circ"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\caption{The composition $g \\circ f$ of two functions $f$ and~$g$.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "ollabel"
+                ],
+                "source_authority": true
+              },
+              "literal": "  \\ollabel{fig:composition}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{figure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": "14",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f^{-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "14",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": "16",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "16",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "17",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": "17",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "18",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "19",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": "24",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f \\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": "25",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g \\colon B \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "25",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "26",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g}) \\colon A \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "26",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": "27",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": "27",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": "28",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "28-29",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$x \\in\r\nA$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": "29",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "29",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": "29-30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f(x)\r\n= y \\in B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "30",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "31",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g(f(x)) = g(y) = z \\in C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": "34",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g \\circ f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": "34",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "34",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0025.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "13-15",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "oliflabeldef",
+                "condition_operand": "sfr:fun:inv:sec",
+                "branch_argument_count": 2,
+                "balanced_argument_replay": true
+              },
+              "literal": "\\oliflabeldef{sfr:fun:inv:sec}{We saw in \\olref[inv]{sec} that the\r\ninverse~$f^{-1}$ of !!a{bijection}~$f$ is itself a function. Another\r\noperation on functions is composition: w}{W}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0025.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "19-21",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "oliflabeldef",
+                "condition_operand": "sfr:rel:ops:sec",
+                "branch_argument_count": 2,
+                "balanced_argument_replay": true
+              },
+              "literal": "\\oliflabeldef{sfr:rel:ops:sec}{This operation on\r\nfunctions is the analogue of the operation of relative product on\r\nrelations from \\olref[rel][ops]{sec}.}{}"
+            },
+            {
+              "token_id": "SRC.ASSET.OLP0025.001",
+              "role": "ordered_source_asset",
+              "features": {
+                "source_lines": "33",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "asset_kind": "external_olasset",
+                "external_dependency": true,
+                "operand": "assets/diagrams/composition.tikz",
+                "literal_sha256": "f528ea60cdd34f9470247f357e7c22c23d178309822fdc8c46557e0961768e9a",
+                "resolved_source_path": "assets/diagrams/composition.tikz",
+                "asset_bytes": 14084,
+                "asset_sha256": "ad4d91333bb7d95c341e168381965ada603782bfbcaa2452096d8f1ddd78be04"
+              },
+              "literal": "\\olasset[2\\olphotowidth]{assets/diagrams/composition.tikz}"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "NORM.HEADING.OLP0025.01",
+              "role": "section_title",
+              "features": {
+                "source_line": 10,
+                "file_id": "sfr/fun/cmp",
+                "legacy_token_id": "SRC.HEADING.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "0a2bc23b7c674cd0cf0d04c6c41e89bdba3985c74610ed068e55db8e414a6fbc",
+                  "source_span": "10",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.004"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "Composition of Functions"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U01-S02",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "NORM.CONDITIONAL.OLP0025.01",
+              "role": "conditional_reader_branch",
+              "features": {
+                "source_lines": "13-15",
+                "condition_label": "sfr:fun:inv:sec",
+                "branch": "label-defined",
+                "legacy_token_id": "SRC.CONDITIONAL.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "da15b00409809de1555262dbe8415fdb416842f5ecc79f26abf74ca0bcddd90e",
+                  "source_span": "13-15",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.001",
+                    "SRC.MATH.OLP0025.002"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.006"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.001"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "Recall that the inverse of a bijection is a function; another operation is composition."
+            },
+            {
+              "token_id": "NORM.CONDITIONAL.OLP0025.02",
+              "role": "conditional_reader_branch",
+              "features": {
+                "source_lines": "13-15",
+                "condition_label": "sfr:fun:inv:sec",
+                "branch": "label-not-defined",
+                "legacy_token_id": "SRC.CONDITIONAL.OLP0025.02",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "26d8ca79f79d6c7a0a20fc79194ad65f970a298c7ba1cd5fe51433ce25c071cb",
+                  "source_span": "13-15",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.001",
+                    "SRC.MATH.OLP0025.002"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.006"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.001"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "We can define a new function by composing two functions."
+            },
+            {
+              "token_id": "NORM.REF.OLP0025.01",
+              "role": "conditional_cross_reference",
+              "features": {
+                "source_line": 13,
+                "target": "inv/sec",
+                "branch": "label-defined",
+                "legacy_token_id": "SRC.REF.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "55a58e10534ac5cb2529d1fea2f743500eaf2002b0f082be9486fcdb4e908333",
+                  "source_span": "13",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.006"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.001"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "\\olref[inv]{sec}"
+            },
+            {
+              "token_id": "NORM.CONDITIONAL.OLP0025.03",
+              "role": "conditional_reader_branch",
+              "features": {
+                "source_lines": "19-21",
+                "condition_label": "sfr:rel:ops:sec",
+                "branch": "label-defined",
+                "legacy_token_id": "SRC.CONDITIONAL.OLP0025.03",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "bd8a9d9f72dd9f741743e9a1aebe0b2300578b84f49419d1de2ec3d32baba3bb",
+                  "source_span": "19-21",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.008"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.007",
+                    "SRC.STRUCT.OLP0025.008"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.002"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "Function composition is analogous to relative product of relations."
+            },
+            {
+              "token_id": "NORM.CONDITIONAL.OLP0025.04",
+              "role": "conditional_reader_branch",
+              "features": {
+                "source_lines": "19-21",
+                "condition_label": "sfr:rel:ops:sec",
+                "branch": "label-not-defined",
+                "legacy_token_id": "SRC.CONDITIONAL.OLP0025.04",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "38165d2af53eff915cdea3924dca5433d9409ed36c9e70a6ef71c9f2f57badee",
+                  "source_span": "19-21",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.008"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.007",
+                    "SRC.STRUCT.OLP0025.008"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.002"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "empty branch"
+            },
+            {
+              "token_id": "NORM.REF.OLP0025.02",
+              "role": "conditional_cross_reference",
+              "features": {
+                "source_line": 21,
+                "target": "rel/ops/sec",
+                "branch": "label-defined",
+                "legacy_token_id": "SRC.REF.OLP0025.02",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "d3a116c1169e0e3e5e6ba9a634db210238de5bc4dcb8e7820cea2eb26d3fdbcd",
+                  "source_span": "21",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.008"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.002"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "\\olref[rel][ops]{sec}"
+            },
+            {
+              "token_id": "NORM.REF.OLP0025.03",
+              "role": "cross_reference",
+              "features": {
+                "source_line": 24,
+                "target": "fig:composition",
+                "legacy_token_id": "SRC.REF.OLP0025.03",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "fd4d7b29b9cf17a31fe52d4f9c94014676f55001a5421bf8cf79bd8d79f6abbb",
+                  "source_span": "24",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.009"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.009"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "\\olref{fig:composition}"
+            },
+            {
+              "token_id": "NORM.ASSET.OLP0025.01",
+              "role": "figure_asset",
+              "features": {
+                "source_line": 33,
+                "path": "assets/diagrams/composition.tikz",
+                "width_option": "2\\olphotowidth",
+                "caption_line": 34,
+                "layout_semantic": true,
+                "legacy_token_id": "SRC.ASSET.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "e67650ee9ac27e65cc32a3cfcd43cbfb518ab89569e450051a22b0c7c9dccc8d",
+                  "source_span": "33",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.016"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [
+                    "SRC.ASSET.OLP0025.001"
+                  ],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "assets/diagrams/composition.tikz"
+            },
+            {
+              "token_id": "NORM.LABEL.OLP0025.01",
+              "role": "stable_label",
+              "features": {
+                "source_line": 35,
+                "attached_environment": "figure",
+                "legacy_token_id": "SRC.LABEL.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "legacy_typed_source_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "34fdfb2b292442309cfef3cefbd1a719966898f909707a67f263188f7f84d760",
+                  "source_span": "35",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.018"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": true
+                }
+              },
+              "literal": "fig:composition"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U01-S03",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.01",
+              "role": "composability_condition",
+              "features": {
+                "source_lines": "16-21",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.01",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "177dd8a9f81a7fd381f60fdf4cfe93f351fc14a31cb82106e7c8d9a29dc23ece",
+                  "source_span": "16-21",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.003",
+                    "SRC.MATH.OLP0025.004",
+                    "SRC.MATH.OLP0025.005",
+                    "SRC.MATH.OLP0025.006",
+                    "SRC.MATH.OLP0025.007",
+                    "SRC.MATH.OLP0025.008"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.007",
+                    "SRC.STRUCT.OLP0025.008"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [
+                    "SRC.BRANCH.OLP0025.002"
+                  ],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\ran f\\subseteq\\dom g"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0025.02",
+              "role": "diagram_types",
+              "features": {
+                "source_lines": "23-31",
+                "composition_order": "f then g",
+                "rendered_notation": "g circle f",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.02",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "77b4b92300a0db4cb9af23046843f8bf0cfbade9289a033d075943ebdc9635ae",
+                  "source_span": "23-31",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.009",
+                    "SRC.MATH.OLP0025.010",
+                    "SRC.MATH.OLP0025.011",
+                    "SRC.MATH.OLP0025.012",
+                    "SRC.MATH.OLP0025.013",
+                    "SRC.MATH.OLP0025.014",
+                    "SRC.MATH.OLP0025.015",
+                    "SRC.MATH.OLP0025.016",
+                    "SRC.MATH.OLP0025.017",
+                    "SRC.MATH.OLP0025.018",
+                    "SRC.MATH.OLP0025.019",
+                    "SRC.MATH.OLP0025.020",
+                    "SRC.MATH.OLP0025.021",
+                    "SRC.MATH.OLP0025.022",
+                    "SRC.MATH.OLP0025.023"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.009",
+                    "SRC.STRUCT.OLP0025.010",
+                    "SRC.STRUCT.OLP0025.011",
+                    "SRC.STRUCT.OLP0025.012",
+                    "SRC.STRUCT.OLP0025.013",
+                    "SRC.STRUCT.OLP0025.014"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "f\\colon A\\to B;\\quad g\\colon B\\to C;\\quad\\comp{f}{g}\\colon A\\to C"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0025.03",
+              "role": "diagram_value_flow",
+              "features": {
+                "source_lines": "28-31",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.03",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "a762345dab80b03c7c9ac8ee530b278c3da028cdee805c574d55da9a8fd5c0bb",
+                  "source_span": "28-31",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.01",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.016",
+                    "SRC.MATH.OLP0025.017",
+                    "SRC.MATH.OLP0025.018",
+                    "SRC.MATH.OLP0025.019",
+                    "SRC.MATH.OLP0025.020",
+                    "SRC.MATH.OLP0025.021",
+                    "SRC.MATH.OLP0025.022",
+                    "SRC.MATH.OLP0025.023"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.012",
+                    "SRC.STRUCT.OLP0025.013",
+                    "SRC.STRUCT.OLP0025.014"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "x\\in A\\xmapsto{f}f(x)=y\\in B\\xmapsto{g}g(f(x))=g(y)=z\\in C"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": [
+        {
+          "id": "OLP0025-UNC-01",
+          "kind": "conditional_source_rendering",
+          "status": "all_four_authorial_branches_preserved",
+          "detail": "Two oliflabeldef macros control the inverse preface and relative-product analogy independently; the empty second branch must remain empty.",
+          "status_class": "preserved_non_blocking_legacy_analysis_note"
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0025-U02",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:38-43",
+      "discourse_role": "definition",
+      "concepts": [
+        "MATH.FUNCTION_COMPOSITION",
+        "MATH.FUNCTION_APPLICATION",
+        "MATH.DOMAIN",
+        "MATH.CODOMAIN"
+      ],
+      "semantic_core": "For f:A→B and g:B→C, their composition g∘f:A→C sends x to g(f(x)). The source macro writes this composition as comp{f}{g} while the caption renders g∘f.",
+      "normalization_provenance": {
+        "legacy_source_span": "39-43",
+        "exact_source_partition": "38-43",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U02-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "38-43",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{defn}[Composition]\r\nLet $f\\colon A \\to B$ and $g\\colon B \\to C$ be functions. The\r\n\\emph{composition} of $f$ with~$g$ is $\\comp{f}{g} \\colon A \\to C$,\r\nwhere $(\\comp{f}{g})(x) = g(f(x))$.\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{defn}[Composition]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "Let $f\\colon A \\to B$ and $g\\colon B \\to C$ be functions. The"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "emph",
+                  "comp",
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\emph{composition} of $f$ with~$g$ is $\\comp{f}{g} \\colon A \\to C$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "comp"
+                ],
+                "source_authority": true
+              },
+              "literal": "where $(\\comp{f}{g})(x) = g(f(x))$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": "40",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f\\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "40",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g\\colon B \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "41",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": "41",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": "41",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\comp{f}{g} \\colon A \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": "42",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g})(x) = g(f(x))$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.04",
+              "role": "source_definition",
+              "features": {
+                "source_lines": "39-42",
+                "composition_order": "f then g",
+                "source_macro": "comp{f}{g}",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.04",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "2d9b7881a882a2a5225a0eeb5784addca4731d30052dbf160c117ded44d2077d",
+                  "source_span": "39-42",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.027",
+                    "SRC.MATH.OLP0025.028",
+                    "SRC.MATH.OLP0025.029",
+                    "SRC.MATH.OLP0025.030",
+                    "SRC.MATH.OLP0025.031",
+                    "SRC.MATH.OLP0025.032"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.021",
+                    "SRC.STRUCT.OLP0025.022",
+                    "SRC.STRUCT.OLP0025.023",
+                    "SRC.STRUCT.OLP0025.024"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "\\comp{f}{g}\\colon A\\to C;\\quad(\\comp{f}{g})(x)=g(f(x))"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0025-U03",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:44-50",
+      "discourse_role": "worked example",
+      "concepts": [
+        "MATH.FUNCTION_COMPOSITION",
+        "MATH.SUCCESSOR_FUNCTION",
+        "MATH.DOUBLING_FUNCTION"
+      ],
+      "semantic_core": "If f adds one and g doubles, then g∘f first takes the successor and then doubles, yielding 2(x+1).",
+      "normalization_provenance": {
+        "legacy_source_span": "45-50",
+        "exact_source_partition": "44-50",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U03-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "44-50",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{ex}\r\nConsider the functions $f(x) = x + 1$, and $g(x) = 2x$. Since\r\n$(\\comp{f}{g})(x) = g(f(x))$, for each input~$x$ you must first take\r\nits successor, then multiply the result by two. So their composition\r\nis given by $(\\comp{f}{g})(x) = 2(x+1)$.\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "comp"
+                ],
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g})(x) = g(f(x))$, for each input~$x$ you must first take"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "comp"
+                ],
+                "source_authority": true
+              },
+              "literal": "is given by $(\\comp{f}{g})(x) = 2(x+1)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": "46",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f(x) = x + 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "46",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g(x) = 2x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": "47",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g})(x) = g(f(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": "47",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": "49",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$(\\comp{f}{g})(x) = 2(x+1)$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.05",
+              "role": "source_example_inputs",
+              "features": {
+                "source_lines": "45-47",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.05",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "287df74deb95f5502db98e8279871785a362e00636b2b46d4e101936f03a6c9f",
+                  "source_span": "45-47",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.033",
+                    "SRC.MATH.OLP0025.034",
+                    "SRC.MATH.OLP0025.035",
+                    "SRC.MATH.OLP0025.036"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.026",
+                    "SRC.STRUCT.OLP0025.027"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "f(x)=x+1;\\quad g(x)=2x"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0025.06",
+              "role": "source_example_result",
+              "features": {
+                "source_lines": "47-49",
+                "composition_order": "f then g",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.06",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "04da03ceedae45006bc8fd241524e586843da658dbbc9edb4ea1f726ff578a76",
+                  "source_span": "47-49",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.035",
+                    "SRC.MATH.OLP0025.036",
+                    "SRC.MATH.OLP0025.037"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.027",
+                    "SRC.STRUCT.OLP0025.028"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "(\\comp{f}{g})(x)=g(f(x))=2(x+1)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0025-U04",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:51-55",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.FUNCTION_COMPOSITION",
+        "MATH.INJECTIVE_FUNCTION",
+        "PROOF.COMPOSITION"
+      ],
+      "semantic_core": "Task: prove that the composition of two injective functions is injective.",
+      "normalization_provenance": {
+        "legacy_source_span": "52-55",
+        "exact_source_partition": "51-55",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U04-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-55",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that if $f \\colon A \\to B$ and $g \\colon B \\to C$ are both\r\n!!{injective}, then $\\comp{f}{g}\\colon A \\to C$ is !!{injective}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "Show that if $f \\colon A \\to B$ and $g \\colon B \\to C$ are both"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "comp",
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "!!{injective}, then $\\comp{f}{g}\\colon A \\to C$ is !!{injective}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": "53",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f \\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "53",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g \\colon B \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": "54",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\comp{f}{g}\\colon A \\to C$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.07",
+              "role": "problem_claim",
+              "features": {
+                "source_lines": "52-54",
+                "answer_not_in_source": true,
+                "legacy_token_id": "SRC.FORMULA.OLP0025.07",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "de647e4d878f52b8495413e3339d71e9b2aeccb2e67d8d19a8cd4b515869f101",
+                  "source_span": "52-54",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.038",
+                    "SRC.MATH.OLP0025.039",
+                    "SRC.MATH.OLP0025.040"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.030",
+                    "SRC.STRUCT.OLP0025.031",
+                    "SRC.STRUCT.OLP0025.032"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "INJECTIVE(f\\colon A\\to B)\\land INJECTIVE(g\\colon B\\to C)\\Longrightarrow INJECTIVE(\\comp{f}{g})"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0025-U05",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:56-60",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.FUNCTION_COMPOSITION",
+        "MATH.SURJECTIVE_FUNCTION",
+        "PROOF.COMPOSITION"
+      ],
+      "semantic_core": "Task: prove that the composition of two surjective functions is surjective.",
+      "normalization_provenance": {
+        "legacy_source_span": "57-60",
+        "exact_source_partition": "56-60",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U05-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "56-60",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nShow that if $f \\colon A \\to B$ and $g \\colon B \\to C$ are both\r\n!!{surjective}, then $\\comp{f}{g}\\colon A \\to C$ is !!{surjective}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "Show that if $f \\colon A \\to B$ and $g \\colon B \\to C$ are both"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "comp",
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "!!{surjective}, then $\\comp{f}{g}\\colon A \\to C$ is !!{surjective}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "58",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f \\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": "58",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g \\colon B \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": "59",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\comp{f}{g}\\colon A \\to C$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.08",
+              "role": "problem_claim",
+              "features": {
+                "source_lines": "57-59",
+                "answer_not_in_source": true,
+                "legacy_token_id": "SRC.FORMULA.OLP0025.08",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "0f9ecab4b2c6f8d931a31034674fe562788e534d3a8ea89789044c7842e38d12",
+                  "source_span": "57-59",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.041",
+                    "SRC.MATH.OLP0025.042",
+                    "SRC.MATH.OLP0025.043"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.034",
+                    "SRC.STRUCT.OLP0025.035",
+                    "SRC.STRUCT.OLP0025.036"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "SURJECTIVE(f\\colon A\\to B)\\land SURJECTIVE(g\\colon B\\to C)\\Longrightarrow SURJECTIVE(\\comp{f}{g})"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    },
+    {
+      "unit_id": "OLP0025-U06",
+      "source_locator": "content/sets-functions-relations/functions/composition.tex:61-67",
+      "discourse_role": "problem",
+      "concepts": [
+        "MATH.GRAPH_OF_FUNCTION",
+        "MATH.RELATIVE_PRODUCT",
+        "MATH.FUNCTION_COMPOSITION",
+        "PROOF.EXTENSIONALITY"
+      ],
+      "semantic_core": "Task: prove that the graph of g∘f equals the relative product of the graph of f with the graph of g, in that order.",
+      "normalization_provenance": {
+        "legacy_source_span": "62-65",
+        "exact_source_partition": "61-67",
+        "source_authority": false
+      },
+      "segments": [
+        {
+          "segment_id": "OLP0025-U06-SRC",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0025.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "61-67",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "source_authority": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nSuppose $f \\colon A \\to B$ and $g \\colon B \\to C$. Show that the graph\r\nof $\\comp{f}{g}$ is $R_f \\mid R_g$.\r\n\\end{prob}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "begin"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "colon",
+                  "to"
+                ],
+                "source_authority": true
+              },
+              "literal": "Suppose $f \\colon A \\to B$ and $g \\colon B \\to C$. Show that the graph"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "comp",
+                  "mid"
+                ],
+                "source_authority": true
+              },
+              "literal": "of $\\comp{f}{g}$ is $R_f \\mid R_g$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0025.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ],
+                "source_authority": true
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": "63",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$f \\colon A \\to B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "63",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$g \\colon B \\to C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": "64",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$\\comp{f}{g}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0025.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "64",
+                "delimiter": "inline",
+                "source_authority": true
+              },
+              "literal": "$R_f \\mid R_g$"
+            }
+          ]
+        },
+        {
+          "segment_id": "OLP0025-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "NORM.FORMULA.OLP0025.09",
+              "role": "problem_claim",
+              "features": {
+                "source_lines": "62-64",
+                "answer_not_in_source": true,
+                "relative_product_order": "R_f then R_g",
+                "legacy_token_id": "SRC.FORMULA.OLP0025.09",
+                "source_authority": false,
+                "normalization_relation": "typed_formula_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "verbatim_legacy_token_migration_to_non_authoritative_namespace",
+                  "source_authority": false,
+                  "legacy_token_sha256": "6a87e9533f33ab57377b04bb0df6e20384958578d04ec324da958c485675602c",
+                  "source_span": "62-64",
+                  "source_span_precision": "legacy_token_span",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0025.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0025.044",
+                    "SRC.MATH.OLP0025.045",
+                    "SRC.MATH.OLP0025.046",
+                    "SRC.MATH.OLP0025.047"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0025.038",
+                    "SRC.STRUCT.OLP0025.039",
+                    "SRC.STRUCT.OLP0025.040"
+                  ],
+                  "exact_import_token_ids": [],
+                  "exact_branch_token_ids": [],
+                  "exact_asset_token_ids": [],
+                  "literal_exactly_present_in_source_span": false
+                }
+              },
+              "literal": "R_{\\comp{f}{g}}=R_f\\mid R_g"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "analysis_notes": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; exact source/formula strings remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "byte-identical frozen-source replay across 6 contiguous typed micro-units",
+    "formula_replay": "47 ordered active source math segments plus 19 preserved legacy typed tokens",
+    "structure_replay": "42 ordered command-bearing lines; exact active imports=0; exact active branches=2; exact assets=1; environments=8; labels=1; references=3; citations=0",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": []
+}

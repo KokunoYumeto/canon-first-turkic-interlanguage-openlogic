@@ -1,0 +1,694 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0269",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/turing-machines/undecidability/decision-problem.tex",
+    "source_sha256": "a94894e96e999458516410ad338a313876750a7ddeb798f7a1ad125e7f1b7b47",
+    "source_bytes": 2312,
+    "manifest_source_lines": 51,
+    "numbered_source_span": "1-50; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/turing-machines/undecidability/decision-problem.tex",
+    "turkish_sha256": "0419e9441ea16cdd43624f5225f7ff9056435527564895756c69473485c9f2d0",
+    "turkish_bytes": 2409,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0269-U01",
+      "source_locator": "content/turing-machines/undecidability/decision-problem.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LOGIC.DECISION_PROBLEM",
+        "LOGIC.FOL"
+      ],
+      "semantic_core": "Open the first-order decision problem.",
+      "segments": [
+        {
+          "segment_id": "OLP0269-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0269.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: turing-machines\r\n% Chapter: undecidability\r\n% Section: unsolvability-decision-problem\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{tur}{und}{dec}\r\n\\olsection{The Decision Problem}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{tur}{und}{dec}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{The Decision Problem}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0269-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0269-U02",
+      "source_locator": "content/turing-machines/undecidability/decision-problem.tex:12-26",
+      "discourse_role": "decidability and the Church-Turing bridge",
+      "concepts": [
+        "LOGIC.DECIDABILITY",
+        "SEMANTICS.VALIDITY",
+        "THESIS.CHURCH_TURING"
+      ],
+      "semantic_core": "Define first-order logic as decidable exactly when an effective method determines whether each sentence is valid, state that no such method exists, and use the Church--Turing thesis to reduce this claim to proving that no Turing machine computes the validity decision function.",
+      "segments": [
+        {
+          "segment_id": "OLP0269-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0269.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-26",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "We say that first-order logic is \\emph{decidable} iff there is an\r\neffective method for determining whether or not a given !!{sentence}\r\nis valid. As it turns out, there is no such method: the problem of\r\ndeciding validity of first-order sentences is unsolvable.\r\n\r\nIn order to establish this important negative result, we prove that\r\nthe decision problem cannot be solved by a Turing machine.  That is,\r\nwe show that there is no Turing machine which, whenever it is started\r\non a tape that contains a first-order !!{sentence}, eventually halts\r\nand outputs either $1$ or~$0$ depending on whether the\r\n!!{sentence} is valid or not. By the Church--Turing thesis, every\r\nfunction which is computable is Turing computable. So if this\r\n``validity function'' were effectively computable at all, it would be\r\nTuring computable. If it isn't Turing computable, then, it also cannot\r\nbe effectively computable."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "We say that first-order logic is \\emph{decidable} iff there is an"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0269-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0269-U03",
+      "source_locator": "content/turing-machines/undecidability/decision-problem.tex:27-36",
+      "discourse_role": "reduction strategy from halting",
+      "concepts": [
+        "PROOF.REDUCTION",
+        "PROBLEM.HALTING",
+        "SEMANTICS.VALIDITY"
+      ],
+      "semantic_core": "To refute a validity decider, show that any such machine could be composed into a machine computing the noncomputable halting function h.",
+      "segments": [
+        {
+          "segment_id": "OLP0269-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0269.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "27-36",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nOur strategy for proving that the decision problem is unsolvable is to\r\nreduce the halting problem to it.  This means the following: We have\r\nproved that the function~$h(e,w)$ that halts with output~$1$ if the\r\nTuring machine described by~$e$ halts on input~$w$ and outputs~$0$\r\notherwise, is not Turing computable.  We will show that if there were\r\na Turing machine that decides validity of first-order sentences, then\r\nthere is also Turing machine that computes~$h$.  Since $h$ cannot be\r\ncomputed by a Turing machine, there cannot be a Turing machine that\r\ndecides validity either."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$h(e,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$e$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0269-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the intended correction is isolated in root defect metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0269-U04",
+      "source_locator": "content/turing-machines/undecidability/decision-problem.tex:37-48",
+      "discourse_role": "effective sentence representation target",
+      "concepts": [
+        "ENCODING.COMPUTATION",
+        "FORMULA.FOL",
+        "SEMANTICS.ENTAILMENT"
+      ],
+      "semantic_core": "For each machine M and input w, effectively construct T(M,w) describing its computation and E(M,w) expressing eventual halting so that T implies E is valid exactly when M halts on w.",
+      "segments": [
+        {
+          "segment_id": "OLP0269-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0269.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "37-48",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe first step in this strategy is to show that for every input~$w$\r\nand a Turing machine~$M$, we can effectively describe !!a{sentence}\r\n$!T(M, w)$ representing the instruction set of~$M$ and the input~$w$\r\nand !!a{sentence}~$!E(M, w)$ expressing ``$M$ eventually halts'' such\r\nthat:\r\n\\begin{quote}\r\n  $\\Entails !T(M, w) \\lif !E(M,w)$ iff $M$ halts for input~$w$.\r\n\\end{quote}\r\nThe bulk of our proof will consist in describing these sentences\r\n$!T(M, w)$ and~$!E(M, w)$ and in verifying that $!T(M, w) \\lif !E(M, w)$\r\nis valid iff $M$~halts on input~$w$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "Entails",
+                  "lif"
+                ]
+              },
+              "literal": "  $\\Entails !T(M, w) \\lif !E(M,w)$ iff $M$ halts for input~$w$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "$!T(M, w)$ and~$!E(M, w)$ and in verifying that $!T(M, w) \\lif !E(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!E(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Entails !T(M, w) \\lif !E(M,w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!E(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$!T(M, w) \\lif !E(M, w)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0269.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$w$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0269-U05",
+      "source_locator": "content/turing-machines/undecidability/decision-problem.tex:49-50",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the decision-problem setup.",
+      "segments": [
+        {
+          "segment_id": "OLP0269-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0269.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "49-50",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0269.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-50",
+    "formula_replay": "24 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "10 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0269-SRC-01",
+      "status": "wrong_section_comment",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "1-3"
+      },
+      "original": "Section: unsolvability-decision-problem",
+      "rationale": "This file is decision-problem.tex and introduces the reduction; unsolvability-decision-problem.tex is a distinct later file.",
+      "independent_replay": "Turkish lines 1-3 retains the same stale section comment.",
+      "smallest_correction": "use Section: decision-problem",
+      "semantic_effect": "The frozen source metadata names a different sibling section.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "1-3",
+        "status": "same_metadata_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0269-SRC-02",
+      "status": "stray_comma_after_then",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "23-26"
+      },
+      "original": "If it is not Turing computable, then, it also cannot be effectively computable.",
+      "rationale": "The comma after then incorrectly separates the adverb from its clause.",
+      "independent_replay": "Turkish lines 21-24 independently gives the implication without the stray interruption.",
+      "smallest_correction": "delete the comma after then",
+      "semantic_effect": "Reader-facing punctuation defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "21-24",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0269-SRC-03",
+      "status": "missing_article_before_turing_machine",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "28-36"
+      },
+      "original": "then there is also Turing machine that computes h",
+      "rationale": "The singular count noun Turing machine requires an article.",
+      "independent_replay": "Turkish lines 26-33 independently states that a Turing machine computing h would also exist.",
+      "smallest_correction": "insert a before Turing machine",
+      "semantic_effect": "Reader-facing grammar defect only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/turing-machines/undecidability/decision-problem.tex",
+        "lines": "26-33",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+Bölim: Sekvent qa'de-lär-i ve türetim-lär
+
+1. Ortaq bölim kimligi ve sıra meta-deñişken-lär-i
+Bu ortaq bölim exact branch men eki file kimlik-i-ni saqla-yar:
+⁦\iftag{FOL}
+      {\olfileid{fol}{seq}{rul}}
+      {\olfileid{pl}{seq}{rul}}⁩
+⁦FOL⁩ aktiv bolsa kimlik ⁦fol/seq/rul⁩, başqa halda ⁦pl/seq/rul⁩ bol-ar. Eki lane-da başlıq qa'de-lär ve türetim-lär haqqında-dır. Sonrakı ta'rif-lär-də ⁦$\Gamma, \Delta, \Pi, \Lambda$⁩ dil cümle-lär-i-niñ sonlu sıra-lar-ı-nı göster-en meta-deñişken-lär-dir. Bu sıra-lar toplam deyil; sıra ve yer bilgisi saqlan-ar.
+
+2. Sekvent ta'rif-i
+Sekvent şu forma-da bir ifada-dır:
+⁦\[
+\Gamma \Sequent \Delta
+\]⁩
+Burada ⁦$\Gamma$⁩ ve ⁦$\Delta$⁩, ⁦$\Lang L$⁩ dil-i-niñ cümle-lär-i-dən qurul-ğan sonlu, boş da bol-a bil-en sıra-lar-dır. ⁦$\Gamma$⁩ sol ön-sıra, yəni source termin-i men ⁦antecedent⁩; ⁦$\Delta$⁩ sağ son-sıra, yəni ⁦succedent⁩ dep atal-ar. Sol ve sağ tərəf-niñ hər biri o biri-dən bağımsız boş bol-a bil-er.
+
+3. Sekvent-niñ semantik oqılışı ve boş-tərəf hal-lar-ı
+⁦$\Gamma$⁩-da-kı bütün cümle-lär doğru bolsa, ⁦$\Delta$⁩-da-kı en az bir cümle doğru bolmalı: sekvent-niñ intuitiv oqılışı bu-dır. Eger ⁦$\Gamma = \tuple{!A_1, \dots, !A_m}$⁩ ve ⁦$\Delta = \tuple{!B_1, \dots, !B_n}$⁩ bolsa, onda ⁦$\Gamma \Sequent \Delta$⁩ tam ve tek şu cümle doğru bol-ğanda doğru-dır:
+⁦\[
+(!A_1 \land \cdots \land !A_m) \lif (!B_1 \lor \cdots \lor
+!B_n)
+\]⁩
+Eki boş-tərəf hal-ı ayrıca-dır. ⁦$\Gamma$⁩ boş, yəni ⁦$m = 0$⁩ bolsa, ⁦$\Sequent \Delta$⁩ tam ve tek ⁦$!B_1 \lor \dots \lor !B_n$⁩ doğru bol-ğanda doğru-dır. ⁦$\Delta$⁩ boş, yəni ⁦$n = 0$⁩ bolsa, ⁦$\Gamma \Sequent$⁩ tam ve tek ⁦$\lnot(!A_1 \land \dots \land !A_m)$⁩ doğru bol-ğanda doğru-dır. Sekvent keçerli-dir tam ve tek ona uyğun cümle keçerli bol-sa.
+Frozen source exact ⁦holds. There are two special cases: where $\Gamma$ is empty and when $\Delta$~is empty.⁩ dep paralel eki bənd-də ⁦where⁩ ve ⁦when⁩-ni qarıştır-ar. En kiçi editorial düzetiş exact ⁦holds. There are two special cases: when $\Gamma$ is empty and when $\Delta$ is empty.⁩ oqılışı-dır. Exact source audit-te qal-ar; matematik məna dəyiş-mes, Türkçe yalnız witness-only kontrast-dır.
+
+4. Sıra uzartıw ve birleştir-üw notatsiyası
+⁦$\Gamma$⁩ bir cümle sıra-sı bolsa, ⁦$\Gamma, !A$⁩ — ⁦$!A$⁩-nı onun sağ son-u-na qos-uw netice-si; ⁦$!A, \Gamma$⁩ ise ⁦$!A$⁩-nı sol son-u-na qos-uw netice-si-dir. ⁦$\Delta$⁩ da bir cümle sıra-sı bolsa, ⁦$\Gamma, \Delta$⁩ eki sıra-nı bu sıra-da birleştir-er. Sol-ga qos-uw, sağ-ga qos-uw ve eki sıra-nı birleştir-üw bir-biri-ne qarışdırıl-mas.
+
+5. İlkin sekvent-lär ve tag branch-lär-i
+Her ⁦$!A$⁩ dil cümle-si üçün ⁦$!A \Sequent !A$⁩ ilkin sekvent-dir. Qaynaq bunun üstüne iki tag-e bağlı forma qos-ar. Üst branch-niñ exact başlanğıç satır-ı ⁦\iftag{prvFalse,prvTrue}{of one of the following forms:⁩-dır. ⁦prvTrue⁩ aktiv bolsa exact ⁦    \tagitem{prvTrue}{$\quad \Sequent \ltrue$}{}⁩ satır-ı ⁦$\Sequent \ltrue$⁩ ilkin sekvent-i-ni qos-ar. ⁦prvFalse⁩ aktiv bolsa exact ⁦    \tagitem{prvFalse}{$\lfalse \Sequent \quad$}{}⁩ satır-ı ⁦$\lfalse \Sequent$⁩ ilkin sekvent-i-ni qos-ar. Bu eki conditional forma yalnız öz tag-lär-i altında-dır; ⁦$!A \Sequent !A$⁩ ise hər branch-də qal-ar. Dörd branch-control satır ve onlara bağlı condition AST-lär-i exact source audit ve non-authoritative normalization sidecar-ında ayrı saqlan-ar.
+
+6. Sekvent türetim ağaç-lar-ı ve qa'de sinif-lär-i
+Sekvent hesab-ı türetim-lär-i sekvent-lär-dən qurul-ğan ağaç-lar-dır. En üsttegi sekvent-lär ilkin sekvent-lär-dir. Bir sekvent bir yaki eki başqa sekvent-niñ altında tur-sa, onlardan doğru bir çıqarım qa'desi bilen kel-meli. ⁦$\Log{LK}$⁩ qa'de-lär-i eki ana sinif-ge ayrıl-ar: mantıqsəl qa'de-lär ve struktural qa'de-lär. Mantıqsəl qa'de, aşağı sekvent-də ⁦$!A$⁩ ve/yaki ⁦$!B$⁩-ni daşı-ğan cümle-niñ ana operator-ı-na görä atal-ar. Her mantıqsəl qa'de-niñ eki versiya-sı bar: operator-lı cümle sol tərəf-də alın-an versiya ve sağ tərəf-də alın-an versiya. Qaynaq bu yerde exact ⁦\end{document}⁩ bilen document-i yap-ar. Bu unit konkret qa'de sxema-sı, proof-tree command-ı yaki ispat addım-ı ber-mes; draft onları icad et-mes.
+
+Tam formula qayta-yazım:
+⁦$\Gamma, \Delta, \Pi, \Lambda$⁩
+⁦\[
+\Gamma \Sequent \Delta
+\]⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Lang L$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma = \tuple{!A_1, \dots, !A_m}$⁩
+⁦$\Delta = \tuple{!B_1, \dots, !B_n}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦\[
+(!A_1 \land \cdots \land !A_m) \lif (!B_1 \lor \cdots \lor
+!B_n)
+\]⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma$⁩
+⁦$m = 0$⁩
+⁦$\quad
+\Sequent \Delta$⁩
+⁦$!B_1 \lor \dots \lor !B_n$⁩
+⁦$\Delta$⁩
+⁦$n = 0$⁩
+⁦$\Gamma \Sequent \quad$⁩
+⁦$\lnot(!A_1 \land \dots \land !A_m)$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma, !A$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$!A,
+\Gamma$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Gamma,
+\Delta$⁩
+⁦$!A \Sequent !A$⁩
+⁦$\quad \Sequent \ltrue$⁩
+⁦$\lfalse \Sequent \quad$⁩
+⁦$!A \Sequent !A$⁩
+⁦$!A$⁩
+⁦$\Log{LK}$⁩
+⁦$!A$⁩
+⁦$!B$⁩

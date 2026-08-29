@@ -1,0 +1,652 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0141",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0141"
+    },
+    "source_path": "content/first-order-logic/introduction/syntax.tex",
+    "source_sha256": "91d8aaea25b2d821af6aa8016f994b2e0abbf5cd2debdef7354409fa8ce767d8",
+    "source_bytes": 2894,
+    "manifest_source_lines": 55,
+    "numbered_source_span": "1-54; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/introduction/syntax.tex",
+    "turkish_sha256": "b6ca5a50011142b28eeb3f864dcf221237142445553b443e0bfa2e42a9f1e2eb",
+    "turkish_bytes": 3078,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0141-U01",
+      "source_locator": "content/first-order-logic/introduction/syntax.tex:1-12",
+      "discourse_role": "syntax section identity",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "SYNTAX"
+      ],
+      "semantic_core": "The section introduces the syntax of first-order logic.",
+      "segments": [
+        {
+          "segment_id": "OLP0141-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0141.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: introduction\r\n% Section: syntax\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{int}{syn}\r\n\r\n\\olsection{Syntax}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{int}{syn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Syntax}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0141-U02",
+      "source_locator": "content/first-order-logic/introduction/syntax.tex:13-30",
+      "discourse_role": "vocabulary and example expressions",
+      "concepts": [
+        "VOCABULARY.NONLOGICAL",
+        "CONSTANT",
+        "PREDICATE",
+        "CONNECTIVE",
+        "QUANTIFIER",
+        "SENTENCE"
+      ],
+      "semantic_core": "The nonlogical vocabulary uses constants to designate objects and predicates to say things about them; logical connectives and quantifiers build complex expressions. Examples are P(a), P(a)∧Q(b), and ∃xP(x).",
+      "segments": [
+        {
+          "segment_id": "OLP0141-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0141.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-30",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "We first must make precise what strings of symbols count as\r\n!!{sentence}s of first-order logic.  We'll do this later; for now\r\nwe'll just proceed by example.  The basic building blocks---the\r\nvocabulary---of first-order logic divides into two parts. The first\r\npart is the symbols we use to say specific things or to pick out\r\nspecific things. We pick out things using !!{constant}s, and we say\r\nstuff about the things we pick out using !!{predicate}s.  E.g, we\r\nmight use $\\Obj a$ as !!a{constant} to pick out a single thing, and\r\nthen say something about it using the !!{sentence}~$\\Atom{\\Obj P}{\\Obj\r\na}$.  If you have meanings for ``$\\Obj a$'' and ``$\\Obj P$'' in mind,\r\nyou can read $\\Atom{\\Obj P}{\\Obj a}$ as a sentence of English (and you\r\nprobably have done so when you first learned formal logic).  Once you\r\nhave such simple !!{sentence}s of first-order logic, you can build\r\nmore complex ones using the second part of the vocabulary: the logical\r\nsymbols (connectives and quantifiers). So, for instance, we can form\r\nexpressions like $(\\Atom{\\Obj P}{\\Obj a} \\land \\Atom{\\Obj Q}{\\Obj b})$\r\nor~$\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "might use $\\Obj a$ as !!a{constant} to pick out a single thing, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "then say something about it using the !!{sentence}~$\\Atom{\\Obj P}{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "a}$.  If you have meanings for ``$\\Obj a$'' and ``$\\Obj P$'' in mind,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "you can read $\\Atom{\\Obj P}{\\Obj a}$ as a sentence of English (and you"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "land"
+                ]
+              },
+              "literal": "expressions like $(\\Atom{\\Obj P}{\\Obj a} \\land \\Atom{\\Obj Q}{\\Obj b})$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "lexists",
+                  "Obj",
+                  "Atom"
+                ]
+              },
+              "literal": "or~$\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": "21-22",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{\\Obj\r\na}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj P$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{\\Obj a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$(\\Atom{\\Obj P}{\\Obj a} \\land \\Atom{\\Obj Q}{\\Obj b})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0141-U03",
+      "source_locator": "content/first-order-logic/introduction/syntax.tex:31-54",
+      "discourse_role": "requirements for a rigorous syntax",
+      "concepts": [
+        "INDUCTIVE.DEFINITION",
+        "FORMULA.FORMATION",
+        "STRUCTURAL.INDUCTION",
+        "SUBSTITUTION",
+        "VARIABLE.BINDING"
+      ],
+      "semantic_core": "A precise formation definition must select exactly the intended strings, support proofs about all sentences, and define syntactic operations such as replacement. Quantifiers and variables create edge cases including vacuous quantification, repeated binding, and replacing free versus bound occurrences. The document then closes.",
+      "segments": [
+        {
+          "segment_id": "OLP0141-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0141.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-54",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "In order to provide the precise definitions of semantics and the rules\r\nof our !!{derivation} systems required for rigorous meta-logical study, we\r\nfirst of all have to give a precise definition of what counts as\r\n!!a{sentence} of first-order logic. The basic idea is easy enough to\r\nunderstand: there are some simple !!{sentence}s we can form from just\r\n!!{predicate}s and !!{constant}s, such as~$\\Atom{\\Obj P}{\\Obj a}$. And\r\nthen from these we form more complex ones using the connectives and\r\nquantifiers. But what exactly are the rules by which we are allowed to\r\nform more complex !!{sentence}s?  These must be specified, otherwise\r\nwe have not defined ``!!{sentence} of first-order logic'' precisely\r\nenough. There are a few issues. The first one is to get the right\r\nstrings to count as !!{sentence}s. The second one is to do this in\r\nsuch a way that we can give mathematical proofs about \\emph{all}\r\n!!{sentence}s. Finally, we'll have to also give precise definitions of\r\nsome rudimentary operations with !!{sentence}s, such as ``replace\r\nevery $\\Obj x$ in~$!A$ by~$\\Obj b$.'' The trouble is that the\r\nquantifiers and !!{variable}s we have in first-order logic make it not\r\nentirely obvious how this should be done. E.g., should $\\lexists[\\Obj\r\nx][\\Atom{\\Obj P}{\\Obj a}]$ count as !!a{sentence}? What about\r\n$\\lexists[\\Obj x][\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]]$? What\r\nshould the result of ``replace $\\Obj x$ by~$\\Obj b$ in $(\\Atom{\\Obj\r\nP}{\\Obj x} \\land \\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}])$'' be?\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "!!{predicate}s and !!{constant}s, such as~$\\Atom{\\Obj P}{\\Obj a}$. And"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "such a way that we can give mathematical proofs about \\emph{all}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "Obj"
+                ]
+              },
+              "literal": "every $\\Obj x$ in~$!A$ by~$\\Obj b$.'' The trouble is that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "lexists",
+                  "Obj"
+                ]
+              },
+              "literal": "entirely obvious how this should be done. E.g., should $\\lexists[\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "x][\\Atom{\\Obj P}{\\Obj a}]$ count as !!a{sentence}? What about"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "lexists",
+                  "Obj",
+                  "Atom"
+                ]
+              },
+              "literal": "$\\lexists[\\Obj x][\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]]$? What"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Obj",
+                  "Atom"
+                ]
+              },
+              "literal": "should the result of ``replace $\\Obj x$ by~$\\Obj b$ in $(\\Atom{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "Obj",
+                  "land",
+                  "lexists",
+                  "Atom"
+                ]
+              },
+              "literal": "P}{\\Obj x} \\land \\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}])$'' be?"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0141.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{\\Obj a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "48-49",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj\r\nx][\\Atom{\\Obj P}{\\Obj a}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[\\Obj x][\\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0141.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": "51-52",
+                "delimiter": "inline"
+              },
+              "literal": "$(\\Atom{\\Obj\r\nP}{\\Obj x} \\land \\lexists[\\Obj x][\\Atom{\\Obj P}{\\Obj x}])$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 3 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-54",
+    "formula_replay": "16 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "19 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "0 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 16,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 54,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: introduction",
+          "line_literal": "% Chapter: introduction"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: syntax",
+          "line_literal": "% Section: syntax"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 19,
+      "ordered_math_segment_count": 16
+    }
+  },
+  "proof_disposition_inventory": [],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0141-M01",
+      "source_lines": "1-54",
+      "subject": "Vocabulary and requirements for rigorous syntax",
+      "status": "verified_definitionally",
+      "method": "Check the example expressions and the stated requirements for formation, structural proofs, replacement, and binding-sensitive operations.",
+      "result": "The examples and methodological requirements agree with the later inductive syntax."
+    }
+  ],
+  "source_defects": []
+}

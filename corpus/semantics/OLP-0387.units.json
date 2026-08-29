@@ -1,0 +1,1026 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0387",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/many-valued-logic/syntax-and-semantics/formulas.tex",
+    "source_sha256": "8001a85d62cff1f3207e029dbfcf21ef8d8581be0a0e50ffd6cd5ec87cc1bd38",
+    "source_bytes": 1547,
+    "manifest_source_lines": 44,
+    "numbered_source_span": "1-43; source has terminal CRLF and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/many-valued-logic/syntax-and-semantics/formulas.tex",
+    "turkish_sha256": "39acd37757f71329c6faddfa3569de0c68caf81ef1f458c72ebb11be9f07b0b9",
+    "turkish_bytes": 1482,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0387-U01",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/formulas.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FORMULA"
+      ],
+      "semantic_core": "Open the formulas section.",
+      "segments": [
+        {
+          "segment_id": "OLP0387-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0387.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: many-valued-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: formulas\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{mvl}{syn}{fml}\r\n\r\n\\olsection{\\usetoken{P}{formula}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{mvl}{syn}{fml}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection",
+                  "usetoken"
+                ]
+              },
+              "literal": "\\olsection{\\usetoken{P}{formula}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0387-U02",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/formulas.tex:12-30",
+      "discourse_role": "inductive formula formation",
+      "concepts": [
+        "FORMULA.INDUCTIVE_DEFINITION",
+        "CONNECTIVE.ARITY",
+        "FORMULA.ATOMIC",
+        "PROOF.SOURCE_DEFECT",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Define formulas from propositional variables, nullary connectives, and n-place connective application, with unary and binary display conventions. Under `limitClause`, add that nothing else is a formula; without that tag, the explicit limiting sentence is absent. Retain the n-equals-zero overlap.",
+      "segments": [
+        {
+          "segment_id": "OLP0387-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0387.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-30",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}[Formula]\r\n\\ollabel{defn:formulas}\r\nThe set~$\\Frm[L]$ of \\emph{!!{formula}s} of a propositional\r\nlanguage~$\\Lang L$ is defined inductively as follows:\r\n\\begin{enumerate}\r\n\\item Every !!{propositional variable}~$\\Obj p_i$ is an atomic\r\n  !!{formula}.\r\n\\item Every $0$-place connective (propositional constant) of~$\\Lang L$\r\nis an atomic !!{formula}.\r\n\\item If $\\star$ is an $n$-place connective of~$\\Lang L$, and $!A_1$,\r\n\\dots, $!A_n$ are !!{formula}s, then $\\star(!A_1, \\dots, !A_n)$ is\r\n  !!a{formula}.\r\n\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}\r\n\\end{enumerate}\r\nIf $\\star$ is $1$-place, then $\\star(!A_1)$ will often be written\r\nsimply as $\\star !A_1$. If $\\star$ is $2$-place $\\star(!A_1,!A_2)$\r\nwill often be written as $(!A_1 \\star !A_2)$. \r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}[Formula]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{defn:formulas}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "Frm",
+                  "emph"
+                ]
+              },
+              "literal": "The set~$\\Frm[L]$ of \\emph{!!{formula}s} of a propositional"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Lang"
+                ]
+              },
+              "literal": "language~$\\Lang L$ is defined inductively as follows:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "item",
+                  "Obj"
+                ]
+              },
+              "literal": "\\item Every !!{propositional variable}~$\\Obj p_i$ is an atomic"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "item",
+                  "Lang"
+                ]
+              },
+              "literal": "\\item Every $0$-place connective (propositional constant) of~$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "item",
+                  "star",
+                  "Lang"
+                ]
+              },
+              "literal": "\\item If $\\star$ is an $n$-place connective of~$\\Lang L$, and $!A_1$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "dots",
+                  "star"
+                ]
+              },
+              "literal": "\\dots, $!A_n$ are !!{formula}s, then $\\star(!A_1, \\dots, !A_n)$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "tagitem"
+                ]
+              },
+              "literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "star"
+                ]
+              },
+              "literal": "If $\\star$ is $1$-place, then $\\star(!A_1)$ will often be written"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "star"
+                ]
+              },
+              "literal": "simply as $\\star !A_1$. If $\\star$ is $2$-place $\\star(!A_1,!A_2)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "star"
+                ]
+              },
+              "literal": "will often be written as $(!A_1 \\star !A_2)$. "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Frm[L]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang L$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$!A_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$!A_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star(!A_1, \\dots, !A_n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star(!A_1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star !A_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$\\star(!A_1,!A_2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$(!A_1 \\star !A_2)$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0387.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "25",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "limitClause",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0387-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ],
+      "semantic_frame": {
+        "proposition": "Define formulas from propositional variables, nullary connectives, and n-place connective application, with unary and binary display conventions. Under `limitClause`, add that nothing else is a formula; without that tag, the explicit limiting sentence is absent. Retain the n-equals-zero overlap.",
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0387.001",
+          "condition_operand": "limitClause",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "25",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0387-U03",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/formulas.tex:31-32",
+      "discourse_role": "outer-parenthesis convention",
+      "concepts": [
+        "FORMULA.NOTATION"
+      ],
+      "semantic_core": "Permit omission of outermost parentheses.",
+      "segments": [
+        {
+          "segment_id": "OLP0387-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0387.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "31-32",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nAs usual, we will often silently leave out the outermost parentheses."
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0387-U04",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/formulas.tex:33-41",
+      "discourse_role": "formula examples across signatures",
+      "concepts": [
+        "FORMULA.EXAMPLE",
+        "LOGIC.PRODUCT",
+        "CONNECTIVE.DETERMINATENESS"
+      ],
+      "semantic_core": "Give examples in the standard, product-logic, and determinateness-extended languages.",
+      "segments": [
+        {
+          "segment_id": "OLP0387-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0387.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "33-41",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{ex}\r\n  In the standard language~$\\Lang{L_0}$, $\\Obj p_1 \\lif (\\Obj p_1\r\n  \\land \\lnot \\Obj p_2)$ is a formula. In the language of product\r\n  logic, it would be written instead as $\\Obj p_1 \\lif (\\Obj p_1 \\odot\r\n  \\lnot \\Obj p_2)$.  If we add the $1$-place $\\triangle$ to the\r\n  language, we would also have formulas such as $\\triangle (\\Obj p_1\r\n  \\land \\Obj p_2) \\lif (\\triangle \\Obj p_1 \\land \\triangle \\Obj p_2)$.\r\n\\end{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{ex}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "Lang",
+                  "Obj",
+                  "lif"
+                ]
+              },
+              "literal": "  In the standard language~$\\Lang{L_0}$, $\\Obj p_1 \\lif (\\Obj p_1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "land",
+                  "lnot",
+                  "Obj"
+                ]
+              },
+              "literal": "  \\land \\lnot \\Obj p_2)$ is a formula. In the language of product"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "Obj",
+                  "lif",
+                  "odot"
+                ]
+              },
+              "literal": "  logic, it would be written instead as $\\Obj p_1 \\lif (\\Obj p_1 \\odot"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "lnot",
+                  "Obj",
+                  "triangle"
+                ]
+              },
+              "literal": "  \\lnot \\Obj p_2)$.  If we add the $1$-place $\\triangle$ to the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "triangle",
+                  "Obj"
+                ]
+              },
+              "literal": "  language, we would also have formulas such as $\\triangle (\\Obj p_1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "land",
+                  "Obj",
+                  "lif",
+                  "triangle"
+                ]
+              },
+              "literal": "  \\land \\Obj p_2) \\lif (\\triangle \\Obj p_1 \\land \\triangle \\Obj p_2)$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{ex}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Lang{L_0}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": "35-36",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_1 \\lif (\\Obj p_1\r\n  \\land \\lnot \\Obj p_2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": "37-38",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Obj p_1 \\lif (\\Obj p_1 \\odot\r\n  \\lnot \\Obj p_2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\triangle$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0387.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": "39-40",
+                "delimiter": "inline"
+              },
+              "literal": "$\\triangle (\\Obj p_1\r\n  \\land \\Obj p_2) \\lif (\\triangle \\Obj p_1 \\land \\triangle \\Obj p_2)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0387-U05",
+      "source_locator": "content/many-valued-logic/syntax-and-semantics/formulas.tex:42-43",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the formulas section.",
+      "segments": [
+        {
+          "segment_id": "OLP0387-U05-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0387.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-43",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0387.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-43",
+    "formula_replay": "25 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "28 ordered structural lines retain all source command-bearing lines; exact active environments, imports, labels, references, citations, comments, tag controls, assets, and document boundaries are inventoried; exact active branches=1",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 theorem/proof dispositions recorded without upgrading exercises, incomplete inductions, asserted claims, or conditional corollaries",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defn:1|document:1|enumerate:1|ex:1",
+      "import_count": 0,
+      "label_count": 1,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 25,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 13,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 17,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 26,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 30,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 34,
+          "event": "begin",
+          "name": "ex",
+          "literal": "\\begin{ex}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 41,
+          "event": "end",
+          "name": "ex",
+          "literal": "\\end{ex}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 43,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 14,
+          "literal": "\\ollabel{defn:formulas}",
+          "line_literal": "\\ollabel{defn:formulas}"
+        }
+      ],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: many-valued-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: syntax-and-semantics"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: formulas"
+        }
+      ],
+      "ordered_tag_control_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 25,
+          "line_literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+        }
+      ],
+      "ordered_branch_control_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 25,
+          "line_literal": "\\tagitem{limitClause}{Nothing else is !!a{formula}.}{}"
+        }
+      ],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 28,
+      "ordered_math_segment_count": 25
+    }
+  },
+  "proof_disposition_inventory": [],
+  "source_defects": [
+    {
+      "defect_id": "OLP0387-SRC-01",
+      "status": "nullary_connective_clause_overlap",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/many-valued-logic/syntax-and-semantics/formulas.tex",
+        "lines": "20-24"
+      },
+      "original": "Every $0$-place connective is atomic; if $\\star$ is an $n$-place connective, then $\\star(!A_1, \\dots, !A_n)$ is a formula.",
+      "rationale": "Without n greater than zero in the recursive clause, n equals zero generates the distinct written form star() in addition to the atomic constant star.",
+      "independent_replay": "Turkish lines 20-24 retain both unrestricted clauses.",
+      "smallest_correction": "add n > 0 to the third clause, or explicitly identify the zero-argument application with the atomic constant",
+      "semantic_effect": "The inductive grammar otherwise gives two syntactic treatments of a nullary connective.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/many-valued-logic/syntax-and-semantics/formulas.tex",
+        "lines": "20-24",
+        "status": "same_formal_overlap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

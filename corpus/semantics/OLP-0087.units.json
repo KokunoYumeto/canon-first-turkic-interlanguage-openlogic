@@ -1,0 +1,3278 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0087",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0087"
+    },
+    "source_path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
+    "source_sha256": "5d9c3a507fe1b79e4d376963b5e3efca4a3352cc7cef7d18255c61e60592f71b",
+    "source_bytes": 4112,
+    "manifest_source_lines": 112,
+    "numbered_source_span": "1-111; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/natural-deduction/quantifier-rules.tex",
+    "turkish_sha256": "533d22556c3af5555d251e1f927e27d154b45ebea2d6baf0dd2df2fe3f6ecb32",
+    "turkish_bytes": 4376,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0087-U01",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:1-13",
+      "discourse_role": "FOL-only section identity and universal-rule heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "LOGIC.UNIVERSAL_QUANTIFIER"
+      ],
+      "semantic_core": "The FOL section is headed Quantifier Rules and opens the universal-quantifier subsection.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-13",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: natural-deduction\r\n% Section: quantifier-rules\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{ntd}{qrl}\r\n\r\n\\olsection{Quantifier Rules}\r\n\r\n\\subsection{Rules for $\\lforall$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{ntd}{qrl}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Quantifier Rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "subsection",
+                  "lforall"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lforall$}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0087-U02",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:14-35",
+      "discourse_role": "universal introduction and elimination with eigenvariable restriction",
+      "concepts": [
+        "LOGIC.UNIVERSAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE",
+        "TERM.CLOSED",
+        "PROOF.DISCHARGE"
+      ],
+      "semantic_core": "Universal introduction derives ∀xA(x) from A(a), provided constant a occurs neither in the conclusion nor any undischarged assumption supporting A(a). Universal elimination derives A(t) for a closed term t. The historically named eigenvariable is syntactically a constant here.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "14-35",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\begin{defish}\r\n\\AxiomC{$!A(a)$}\r\n\\RightLabel{\\Intro{\\lforall}}\r\n\\UnaryInfC{$\\lforall[x][\\Atom{!A}{x}]$}\r\n\\DisplayProof\r\n\\hfill\r\n\\AxiomC{$\\lforall[x][\\Atom{!A}{x}]$}\r\n\\RightLabel{\\Elim{\\lforall}}\r\n\\UnaryInfC{$!A(t)$}\r\n\\DisplayProof\r\n\\end{defish}\r\n\r\nIn the rules for~$\\lforall$, $t$ is a closed term (a term that does\r\nnot contain any variables), and $a$~is !!a{constant} which does not\r\noccur in the conclusion~$\\lforall[x][!A(x)]$, or in any assumption\r\nwhich is !!{undischarged} in the !!{derivation} ending with the\r\npremise~$!A(a)$. We call $a$ the \\emph{eigenvariable} of the\r\n\\Intro{\\lforall} inference.\\footnote{We use the term ``eigenvariable''\r\neven though $a$ in the above rule is a constant. This has historical\r\nreasons.}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "AxiomC"
+                ]
+              },
+              "literal": "\\AxiomC{$!A(a)$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "RightLabel",
+                  "Intro",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightLabel{\\Intro{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "UnaryInfC",
+                  "lforall",
+                  "Atom"
+                ]
+              },
+              "literal": "\\UnaryInfC{$\\lforall[x][\\Atom{!A}{x}]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "AxiomC",
+                  "lforall",
+                  "Atom"
+                ]
+              },
+              "literal": "\\AxiomC{$\\lforall[x][\\Atom{!A}{x}]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "RightLabel",
+                  "Elim",
+                  "lforall"
+                ]
+              },
+              "literal": "\\RightLabel{\\Elim{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "UnaryInfC"
+                ]
+              },
+              "literal": "\\UnaryInfC{$!A(t)$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "In the rules for~$\\lforall$, $t$ is a closed term (a term that does"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "lforall"
+                ]
+              },
+              "literal": "occur in the conclusion~$\\lforall[x][!A(x)]$, or in any assumption"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "premise~$!A(a)$. We call $a$ the \\emph{eigenvariable} of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "Intro",
+                  "lforall",
+                  "footnote"
+                ]
+              },
+              "literal": "\\Intro{\\lforall} inference.\\footnote{We use the term ``eigenvariable''"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\Atom{!A}{x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\Atom{!A}{x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.001",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "16",
+                "source_authority": false,
+                "derived_from_source_lines": "16",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.002"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.007",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(a)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.002",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "18",
+                "source_authority": false,
+                "derived_from_source_lines": "18",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.003"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.009",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lforall[x][\\Atom{!A}{x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.003",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "21",
+                "source_authority": false,
+                "derived_from_source_lines": "21",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.004"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.012",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lforall[x][\\Atom{!A}{x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.004",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "23",
+                "source_authority": false,
+                "derived_from_source_lines": "23",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.005"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.014",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(t)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.005",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "29",
+                "source_authority": false,
+                "derived_from_source_lines": "29",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.009"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.018",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "asserted",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.006",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "31",
+                "source_authority": false,
+                "derived_from_source_lines": "31",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.010"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.019",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "asserted",
+                "scope_id": "SCOPE.OLP0087.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(a)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0087-U03",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:36-57",
+      "discourse_role": "existential introduction and elimination with eigenvariable restriction",
+      "concepts": [
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE",
+        "TERM.CLOSED",
+        "PROOF.DISCHARGE"
+      ],
+      "semantic_core": "Existential introduction derives ∃xA(x) from A(t) for closed t. Existential elimination derives C from ∃xA(x) and a subderivation of C under labelled A(a), discharging A(a), provided a occurs neither in the existential premise, C, nor any other undischarged supporting assumption.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "36-57",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}\r\n\r\n\\begin{defish}\r\n\\AxiomC{$\\Atom{!A}{t}$}\r\n\\RightLabel{\\Intro{\\lexists}}\r\n\\UnaryInfC{$\\lexists[x][\\Atom{!A}{x}]$}\r\n\\DisplayProof\r\n\\hfill\r\n\\AxiomC{$\\lexists[x][\\Atom{!A}{x}]$}\r\n\\AxiomC{[$\\Atom{!A}{a}$]$^n$}\r\n\\DeduceC{$!C$}\r\n\\DischargeRule{\\Elim{\\lexists}}{n}\r\n\\BinaryInfC{$!C$}\r\n\\DisplayProof\r\n\\end{defish}\r\n\r\nAgain, $t$ is a closed term, and $a$ is !!a{constant} which does not\r\noccur in the premise $\\lexists[x][!A(x)]$, in the conclusion~$!C$, or\r\nany assumption which is !!{undischarged} in the !!{derivation}s ending\r\nwith the two premises (other than the assumptions $!A(a)$). We call\r\n$a$ the \\emph{eigenvariable} of the \\Elim{\\lexists} inference.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "subsection",
+                  "lexists"
+                ]
+              },
+              "literal": "\\subsection{Rules for $\\lexists$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "AxiomC",
+                  "Atom"
+                ]
+              },
+              "literal": "\\AxiomC{$\\Atom{!A}{t}$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "RightLabel",
+                  "Intro",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\Intro{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "UnaryInfC",
+                  "lexists",
+                  "Atom"
+                ]
+              },
+              "literal": "\\UnaryInfC{$\\lexists[x][\\Atom{!A}{x}]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "AxiomC",
+                  "lexists",
+                  "Atom"
+                ]
+              },
+              "literal": "\\AxiomC{$\\lexists[x][\\Atom{!A}{x}]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "AxiomC",
+                  "Atom"
+                ]
+              },
+              "literal": "\\AxiomC{[$\\Atom{!A}{a}$]$^n$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "DeduceC"
+                ]
+              },
+              "literal": "\\DeduceC{$!C$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "DischargeRule",
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "\\DischargeRule{\\Elim{\\lexists}}{n}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "BinaryInfC"
+                ]
+              },
+              "literal": "\\BinaryInfC{$!C$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "occur in the premise $\\lexists[x][!A(x)]$, in the conclusion~$!C$, or"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "emph",
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "$a$ the \\emph{eigenvariable} of the \\Elim{\\lexists} inference."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{!A}{t}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\Atom{!A}{x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\Atom{!A}{x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{!A}{a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$^n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(a)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.007",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "39",
+                "source_authority": false,
+                "derived_from_source_lines": "39",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.014"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.023",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Atom{!A}{t}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.008",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "41",
+                "source_authority": false,
+                "derived_from_source_lines": "41",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.015"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.025",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][\\Atom{!A}{x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.009",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "44",
+                "source_authority": false,
+                "derived_from_source_lines": "44",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.016"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.028",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][\\Atom{!A}{x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.010",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "45",
+                "source_authority": false,
+                "derived_from_source_lines": "45",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.017"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.029",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Atom{!A}{a}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.011",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "46",
+                "source_authority": false,
+                "derived_from_source_lines": "46",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.019"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.030",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!C"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.012",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "48",
+                "source_authority": false,
+                "derived_from_source_lines": "48",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.020"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.032",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!C"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.013",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "53",
+                "source_authority": false,
+                "derived_from_source_lines": "53",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.023"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.035",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "asserted",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.014",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "53",
+                "source_authority": false,
+                "derived_from_source_lines": "53",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.024"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.035",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "asserted",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!C"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.015",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "55",
+                "source_authority": false,
+                "derived_from_source_lines": "55",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.025"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "asserted",
+                "scope_id": "SCOPE.OLP0087.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(a)"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0087-U04",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:58-62",
+      "discourse_role": "eigenvariable-condition definition",
+      "concepts": [
+        "PROOF.EIGENVARIABLE",
+        "PROOF.SIDE_CONDITION",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "The intended eigenvariable condition excludes the eigenconstant from the rule conclusion or existential major premise and from relevant undischarged assumptions. The frozen English incorrectly says it must not occur in the premises, although A(a) is necessarily a premise/subderivation assumption.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "58-62",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "The condition that an eigenvariable neither occur in the premises nor\r\nin any assumption that is !!{undischarged} in the !!{derivation}s\r\nleading to the premises for the \\Intro{\\lforall} or \\Elim{\\lexists}\r\ninference is called the \\emph{eigenvariable condition}.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Intro",
+                  "lforall",
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "leading to the premises for the \\Intro{\\lforall} or \\Elim{\\lexists}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "inference is called the \\emph{eigenvariable condition}."
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0087-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0087-U05",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:63-84",
+      "discourse_role": "substitution convention and selective abstraction examples",
+      "concepts": [
+        "SYNTAX.SUBSTITUTION",
+        "TERM.CLOSED",
+        "LOGIC.EXISTENTIAL_QUANTIFIER",
+        "PROOF.EIGENVARIABLE"
+      ],
+      "semantic_core": "A(t) abbreviates capture-avoiding substitution of closed t for free x in A. Existential introduction may abstract one or more, not necessarily all, occurrences of t; eigenvariable rules are stricter, so ∀xP(a,x) cannot follow from P(a,a) by universal introduction.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "63-84",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{explain}\r\nRecall the convention that when $!A$ is !!a{formula} with the\r\n!!{variable}~$x$ free, we indicate this by writing~$!A(x)$. In the\r\nsame context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we\r\ncould also write the $\\Intro\\lexists$ rule as:\r\n\\begin{prooftree}\r\n\\AxiomC{$\\Subst{!A}{t}{x}$}\r\n\\RightLabel{\\Intro{\\lexists}}\r\n\\UnaryInfC{$\\lexists[x][!A]$}\r\n\\end{prooftree}\r\nNote that $t$ may already occur in~$!A$, e.g., $!A$~might\r\nbe~$\\Atom{\\Obj P}{t,x}$.  Thus, inferring $\\lexists[x][\\Atom{\\Obj\r\nP}{t,x}]$ from~$\\Atom{\\Obj P}{t,t}$ is a correct application\r\nof~$\\Intro\\lexists$---you may ``replace'' one or more, and not\r\nnecessarily all, occurrences of~$t$ in the premise by the bound\r\n!!{variable}~$x$. However, the eigenvariable conditions in\r\n$\\Intro\\lforall$ and~$\\Elim\\lexists$ require that the !!{constant}~$a$\r\ndoes not occur in~$!A$. So, you cannot correctly infer\r\n$\\lforall[x][\\Atom{\\Obj P}{a,x}]$ from $\\Atom{\\Obj P}{a,a}$\r\nusing~$\\Intro\\lforall$.\r\n\\end{explain}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "Subst"
+                ]
+              },
+              "literal": "same context, $!A(t)$ then is short for~$\\Subst{!A}{t}{x}$. So we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "Intro",
+                  "lexists"
+                ]
+              },
+              "literal": "could also write the $\\Intro\\lexists$ rule as:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "AxiomC",
+                  "Subst"
+                ]
+              },
+              "literal": "\\AxiomC{$\\Subst{!A}{t}{x}$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "RightLabel",
+                  "Intro",
+                  "lexists"
+                ]
+              },
+              "literal": "\\RightLabel{\\Intro{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "UnaryInfC",
+                  "lexists"
+                ]
+              },
+              "literal": "\\UnaryInfC{$\\lexists[x][!A]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "Atom",
+                  "Obj",
+                  "lexists"
+                ]
+              },
+              "literal": "be~$\\Atom{\\Obj P}{t,x}$.  Thus, inferring $\\lexists[x][\\Atom{\\Obj"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "P}{t,x}]$ from~$\\Atom{\\Obj P}{t,t}$ is a correct application"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Intro",
+                  "lexists"
+                ]
+              },
+              "literal": "of~$\\Intro\\lexists$---you may ``replace'' one or more, and not"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "Intro",
+                  "lforall",
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "$\\Intro\\lforall$ and~$\\Elim\\lexists$ require that the !!{constant}~$a$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "lforall",
+                  "Atom",
+                  "Obj"
+                ]
+              },
+              "literal": "$\\lforall[x][\\Atom{\\Obj P}{a,x}]$ from $\\Atom{\\Obj P}{a,a}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "Intro",
+                  "lforall"
+                ]
+              },
+              "literal": "using~$\\Intro\\lforall$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$!A(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Intro\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Subst{!A}{t}{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{t,x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "74-75",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][\\Atom{\\Obj\r\nP}{t,x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{t,t}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Intro\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Intro\\lforall$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Elim\\lexists$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 79,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\Atom{\\Obj P}{a,x}]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Atom{\\Obj P}{a,a}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 82,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Intro\\lforall$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.016",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "64",
+                "source_authority": false,
+                "derived_from_source_lines": "64",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.027"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.017",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "65",
+                "source_authority": false,
+                "derived_from_source_lines": "65",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.029"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(x)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.018",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "66",
+                "source_authority": false,
+                "derived_from_source_lines": "66",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.030"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.040",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A(t)"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.019",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "66",
+                "source_authority": false,
+                "derived_from_source_lines": "66",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.031"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.040",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Subst{!A}{t}{x}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.020",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "67",
+                "source_authority": false,
+                "derived_from_source_lines": "67",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.032"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.041",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Intro\\lexists"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.021",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "69",
+                "source_authority": false,
+                "derived_from_source_lines": "69",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.033"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.043",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.U05.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Subst{!A}{t}{x}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.022",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "71",
+                "source_authority": false,
+                "derived_from_source_lines": "71",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.034"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.045",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.U05.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][!A]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.023",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "73",
+                "source_authority": false,
+                "derived_from_source_lines": "73",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.036"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.024",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "73",
+                "source_authority": false,
+                "derived_from_source_lines": "73",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.037"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.025",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "74",
+                "source_authority": false,
+                "derived_from_source_lines": "74",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.038"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.047",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Atom{\\Obj P}{t,x}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.026",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "74-75",
+                "source_authority": false,
+                "derived_from_source_lines": "74-75",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.039"
+                  ],
+                  "exact_structure_token_ids": [
+                    "SRC.STRUCT.OLP0087.047",
+                    "SRC.STRUCT.OLP0087.048"
+                  ],
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lexists[x][\\Atom{\\Obj P}{t,x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.027",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "75",
+                "source_authority": false,
+                "derived_from_source_lines": "75",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.040"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.048",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Atom{\\Obj P}{t,t}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.028",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "76",
+                "source_authority": false,
+                "derived_from_source_lines": "76",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.041"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.049",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Intro\\lexists"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.029",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "79",
+                "source_authority": false,
+                "derived_from_source_lines": "79",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.044"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.050",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Intro\\lforall"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.030",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "79",
+                "source_authority": false,
+                "derived_from_source_lines": "79",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.045"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.050",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Elim\\lexists"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.031",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "80",
+                "source_authority": false,
+                "derived_from_source_lines": "80",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.047"
+                  ],
+                  "exact_structure_token_ids": null,
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.032",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "81",
+                "source_authority": false,
+                "derived_from_source_lines": "81",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.048"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.051",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\lforall[x][\\Atom{\\Obj P}{a,x}]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.033",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "81",
+                "source_authority": false,
+                "derived_from_source_lines": "81",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.049"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.051",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Atom{\\Obj P}{a,a}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.034",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "82",
+                "source_authority": false,
+                "derived_from_source_lines": "82",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.050"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.052",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "definition",
+                "scope_id": "SCOPE.OLP0087.U05.DEFINITION",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Intro\\lforall"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0087-U06",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:85-109",
+      "discourse_role": "soundness rationale, forbidden derivation, and sentence closure",
+      "concepts": [
+        "PROOF.SOUNDNESS",
+        "PROOF.EIGENVARIABLE",
+        "SEMANTICS.NON_ENTAILMENT",
+        "LOGIC.SENTENCE",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Existential introduction and universal elimination permit any closed term. Existential elimination and universal introduction require a fresh eigenconstant in the conclusion and undischarged assumptions; without this, one could unsoundly infer ∀xA(x) from ∃xA(x). Because quantifier elimination substitutes only closed terms, derivability from sentences yields a sentence.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U06-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "85-109",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\begin{explain}\r\nIn \\Intro{\\lexists} and \\Elim{\\lforall} there are no restrictions, and\r\nthe term~$t$ can be anything, so we do not have to worry about any\r\nconditions. On the other hand, in the \\Elim{\\lexists} and\r\n\\Intro{\\lforall} rules, the eigenvariable condition requires that the\r\n!!{constant}~$a$ does not occur anywhere in the conclusion or in an\r\n!!{undischarged} assumption. The condition is necessary to ensure that\r\nthe system is sound, i.e., only !!{derive}s !!{sentence}s from\r\n!!{undischarged} assumptions from which they follow. Without this\r\ncondition, the following would be allowed:\r\n\\begin{prooftree}\r\n  \\AxiomC{$\\lexists[x][!A(x)]$}\r\n  \\AxiomC{$\\Discharge{!A(a)}{1}$}\r\n  \\RightLabel{*\\Intro{\\lforall}}\r\n  \\UnaryInfC{$\\lforall[x][!A(x)]$}\r\n  \\RightLabel{\\Elim{\\lexists}}\r\n  \\BinaryInfC{$\\lforall[x][!A(x)]$}\r\n\\end{prooftree}\r\nHowever, $\\lexists[x][!A(x)] \\Entails/ \\lforall[x][!A(x)]$.\r\n\r\nAs the elimination rules for quantifiers only allow substituting\r\nclosed terms for !!{variable}s, it follows that any !!{formula} that\r\ncan be derived from a set of !!{sentence}s is itself !!a{sentence}.\r\n\\end{explain}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "Intro",
+                  "lexists",
+                  "Elim",
+                  "lforall"
+                ]
+              },
+              "literal": "In \\Intro{\\lexists} and \\Elim{\\lforall} there are no restrictions, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "conditions. On the other hand, in the \\Elim{\\lexists} and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "Intro",
+                  "lforall"
+                ]
+              },
+              "literal": "\\Intro{\\lforall} rules, the eigenvariable condition requires that the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "AxiomC",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\AxiomC{$\\lexists[x][!A(x)]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "AxiomC",
+                  "Discharge"
+                ]
+              },
+              "literal": "  \\AxiomC{$\\Discharge{!A(a)}{1}$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "RightLabel",
+                  "Intro",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\RightLabel{*\\Intro{\\lforall}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "UnaryInfC",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\UnaryInfC{$\\lforall[x][!A(x)]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "RightLabel",
+                  "Elim",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\RightLabel{\\Elim{\\lexists}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "BinaryInfC",
+                  "lforall"
+                ]
+              },
+              "literal": "  \\BinaryInfC{$\\lforall[x][!A(x)]$}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prooftree}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "lexists",
+                  "Entails",
+                  "lforall"
+                ]
+              },
+              "literal": "However, $\\lexists[x][!A(x)] \\Entails/ \\lforall[x][!A(x)]$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 90,
+                "delimiter": "inline"
+              },
+              "literal": "$a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 97,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Discharge{!A(a)}{1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 99,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 101,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0087.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!A(x)] \\Entails/ \\lforall[x][!A(x)]$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.035",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "96",
+                "source_authority": false,
+                "derived_from_source_lines": "96",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.053"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.059",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.P01",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0087-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.036",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "97",
+                "source_authority": false,
+                "derived_from_source_lines": "97",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.054"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.060",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0087.P01",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0087-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\Discharge{!A(a)}{1}"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.037",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "99",
+                "source_authority": false,
+                "derived_from_source_lines": "99",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.055"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.062",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.P01",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0087-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.038",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "101",
+                "source_authority": false,
+                "derived_from_source_lines": "101",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.056"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.064",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "rejected_source_claim",
+                "scope_id": "SCOPE.OLP0087.P01",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0087-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lforall[x][!A(x)]"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0087.039",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "103",
+                "source_authority": false,
+                "derived_from_source_lines": "103",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0087.06",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0087.057"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0087.066",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": true,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0087.P01",
+                "proof_claim_bindings": [
+                  {
+                    "claim_id": "OLP0087-P01",
+                    "status": "rejected_by_eigenvariable_condition"
+                  }
+                ]
+              },
+              "literal": "\\lexists[x][!A(x)] \\Entails/ \\lforall[x][!A(x)]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0087-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction is isolated in the root adverse ledger and is not silently applied."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0087-U07",
+      "source_locator": "content/first-order-logic/natural-deduction/quantifier-rules.tex:110-111",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the quantifier-rules section document.",
+      "segments": [
+        {
+          "segment_id": "OLP0087-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0087.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "110-111",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0087.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 7 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-111",
+    "formula_replay": "57 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "68 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried",
+    "proof_command_replay": "28 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "1 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defish:2|document:1|explain:2|prooftree:2",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 57,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 15,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 25,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 38,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 50,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 63,
+          "event": "begin",
+          "name": "explain",
+          "literal": "\\begin{explain}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 68,
+          "event": "begin",
+          "name": "prooftree",
+          "literal": "\\begin{prooftree}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 72,
+          "event": "end",
+          "name": "prooftree",
+          "literal": "\\end{prooftree}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 83,
+          "event": "end",
+          "name": "explain",
+          "literal": "\\end{explain}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 85,
+          "event": "begin",
+          "name": "explain",
+          "literal": "\\begin{explain}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 95,
+          "event": "begin",
+          "name": "prooftree",
+          "literal": "\\begin{prooftree}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 102,
+          "event": "end",
+          "name": "prooftree",
+          "literal": "\\end{prooftree}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 108,
+          "event": "end",
+          "name": "explain",
+          "literal": "\\end{explain}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 111,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: natural-deduction",
+          "line_literal": "% Chapter: natural-deduction"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: quantifier-rules",
+          "line_literal": "% Section: quantifier-rules"
+        }
+      ],
+      "ordered_branch_control_lines": [],
+      "ordered_proof_command_events": [
+        {
+          "occurrence": 1,
+          "source_line": 16,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{$!A(a)$}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 17,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\Intro{\\lforall}}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 18,
+          "command": "\\UnaryInfC",
+          "line_literal": "\\UnaryInfC{$\\lforall[x][\\Atom{!A}{x}]$}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 19,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 21,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{$\\lforall[x][\\Atom{!A}{x}]$}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 22,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\Elim{\\lforall}}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 23,
+          "command": "\\UnaryInfC",
+          "line_literal": "\\UnaryInfC{$!A(t)$}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 24,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 39,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{$\\Atom{!A}{t}$}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 40,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\Intro{\\lexists}}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 41,
+          "command": "\\UnaryInfC",
+          "line_literal": "\\UnaryInfC{$\\lexists[x][\\Atom{!A}{x}]$}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 42,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 44,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{$\\lexists[x][\\Atom{!A}{x}]$}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 45,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{[$\\Atom{!A}{a}$]$^n$}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 46,
+          "command": "\\DeduceC",
+          "line_literal": "\\DeduceC{$!C$}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 47,
+          "command": "\\DischargeRule",
+          "line_literal": "\\DischargeRule{\\Elim{\\lexists}}{n}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 48,
+          "command": "\\BinaryInfC",
+          "line_literal": "\\BinaryInfC{$!C$}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 49,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 69,
+          "command": "\\AxiomC",
+          "line_literal": "\\AxiomC{$\\Subst{!A}{t}{x}$}"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 70,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\Intro{\\lexists}}"
+        },
+        {
+          "occurrence": 21,
+          "source_line": 71,
+          "command": "\\UnaryInfC",
+          "line_literal": "\\UnaryInfC{$\\lexists[x][!A]$}"
+        },
+        {
+          "occurrence": 22,
+          "source_line": 96,
+          "command": "\\AxiomC",
+          "line_literal": "  \\AxiomC{$\\lexists[x][!A(x)]$}"
+        },
+        {
+          "occurrence": 23,
+          "source_line": 97,
+          "command": "\\AxiomC",
+          "line_literal": "  \\AxiomC{$\\Discharge{!A(a)}{1}$}"
+        },
+        {
+          "occurrence": 24,
+          "source_line": 97,
+          "command": "\\Discharge",
+          "line_literal": "  \\AxiomC{$\\Discharge{!A(a)}{1}$}"
+        },
+        {
+          "occurrence": 25,
+          "source_line": 98,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{*\\Intro{\\lforall}}"
+        },
+        {
+          "occurrence": 26,
+          "source_line": 99,
+          "command": "\\UnaryInfC",
+          "line_literal": "  \\UnaryInfC{$\\lforall[x][!A(x)]$}"
+        },
+        {
+          "occurrence": 27,
+          "source_line": 100,
+          "command": "\\RightLabel",
+          "line_literal": "  \\RightLabel{\\Elim{\\lexists}}"
+        },
+        {
+          "occurrence": 28,
+          "source_line": 101,
+          "command": "\\BinaryInfC",
+          "line_literal": "  \\BinaryInfC{$\\lforall[x][!A(x)]$}"
+        }
+      ],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 68,
+      "ordered_math_segment_count": 57
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0087-P01",
+      "claim": "The displayed derivation of universal A from existential A is a rejected counterexample to omitting the eigenconstant condition.",
+      "status": "rejected_by_eigenvariable_condition",
+      "source_lines": "85-109",
+      "disposition": "Retain the tree as an invalidity witness, not an accepted natural-deduction derivation."
+    }
+  ],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0087-M01",
+      "source_lines": "14-109",
+      "subject": "Quantifier rules and eigenconstant restrictions",
+      "status": "verified_after_two_ledgered_repairs",
+      "method": "Check closed-term substitutions, freshness dependencies, selective abstraction, and the forbidden derivation.",
+      "result": "The rule-specific eigenconstant conditions block the invalid existential-to-universal inference; two source slips are isolated in the ledger."
+    }
+  ],
+  "source_defects": [
+    {
+      "defect_id": "OLP0087-SRC-01",
+      "status": "eigenvariable_condition_misstates_premise_exclusion",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
+        "lines": "58-61"
+      },
+      "original": "an eigenvariable neither occur in the premises nor in any assumption that is undischarged in the derivations leading to the premises",
+      "rationale": "The eigenconstant necessarily occurs in the premise A(a) of universal introduction and in the temporary A(a) assumption supporting existential elimination. The operative restriction concerns the conclusion or existential major premise plus undischarged assumptions, not every premise.",
+      "independent_replay": "English lines 27-34 and 52-56 state the correct rule-specific conditions, and lines 89-93 restate conclusion/undischarged-assumption exclusion. Turkish lines 59-63 independently distinguishes the prohibited conclusion or major-premise formulas.",
+      "smallest_correction": "define the condition by the rule-specific exclusions already stated: fresh from the universal conclusion or existential major premise and from relevant undischarged assumptions",
+      "semantic_effect": "Taken literally, the stated general condition makes both eigenvariable rules impossible to apply.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/natural-deduction/quantifier-rules.tex",
+        "lines": "59-63",
+        "status": "independently_corrected_to_rule_specific_exclusions",
+        "note": "",
+        "semantic_authority": false
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0087-SRC-02",
+      "status": "existential_operator_macro_namespace_drift",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
+        "lines": "91"
+      },
+      "original": "\\Elim{\\exists}",
+      "rationale": "Every rule display and surrounding reference uses the project token macro \\lexists; bare TeX \\exists changes the macro argument spelling and can diverge under token-aware styling.",
+      "independent_replay": "English lines 44-49 and 88 use \\Elim{\\lexists}. Turkish line 91 retains \\Elim{\\lexists}.",
+      "smallest_correction": "replace \\Elim{\\exists} with \\Elim{\\lexists}",
+      "semantic_effect": "The mathematical rule is recognizable, but the source breaks exact operator-token consistency and may render/style differently.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/natural-deduction/quantifier-rules.tex",
+        "lines": "91",
+        "status": "independently_corrected",
+        "note": "",
+        "semantic_authority": false
+      },
+      "confidence": "medium"
+    }
+  ],
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "formula_eligibility": "typed_formula_interpretation plus nonempty same-unit ordered exact SRC.MATH provenance",
+    "formula_dispositions": "deterministically audited from formula completeness, proof-tree position, environment, proof inventory, branch condition, and source-defect ledger",
+    "conditional_semantics": "Conditional math expands to provenance-identical branch-scoped FOL and PL formula interpretations; fragments and control macros remain exact machine metadata.",
+    "builder": "04_pipeline/build_natural_deduction_semantics.ps1",
+    "builder_version": "natural-deduction-normalization-v1"
+  }
+}

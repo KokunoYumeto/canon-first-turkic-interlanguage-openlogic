@@ -1,0 +1,2945 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0314",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex",
+    "source_sha256": "d329f0cdc9aee3a35e49a487c9ee01fed67c4811ba6dc455a05646bc3a326dd3",
+    "source_bytes": 6195,
+    "manifest_source_lines": 141,
+    "numbered_source_span": "1-140; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/incompleteness/incompleteness-provability/fixed-point-lemma.tex",
+    "turkish_sha256": "2507d4a9c2b213b49cc1a6c91588d9dd56a3d0dbe1a912813b7856951321b091",
+    "turkish_bytes": 6834,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent non-authoritative contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0314-U01",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:1-11",
+      "discourse_role": "section metadata and heading",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "LEMMA.FIXED_POINT"
+      ],
+      "semantic_core": "Open the fixed-point lemma section.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-11",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "% Part: incompleteness\r\n% Chapter: incompleteness-provability\r\n% Section: fixed-point-lemma\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{inc}{inp}{fix}\r\n\r\n\\olsection{The Fixed-Point Lemma}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olfileid{inc}{inp}{fix}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olsection{The Fixed-Point Lemma}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U02",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:12-32",
+      "discourse_role": "informal diagonalization construction",
+      "proof_disposition": "heuristic_nonproof",
+      "concepts": [
+        "FIXED_POINT",
+        "DIAGONALIZATION",
+        "QUOTATION",
+        "LIAR.PARADOX"
+      ],
+      "semantic_core": "Explain the fixed-point target through Quine's liar and define diagonalization as prefixing an expression by its own quotation; the property diagonalized must itself invoke diagonalization.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "12-32",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{explain}\r\nThe fixed-point lemma says that for any !!{formula}~$!B(x)$, there is\r\n!!a{sentence}~$!A$ such that $\\Th{T} \\Proves !A \\liff !B(\\gn{!A})$,\r\nprovided $\\Th{T}$ extends~$\\Th{Q}$.  In the case of the liar sentence,\r\nwe'd want $!A$ to be equivalent (provably in~$\\Th{T}$) to~``$\\gn{!A}$\r\nis false,'' i.e., the statement that $\\Gn{!A}$ is the G\\\"odel number\r\nof a false !!{sentence}. To understand the idea of the proof, it will\r\nbe useful to compare it with Quine's informal gloss of~$!A$ as,\r\n``{}`yields a falsehood when preceded by its own quotation' yields a\r\nfalsehood when preceded by its own quotation.''  The operation of\r\ntaking an expression, and then forming a sentence by preceding this\r\nexpression by its own quotation may be called \\emph{diagonalizing} the\r\nexpression, and the result its diagonalization. So, the\r\ndiagonalization of `yields a falsehood when preceded by its own\r\nquotation' is ``{}`yields a falsehood when preceded by its own\r\nquotation' yields a falsehood when preceded by its own quotation.''\r\nNow note that Quine's liar sentence is not the diagonalization of\r\n`yields a falsehood' but of `yields a falsehood when preceded by its\r\nown quotation.' So the property being diagonalized to yield the liar\r\nsentence itself involves diagonalization!{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "liff",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!a{sentence}~$!A$ such that $\\Th{T} \\Proves !A \\liff !B(\\gn{!A})$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "provided $\\Th{T}$ extends~$\\Th{Q}$.  In the case of the liar sentence,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "Th",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "we'd want $!A$ to be equivalent (provably in~$\\Th{T}$) to~``$\\gn{!A}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Gn",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "is false,'' i.e., the statement that $\\Gn{!A}$ is the G\\\"odel number"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "expression by its own quotation may be called \\emph{diagonalizing} the"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 15,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T} \\Proves !A \\liff !B(\\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 16,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 17,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 17,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 17,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\gn{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 18,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Gn{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 20,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U03",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:33-52",
+      "discourse_role": "arithmetical diagonalization and target property",
+      "proof_disposition": "heuristic_nonproof",
+      "concepts": [
+        "DIAGONALIZATION",
+        "NUMBERING.GOEDEL",
+        "SUBSTITUTION",
+        "NONDERIVABILITY",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Translate quotation into substitution of the standard numeral for a formula's Gödel number, sketch a diag function, and specialize the property to non-derivability in T; the frozen prose incorrectly pluralizes the single Gödel number.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "33-52",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nIn the language of arithmetic, we form quotations of !!a{formula} with\r\none free variable by computing its G\\\"odel numbers and then\r\nsubstituting the standard numeral for that G\\\"odel number into the\r\nfree variable. The diagonalization of~$!E(x)$ is $!E(\\num{n})$, where\r\n$n = \\Gn{!E(x)}$. (From now on, let's abbreviate $\\num{\\Gn{!E(x)}}$ as\r\n$\\gn{!E(x)}$.)  So if $!B(x)$ is ``is a falsehood,'' then ``yields a\r\nfalsehood if preceded by its own quotation,'' would be ``yields a\r\nfalsehood when applied to the G\\\"odel number of its diagonalization.''\r\nIf we had a symbol~$\\Obj{diag}$ for the function $\\fn{diag}(n)$ which\r\ncomputes the G\\\"odel number of the diagonalization of the !!{formula}\r\nwith G\\\"odel number~$n$, we could write $!E(x)$ as\r\n$!B(\\Obj{diag}(x))$. And Quine's version of the liar sentence would\r\nthen be the diagonalization of it, i.e., $!E(\\gn{!E(x)})$ or\r\n$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$.  Of course, $!B(x)$ could\r\nnow be any other property, and the same construction would work. For\r\nthe incompleteness theorem, we'll take $!B(x)$ to be ``$x$~is not\r\n!!{derivable} in~$\\Th{T}$.'' Then $!E(x)$ would be ``yields\r\n!!a{sentence} not !!{derivable} in~$\\Th{T}$ when applied to the\r\nG\\\"odel number of its diagonalization.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "one free variable by computing its G\\\"odel numbers and then"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "substituting the standard numeral for that G\\\"odel number into the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "free variable. The diagonalization of~$!E(x)$ is $!E(\\num{n})$, where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "Gn",
+                  "num"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$n = \\Gn{!E(x)}$. (From now on, let's abbreviate $\\num{\\Gn{!E(x)}}$ as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\gn{!E(x)}$.)  So if $!B(x)$ is ``is a falsehood,'' then ``yields a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "falsehood when applied to the G\\\"odel number of its diagonalization.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "Obj",
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "If we had a symbol~$\\Obj{diag}$ for the function $\\fn{diag}(n)$ which"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "computes the G\\\"odel number of the diagonalization of the !!{formula}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "with G\\\"odel number~$n$, we could write $!E(x)$ as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "Obj"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!B(\\Obj{diag}(x))$. And Quine's version of the liar sentence would"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "then be the diagonalization of it, i.e., $!E(\\gn{!E(x)})$ or"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "Obj",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$.  Of course, $!B(x)$ could"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!{derivable} in~$\\Th{T}$.'' Then $!E(x)$ would be ``yields"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!!a{sentence} not !!{derivable} in~$\\Th{T}$ when applied to the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "G\\\"odel number of its diagonalization.''"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 37,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 37,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\num{n})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 38,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n = \\Gn{!E(x)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 38,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\num{\\Gn{!E(x)}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 39,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\gn{!E(x)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 39,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Obj{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 42,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}(n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 44,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 45,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\Obj{diag}(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 46,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 47,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 47,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 49,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 50,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 50,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 51,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0314-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; the smallest correction and semantic effect are isolated in the root adverse ledger."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0314-U04",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:53-74",
+      "discourse_role": "function-symbol version of the construction",
+      "proof_disposition": "proof_sketch_conditional",
+      "concepts": [
+        "DIAGONALIZATION",
+        "FUNCTION.REPRESENTATION",
+        "FIXED_POINT",
+        "PROOF.SKETCH"
+      ],
+      "semantic_core": "Assuming an object-language diag symbol, construct A from B, compute the diagonal code, and reduce A to B applied to the numeral naming A.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "53-74",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nTo formalize this in~$\\Th{T}$, we have to find a way to formalize\r\n$\\fn{diag}$. The function $\\fn{diag}(n)$ is computable, in fact, it is\r\nprimitive recursive: if $n$ is the G\\\"odel number of a\r\nformula~$!E(x)$, $\\fn{diag}(n)$ returns the G\\\"odel number\r\nof~$!E(\\gn{!E(x)})$. (Recall, $\\gn{!E(x)}$ is the standard numeral of\r\nthe G\\\"odel number of~$!E(x)$, i.e., $\\num{\\Gn{!E(x)}}$). If\r\n$\\Obj{diag}$ were a function symbol in $\\Th{T}$ representing the\r\nfunction $\\fn{diag}$, we could take $!A$ to be the formula\r\n$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$. Notice that\r\n\\begin{align*}\r\n\\fn{diag}(\\Gn{!B(\\Obj{diag}(x))}) & = \r\n\\Gn{!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))} \\\\\r\n& = \\Gn{!A}.\r\n\\end{align*}\r\nAssuming $\\Th{T}$ can !!{derive}\r\n\\[\r\n\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}) = \\gn{!A},\r\n\\]\r\nit can !!{derive} $!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))\r\n\\liff !B(\\gn{!A})$. But the left hand side is, by\r\ndefinition,~$!A$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "To formalize this in~$\\Th{T}$, we have to find a way to formalize"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\fn{diag}$. The function $\\fn{diag}(n)$ is computable, in fact, it is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "primitive recursive: if $n$ is the G\\\"odel number of a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "fn",
+                  "\""
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "formula~$!E(x)$, $\\fn{diag}(n)$ returns the G\\\"odel number"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "of~$!E(\\gn{!E(x)})$. (Recall, $\\gn{!E(x)}$ is the standard numeral of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "\"",
+                  "num",
+                  "Gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "the G\\\"odel number of~$!E(x)$, i.e., $\\num{\\Gn{!E(x)}}$). If"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Obj",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Obj{diag}$ were a function symbol in $\\Th{T}$ representing the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "function $\\fn{diag}$, we could take $!A$ to be the formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "Obj",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$. Notice that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "fn",
+                  "Gn",
+                  "Obj"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\fn{diag}(\\Gn{!B(\\Obj{diag}(x))}) & = "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "Gn",
+                  "Obj",
+                  "gn",
+                  "\\"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Gn{!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "Gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "& = \\Gn{!A}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Assuming $\\Th{T}$ can !!{derive}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "Obj",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}) = \\gn{!A},"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "Obj",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "it can !!{derive} $!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "liff",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\liff !B(\\gn{!A})$. But the left hand side is, by"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 54,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 55,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 55,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}(n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 56,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 57,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 57,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}(n)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 58,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 58,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\gn{!E(x)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 59,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 59,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\num{\\Gn{!E(x)}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 60,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Obj{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 60,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 61,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 61,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 62,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "63-67",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{align*}\r\n\\fn{diag}(\\Gn{!B(\\Obj{diag}(x))}) & = \r\n\\Gn{!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))} \\\\\r\n& = \\Gn{!A}.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 68,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "69-71",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}) = \\gn{!A},\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "72-73",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\Obj{diag}(\\gn{!B(\\Obj{diag}(x))}))\r\n\\liff !B(\\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 74,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U05",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:75-83",
+      "discourse_role": "representability replacement for diag",
+      "proof_disposition": "proof_sketch_completed",
+      "concepts": [
+        "FUNCTION.PRIMITIVE_RECURSIVE",
+        "REPRESENTABILITY",
+        "THEORY.Q",
+        "DIAGONALIZATION"
+      ],
+      "semantic_core": "Replace the generally unavailable diag function symbol by a Q-formula representing the primitive-recursive diagonal function, making the sketch formalizable already in Q.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "75-83",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\nOf course, $\\Obj{diag}$ will in general not be a function symbol of\r\n$\\Th{T}$, and certainly is not one of~$\\Th{Q}$. But, since $\\fn{diag}$\r\nis computable, it is \\emph{representable} in~$\\Th{Q}$ by some formula\r\n$!D_{\\fn{diag}}(x,y)$. So instead of writing $!B(\\Obj{diag}(x))$ we\r\ncan write $\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$. Otherwise,\r\nthe proof sketched above goes through, and in fact, it goes through\r\nalready in~$\\Th{Q}$.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "Obj"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Of course, $\\Obj{diag}$ will in general not be a function symbol of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "Th",
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\Th{T}$, and certainly is not one of~$\\Th{Q}$. But, since $\\fn{diag}$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "emph",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "is computable, it is \\emph{representable} in~$\\Th{Q}$ by some formula"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "fn",
+                  "Obj"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$!D_{\\fn{diag}}(x,y)$. So instead of writing $!B(\\Obj{diag}(x))$ we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "lexists",
+                  "fn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "can write $\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$. Otherwise,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "already in~$\\Th{Q}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 76,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Obj{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 77,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{T}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 77,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 77,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 78,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D_{\\fn{diag}}(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 79,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\Obj{diag}(x))$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 80,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 82,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U06",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:84-89",
+      "discourse_role": "fixed-point lemma statement",
+      "proof_disposition": "lemma_statement",
+      "concepts": [
+        "LEMMA.FIXED_POINT",
+        "THEORY.Q",
+        "SENTENCE",
+        "DERIVABILITY"
+      ],
+      "semantic_core": "State the fixed-point lemma for every formula B with one free variable, producing a sentence A such that Q derives the biconditional between A and B applied to the numeral naming A.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U06-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "84-89",
+                "ordinal": 6,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{lem}\r\n\\ollabel{lem:fixed-point} Let $!B(x)$ be any formula with one free\r\nvariable~$x$. Then there is a sentence~$!A$ such that $\\Th{Q} \\Proves\r\n!A \\liff !B(\\gn{!A})$.\r\n\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\ollabel{lem:fixed-point} Let $!B(x)$ be any formula with one free"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "Th",
+                  "Proves"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "variable~$x$. Then there is a sentence~$!A$ such that $\\Th{Q} \\Proves"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "liff",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "!A \\liff !B(\\gn{!A})$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 86,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 87,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": "87-88",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves\r\n!A \\liff !B(\\gn{!A})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U07",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:90-103",
+      "discourse_role": "fixed-point proof construction and representation facts",
+      "proof_disposition": "proof_argument",
+      "concepts": [
+        "LEMMA.FIXED_POINT",
+        "PROOF.CONSTRUCTION",
+        "REPRESENTABILITY",
+        "DIAGONALIZATION"
+      ],
+      "semantic_core": "Define E from the representing formula for diag, let A be E's diagonalization, and invoke representation to derive existence and uniqueness facts for the diagonal value.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U07-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "90-103",
+                "ordinal": 7,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\r\n\\begin{proof}\r\nGiven $!B(x)$, let $!E(x)$ be the formula\r\n$\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$ and let $!A$~be its\r\ndiagonalization, i.e., the formula $!E(\\gn{!E(x)})$.\r\n\r\nSince $!D_{\\fn{diag}}$ represents $\\fn{diag}$, and\r\n$\\fn{diag}(\\Gn{!E(x)}) = \\Gn{!A}$, $\\Th{Q}$ can !!{derive}\r\n\\begin{align}\r\n  & !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\ollabel{repdiag1} \\\\\r\n  & \\lforall[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\lif\r\n  \\eq[y][\\gn{!A}])]. \\ollabel{repdiag2}\r\n\\end{align}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "lexists",
+                  "fn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$ and let $!A$~be its"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "diagonalization, i.e., the formula $!E(\\gn{!E(x)})$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "fn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Since $!D_{\\fn{diag}}$ represents $\\fn{diag}$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 98,
+                "commands": [
+                  "fn",
+                  "Gn",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "$\\fn{diag}(\\Gn{!E(x)}) = \\Gn{!A}$, $\\Th{Q}$ can !!{derive}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{align}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "fn",
+                  "gn",
+                  "ollabel",
+                  "\\"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  & !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\ollabel{repdiag1} \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "lforall",
+                  "fn",
+                  "gn",
+                  "lif"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  & \\lforall[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\lif"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 102,
+                "commands": [
+                  "eq",
+                  "gn",
+                  "ollabel"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\eq[y][\\gn{!A}])]. \\ollabel{repdiag2}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{align}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 93,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 94,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\lexists[y][(!D_{\\fn{diag}}(x,y) \\land !B(y))]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 94,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 95,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 97,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D_{\\fn{diag}}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 97,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 98,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\fn{diag}(\\Gn{!E(x)}) = \\Gn{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 98,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": "99-103",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{align}\r\n  & !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\ollabel{repdiag1} \\\\\r\n  & \\lforall[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\lif\r\n  \\eq[y][\\gn{!A}])]. \\ollabel{repdiag2}\r\n\\end{align}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U08",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:104-115",
+      "discourse_role": "fixed-point proof forward implication",
+      "proof_disposition": "proof_argument",
+      "concepts": [
+        "LEMMA.FIXED_POINT",
+        "PROOF.FORWARD",
+        "EXISTENTIAL.WITNESS",
+        "FUNCTIONALITY"
+      ],
+      "semantic_core": "From A, unpack the existential definition of E; uniqueness of the represented diagonal value forces the witness to equal the numeral naming A, yielding B of that numeral.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "104-115",
+                "ordinal": 8,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "Now we show that $\\Th{Q} \\Proves !A \\liff !B(\\gn{!A})$. We argue\r\ninformally, using just logic and facts !!{derivable} in~$\\Th{Q}$.\r\n\r\nFirst, suppose~$!A$, i.e., $!E(\\gn{!E(x)})$. Going back to the\r\ndefinition of $!E(x)$, we see that $!E(\\gn{!E(x)})$ just is\r\n\\[\r\n\\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))].\r\n\\]\r\nConsider such a~$y$. Since $!D_{\\fn{diag}}(\\gn{!E(x)},y)$, by\r\n\\olref{repdiag2}, $y = \\gn{!A}$. So, from $!B(y)$ we\r\nhave~$!B(\\gn{!A})$.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "Th",
+                  "Proves",
+                  "liff",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Now we show that $\\Th{Q} \\Proves !A \\liff !B(\\gn{!A})$. We argue"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "informally, using just logic and facts !!{derivable} in~$\\Th{Q}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 107,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "First, suppose~$!A$, i.e., $!E(\\gn{!E(x)})$. Going back to the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 108,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "definition of $!E(x)$, we see that $!E(\\gn{!E(x)})$ just is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "["
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "lexists",
+                  "fn",
+                  "gn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "]"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "fn",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Consider such a~$y$. Since $!D_{\\fn{diag}}(\\gn{!E(x)},y)$, by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "olref",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\olref{repdiag2}, $y = \\gn{!A}$. So, from $!B(y)$ we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "have~$!B(\\gn{!A})$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 104,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q} \\Proves !A \\liff !B(\\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 105,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 107,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 107,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 108,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": "109-111",
+                "delimiter": "display",
+                "active_tex": true
+              },
+              "literal": "\\[\r\n\\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))].\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 112,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 112,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!D_{\\fn{diag}}(\\gn{!E(x)},y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 113,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$y = \\gn{!A}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 113,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 114,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\gn{!A})$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U09",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:116-124",
+      "discourse_role": "fixed-point proof reverse implication",
+      "proof_disposition": "proof_argument_complete",
+      "concepts": [
+        "LEMMA.FIXED_POINT",
+        "PROOF.REVERSE",
+        "EXISTENTIAL.INTRODUCTION",
+        "DIAGONALIZATION"
+      ],
+      "semantic_core": "From B of the numeral naming A and the represented diagonal fact, introduce the existential defining E's diagonalization and recover A.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U09-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "116-124",
+                "ordinal": 9,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "Now suppose $!B(\\gn{!A})$. By \\olref{repdiag1}, we have\r\n\\begin{align*}\r\n& !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\land !B(\\gn{!A}).\r\n\\intertext{It follows\r\nthat}\r\n& \\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))].\r\n\\end{align*}\r\nBut that's just $!E(\\gn{!E(x)})$, i.e.,~$!A$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "gn",
+                  "olref"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "Now suppose $!B(\\gn{!A})$. By \\olref{repdiag1}, we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "fn",
+                  "gn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "& !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\land !B(\\gn{!A})."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "intertext"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\intertext{It follows"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "lexists",
+                  "fn",
+                  "gn",
+                  "land"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "& \\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))]."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "But that's just $!E(\\gn{!E(x)})$, i.e.,~$!A$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 124,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 116,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B(\\gn{!A})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": "117-122",
+                "delimiter": "display_environment",
+                "active_tex": true
+              },
+              "literal": "\\begin{align*}\r\n& !D_{\\fn{diag}}(\\gn{!E(x)}, \\gn{!A}) \\land !B(\\gn{!A}).\r\n\\intertext{It follows\r\nthat}\r\n& \\lexists[y][(!D_{\\fn{diag}}(\\gn{!E(x)},y) \\land !B(y))].\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 123,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!E(\\gn{!E(x)})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 123,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U10",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:125-132",
+      "discourse_role": "computability-theoretic comparison",
+      "proof_disposition": "contextual_nonproof",
+      "concepts": [
+        "DIGRESSION",
+        "FIXED_POINT",
+        "COMPUTABILITY",
+        "SELF_REFERENCE"
+      ],
+      "semantic_core": "Compare the self-referential statement construction with the fixed-point construction for computable functions: one defines a statement in terms of itself and the other a function in terms of itself, but the underlying idea is the same.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U10-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "125-132",
+                "ordinal": 10,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{digress}\r\nYou should compare this to the proof of the fixed-point lemma in\r\ncomputability theory. The difference is that here we want to define a\r\n\\emph{statement} in terms of itself, whereas there we wanted to define\r\na \\emph{function} in terms of itself; this difference aside, it is\r\nreally the same idea.\r\n\\end{digress}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{digress}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\emph{statement} in terms of itself, whereas there we wanted to define"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "emph"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "a \\emph{function} in terms of itself; this difference aside, it is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{digress}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U11",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:133-138",
+      "discourse_role": "truth-definition problem",
+      "proof_disposition": "exercise_unproved",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "TRUTH.DEFINITION",
+        "LEMMA.FIXED_POINT",
+        "THEOREM.TARSKI"
+      ],
+      "semantic_core": "Define an arithmetic truth definition by a uniform biconditional and ask for its impossibility via the fixed-point lemma.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U11-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.11",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "133-138",
+                "ordinal": 11,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\begin{prob} \r\n  !!^a{formula}~$!A(x)$ is a \\emph{truth definition} if $\\Th{Q}\r\n  \\Proves !B \\liff !A(\\gn{!B})$ for all !!{sentence}s~$!B$. Show that\r\n  no !!{formula} is a truth definition by using the fixed-point lemma.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 134,
+                "commands": [
+                  "begin"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\begin{prob} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "emph",
+                  "Th"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  !!^a{formula}~$!A(x)$ is a \\emph{truth definition} if $\\Th{Q}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "Proves",
+                  "liff",
+                  "gn"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "  \\Proves !B \\liff !A(\\gn{!B})$ for all !!{sentence}s~$!B$. Show that"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 135,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!A(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": "135-136",
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$\\Th{Q}\r\n  \\Proves !B \\liff !A(\\gn{!B})$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0314.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 136,
+                "delimiter": "inline",
+                "active_tex": true
+              },
+              "literal": "$!B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0314-U12",
+      "source_locator": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex:139-140",
+      "discourse_role": "document termination",
+      "proof_disposition": "metadata_only",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the fixed-point lemma section.",
+      "segments": [
+        {
+          "segment_id": "OLP0314-U12-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0314.12",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "139-140",
+                "ordinal": 12,
+                "exact_literal_replay": true,
+                "includes_inactive_comments": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0314.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "end"
+                ],
+                "active_tex": true,
+                "comment_disposition": "active_source"
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "The Turkish witness was checked independently for semantic contrast and source-emendation evidence only; it never overrides frozen English text or formulas."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Uzbek evidence is admitted in this frozen-source semantic tranche."
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false,
+          "note": "No Kazakh evidence is admitted in this frozen-source semantic tranche."
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "typed semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 12 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-140; every unit carries an explicit proof disposition",
+    "formula_replay": "91 ordered active delimited source math segments retained one-for-one with exact bytes; math opening on comment-only lines is excluded from assertions but retained in reader blocks",
+    "structure_replay": "94 ordered command-bearing source lines retained with active/comment disposition; 94 are active; active topology is environments=9 imports=0 labels=3 references=2 citations=0",
+    "asset_replay": "0 frozen asset dependencies; the ordered dependency list remains bound by the frozen closure row",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0314-SRC-01",
+      "status": "singular_formula_plural_godel_number",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/incompleteness/incompleteness-provability/fixed-point-lemma.tex",
+        "lines": "34-38"
+      },
+      "original": "a formula with one free variable by computing its Gödel numbers ... that Gödel number",
+      "rationale": "The passage applies one fixed Gödel numbering to one formula and immediately refers back to one Gödel number; the plural noun conflicts with that construction.",
+      "independent_replay": "Turkish lines 34-38 independently uses the singular Gödel number throughout.",
+      "smallest_correction": "replace numbers with number",
+      "semantic_effect": "Reader-facing number defect obscures the single code substituted during diagonalization.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/incompleteness/incompleteness-provability/fixed-point-lemma.tex",
+        "lines": "34-38",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

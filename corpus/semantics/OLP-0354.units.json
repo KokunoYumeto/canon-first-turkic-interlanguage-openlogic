@@ -1,0 +1,753 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0354",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/lambda-calculus/introduction/fixed-point-combinator.tex",
+    "source_sha256": "a30a2ee0e64c03c9d10f4c18e716d42cc242a077a0a593b6963df0b317400b7d",
+    "source_bytes": 1128,
+    "manifest_source_lines": 41,
+    "numbered_source_span": "1-40; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/lambda-calculus/introduction/fixed-point-combinator.tex",
+    "turkish_sha256": "8473735c530a813eea9fe78870166fb75a09c518526fa8a3fa7953f8aaefeb97",
+    "turkish_bytes": 1146,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0354-U01",
+      "source_locator": "content/lambda-calculus/introduction/fixed-point-combinator.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "COMBINATOR.FIXED_POINT"
+      ],
+      "semantic_core": "Open fixed-point combinators.",
+      "segments": [
+        {
+          "segment_id": "OLP0354-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0354.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: lambda-calculus\r\n% Chapter: introduction\r\n% Section: fixed-point-combinator\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{lam}{int}{fix}\r\n\\olsection{Fixed-Point Combinators}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{lam}{int}{fix}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Fixed-Point Combinators}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0354-U02",
+      "source_locator": "content/lambda-calculus/introduction/fixed-point-combinator.tex:11-27",
+      "discourse_role": "diagonal fixed-point construction",
+      "concepts": [
+        "COMBINATOR.FIXED_POINT",
+        "LAMBDA.SELF_APPLICATION",
+        "PROOF.CONSTRUCTION",
+        "LAMBDA.REDUCTION"
+      ],
+      "semantic_core": "For arbitrary g, diagonalize l(x)=g(xx), take k=ll, and reduce k to gk.",
+      "segments": [
+        {
+          "segment_id": "OLP0354-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0354.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-27",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nSuppose you have a lambda term $g$, and you want another term $k$ with\r\nthe property that $k$ is $\\beta$-equivalent to $gk$. Define terms\r\n\\[\r\n\\fn{diag}(x) = xx\r\n\\]\r\nand\r\n\\[\r\nl(x) = g(\\fn{diag}(x))\r\n\\]\r\nusing our notational conventions; in other words, $l$ is the term\r\n$\\lambd[x][g(xx)]$. Let $k$ be the term $ll$. Then we have\r\n\\begin{align*}\r\nk & = (\\lambd[x][g(xx)])(\\lambd[x][g(xx)]) \\\\\r\n& \\red  g((\\lambd[x][g(xx)])(\\lambd[x][g(xx)])) \\\\\r\n& = gk.\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "beta"
+                ]
+              },
+              "literal": "the property that $k$ is $\\beta$-equivalent to $gk$. Define terms"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "\\fn{diag}(x) = xx"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "l(x) = g(\\fn{diag}(x))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "$\\lambd[x][g(xx)]$. Let $k$ be the term $ll$. Then we have"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "lambd",
+                  "\\"
+                ]
+              },
+              "literal": "k & = (\\lambd[x][g(xx)])(\\lambd[x][g(xx)]) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "red",
+                  "lambd",
+                  "\\"
+                ]
+              },
+              "literal": "& \\red  g((\\lambd[x][g(xx)])(\\lambd[x][g(xx)])) \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 12,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\beta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$gk$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": "14-16",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{diag}(x) = xx\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "18-20",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nl(x) = g(\\fn{diag}(x))\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$l$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lambd[x][g(xx)]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$k$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$ll$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "23-27",
+                "delimiter": "display_environment"
+              },
+              "literal": "\\begin{align*}\r\nk & = (\\lambd[x][g(xx)])(\\lambd[x][g(xx)]) \\\\\r\n& \\red  g((\\lambd[x][g(xx)])(\\lambd[x][g(xx)])) \\\\\r\n& = gk.\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0354-U03",
+      "source_locator": "content/lambda-calculus/introduction/fixed-point-combinator.tex:28-38",
+      "discourse_role": "Curry and Turing fixed-point combinators",
+      "concepts": [
+        "COMBINATOR.CURRY_Y",
+        "COMBINATOR.TURING_Y",
+        "LAMBDA.BETA_EQUIVALENCE",
+        "LAMBDA.REDUCTION"
+      ],
+      "semantic_core": "Give Curry's combinator, whose application is beta-equivalent to its g-image, and Turing's combinator, whose application reduces directly to its g-image.",
+      "segments": [
+        {
+          "segment_id": "OLP0354-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0354.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "28-38",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "If one takes\r\n\\[\r\nY = \\lambd[g][((\\lambd[x][g(xx)])(\\lambd[x][g(xx)]))]\r\n\\]\r\nthen $Yg$ and $g(Yg)$ reduce to a common term; so $Yg \\equiv_\\beta\r\ng(Yg)$. This is known as ``Curry's combinator.'' If instead one takes\r\n\\[\r\nY = (\\lambd[xg][g(xxg)])(\\lambd[xg][g(xxg)])\r\n\\]\r\nthen in fact $Yg$ reduces to $g(Yg)$, which is a stronger statement.\r\nThis latter version of $Y$ is known as ``Turing's combinator.''"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "Y = \\lambd[g][((\\lambd[x][g(xx)])(\\lambd[x][g(xx)]))]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "equiv",
+                  "beta"
+                ]
+              },
+              "literal": "then $Yg$ and $g(Yg)$ reduce to a common term; so $Yg \\equiv_\\beta"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "lambd"
+                ]
+              },
+              "literal": "Y = (\\lambd[xg][g(xxg)])(\\lambd[xg][g(xxg)])"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "29-31",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nY = \\lambd[g][((\\lambd[x][g(xx)])(\\lambd[x][g(xx)]))]\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": "32-33",
+                "delimiter": "inline"
+              },
+              "literal": "$Yg \\equiv_\\beta\r\ng(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "34-36",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nY = (\\lambd[xg][g(xxg)])(\\lambd[xg][g(xxg)])\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$Yg$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$g(Yg)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0354.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$Y$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0354-U04",
+      "source_locator": "content/lambda-calculus/introduction/fixed-point-combinator.tex:39-40",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close the fixed-point-combinator section.",
+      "segments": [
+        {
+          "segment_id": "OLP0354-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0354.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "39-40",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0354.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-40",
+    "formula_replay": "20 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX remains in reader blocks but is excluded from active formula counts",
+    "structure_replay": "24 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "1 theorem/proof dispositions recorded without upgrading sketches, roadmaps, delegated checks, or unproved statements",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:1|document:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 20,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 23,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 27,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 40,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": [],
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_asset_dependencies": [],
+      "ordered_structural_line_count": 24,
+      "ordered_math_segment_count": 20
+    }
+  },
+  "proof_disposition_inventory": [
+    {
+      "claim_id": "OLP0354-P01",
+      "claim": "Every lambda term has a beta-equivalent fixed point",
+      "status": "constructive_derivation_present",
+      "source_lines": "12-38",
+      "disposition": "Diagonalization is explicitly reduced, and Curry and Turing fixed-point combinators are both instantiated."
+    }
+  ],
+  "source_defects": []
+}

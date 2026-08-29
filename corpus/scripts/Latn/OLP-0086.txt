@@ -1,0 +1,78 @@
+Bölim: Önerme qa'de-lär-i
+
+1. Ortaq bölim kimlik-i ve birleşim başlıq-ı
+Bu bölim ⁦FOL⁩ men ⁦PL⁩ okuyucu yol-lar-ı üçün ortaq-dır. Qaynaq qol-ı ⁦\iftag{FOL}⁩ doğru iken dəqiq ⁦\olfileid{fol}{ntd}{prl}⁩ kimlik-i-ni, yanlış iken dəqiq ⁦\olfileid{pl}{ntd}{prl}⁩ kimlik-i-ni seç-er; eki qol birleştiril-mes. Bölim-iñ adı Önerme qa'de-lär-i-dir ve ilk alt bölim birleşim ⁦$\land$⁩ qa'de-lär-i-ni aç-ar.
+
+2. Birleşim-i kirgizme ve çıxarma
+Birleşim-i kirgizme qa'de-si eki ayrı öncül ⁦$!A$⁩ men ⁦$!B$⁩-den ⁦$!A \land !B$⁩ sonuç-ı-nı çıkar-ar. Birleşim-i çıxarma-nıñ eki ayrı görünüş-i bar: ⁦$!A \land !B$⁩ öncül-i-nden birinci görünüş ⁦$!A$⁩-nı, ikinci görünüş ⁦$!B$⁩-ni çıkar-ar. Qaynaq-da kirgizme ikili çıxarım, çıxarma-lar ise sıra-sı bozıl-mağan eki tekli çıxarım olaraq beril-er.
+
+3. Ayrılım-ı kirgizme ve hallär üzre çıxarma
+Ayrılım ⁦$\lor$⁩ üçün her eki taraf ayrıça kirgizile-bilir: ⁦$!A$⁩-dan ⁦$!A \lor !B$⁩, həm ⁦$!B$⁩-den yenə ⁦$!A \lor !B$⁩ çıkar. Çıxarma qa'de-si ⁦$!A \lor !B$⁩ öncül-i-ni al-ar; işaret-i ⁦$n$⁩ olan ⁦$\Discharge{!A}{n}$⁩ fərziyyə-si altın-da ⁦$!C$⁩ ve eyni işaret-li ⁦$\Discharge{!B}{n}$⁩ fərziyyə-si altın-da ⁦$!C$⁩ türetil-se, eki hal fərziyyə-si-ni boşalt-ip ortak ⁦$!C$⁩ sonuç-ı-nı ber-er. Eki kirgizme görünüş-i men üç-qollu çıxarma ağac-ı ayrı qal-ar.
+
+4. Koşul-ı kirgizme ve çıxarma
+Koşul ⁦$\lif$⁩ kirgizme-si-də ⁦$\Discharge{!A}{n}$⁩ fərziyyə-si altın-da ⁦$!B$⁩ türetil-er; işaret-li fərziyyə boşaltıl-ip ⁦$!A \lif !B$⁩ sonuç-ı alın-ar. Koşul-ı çıxarma isə ⁦$!A \lif !B$⁩ men ⁦$!A$⁩ öncül-lär-i-nden ⁦$!B$⁩-ni ikili çıxarım men çıkar-ar. Kirgizme-niñ fərziyyə boşaltma bağı men çıxarma-nıñ eki öncül-i dəyişdiril-mes.
+
+5. Değilleme-ni kirgizme ve çıxarma
+Değilleme ⁦$\lnot$⁩ kirgizme-si-də ⁦$\Discharge{!A}{n}$⁩ fərziyyə-si altın-da yalan ⁦$\lfalse$⁩ türetil-er; sonra fərziyyə boşaltıl-ıp ⁦$\lnot !A$⁩ alın-ar. Değilleme-ni çıxarma ⁦$\lnot !A$⁩ men ⁦$!A$⁩ öncül-lär-i-nden ⁦$\lfalse$⁩ çıkar-ar. Birinci ağac-da yalan-a qədər qaynaq-nıñ xətt-siz geçiş-i, ikinci-də ikili çıxarım qorun-ar.
+
+6. Yalan-dan çıkarım ve klassik bağlama
+Yalan ⁦$\lfalse$⁩ alt bölim-i eki qa'de ber-er. Yalan-dan çıxarım ⁦$\lfalse$⁩-dan istənilən ⁦$!A$⁩-nı çıkar-ar. Klassik yalan bağlama qa'de-si-də ⁦$\Discharge{\lnot !A}{n}$⁩ fərziyyə-si altın-da ⁦$\lfalse$⁩ türetil-er; işaret-li değilleme fərziyyə-si boşaltıl-ıp müsbət ⁦$!A$⁩ sonuç-ı alın-ar. İkinci qa'de klassik-dir ve birinci yalan-dan çıxarım qa'de-si men eynileşdiril-mes.
+
+7. Değilleme kirgizme-si men klassik bağlama-nıñ fərq-i
+Qaynaq dəqiq olaraq ⁦$\Intro{\lnot}$⁩ men ⁦$\FalseCl$⁩ qa'de-lär-i-niñ biçimcə yaxın olduğunu qeyd et-er. Amma ⁦$\Intro{\lnot}$⁩ değillen-gen ⁦$\lnot !A$⁩ cümle-si-ni, ⁦$\FalseCl$⁩ isə müsbət ⁦$!A$⁩ cümle-si-ni çıkar-ar. Bu nəticə fərq-i saxlan-ar; klassik bağlama değilleme kirgizme-si kimi göstəril-mes.
+
+8. Fərziyyə boşaltma-nıñ ixtiyari olması
+Bir qa'de bə'zi fərziyyə-ni boşalt-mağa izin ber-se, bu izin zorunluluq deyil. Məsələn, ⁦$\Intro{\lif}$⁩ qa'de-si-də ⁦$!B$⁩ öncül-i-niñ türetim-i içində-ki ⁦$!A$⁩ biçim-li fərziyyə-lär-dən istənilən say-da-sı boşaltıla-bilir; bu say sıfır da ola-bilir. Demek işaret-li boşaltma şeması ‘mütləq bir fərziyyə boşalt’ hökm-i-ni vermes.
+
+9. Bölim son-ı
+Bütün önerme qa'de-lär-i ve ixtiyari boşaltma açıqlama-sı-ndan sonra qaynaq belge-si dəqiq ⁦\end{document}⁩ hadise-si men bağlan-ar. Bu son vahid yeni qa'de, isbat, məsələ, içeri alma, yönləndirmə, alıntı yaki yardımçı nesne əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$\land$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!A \land !B$⁩
+⁦$!B$⁩
+⁦$\lor$⁩
+⁦$!A$⁩
+⁦$!A \lor !B$⁩
+⁦$!B$⁩
+⁦$!A \lor !B$⁩
+⁦$!A \lor !B$⁩
+⁦$\Discharge{!A}{n}$⁩
+⁦$!C$⁩
+⁦$\Discharge{!B}{n}$⁩
+⁦$!C$⁩
+⁦$!C$⁩
+⁦$\lif$⁩
+⁦$\Discharge{!A}{n}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\lnot$⁩
+⁦$\Discharge{!A}{n}$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !A$⁩
+⁦$\lnot !A$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\lfalse$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\Discharge{\lnot !A}{n}$⁩
+⁦$\lfalse$⁩
+⁦$!A$⁩
+⁦$\Intro{\lnot}$⁩
+⁦$\FalseCl$⁩
+⁦$\Intro{\lnot}$⁩
+⁦$\lnot !A$⁩
+⁦$\FalseCl$⁩
+⁦$!A$⁩
+⁦$\Intro{\lif}$⁩
+⁦$!A$⁩
+⁦$!B$⁩

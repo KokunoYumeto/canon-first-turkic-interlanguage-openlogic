@@ -1,0 +1,438 @@
+⁧بۆلۈم: سەسلىلىك
+
+1. كوشۇل-لى بۆلۈم كىملىگى ۋە سەسلىلىك ماقساد-ى
+قايناق ⁦FOL⁩ ئەتىكەت-ى ئاچىك ئىكەن ⁦\olfileid{fol}{seq}{sou}⁩، باشقا ھالدا ⁦\olfileid{pl}{seq}{sou}⁩ كىملىك-ى-نى سەچ-ەر. بۆلۈم باشلىق-ى «سەسلىلىك»-دىر. شەرھ ساتىر-ى دوندۇرۇلمۇش بىچىم-دە ⁦% Section: soundness.tex⁩ ياز-ار؛ ⁦OLP0081-SRC-00⁩ ئۈچۈن يالنىز سەنەد-بىلگىسى-نى دۈزەلت-ەن ئەن كىچى بىچىم ⁦% Section: soundness⁩-دىر. دەقىق قايناق يوخلاما-سى-دا دەيىش-مەس.
+بىر تۈرەتىم سىستەم-ى، گەرچەكتە دوغرۇ ئولمايان نەرسە-لەر-نى تۈرەت-مەس بولسا سەسلى-دىر. بۇنا گۆرە سەسلىلىك گۈۋەنلىك خاسسە-سى-دىر. ئىستەي-ەن ئۈچ نەتىجە بۇنلار-دىر: 1) ھەر تۈرەتىلە-بىلىر ⁦$!A$⁩، ⁦FOL⁩-دا كەچەرلى، پل-دا توتولوگىيا-دىر؛ 2) باشقا جۈملە-لەر-دەن تۈرەتىلە-بىلىر جۈملە، ئونلارىن سەمانتىك نەتىجە-سى-دىر؛ 3) تۇتارسىز جۈملە كۈمە-سى ئۆدەنىلە-مەس-دىر. بۇنلار-دىن بىرى پوزۇل-سا سىستەم ئارتىق نەرسە تۈرەت-ەر.
+بۇ ئۈچ خاسسە بەلىرلى سەكۋەنت-لەر-نىڭ تۈرەتىلە-بىلىر-لىگ-ى مەن تارىف ئەدىل-ەر. بۇ سەبەپ مەن ئەۋۋەل سەكۋەنت كەچەرلى-لىگ-ى تارىف ئەدىل-ەر، سونرا ھەر تۈرەتىلە-بىلىر سەكۋەنت-نىڭ كەچەرلى ئولدۇغۇ گۆستەرىل-ەر. ئۈچ نەتىجە بۇنۇن سونۇچ-لار-ى ئولاجاق-دىر.
+
+2. سەكۋەنت-نى ئۆدە-مە، كەچەرلى-لىك ۋە سەسلىلىك تەورەم-ى
+⁦FOL⁩ قول-ى-دا سترۇكتۇر ⁦$\Struct M$⁩، ⁦PL⁩ قول-ى-دا قىيمەتلەمە ⁦$\pAssign{v}$⁩، ⁦$\Gamma \Sequent \Delta$⁩ سەكۋەنت-ى-نى شۇ ھالدا ئۆدە-يەر: يا ئۆنجۈل-دە بىر ⁦$!A \in \Gamma$⁩ يانلىش-دىر، يەنى فول ئۈچۈن ⁦$\Sat/{M}{!A}$⁩ ياكى پل ئۈچۈن ⁦$\pSat/{v}{!A}$⁩؛ يا نەتىجە-دە بىر ⁦$!A \in \Delta$⁩ دوغرۇ-دىر، يەنى فول ئۈچۈن ⁦$\Sat{M}{!A}$⁩ ياكى پل ئۈچۈن ⁦$\pSat{v}{!A}$⁩. بىر سەكۋەنت، ھەر ئۇيغۇن سترۇكتۇر ياكى قىيمەتلەمە ئونۇ ئۆدە-سە، كەچەرلى-دىر.
+⁦\ollabel{thm:sequent-soundness}⁩ ئەتىكەت-لى سەسلىلىك تەورەم-ى: ⁦$\Log{LK}$⁩، ⁦$\Theta \Sequent \Xi$⁩ سەكۋەنت-ى-نى تۈرەت-ەر-سە، ⁦$\Theta \Sequent \Xi$⁩ كەچەرلى-دىر. سونرا-كى ئۇزۇن گەرەكچە بۇ ئىددىا ئۈچۈن-دۈر؛ ئونۇن قايناق-دا-كى ئىسبات دۇرۇم-ۇ تامام دەيىل.
+
+3. ئىندۇكسىيا قۇرۇلۇش-ۇ ۋە ئەكسىك باشلانغىج ھاللار
+⁦$\pi$⁩، ⁦$\Theta \Sequent \Xi$⁩ ئۈچۈن بىر تۈرەتىم، ⁦$n$⁩ ئىسە ⁦$\pi$⁩ ئىچىندە-كى چىخارىم سانى ئولسۇن. ئىسبات ⁦$n$⁩ ئۈزەرىندە ئىندۇكسىيە قۇر-ار. ⁦$n=0$⁩ ئىكەن دوندۇرۇلمۇش ئىنگىلىزجە يالنىز ⁦$!A \Sequent !A$⁩ ئىلكىن سەكۋەنت-ى-نى يوخلا-يار: ھەر ⁦$\Struct M$⁩ ياكى ⁦$\pAssign{v}$⁩ ئۈچۈن ⁦$!A$⁩ يا يانلىش-دىر يا دوغرۇ-دىر؛ بۇ سەبەپ مەن سەكۋەنت كەچەرلى-دىر.
+ئامما كوشۇل-لى قا'دە سىستەمى ⁦prvTrue⁩ ئالتىندا ⁦$\Sequent\ltrue$⁩، ⁦prvFalse⁩ ئالتىندا ⁦$\lfalse\Sequent$⁩ باشلانغىج-لەر-ى-نى دە ئاچا بىل-ەر. دوندۇرۇلمۇش ئىسبات بۇنلار ئۈچۈن ئايرىجا باشلانغىج ھال بەر-مەس. ⁦OLP0081-SRC-01⁩ بۇ بوشلۇق-نى ساقلا-يار؛ تاسلاق ئىكى ئىسپات-نى ئەلاۋە ئەت-مەس. بۇنا گۆرە تەورەم ئىددىا-سى ⁦OLP0081-P01⁩ ئالتىندا ⁦partially_proved⁩ قال-ار.
+⁦$n>0$⁩ ئىكەن ئەن ئاشاغى چىخارىم نۆۋ-ى-نە گۆرە ھاللار ئايرىل-ار. ھەر ئۆنجۈل تۈرەتىم-ى ⁦$n$⁩-دەن قىسا ئولدۇغۇ ئۈچۈن ئىندۇكسىيە ۋارسايىم-ى ھەر ئۆنجۈل-ى كەچەرلى سايما-غا ئىزىن بەر-ەر. ئەۋۋەل تەك-ۆنجۈل-لۈ چىخارىم-لەر باخىل-ار.
+
+4. سول ۋە ساغ زايىفلاتما؛ بۇراخىل-ان سترۇكتۇر ھاللار
+سون چىخارىم زايىفلاتما بولسا، نەتىجە يا ⁦$!A, \Gamma \Sequent \Delta$⁩ ۋە قا'دە ⁦\LeftR{\Weakening}⁩، يا ⁦$\Gamma \Sequent \Delta, !A$⁩ ۋە قا'دە ⁦\RightR{\Weakening}⁩-دىر. ئىكى ئاغاج-دا ئۆنجۈل ⁦$\Gamma \fCenter \Delta$⁩-دىر؛ نەتىجە-لەر سىراسى مەن ⁦$!A, \Gamma \fCenter \Delta$⁩ ۋە ⁦$\Gamma \fCenter \Delta, !A$⁩-دىر.
+ئىندۇكسىيا ۋارسايىم-ى ⁦$\Gamma \Sequent \Delta$⁩-نى كەچەرلى بەر-ەر. دەمەك، ھەر يورۇم-دا يا بىر ⁦$!C \in \Gamma$⁩ يانلىش، يا بىر ⁦$!C \in \Delta$⁩ دوغرۇ-دىر. سول زايىفلاتما-دا كۆھنە يانلىش ⁦$!C$⁩ يەنى ئۆنجۈل ⁦$\Theta = !A, \Gamma$⁩ ئىچىندە قال-ار. ساغ زايىفلاتما-دا كۆھنە دوغرۇ ⁦$!C$⁩ يەنى نەتىجە ⁦$\Xi = \Delta, !A$⁩ ئىچىندە قال-ار. ھەر ئىكى ھالدا ⁦$\Theta \Sequent \Xi$⁩ كەچەرلى-دىر.
+دوندۇرۇلمۇش ئىندۇكسىيە سول/ساغ كونتراكسىيا ۋە سول/ساغ مۈبادىلە ئۈچۈن ئايرىجا ھال بەر-مەس. بۇنلار ئايرىجا ⁦Exercise⁩ دەپ ئىشارەتلەن-مە-يىپ سون ئىسبات-تاماملاما مەسەلە-سى-نە بۇراخىل-ار. ⁦OLP0081-P02B⁩ دۇرۇم-ۇ ⁦omitted_case_unproved⁩-دىر؛ تاسلاق دۆرت سترۇكتۇر ھال-نى تاماملا-ماس.
+
+5. سول ئىنكار ۋە ساغ ئىنكار مەشق-ى
+سون چىخارىم ⁦\LeftR{\lnot}⁩ بولسا، ئۆنجۈل ⁦$\Gamma \Sequent \Delta, !A$⁩، نەتىجە ⁦$\lnot !A, \Gamma \Sequent \Delta$⁩-دىر. ئاغاچ ⁦$\Gamma \fCenter \Delta, !A$⁩-دىن ⁦$\lnot !A, \Gamma \fCenter \Delta$⁩-غا كەچ-ەر؛ ⁦$\Theta = \lnot !A, \Gamma$⁩ ۋە ⁦$\Xi = \Delta$⁩.
+ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن ئۈچ ھال ۋار: (ئا) بىر ⁦$!C \in \Gamma$⁩ يانلىش؛ (ب) بىر ⁦$!C \in \Delta$⁩ دوغرۇ؛ ياكى (ج) ⁦$!A$⁩ دوغرۇ. (ئا)-دا ئەينى يانلىش جۈملە ⁦$\Theta$⁩ ئىچىندە، (ب)-دە ئەينى دوغرۇ جۈملە ⁦$\Xi$⁩ ئىچىندە قال-ار. (ج)-دە ⁦$\lnot !A$⁩ يانلىش ئولۇر ۋە ⁦$\lnot !A \in \Theta$⁩. بۇنا گۆرە نەتىجە ھەر ھالدا كەچەرلى-دىر.
+سون چىخارىم ⁦\RightR{\lnot}⁩ ئولان ھال قايناق-دا يالنىز ⁦Exercise.⁩ سۆز-ۈ مەن بەرىل-ەر. بۇ ھال ⁦OLP0081-P02⁩ ئالتىندا ⁦exercise_unproved⁩ ئولاراق قال-ار؛ تاسلاق چۆزۈم قوش-ماس.
+
+6. سول بىرلەشىم ۋە دۈشۈرۈل-مۈش نەتىجە قۈسۇر-ۇ
+سون چىخارىم ⁦\LeftR{\land}⁩ بولسا ئىكى بىچىم ۋار: ⁦$!A \land !B$⁩ سول-دا يا ⁦$!A$⁩-دىن يا ⁦$!B$⁩-دىن ئالىن-ار. بىرىنجى ئاغاج ⁦$!A, \Gamma \fCenter \Delta$⁩-دىن ⁦$!A \land !B, \Gamma \fCenter \Delta$⁩-غا كەچ-ەر؛ ⁦$\Theta = !A \land !B, \Gamma$⁩، ⁦$\Xi = \Delta$⁩.
+ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن يا (ئا) ⁦$!A$⁩ يانلىش، يا (ب) بىر ⁦$!C \in \Gamma$⁩ يانلىش، يا (ج) بىر ⁦$!C \in \Delta$⁩ دوغرۇ-دىر. (ئا)-دا ⁦$!A \land !B$⁩ يانلىش ۋە ئۆنجۈل-دە-دىر؛ (ب) ۋە (ج)-دە كۆھنە باغلام شاھىد-ى قال-ار. بۇنا گۆرە بۈتۈن نەتىجە ⁦$!A \land !B, \Gamma \Sequent \Delta$⁩ كەچەرلى-دىر. ⁦$!B$⁩-دەن باشلايان ئىكىنجى ۋارىئانت ئەينى گەرەكچە-نى ⁦$!A$⁩ يەرىنە ⁦$!B$⁩ مەن قۇللان-ار.
+دوندۇرۇلمۇش سون جۈملە يانلىش بىچىم-دە يالنىز ⁦$\Gamma \Sequent \Delta$⁩ كەچەرلى دەپ يازا-دى. ⁦OLP0081-SRC-02⁩ بۇنۇ گىزلەت-مەس: ئەن كىچى دۈزەتىش بۈتۈن ⁦$!A \land !B, \Gamma \Sequent \Delta$⁩ نەتىجە-سى-دىر. دەقىق يانلىش قايناق بىچىم-ى يوخلاما-دا قال-ار.
+
+7. ساغ ئايرىشىم
+سون چىخارىم ⁦\RightR{\lor}⁩ بولسا ئىكى بىچىم ۋار: ⁦$!A \lor !B$⁩ ساغ-دا يا ⁦$!A$⁩-دىن يا ⁦$!B$⁩-دىن ئالىن-ار. بىرىنجى ئاغاچ ⁦$\Gamma \fCenter \Delta, !A$⁩-دىن ⁦$\Gamma \fCenter \Delta, !A \lor !B$⁩-غا كەچ-ەر؛ ⁦$\Theta = \Gamma$⁩، ⁦$\Xi = \Delta, !A \lor !B$⁩.
+ئۆنجۈل كەچەرلى-دىر. يا (ئا) ⁦$!A$⁩ دوغرۇ، يا (ب) بىر ⁦$!C \in \Gamma$⁩ يانلىش، يا (ج) بىر ⁦$!C \in \Delta$⁩ دوغرۇ-دىر. (ئا)-دا ⁦$!A \lor !B$⁩ دوغرۇ ۋە يەنى نەتىجە-دە-دىر؛ (ب) ۋە (ج)-دە باغلام شاھىد-ى دەيىشمە-دەن قال-ار. ھەر يورۇم نەتىجە-نى ئۆدە-يەر. ⁦$!B$⁩-دەن باشلايان ئىكىنجى ۋارىئانت ئەينى گەرەكچە-نى ⁦$!A$⁩ يەرىنە ⁦$!B$⁩ مەن قۇللان-ار.
+
+8. ساغ كوشۇل ۋە فول قول-ۇ-نىڭ ئاچىلما-سى
+سون چىخارىم ⁦\RightR{\lif}⁩ بولسا ئۆنجۈل ⁦$!A, \Gamma \Sequent \Delta, !B$⁩، نەتىجە ⁦$\Gamma \Sequent \Delta, !A \lif !B$⁩-دىر. ئاغاچ ⁦$!A, \Gamma \fCenter \Delta, !B$⁩-دىن ⁦$\Gamma \fCenter \Delta, !A \lif !B$⁩-غا كەچ-ەر.
+ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن ئەن ئاز بىرى ۋار: (ئا) ⁦$!A$⁩ يانلىش؛ (ب) ⁦$!B$⁩ دوغرۇ؛ (ج) بىر ⁦$!C \in \Gamma$⁩ يانلىش؛ ياكى (د) بىر ⁦$!C \in \Delta$⁩ دوغرۇ. (ئا) ياكى (ب)-دە ⁦$!A \lif !B$⁩ دوغرۇ ئولۇر ۋە نەتىجە-دە بۇلۇن-ار. (ج) ۋە (د)-دە باغلام شاھىد-ى قال-ار. بۇنا گۆرە ⁦$\Gamma \Sequent \Delta, !A \lif !B$⁩ كەچەرلى-دىر.
+بۇ نوكتادا قايناق ⁦FOL⁩-ا ئۆزەل كۋانتور ھاللار-ى ئۈچۈن كوشۇل-لى قول ئاچ-ار. ⁦PL⁩ گۆرۈنۈش-ۈ بۇ قول-ۇ گۆستەر-مەس، ئامما قول سەرھەد-لەر-ى دەقىق يوخلاما-دا ساقلان-ار.
+
+9. سول بۈتۈنلۈك ۋە ساغ ۋارلىق مەشق-ى
+سون چىخارىم ⁦\LeftR{\lforall}⁩ ئولسۇن. بىر فورمۈل ⁦$!A(x)$⁩ ۋە قاپالى تەرىم ⁦$t$⁩ مەن ئۆنجۈل ⁦$!A(t), \Gamma \Sequent \Delta$⁩، نەتىجە ⁦$\lforall[x][!A(x)], \Gamma \Sequent \Delta$⁩ ئولۇر. ئاغاچ ⁦$!A(t), \Gamma \fCenter \Delta$⁩-دىن ⁦$\lforall[x][!A(x)], \Gamma \fCenter \Delta$⁩-غا كەچ-ەر.
+ئۆنجۈل كەچەرلى ئولدۇغۇندا يا (ئا) ⁦$!A(t)$⁩ يانلىش، يا (ب) بىر ⁦$!C \in \Gamma$⁩ يانلىش، يا (ج) بىر ⁦$!C \in \Delta$⁩ دوغرۇ-دىر. (ئا)-دا ⁦\olref[syn][sem]{prop:quant-terms}⁩ بىلدۈر-ەر كى ⁦$\lforall[x][!A(x)]$⁩ دوغرۇ ئولسا ⁦$!A(t)$⁩ دوغرۇ ئولۇر-دۇ؛ بۇنا گۆرە ⁦$!A(t)$⁩ يانلىش ئىكەن ⁦$\lforall[x][!A(x)]$⁩ يانلىش-دىر. (ب) ۋە (ج)-دە باغلام شاھىد-ى قال-ار. نەتىجە كەچەرلى-دىر.
+سون چىخارىم ⁦\RightR{\lexists}⁩ ئولان ھال يالنىز ⁦Exercise.⁩ ئولاراق بەرىل-ەر. ⁦OLP0081-P02⁩ ئالتىندا ⁦exercise_unproved⁩ قال-ار ۋە تاسلاق چۆزۈم بەر-مەس.
+
+10. ساغ بۈتۈنلۈك ئۆزگە-سابىت گەرەكچە-سى ۋە سول ۋارلىق مەشق-ى
+سون چىخارىم ⁦\RightR{\lforall}⁩ ئولسۇن. فورمۈل ⁦$!A(x)$⁩ ۋە سابىت ⁦$a$⁩ مەن ئۆنجۈل ⁦$\Gamma \Sequent \Delta, !A(a)$⁩، نەتىجە ⁦$\Gamma \Sequent \Delta, \lforall[x][!A(x)]$⁩-دىر. ئۆزگە-سابىت شەرت-ى-نا گۆرە ⁦$a$⁩، ⁦$!A(x)$⁩، ⁦$\Gamma$⁩ ياكى ⁦$\Delta$⁩ ئىچىندە كۆرۈن-مەس.
+ئىختىيارى سترۇكتۇر ⁦$\Struct M$⁩ ئال. ئەگەر بىر ⁦$!C \in \Gamma$⁩ يانلىش ياكى بىر ⁦$!C \in \Delta$⁩ دوغرۇ بولسا نەتىجە ھازىر ئۆدەن-ەر. ئاكسى ھالدا بۈتۈن ⁦$\Gamma$⁩ جۈملە-لەر-ى دوغرۇ، بۈتۈن ⁦$\Delta$⁩ جۈملە-لەر-ى يانلىش-دىر؛ گۆستەرىل-ەجەك شەي ⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩-دىر. كۋانتور سەمانتىكا-سى ئۈچۈن ھەر دەغىشكەن ئاتاما-سى ⁦$s$⁩ ئالتىندا ⁦$\Sat{M}{!A(x)}[s]$⁩ گۆستەرىل-مەلى-دىر.
+ئىختىيارى ⁦$s$⁩ سەچ ۋە يالنىز ⁦$\Assign{a}{M'} = s(x)$⁩ ئولاجاك بىچىم-دە ⁦$\Struct{M'}$⁩-نى ⁦$\Struct M$⁩-دەن گەنىشلەت. ⁦$a$⁩ باغلام-لار-دا كۆرۈن-مەدىيى ئۈچۈن گەنىشلەتمە-دەيىشمەزلىگ-ى بۈتۈن ⁦$\Gamma$⁩ دوغرۇلۇق-لەر-ى-نى ۋە ⁦$\Delta$⁩ يانلىش-لىق-لەر-ى-نى ⁦$\Struct{M'}$⁩-دە ساقلا-يار. ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن ⁦$\Sat{M'}{!A(a)}$⁩. ⁦$!A(a)$⁩ جۈملە ئولدۇغۇ ئۈچۈن بۇ ⁦$\Sat{M'}{!A(a)}[s]$⁩ بەر-ەر. ⁦$s(x)=\Value{a}{M'}[s]$⁩ ئولدۇغۇندان قىيمەتلەمە-دەيىشمەزلىگ-ى ⁦$\Sat{M'}{!A(x)}[s]$⁩ بەر-ەر؛ ⁦$a$⁩، ⁦$!A(x)$⁩-دە كۆرۈن-مەدىيى ئۈچۈن سترۇكتۇر-دەيىشمەزلىگ-ى ⁦$\Sat{M}{!A(x)}[s]$⁩ بەر-ەر. ⁦$s$⁩ ئىختىيارى ئولدۇغۇ ئۈچۈن بۈتۈنلۈك دوغرۇ-دىر.
+قايناق ساتىر 249-دا دوندۇرۇلمۇش ⁦if suffices to show⁩ يازىم قۈسۇر-ۇ ۋار؛ ⁦OLP0081-SRC-03⁩ ئونۇ دەقىق يوخلاما-دا ساقلا-يار ۋە يالنىز ⁦it suffices⁩ دۈزەتىش-ى-نى قەيدە ئال-ار. سون چىخارىم ⁦\LeftR{\lexists}⁩ يالنىز ⁦Exercise⁩-دىر؛ ⁦OLP0081-P02⁩ ئالتىندا ⁦exercise_unproved⁩ قال-ار. بۇندان سونرا ⁦FOL⁩ قول-ۇ قاپان-ار.
+
+11. كەسىم ھال-ى ۋە يانلىش باغلام ئىشارەت-ى
+ئىندى ئىكى-ۆنجۈل-لۈ چىخارىم-لار باخىل-ار. كەسىم ئاغاچ-ى ⁦$\Gamma \fCenter \Delta, !A$⁩ ۋە ⁦$!A, \Pi \fCenter \Lambda$⁩ ئۆنجۈل-لەر-ى-دەن ⁦\Cut⁩ مەن ⁦$\Gamma, \Pi \fCenter \Delta, \Lambda$⁩ نەتىجە-سى-نى ئال-ار.
+ئىندۇكسىيا ۋارسايىم-ى ئىكى ئۆنجۈل-نى كەچەرلى بەر-ەر. ھەر يورۇم-دا ⁦$!A$⁩ يا يانلىش يا دوغرۇ-دىر. ⁦$!A$⁩ يانلىش بولسا سول ئۆنجۈل-نى ئۆدە-مەك ئۈچۈن يورۇم ⁦$\Gamma \Sequent \Delta$⁩-نى ئۆدە-مەلى-دىر؛ بۇ بۈتۈن نەتىجە-نى دە ئۆدە-يەر. ⁦$!A$⁩ دوغرۇ بولسا ساغ ئۆنجۈل-نى ئۆدە-مەك ئۈچۈن يورۇم ⁦$\Pi \Sequent \Lambda$⁩-نى ئۆدە-مەلى-دىر؛ بۇ دا بۈتۈن نەتىجە-نى ئۆدە-يەر.
+دوندۇرۇلمۇش سون جۈملە ساغ باغلام-نى نۆۋ باخىمىندان يانلىش ⁦$\Pi \setminus \Lambda$⁩ دەپ ياز-ار. ⁦OLP0081-SRC-04⁩ دەقىق ئىشارەت-نى ساقلا-يار؛ سىنىرلى دۈزەتىش ⁦$\Pi \Sequent \Lambda$⁩-دىر. كەسىم ئىسبات-ى بۇ ئاچىقلانمىش سەكۋەنت ئوخۇنۇش-ۇ مەن ئانلاشىل-ار، ئامما قايناق بايت-لەر دەيىشمە-س.
+
+12. ساغ بىرلەشىم ۋە سول ئايرىشىم مەشق-ى
+سون چىخارىم ⁦\RightR{\land}⁩ بولسا ئۆنجۈل-لەر ⁦$\Gamma \Sequent \Delta, !A$⁩ ۋە ⁦$\Gamma \Sequent \Delta, !B$⁩، نەتىجە ⁦$\Gamma \Sequent \Delta, !A \land !B$⁩-دىر. ئاغاچ ئىكى ئۆنجۈل-نى بىرلەشدىر-ىپ بۇ نەتىجە-نى بەر-ەر.
+ئىختىيارى يورۇم ⁦$\Gamma \Sequent \Delta$⁩-نى زاتەن ئۆدە-سە بىت-ەر. ئۆدە-مەس بولسا بىرىنجى ئۆنجۈل-نىڭ كەچەرلى-لىگ-ى ⁦$!A$⁩-نى دوغرۇ، ئىكىنجى ئۆنجۈل-نىڭ كەچەرلى-لىگ-ى ⁦$!B$⁩-نى دوغرۇ مەجبۇر ئەت-ەر. دەمەك ⁦$!A \land !B$⁩ دوغرۇ ۋە نەتىجە كەچەرلى-دىر.
+سون چىخارىم ⁦\LeftR{\lor}⁩ ئولان ھال يالنىز ⁦Exercise.⁩-دىر. ⁦OLP0081-P02⁩ ئالتىندا ⁦exercise_unproved⁩ قال-ار؛ تاسلاق بۇ ئىكى-ۆنجۈل-لۈ ھال ئۈچۈن ئىسبات ئىجاد ئەت-مەس.
+
+13. سول كوشۇل ۋە قىسمى تەورەم ئىسبات-ى-نىڭ سىنىر-ى
+سون چىخارىم ⁦\LeftR{\lif}⁩ بولسا ئۆنجۈل-لەر ⁦$\Gamma \Sequent \Delta, !A$⁩ ۋە ⁦$!B, \Pi \Sequent \Lambda$⁩، نەتىجە ⁦$!A \lif !B, \Gamma, \Pi \Sequent \Delta, \Lambda$⁩-دىر. ئاغاچ ئىكى ئۆنجۈل-نى بۇ نەتىجە-گە باغلا-يار.
+بىر يورۇم بىرلەشىك باغلام ⁦$\Gamma, \Pi \Sequent \Delta, \Lambda$⁩-نى ئۆدە-مەس دەپ ۋارساي. ئو يورۇم نە ⁦$\Gamma \Sequent \Delta$⁩-نى، نە ⁦$\Pi \Sequent \Lambda$⁩-نى ئۆدە-يەر. بىرىنجى ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن ⁦$!A$⁩ دوغرۇ؛ ئىكىنجى ئۆنجۈل كەچەرلى ئولدۇغۇ ئۈچۈن ⁦$!B$⁩ يانلىش-دىر. دەمەك ⁦$!A \lif !B$⁩ يانلىش ۋە ئۆنجۈل-دە-دىر؛ بۈتۈن نەتىجە ئۆدەن-ەر.
+قايناق ساتىر 325-دە ⁦Since,⁩ ئىچىندە ئارتىق ۋىرگۈل ۋار. ⁦OLP0081-SRC-05⁩ دەقىق دۇرغۇ-نى يوخلاما-دا ساقلا-يار؛ ئوخۇجۇ جۈملە-سى ۋىرگۈل-سۈز ئوخۇ-نار. بۇرادا تەورەم ئىسبات ئورتام-ى قاپان-ار، ئامما ئەكسىك باشلانغىج/سترۇكتۇر ھاللار ۋە دۆرت ⁦Exercise⁩ سەبەپ-ى مەن ⁦OLP0081-P01⁩ يەنە ⁦partially_proved⁩-دىر؛ تامام دەپ گۆستەرىل-مەس.
+
+14. فول ۋە پل ئىسبات-تاماملاما مەسەلە-لەر-ى
+قايناق ئىكى ئايرى كوشۇل-لى مەسەلە بەر-ەر. ⁦FOL⁩ قول-ۇ «⁦\olref[fol][seq][sou]{thm:sequent-soundness}⁩ ئىسبات-ى-نى تاماملا» دەي-ەر. ⁦notFOL⁩ قول-ۇ «⁦\olref[pl][seq][sou]{thm:sequent-soundness}⁩ ئىسبات-ى-نى تاماملا» دەي-ەر. دەقىق ⁦\tagprob{FOL}⁩/⁦\tagendprob⁩ ۋە ⁦\tagprob{notFOL}⁩/⁦\tagendprob⁩ سىنىر-لەر-ى يەتكىسىز قول ئەشلىكچى-سى-ندە ئاينەن قۇرۇل-ار.
+ئىكى مەسەلە ⁦OLP0081-P03⁩ ئالتىندا ⁦exercise_unproved⁩ قال-ار. ئونلار ئاچىق ⁦Exercise⁩ ھاللار-ى-نى، كوشۇل-لى باشلانغىج بۇراخىلمالار-ى-نى ۋە ئايرىجا قەيد ئەدىل-مە-گەن سترۇكتۇر بۇراخىلمالار-ى-نى تاماملاما-يى ئوخۇجۇ-غا بۇراخ-ار. تاسلاق ھېچ بىرىنى چۆز-مەس.
+
+15. زايىف سەسلىلىك بىرباشا نەتىجە-سى
+⁦\ollabel{cor:weak-soundness}⁩ ئەتىكەت-لى بىرباشا نەتىجە: ⁦$\Proves !A$⁩ بولسا، ⁦$!A$⁩ ⁦FOL⁩ ئالتىندا كەچەرلى، پل ئالتىندا توتولوگىيا-دىر. بۇ، بوش ئۆنجۈل-لۈ تەورەم سەكۋەنت-ى-نە سەسلىلىك نەتىجە-سى-نى بىرباشا تەتبىق ئەت-ەر. ئايرى ئىسبات ئورتام-ى يوخدۇر؛ دۇرۇم ⁦OLP0081-P04⁩ ئالتىندا ⁦immediate_corollary_then_proved_corollaries⁩ ئولاراق دەقىق قال-ار.
+
+16. سەمانتىك نەتىجە ئۈچۈن سەسلىلىك سونۇچ-ۇ
+⁦\ollabel{cor:entailment-soundness}⁩ ئەتىكەت-لى سونۇچ: ⁦$\Gamma \Proves !A$⁩ بولسا، ⁦$\Gamma \Entails !A$⁩.
+تارىف-ە گۆرە سونلۇ بىر ⁦$\Gamma_0 \subseteq \Gamma$⁩ ۋە ⁦$\Gamma_0 \Sequent !A$⁩ تۈرەتىم-ى ۋار. ⁦\olref{thm:sequent-soundness}⁩ مەن بۇ سەكۋەنت كەچەرلى-دىر: ھەر سترۇكتۇر ياكى قىيمەتلەمە يا بىر ⁦$!B \in \Gamma_0$⁩ جۈملە-سى-نى يانلىش، يا ⁦$!A$⁩-نى دوغرۇ ئەت-ەر. ئەگەر يورۇم بۈتۈن ⁦$\Gamma$⁩-نى ئۆدە-سە، ⁦$\Gamma_0$⁩ ئىچىندە ھېچ بىر جۈملە يانلىش ئولا-ماس؛ دەمەك ⁦$!A$⁩ دوغرۇ-دىر. بۇنا گۆرە ⁦$\Gamma \Entails !A$⁩. بۇ ئىسبات ⁦OLP0081-P04⁩ ئالتىندا ساقلان-ار.
+
+17. ئۆدەنىلە-بىلىر-لىك-دەن تۇتارلى-لىق سونۇچ-ۇ
+⁦\ollabel{cor:consistency-soundness}⁩ ئەتىكەت-لى سونۇچ: ⁦$\Gamma$⁩ ئۆدەنىلە-بىلىر بولسا، تۇتارلى-دىر. ئىسبات قارشىت ئۆنەرمە-نى گۆستەر-ەر.
+⁦$\Gamma$⁩ تۇتارلى دەيىل دەپ ۋارساي. ئوندا سونلۇ بىر ⁦$\Gamma_0 \subseteq \Gamma$⁩ ۋە بوش نەتىجە-لى ⁦$\Gamma_0 \Sequent \quad$⁩ تۈرەتىم-ى ۋار. سەسلىلىك مەن بۇ سەكۋەنت كەچەرلى-دىر. دەمەك ھەر سترۇكتۇر ياكى قىيمەتلەمە ئۈچۈن بىر ⁦$!C \in \Gamma_0$⁩ يانلىش-دىر. ⁦$\Gamma_0 \subseteq \Gamma$⁩ ئولدۇغۇ ئۈچۈن بۇ ⁦$!C$⁩، ⁦$\Gamma$⁩ ئىچىندە دە-دىر؛ ھېچ بىر يورۇم بۈتۈن ⁦$\Gamma$⁩-نى ئۆدە-مەس. بەلەجە ⁦$\Gamma$⁩ ئۆدەنىلە-مەس-دىر ۋە قارشىت يۆن تاماملان-ار.
+بۇ ئىسبات ⁦OLP0081-P04⁩ ئالتىندا ساقلان-ار. قايناق دەقىق ⁦\end{document}⁩ مەن بەلگە-نى قاپان-ار.
+
+تام فورمۇلا قايتا-يازىم:
+⁦$!A$⁩
+⁦$\Struct
+  M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$!A \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$!A \in \Delta$⁩
+⁦$\Struct
+  M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Log{LK}$⁩
+⁦$\Theta
+\Sequent \Xi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\pi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$n$⁩
+⁦$\pi$⁩
+⁦$0$⁩
+⁦$\pi$⁩
+⁦$!A \Sequent !A$⁩
+⁦$\Struct M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$n$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$!C \in \Theta$⁩
+⁦$\Theta = !A, \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$!C \in \Xi$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\lnot !A, \Gamma \Sequent \Delta$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\lnot !A, \Gamma \fCenter \Delta$⁩
+⁦$\Theta = \lnot !A, \Gamma$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in
+  \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Theta
+  \Sequent \Xi$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$⁩
+⁦$\lnot !A \in
+  \Theta$⁩
+⁦$!C \in \Theta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\Theta
+  \Sequent \Xi$⁩
+⁦$!A
+  \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$!A, \Gamma \fCenter \Delta$⁩
+⁦$!A \land !B, \Gamma \fCenter \Delta$⁩
+⁦$\Theta = !A \land !B, \Gamma$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A, \Gamma \Sequent \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!A \land !B$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C
+  \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Theta$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Xi$⁩
+⁦$\Xi = \Delta$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A \land !B, \Gamma \Sequent
+  \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$!A
+  \land !B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A
+  \lor !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta, !A \lor !B$⁩
+⁦$\Theta = \Gamma$⁩
+⁦$\Xi = \Delta, !A \lor !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta, !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C
+  \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta, !A \lor !B$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Theta \Sequent \Xi$⁩
+⁦$!A \lor !B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pi$⁩
+⁦$!A, \Gamma \fCenter \Delta, !B$⁩
+⁦$\Gamma \fCenter \Delta, !A \lif !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!A,
+  \Gamma \Sequent \Delta, !B$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$~!C \in \Gamma$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$⁩
+⁦$!C \in \Delta, !A \lif !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$!C \in
+  \Gamma$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !A \lif !B$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !A \lif !B$⁩
+⁦$!A(x)$⁩
+⁦$t$⁩
+⁦$\pi$⁩
+⁦$!A(t), \Gamma \fCenter \Delta$⁩
+⁦$\lforall[x][!A(x)], \Gamma \fCenter \Delta$⁩
+⁦$\lforall[x][!A(x)], \Gamma
+  \Sequent \Delta$⁩
+⁦$\Struct M$⁩
+⁦$!A(t), \Gamma \Sequent \Delta$⁩
+⁦$\Sat/{M}{!A(t)}$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(t)}$⁩
+⁦$\Sat/{M}{!A(t)}$⁩
+⁦$\Sat/{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Struct{M}$⁩
+⁦$\lforall[x][!A(x)], \Gamma
+  \Sequent \Delta$⁩
+⁦$\Struct M$⁩
+⁦$\lforall[x][!A(x)], \Gamma \Sequent \Delta$⁩
+⁦$!A(x)$⁩
+⁦$a$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A(a)$⁩
+⁦$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$⁩
+⁦$a$⁩
+⁦$!A(x)$⁩
+⁦$\Gamma$⁩
+⁦$\Delta$⁩
+⁦$\Struct M$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$!C \in
+  \Gamma$⁩
+⁦$\Sat{M}{!C}$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat/{M}{!C}$⁩
+⁦$\Sat{M}{\lforall[x][!A(x)]}$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$s$⁩
+⁦$s$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Struct{M}$⁩
+⁦$\Assign{a}{M'} = s(x)$⁩
+⁦$!C \in \Gamma$⁩
+⁦$\Sat{M'}{!C}$⁩
+⁦$a$⁩
+⁦$\Gamma$⁩
+⁦$!C \in \Delta$⁩
+⁦$\Sat/{M'}{!C}$⁩
+⁦$\Sat{M'}{!A(a)}$⁩
+⁦$\Sat{M'}{!A(a)}[s]$⁩
+⁦$!A(a)$⁩
+⁦$\varAssign{s}{s}{x}$⁩
+⁦$s(x) = \Value{a}{M'}[s]$⁩
+⁦$\Struct{M'}$⁩
+⁦$\Sat{M'}{!A(x)}[s]$⁩
+⁦$a$⁩
+⁦$!A(x)$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$s$⁩
+⁦$\Sat{M}{!A(x)}[s]$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$!A, \Pi \fCenter \Lambda$⁩
+⁦$\Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent \Delta$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Pi \setminus \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$\Gamma \fCenter \Delta, !B$⁩
+⁦$\Gamma \fCenter \Delta, !A \land !B$⁩
+⁦$\Struct
+    M$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Sequent
+  \Delta$⁩
+⁦$\Gamma \fCenter
+  \Delta, !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma
+  \Sequent \Delta, !B$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$⁩
+⁦$\pi$⁩
+⁦$\Gamma \fCenter \Delta, !A$⁩
+⁦$!B, \Pi \fCenter \Lambda$⁩
+⁦$!A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma, \Pi \Sequent \Delta, \Lambda$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma,
+  \Pi \Sequent \Delta, \Lambda$⁩
+⁦$\Gamma \Sequent
+  \Delta$⁩
+⁦$\Pi \Sequent \Lambda$⁩
+⁦$\Gamma \Sequent \Delta,
+  !A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$!B, \Pi \Sequent \Lambda$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$⁩
+⁦$\Proves !A$⁩
+⁦$!A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$\Gamma_0 \subseteq
+\Gamma$⁩
+⁦$\Gamma_0 \Sequent !A$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!B \in \Gamma_0$⁩
+⁦$!A$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$⁩
+⁦$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma_0 \subseteq \Gamma$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Gamma_0 \Sequent \quad$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$!C \in \Gamma_0$⁩
+⁦$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$⁩
+⁦$\Gamma_0
+\subseteq \Gamma$⁩
+⁦$!C$⁩
+⁦$\Gamma$⁩
+⁦$\Struct{M}$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁩

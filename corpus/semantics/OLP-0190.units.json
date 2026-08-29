@@ -1,0 +1,1880 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0190",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/model-theory/basics/dlo.tex",
+    "source_sha256": "2176d8add7d120c359c3a1f83010e0dcbcfa8a70c3d7595bf87931eb67354a8a",
+    "source_bytes": 3593,
+    "manifest_source_lines": 85,
+    "numbered_source_span": "1-84; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/model-theory/basics/dlo.tex",
+    "turkish_sha256": "2c27651c65cc28d04e8b66487f88ff0a5938dae18578a106ca9578c8eda22b23",
+    "turkish_bytes": 3607,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0190-U01",
+      "source_locator": "content/model-theory/basics/dlo.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "ORDER.DENSE_LINEAR",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Open Dense Linear Orders. All three frozen classification comments are stale, including the copied partial-isomorphism section name.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: model-theory\r\n% Section: partial-iso\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{mod}{bas}{dlo}\r\n\\section{Dense Linear Orders}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{mod}{bas}{dlo}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "section"
+                ]
+              },
+              "literal": "\\section{Dense Linear Orders}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0190-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0190-U02",
+      "source_locator": "content/model-theory/basics/dlo.tex:11-26",
+      "discourse_role": "dense linear order without endpoints definition",
+      "concepts": [
+        "ORDER.DENSE_LINEAR",
+        "ORDER.STRICT",
+        "ORDER.NO_ENDPOINTS"
+      ],
+      "semantic_core": "A structure with one binary strict-order predicate is a dense linear order without endpoints when it is irreflexive, transitive, total, unbounded above and below, and dense.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-26",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}\r\n  A \\emph{dense linear ordering without endpoints} is !!a{structure}\r\n  $\\Struct{M}$ for the !!{language} containing a single 2-place\r\n  !!{predicate}~$<$ satisfying the following sentences:\r\n  \\begin{enumerate}\r\n  \\item $\\lforall[x][\\lnot x < x]$;\r\n  \\item $\\lforall[x][\\lforall[y][\\lforall[z][(x < y \\lif (y < z \\lif x\r\n    <z ))]]]$;\r\n  \\item $\\lforall[x][\\lforall[y][(x< y \\lor \\eq[x][y] \\lor y < x)]]$;\r\n  \\item $\\lforall[x][\\lexists[y][x < y]]$;\r\n  \\item $\\lforall[x][\\lexists[y][y < x]]$;\r\n  \\item $\\lforall[x][\\lforall[y][(x < y \\lif \\lexists[z][(x < z \\land\r\n        z < y))]]]$.\r\n \\end{enumerate}\r\n\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "  A \\emph{dense linear ordering without endpoints} is !!a{structure}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 14,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\Struct{M}$ for the !!{language} containing a single 2-place"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lnot"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lnot x < x]$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lif"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lforall[y][\\lforall[z][(x < y \\lif (y < z \\lif x"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lor",
+                  "eq"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lforall[y][(x< y \\lor \\eq[x][y] \\lor y < x)]]$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lexists[y][x < y]]$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lexists"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lexists[y][y < x]]$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "item",
+                  "lforall",
+                  "lif",
+                  "lexists",
+                  "land"
+                ]
+              },
+              "literal": "  \\item $\\lforall[x][\\lforall[y][(x < y \\lif \\lexists[z][(x < z \\land"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": " \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$<$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lnot x < x]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": "18-19",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][\\lforall[z][(x < y \\lif (y < z \\lif x\r\n    <z ))]]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(x< y \\lor \\eq[x][y] \\lor y < x)]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lexists[y][x < y]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lexists[y][y < x]]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": "23-24",
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][\\lforall[y][(x < y \\lif \\lexists[z][(x < z \\land\r\n        z < y))]]]$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0190-U03",
+      "source_locator": "content/model-theory/basics/dlo.tex:27-31",
+      "discourse_role": "Cantor countable-order theorem",
+      "concepts": [
+        "THEOREM.CANTOR_ORDER",
+        "MODEL.COUNTABLE",
+        "MODEL.ISOMORPHISM"
+      ],
+      "semantic_core": "Any two countable dense linear orders without endpoints are isomorphic.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "27-31",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\\ollabel{thm:cantorQ}\r\n  Any two !!{enumerable} dense linear orderings without\r\n  endpoints are isomorphic.\r\n\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{thm}\\ollabel{thm:cantorQ}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0190-U04",
+      "source_locator": "content/model-theory/basics/dlo.tex:32-40",
+      "discourse_role": "back-and-forth proof setup",
+      "concepts": [
+        "PROOF.BACK_AND_FORTH",
+        "MODEL.PARTIAL_ISOMORPHISM"
+      ],
+      "semantic_core": "Let I be all finite partial isomorphisms between the two countable orders; the empty map makes I nonempty, and the back-and-forth theorem reduces the result to extension.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "32-40",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\n  Let $\\Struct{M_1}$ and $\\Struct{M_2}$ be !!{enumerable} dense linear\r\n  orderings without endpoints, with ${<_1} = \\Assign{<}{M_1}$ and ${<_2} =\r\n  \\Assign{<}{M_2}$, and let $\\PIso{I}$ be the set of all partial\r\n  isomorphisms between them. $\\PIso{I}$ is not empty since at least\r\n  $\\emptyset \\in \\PIso{I}$. We show that $\\PIso{I}$ satisfies the\r\n  Back-and-Forth property.  Then $\\Struct{M_1} \\iso[p] \\Struct{M_2}$,\r\n  and the theorem follows by \\olref[pis]{thm:p-isom1}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Let $\\Struct{M_1}$ and $\\Struct{M_2}$ be !!{enumerable} dense linear"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "Assign"
+                ]
+              },
+              "literal": "  orderings without endpoints, with ${<_1} = \\Assign{<}{M_1}$ and ${<_2} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "Assign",
+                  "PIso"
+                ]
+              },
+              "literal": "  \\Assign{<}{M_2}$, and let $\\PIso{I}$ be the set of all partial"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "PIso"
+                ]
+              },
+              "literal": "  isomorphisms between them. $\\PIso{I}$ is not empty since at least"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "emptyset",
+                  "in",
+                  "PIso"
+                ]
+              },
+              "literal": "  $\\emptyset \\in \\PIso{I}$. We show that $\\PIso{I}$ satisfies the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  Back-and-Forth property.  Then $\\Struct{M_1} \\iso[p] \\Struct{M_2}$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  and the theorem follows by \\olref[pis]{thm:p-isom1}."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "${<_1} = \\Assign{<}{M_1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "35-36",
+                "delimiter": "inline"
+              },
+              "literal": "${<_2} =\r\n  \\Assign{<}{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 37,
+                "delimiter": "inline"
+              },
+              "literal": "$\\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\emptyset \\in \\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 38,
+                "delimiter": "inline"
+              },
+              "literal": "$\\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_1} \\iso[p] \\Struct{M_2}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0190-U05",
+      "source_locator": "content/model-theory/basics/dlo.tex:41-61",
+      "discourse_role": "forth construction and conclusion",
+      "concepts": [
+        "PROOF.BACK_AND_FORTH",
+        "ORDER.DENSITY",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Order the finite domain of p, place a new image below, above, or between existing images, extend p, and argue symmetrically back. The frozen case split omits both empty-domain and already-mapped inputs.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-61",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n  To show $\\PIso{I}$ satisfies the Forth property, let $p \\in\r\n  \\PIso{I}$ and let $p(a_i) = b_i$ for $i = 1$, \\dots,~$n$, and\r\n  without loss of generality suppose $a_1 <_1 a_2 <_1 \\cdots <_1\r\n  a_n$. Given $a \\in \\Domain{M_1}$, find $b \\in \\Domain{M_2}$ as\r\n  follows:\r\n  \\begin{enumerate}\r\n  \\item if $a <_1 a_1$ let $b \\in \\Domain{M_2}$ be such that $b <_2\r\n    b_1$;\r\n  \\item if $a_n <_1 a$ let $b \\in \\Domain{M_2}$ be such that $b_n <_2 b$;\r\n \\item if $a_i <_1 a <_1 a_{i+1}$ for some $i$, then let $b \\in\r\n   \\Domain{M_2}$ be such that $b_i <_2 b <_2 b_{i+1}$.\r\n  \\end{enumerate}\r\n  It is always possible to find a $b$ with the desired property since\r\n  $\\Struct{M_2}$ is a dense linear ordering without endpoints. Define\r\n  $q = p \\cup \\{ \\langle a, b \\rangle \\}$ so that $q \\in \\PIso{I}$ is\r\n  the desired extension of $p$. This establishes the Forth\r\n  property. The Back property is similar. So $\\Struct{M_1} \\iso[p]\r\n  \\Struct{M_2}$; by \\olref[pis]{thm:p-isom1}, $\\Struct{M_1} \\iso\r\n  \\Struct{M_2}$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "PIso",
+                  "in"
+                ]
+              },
+              "literal": "  To show $\\PIso{I}$ satisfies the Forth property, let $p \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "PIso",
+                  "dots"
+                ]
+              },
+              "literal": "  \\PIso{I}$ and let $p(a_i) = b_i$ for $i = 1$, \\dots,~$n$, and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "cdots"
+                ]
+              },
+              "literal": "  without loss of generality suppose $a_1 <_1 a_2 <_1 \\cdots <_1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  a_n$. Given $a \\in \\Domain{M_1}$, find $b \\in \\Domain{M_2}$ as"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "  \\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "item",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\item if $a <_1 a_1$ let $b \\in \\Domain{M_2}$ be such that $b <_2"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "item",
+                  "in",
+                  "Domain"
+                ]
+              },
+              "literal": "  \\item if $a_n <_1 a$ let $b \\in \\Domain{M_2}$ be such that $b_n <_2 b$;"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "item",
+                  "in"
+                ]
+              },
+              "literal": " \\item if $a_i <_1 a <_1 a_{i+1}$ for some $i$, then let $b \\in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "Domain"
+                ]
+              },
+              "literal": "   \\Domain{M_2}$ be such that $b_i <_2 b <_2 b_{i+1}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "  \\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  $\\Struct{M_2}$ is a dense linear ordering without endpoints. Define"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "cup",
+                  "{",
+                  "langle",
+                  "rangle",
+                  "}",
+                  "in",
+                  "PIso"
+                ]
+              },
+              "literal": "  $q = p \\cup \\{ \\langle a, b \\rangle \\}$ so that $q \\in \\PIso{I}$ is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  property. The Back property is similar. So $\\Struct{M_1} \\iso[p]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Struct",
+                  "olref",
+                  "iso"
+                ]
+              },
+              "literal": "  \\Struct{M_2}$; by \\olref[pis]{thm:p-isom1}, $\\Struct{M_1} \\iso"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  \\Struct{M_2}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$\\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": "42-43",
+                "delimiter": "inline"
+              },
+              "literal": "$p \\in\r\n  \\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$p(a_i) = b_i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$i = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "44-45",
+                "delimiter": "inline"
+              },
+              "literal": "$a_1 <_1 a_2 <_1 \\cdots <_1\r\n  a_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$a \\in \\Domain{M_1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$a <_1 a_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": "48-49",
+                "delimiter": "inline"
+              },
+              "literal": "$b <_2\r\n    b_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$a_n <_1 a$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in \\Domain{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$b_n <_2 b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$a_i <_1 a <_1 a_{i+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$i$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": "51-52",
+                "delimiter": "inline"
+              },
+              "literal": "$b \\in\r\n   \\Domain{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 52,
+                "delimiter": "inline"
+              },
+              "literal": "$b_i <_2 b <_2 b_{i+1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$b$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$q = p \\cup \\{ \\langle a, b \\rangle \\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$q \\in \\PIso{I}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": "58-59",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_1} \\iso[p]\r\n  \\Struct{M_2}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": "59-60",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{M_1} \\iso\r\n  \\Struct{M_2}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0190-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0190-U06",
+      "source_locator": "content/model-theory/basics/dlo.tex:62-66",
+      "discourse_role": "back-property exercise",
+      "concepts": [
+        "EXERCISE.PROOF",
+        "MODEL.BACK_AND_FORTH"
+      ],
+      "semantic_core": "Ask for the omitted verification of the Back property.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "62-66",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\n  Complete the proof of \\olref[mod][bas][dlo]{thm:cantorQ} by\r\n  verifying that $\\PIso{I}$ satisfies the Back property.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "  Complete the proof of \\olref[mod][bas][dlo]{thm:cantorQ} by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "PIso"
+                ]
+              },
+              "literal": "  verifying that $\\PIso{I}$ satisfies the Back property."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\PIso{I}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0190-U07",
+      "source_locator": "content/model-theory/basics/dlo.tex:67-83",
+      "discourse_role": "rational and real order comparison",
+      "concepts": [
+        "ORDER.RATIONAL",
+        "ORDER.REAL",
+        "MODEL.ELEMENTARY_EQUIVALENCE"
+      ],
+      "semantic_core": "Every countable dense linear order without endpoints is isomorphic to the rationals; the countable elementary companion of the reals is therefore elementarily equivalent to the rationals, also obtainable by partial isomorphism.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "67-83",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{rem}\r\n  Let $\\Struct{S}$ be any !!{enumerable} dense linear ordering without\r\n  endpoints. Then (by \\olref{thm:cantorQ}) $\\Struct{S} \\iso\r\n  \\Struct{Q}$, where $\\Struct{Q} = (\\Rat, <)$ is the !!{enumerable}\r\n  dense linear ordering having the set $\\Rat$ of the rational numbers\r\n  as its domain. Now consider again the !!{structure}~$\\Struct{R} =\r\n  (\\Real, <)$ from \\olref[thm]{remark:R}. We saw that there is\r\n  !!a{enumerable} !!{structure}~$\\Struct{S}$ such that $\\Struct{R}\r\n  \\elemequiv \\Struct{S}$. But $\\Struct{S}$ is !!a{enumerable} dense\r\n  linear ordering without endpoints, and so it is isomorphic (and\r\n  hence elementarily equivalent) to the !!{structure}~$\\Struct{Q}$. By\r\n  transitivity of elementary equivalence, $\\Struct{R} \\elemequiv\r\n  \\Struct{Q}$. (We could have shown this directly by establishing\r\n  $\\Struct{R} \\iso[p] \\Struct{Q}$ by the same back-and-forth\r\n  argument.)\r\n\\end{rem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{rem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  Let $\\Struct{S}$ be any !!{enumerable} dense linear ordering without"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "olref",
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  endpoints. Then (by \\olref{thm:cantorQ}) $\\Struct{S} \\iso"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Struct",
+                  "Rat"
+                ]
+              },
+              "literal": "  \\Struct{Q}$, where $\\Struct{Q} = (\\Rat, <)$ is the !!{enumerable}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "Rat"
+                ]
+              },
+              "literal": "  dense linear ordering having the set $\\Rat$ of the rational numbers"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  as its domain. Now consider again the !!{structure}~$\\Struct{R} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "Real",
+                  "olref"
+                ]
+              },
+              "literal": "  (\\Real, <)$ from \\olref[thm]{remark:R}. We saw that there is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  !!a{enumerable} !!{structure}~$\\Struct{S}$ such that $\\Struct{R}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "elemequiv",
+                  "Struct"
+                ]
+              },
+              "literal": "  \\elemequiv \\Struct{S}$. But $\\Struct{S}$ is !!a{enumerable} dense"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  hence elementarily equivalent) to the !!{structure}~$\\Struct{Q}$. By"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "Struct",
+                  "elemequiv"
+                ]
+              },
+              "literal": "  transitivity of elementary equivalence, $\\Struct{R} \\elemequiv"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "Struct"
+                ]
+              },
+              "literal": "  \\Struct{Q}$. (We could have shown this directly by establishing"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "Struct",
+                  "iso"
+                ]
+              },
+              "literal": "  $\\Struct{R} \\iso[p] \\Struct{Q}$ by the same back-and-forth"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{rem}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{S}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": "70-71",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{S} \\iso\r\n  \\Struct{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{Q} = (\\Rat, <)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Rat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "73-74",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{R} =\r\n  (\\Real, <)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{S}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": "75-76",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{R}\r\n  \\elemequiv \\Struct{S}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 76,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{S}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": "79-80",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{R} \\elemequiv\r\n  \\Struct{Q}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0190.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 81,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct{R} \\iso[p] \\Struct{Q}$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0190-U08",
+      "source_locator": "content/model-theory/basics/dlo.tex:84-84",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Dense Linear Orders.",
+      "segments": [
+        {
+          "segment_id": "OLP0190-U08-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0190.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": 84,
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0190.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defn:1|document:1|enumerate:2|prob:1|proof:1|rem:1|thm:1",
+      "import_count": 0,
+      "label_count": 1,
+      "reference_count": 5,
+      "citation_count": 0,
+      "math_segment_count": 54
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 12,
+          "event": "begin",
+          "name": "defn",
+          "literal": "\\begin{defn}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 16,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 25,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 26,
+          "event": "end",
+          "name": "defn",
+          "literal": "\\end{defn}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 28,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 31,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 33,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 47,
+          "event": "begin",
+          "name": "enumerate",
+          "literal": "\\begin{enumerate}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 53,
+          "event": "end",
+          "name": "enumerate",
+          "literal": "\\end{enumerate}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 61,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 63,
+          "event": "begin",
+          "name": "prob",
+          "literal": "\\begin{prob}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 66,
+          "event": "end",
+          "name": "prob",
+          "literal": "\\end{prob}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 68,
+          "event": "begin",
+          "name": "rem",
+          "literal": "\\begin{rem}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 83,
+          "event": "end",
+          "name": "rem",
+          "literal": "\\end{rem}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 84,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 28,
+          "literal": "\\ollabel{thm:cantorQ}",
+          "line_literal": "\\begin{thm}\\ollabel{thm:cantorQ}"
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 40,
+          "literal": "\\olref[pis]{thm:p-isom1}",
+          "line_literal": "  and the theorem follows by \\olref[pis]{thm:p-isom1}."
+        },
+        {
+          "occurrence": 2,
+          "source_line": 59,
+          "literal": "\\olref[pis]{thm:p-isom1}",
+          "line_literal": "  \\Struct{M_2}$; by \\olref[pis]{thm:p-isom1}, $\\Struct{M_1} \\iso"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 64,
+          "literal": "\\olref[mod][bas][dlo]{thm:cantorQ}",
+          "line_literal": "  Complete the proof of \\olref[mod][bas][dlo]{thm:cantorQ} by"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 70,
+          "literal": "\\olref{thm:cantorQ}",
+          "line_literal": "  endpoints. Then (by \\olref{thm:cantorQ}) $\\Struct{S} \\iso"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 74,
+          "literal": "\\olref[thm]{remark:R}",
+          "line_literal": "  (\\Real, <)$ from \\olref[thm]{remark:R}. We saw that there is"
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 61,
+      "ordered_math_segment_count": 54
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 8 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-84",
+    "formula_replay": "54 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "61 ordered structural lines retain all source command-bearing lines; 16 environment boundary events, 0 active imports, 1 labels, 5 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0190-SRC-01",
+      "status": "stale_part_chapter_and_section_source_metadata",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/dlo.tex",
+        "lines": "1-3"
+      },
+      "original": "% Part: first-order-logic; % Chapter: model-theory; % Section: partial-iso",
+      "rationale": "The file is in the Model Theory part and Basics chapter and declares Dense Linear Orders with file id dlo; the section comment was copied from partial-iso.",
+      "independent_replay": "The Turkish witness retains all three stale comments at lines 1-3.",
+      "smallest_correction": "use Part: model-theory, Chapter: basics, and Section: dlo (or dense-linear-orders)",
+      "semantic_effect": "Provenance comments misclassify every level of the reader location; mathematical content is unaffected.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/dlo.tex",
+        "lines": "1-3",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0190-SRC-02",
+      "status": "forth_case_split_not_exhaustive",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/dlo.tex",
+        "lines": "42-57"
+      },
+      "original": "the cases cover a<a_1, a_n<a, and a_i<a<a_{i+1}, then assert a suitable b always exists",
+      "rationale": "The split omits p with empty domain and omits any requested a already equal to a_i. In the latter case q=p suffices; in the former an arbitrary b may be chosen, but neither case is stated.",
+      "independent_replay": "The Turkish witness retains the same three strict-interval cases and the same universal conclusion at lines 43-56.",
+      "smallest_correction": "handle a already in dom(p) by q=p, handle empty dom(p) by choosing any b, and apply the three interval cases only to a new point with nonempty finite domain",
+      "semantic_effect": "The written construction does not establish the Forth property for all p and a required by its definition.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/dlo.tex",
+        "lines": "43-56",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+OLP-0650
+
+1. Manbanıñ meta-belgileri bağlanadı: lambda-hesabı qısımı, lambda-anıqlana-bilirlik babı ve tizimler bölimi.
+
+2. Bu manba birligi üçün bildirilgen Open Logic alt-fayl dokument sınıfı yüklenedi.
+
+3. İşletilmegen komment yaki manba-qurılım bloki öz anıq ornında saqlanadı.
+
+4. Bölim başlığı açıladı: Tizimler.
+
+5. F1-degi ⁦M₁-den⁩ ⁦Mₙ-ge⁩ qadar tizim F2-degi lambda-termi menen anıqlanadı. Bu term tizimniñ jıyıcı funksiyasıdır ve eki term qabul-etedi. Birinşi term aldın jıyılğan qiymet menen jaña elementi alıp jaña jıyılğan qiymetti qaytaradı; ekinşi term başlanğıç qiymettir. Funksiya elementlerdi bir-birden jıyıp, soñında neticeni qaytaradı.
+
+5.F1 ⁦$[M_1, M_2, \ldots, M_n]$⁩
+
+5.F2 ⁦\[
+  [M_1, M_2, \ldots, M_n] \ident \lambd[sz][s M_1 (s M_2 (\ldots (s M_n z)))]
+\]⁩
+
+6. Funksional programlaw menen tanıs oqırman üçün bu tanım sağdan qatlawğa benzeydi: tizim öz elementlerine sağdan qatlaw amalı qullanılğan funksiya olaraq kodlanadı.
+
+7. Bu kodlama üstünde yararlı funksiyalar doğrudan anıqlanadı. F1 çıqarımı eki örnek beredi: Sum tizim elementlerin qosadı, Len esa her elementi birge sayıp tizim uzınlığın hesaplaydı.
+
+7.F1 ⁦\begin{align*}
+  \fn{Sum} & \ident
+  \lambd[l][l \, (\lambd[xa][\fn{Add} \, x \, a])\,  \num{0}]\\
+  \fn{Len} & \ident
+  \lambd[l][l \, (\lambd[xa][\fn{Add} \, a \, \num{1}]) \num{0}]
+\end{align*}⁩
+
+8. F1-degi Sum, Church numerallarından qurılğan tizimniñ summasın hesaplaydı. Jıyıw F2-degi sıfır başlanğıç qiymetinen başlanadı. Her elementte F3-degi Add x a jaña qiymet boladı; F4-degi x hazırğı element, F5-degi a bolsa aldın jıyılğan qiymettir. Soñ netice barça elementler summasıdır.
+
+8.F1 ⁦$\fn{Sum}$⁩
+
+8.F2 ⁦$\num{0}$⁩
+
+8.F3 ⁦$\fn{Add} \, x\, a$⁩
+
+8.F4 ⁦$x$⁩
+
+8.F5 ⁦$a$⁩
+
+9. Mesele: F1-degi Len funksiyası ne hesaplaydı? Onıñ başlanğıç qiymetin ve her elementtegi jıyıw adımın izahla.
+
+9.F1 ⁦$\fn{Len}$⁩
+
+10. Mesele: berilgen tizim elementleriniñ sırasın tersine çevirip jaña tizim qaytargan lambda-funksiyanı anıqla.
+
+Tam formula qayta-yazım:
+⁦$[M_1, M_2, \ldots, M_n]$⁩
+⁦\[
+  [M_1, M_2, \ldots, M_n] \ident \lambd[sz][s M_1 (s M_2 (\ldots (s M_n z)))]
+\]⁩
+⁦\begin{align*}
+  \fn{Sum} & \ident
+  \lambd[l][l \, (\lambd[xa][\fn{Add} \, x \, a])\,  \num{0}]\\
+  \fn{Len} & \ident
+  \lambd[l][l \, (\lambd[xa][\fn{Add} \, a \, \num{1}]) \num{0}]
+\end{align*}⁩
+⁦$\fn{Sum}$⁩
+⁦$\num{0}$⁩
+⁦$\fn{Add} \, x\, a$⁩
+⁦$x$⁩
+⁦$a$⁩
+⁦$\fn{Len}$⁩

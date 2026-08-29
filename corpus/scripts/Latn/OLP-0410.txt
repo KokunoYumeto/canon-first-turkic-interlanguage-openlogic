@@ -1,0 +1,93 @@
+OLP-0410
+
+1. Temel modal til bölim-i-ni aç.
+
+2. Sanala-bilir sonsuz propozisional deyişken toplam-ı şartsız qal-ar. `prvFalse` ve `prvTrue` yalğan ve doğru sabit-ler-i-ni; `prvNot`, `prvAnd`, `prvOr`, `prvIf`, `prvIff` uyğun beş propozisional bağlawıç-nı; `prvBox` ve `prvDiamond` qutu ve romb-nı bir-biri-nden bağımsız qos-ar. Donmuş manba denumerable sıfat-ı-na xata-lı çoq-luq qoşumça-sı-nı saqla-yar.
+
+3. Her propozisional deyişken şartsız atom formula-dır; `prvFalse` yalğan sabit-i-ni, `prvTrue` ise doğru sabit-i-ni atom formula olaraq bağımsız qos-ar.
+
+4. Formula qapalı-lıq qa'de-ler-i ayrı şart-lı-dır: `prvNot` inkâr-nı, `prvAnd`, `prvOr`, `prvIf`, `prvIff` ise birleşim, ayrılım, koşul ve eki-yönlü koşul-nı qos-ar.
+
+5. `prvBox` formula-lar-nı qutu altında, `prvDiamond` ise bağımsız olaraq romb altında qapalı qıl-ar.
+
+6. `limitClause` işlek bolsa gösteril-gen qur-uw qa'de-ler-i yarat-ma-gan her ifade formula toplam-ı-ndan çıqarıl-ar; etiket işlek bolma-sa bu açıq sınır cümle-si yoq.
+
+7. Primitiv bolma-gan operator-lar-nı qısaltma menen anıqla-gan şart-lı budaq-nı aç.
+
+8. `defTrue` işlek bolsa doğru-luq, `prvFalse` işlek iken inkâr-yalğan olaraq, aksi halda sabit atom A üçün A-ya-inkâr-A olaraq anıqlan-ar. Bağımsız `defFalse` işlek bolsa yalğan-lıq, `prvTrue` işlek iken inkâr-doğru olaraq, aksi halda A-ve-inkâr-A olaraq anıqlan-ar.
+
+9. `defNot` işlek bolsa inkâr koşul ve yalğan-lıq menen anıqlan-ar. `defOr` üçün `prvAnd` işlek bolsa inkâr-(inkâr-A ve inkâr-B), aksi halda inkâr-A koşul B qullanıl-ar. `defAnd` üçün `prvOr` işlek bolsa inkâr-(inkâr-A ya inkâr-B), aksi halda inkâr-(A koşul inkâr-B) qullanıl-ar.
+
+10. `defIf` işlek bolsa `prvOr` işlek iken inkâr-A ya B, aksi halda inkâr-(A ve inkâr-B) qullanıl-ar; donmuş `prvOr` budağ-ı-ndaki eşsiz jabıw qavs-i saqlan-ar. Bağımsız `defIff`, eki-yönlü koşul-nı eki qarşılıqlı koşul-nıñ birleşim-i dep anıqla-yar.
+
+11. `defBox` qutu-nı inkâr–romb–inkâr olaraq, `defDiamond` romb-nı inkâr–qutu–inkâr olaraq bağımsız anıqla-yar; sonra şart-lı anıqlama budağ-ı jabıl-ar.
+
+12. Qutu da romb da saqla-ma-gan formula-nı modal-sız dep anıqla ve dokument-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\Obj
+    p_0$⁩
+⁦$\Obj p_1$⁩
+⁦$\Obj p_2$⁩
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\liff$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\Obj p_i$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \land
+  !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \lor !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \lif !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \liff !B)$⁩
+⁦$!A$⁩
+⁦$\Box !A$⁩
+⁦$!A$⁩
+⁦$\Diamond !A$⁩
+⁦$\ltrue$⁩
+⁦$\lnot\lfalse$⁩
+⁦$(!A \lor \lnot !A)$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot\ltrue$⁩
+⁦$(!A \land \lnot !A)$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$!A \lif \lfalse$⁩
+⁦$!A \lor !B$⁩
+⁦$\lnot(\lnot !A \land \lnot !B)$⁩
+⁦$\lnot !A \lif
+    !B$⁩
+⁦$!A \land !B$⁩
+⁦$\lnot(\lnot !A \lor \lnot !B)$⁩
+⁦$\lnot (!A \lif
+    \lnot !B)$⁩
+⁦$!A \lif !B$⁩
+⁦$\lnot !A \lor !B)$⁩
+⁦$\lnot (!A \land \lnot !B)$⁩
+⁦$!A \liff !B$⁩
+⁦$(!A \lif !B) \land (!B
+  \lif !A)$⁩
+⁦$\Box !A$⁩
+⁦$\lnot\Diamond\lnot !A$⁩
+⁦$\Diamond !A$⁩
+⁦$\lnot\Box\lnot !A$⁩
+⁦$!A$⁩
+⁦$\Box$⁩
+⁦$\Diamond$⁩

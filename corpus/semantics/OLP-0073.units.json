@@ -1,0 +1,1980 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0073",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "closure_manifest": {
+      "path": "../open_logic/olp_tr_9620cc7/control/CLOSURE_0722.csv",
+      "sha256": "4f0dfaa58c38b54c00180de30ae09507d0df9fbea1e0ed6729db7e2fa77aac2f",
+      "bytes": 1058824,
+      "row_key": "OLP-0073"
+    },
+    "source_path": "content/first-order-logic/sequent-calculus/structural-rules.tex",
+    "source_sha256": "ea1ca77eca03ec566cc900b2399e95002b4cfc07eb3549a3f19da9ee23a09793",
+    "source_bytes": 2237,
+    "manifest_source_lines": 81,
+    "numbered_source_span": "1-80; source uses CRLF and has a terminal newline counted as the manifest trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/sequent-calculus/structural-rules.tex",
+    "turkish_sha256": "eb6d830a69aeff55277df71b07c2d5a7e9bb7ff6a99f46714ff82f09b1ec83c0",
+    "turkish_bytes": 2328,
+    "semantic_authority": "frozen English source, formulas, branches, and proof bytes only; Turkish is an independent hash-bound contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0073-U01",
+      "source_locator": "content/first-order-logic/sequent-calculus/structural-rules.tex:1-22",
+      "discourse_role": "section identity and motivation",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "TAG.FOL",
+        "TAG.PL",
+        "RULE.STRUCTURAL",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Structural rules are needed because logical rules act at sequence edges: exchange repositions sentences, contraction combines duplicates, and weakening adds a sentence on either side.",
+      "segments": [
+        {
+          "segment_id": "OLP0073-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0073.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-22",
+                "ordinal": 1,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: sequent-calculus\r\n% Section: structural-rules\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\iftag{FOL}\r\n      {\\olfileid{fol}{seq}{srl}}\r\n      {\\olfileid{pl}{seq}{srl}}\r\n\r\n\\olsection{Structural Rules}\r\n\r\nWe also need a few rules that allow us to rearrange !!{sentence}s in\r\nthe left and right side of a sequent.  Since the logical rules require\r\nthat the !!{sentence}s in the premise which the rule acts upon stand\r\neither to the far left or to the far right, we need an ``exchange''\r\nrule that allows us to move !!{sentence}s to the right position.  It's\r\nalso important sometimes to be able to combine two identical\r\n!!{sentence}s into one, and to add !!a{sentence} on either side.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "      {\\olfileid{fol}{seq}{srl}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "      {\\olfileid{pl}{seq}{srl}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Structural Rules}"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0073.001",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 9,
+                "source_control": "\\iftag{FOL}",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0073.003"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0073.001.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0073.001.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0073.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "9-11",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}\r\n      {\\olfileid{fol}{seq}{srl}}\r\n      {\\olfileid{pl}{seq}{srl}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0073.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "10",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0073.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "11",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0073-U02",
+      "source_locator": "content/first-order-logic/sequent-calculus/structural-rules.tex:23-36",
+      "discourse_role": "left and right weakening",
+      "concepts": [
+        "RULE.LEFT.WEAKENING",
+        "RULE.RIGHT.WEAKENING"
+      ],
+      "semantic_core": "Left weakening adds A at the far left of the antecedent; right weakening adds A at the far right of the succedent.",
+      "segments": [
+        {
+          "segment_id": "OLP0073-U02-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0073.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "23-36",
+                "ordinal": 2,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\subsection{Weakening}\r\n\r\n\\begin{defish}\r\n\\Axiom$ \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\DisplayProof\r\n\\hfill\r\n\\Axiom$ \\Gamma \\fCenter \\Delta$\r\n\\RightLabel{\\RightR{\\Weakening}}\r\n\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$\r\n\\DisplayProof\r\n\\end{defish}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "subsection"
+                ]
+              },
+              "literal": "\\subsection{Weakening}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "Weakening"
+                ]
+              },
+              "literal": "\\RightLabel{\\LeftR{\\Weakening}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "Weakening"
+                ]
+              },
+              "literal": "\\RightLabel{\\RightR{\\Weakening}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 28,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A, \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.001",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "26",
+                "source_authority": false,
+                "derived_from_source_lines": "26",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.001"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.009",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.002",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "28",
+                "source_authority": false,
+                "derived_from_source_lines": "28",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.002"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.011",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A, \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.003",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "31",
+                "source_authority": false,
+                "derived_from_source_lines": "31",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.003"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.014",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.004",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "33",
+                "source_authority": false,
+                "derived_from_source_lines": "33",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.02",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.004"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.016",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U02.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0073-U03",
+      "source_locator": "content/first-order-logic/sequent-calculus/structural-rules.tex:37-50",
+      "discourse_role": "left and right contraction",
+      "concepts": [
+        "RULE.LEFT.CONTRACTION",
+        "RULE.RIGHT.CONTRACTION"
+      ],
+      "semantic_core": "Left contraction replaces two adjacent left copies of A by one; right contraction replaces two adjacent right copies by one.",
+      "segments": [
+        {
+          "segment_id": "OLP0073-U03-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0073.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "37-50",
+                "ordinal": 3,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\subsection{Contraction}\r\n\r\n\\begin{defish}\r\n\\Axiom$ !A, !A, \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Contraction}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\DisplayProof\r\n\\hfill\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !A$\r\n\\RightLabel{\\RightR{\\Contraction}}\r\n\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$\r\n\\DisplayProof\r\n\\end{defish}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "subsection"
+                ]
+              },
+              "literal": "\\subsection{Contraction}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ !A, !A, \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "Contraction"
+                ]
+              },
+              "literal": "\\RightLabel{\\LeftR{\\Contraction}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 44,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "Contraction"
+                ]
+              },
+              "literal": "\\RightLabel{\\RightR{\\Contraction}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A, !A, \\Gamma \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A, \\Gamma \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 45,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A, !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.005",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "40",
+                "source_authority": false,
+                "derived_from_source_lines": "40",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.005"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.021",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A, !A, \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.006",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "42",
+                "source_authority": false,
+                "derived_from_source_lines": "42",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.006"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.023",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A, \\Gamma \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.007",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "45",
+                "source_authority": false,
+                "derived_from_source_lines": "45",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.007"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.026",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A, !A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.008",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "47",
+                "source_authority": false,
+                "derived_from_source_lines": "47",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.03",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.008"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.028",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U03.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0073-U04",
+      "source_locator": "content/first-order-logic/sequent-calculus/structural-rules.tex:51-67",
+      "discourse_role": "left and right exchange and double-line convention",
+      "concepts": [
+        "RULE.LEFT.EXCHANGE",
+        "RULE.RIGHT.EXCHANGE",
+        "NOTATION.DOUBLE_INFERENCE_LINE"
+      ],
+      "semantic_core": "Left and right exchange swap adjacent A and B within their respective sequence contexts. A double inference line abbreviates a series of weakening, contraction, and exchange inferences.",
+      "segments": [
+        {
+          "segment_id": "OLP0073-U04-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0073.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "51-67",
+                "ordinal": 4,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "\\subsection{Exchange}\r\n\r\n\\begin{defish}\r\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta$\r\n\\DisplayProof\r\n\\hfill\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !B, \\Lambda$\r\n\\RightLabel{\\RightR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma \\fCenter \\Delta, !B, !A, \\Lambda$\r\n\\DisplayProof\r\n\\end{defish}\r\n\r\nA series of weakening, contraction, and exchange inferences will often\r\nbe indicated by double inference lines.\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "subsection"
+                ]
+              },
+              "literal": "\\subsection{Exchange}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "Pi",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "RightLabel",
+                  "LeftR",
+                  "Exchange"
+                ]
+              },
+              "literal": "\\RightLabel{\\LeftR{\\Exchange}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "Pi",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "hfill"
+                ]
+              },
+              "literal": "\\hfill"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "Lambda"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !B, \\Lambda$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "RightLabel",
+                  "RightR",
+                  "Exchange"
+                ]
+              },
+              "literal": "\\RightLabel{\\RightR{\\Exchange}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "UnaryInf",
+                  "Gamma",
+                  "fCenter",
+                  "Delta",
+                  "Lambda"
+                ]
+              },
+              "literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !B, !A, \\Lambda$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 59,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A, !B, \\Lambda$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !B, !A, \\Lambda$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.009",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "54",
+                "source_authority": false,
+                "derived_from_source_lines": "54",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.009"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.033",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma, !A, !B, \\Pi \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.010",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "56",
+                "source_authority": false,
+                "derived_from_source_lines": "56",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.010"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.035",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma, !B, !A, \\Pi \\Sequent \\Delta"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.011",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "59",
+                "source_authority": false,
+                "derived_from_source_lines": "59",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.011"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.038",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A, !B, \\Lambda"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.012",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "61",
+                "source_authority": false,
+                "derived_from_source_lines": "61",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.04",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.012"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.040",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U04.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !B, !A, \\Lambda"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0073-U05",
+      "source_locator": "content/first-order-logic/sequent-calculus/structural-rules.tex:68-80",
+      "discourse_role": "cut rule",
+      "concepts": [
+        "RULE.CUT",
+        "PROOF.REUSE",
+        "PROOF.COMBINATION"
+      ],
+      "semantic_core": "Cut combines Gamma⇒Delta,A and A,Pi⇒Lambda into Gamma,Pi⇒Delta,Lambda. The source states that cut is not strictly necessary but makes reuse and combination of derivations much easier.",
+      "segments": [
+        {
+          "segment_id": "OLP0073-U05-S01",
+          "kind": "formula",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0073.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "68-80",
+                "ordinal": 5,
+                "exact_literal_replay": true,
+                "newline_style": "CRLF"
+              },
+              "literal": "The following rule, called ``cut,'' is not strictly speaking\r\nnecessary, but makes it a lot easier to reuse and combine !!{derivation}s.\r\n\\begin{defish}\r\n\\[\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ !A, \\Pi \\fCenter \\Lambda $\r\n\\RightLabel{\\Cut}\r\n\\BinaryInf$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$\r\n\\DisplayProof\r\n\\]\r\n\\end{defish}\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "Axiom",
+                  "Gamma",
+                  "fCenter",
+                  "Delta"
+                ]
+              },
+              "literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Axiom",
+                  "Pi",
+                  "fCenter",
+                  "Lambda"
+                ]
+              },
+              "literal": "\\Axiom$ !A, \\Pi \\fCenter \\Lambda $"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "RightLabel",
+                  "Cut"
+                ]
+              },
+              "literal": "\\RightLabel{\\Cut}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 75,
+                "commands": [
+                  "BinaryInf",
+                  "Gamma",
+                  "Pi",
+                  "fCenter",
+                  "Delta",
+                  "Lambda"
+                ]
+              },
+              "literal": "\\BinaryInf$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "DisplayProof"
+                ]
+              },
+              "literal": "\\DisplayProof"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defish}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0073.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": "71-77",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ !A, \\Pi \\fCenter \\Lambda $\r\n\\RightLabel{\\Cut}\r\n\\BinaryInf$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$\r\n\\DisplayProof\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma \\fCenter \\Delta, !A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$ !A, \\Pi \\fCenter \\Lambda $"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0073.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 75,
+                "delimiter": "inline"
+              },
+              "literal": "$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.013",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "72",
+                "source_authority": false,
+                "derived_from_source_lines": "72",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.014"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.045",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U05.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma \\Sequent \\Delta, !A"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.014",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "73",
+                "source_authority": false,
+                "derived_from_source_lines": "73",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.015"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.046",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_premise",
+                "scope_id": "SCOPE.OLP0073.U05.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "!A, \\Pi \\Sequent \\Lambda"
+            },
+            {
+              "token_id": "NORM.FORMULA.OLP0073.015",
+              "role": "reader_formula_interpretation",
+              "features": {
+                "source_lines": "75",
+                "source_authority": false,
+                "derived_from_source_lines": "75",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_lk_sequent_formula_audit_v1",
+                  "source_authority": false,
+                  "source_span_precision": "exact_math_segment",
+                  "exact_reader_token_id": "SRC.TEXT.OLP0073.05",
+                  "exact_math_token_ids": [
+                    "SRC.MATH.OLP0073.016"
+                  ],
+                  "exact_structure_token_ids": "SRC.STRUCT.OLP0073.048",
+                  "formula_source_mode": "audited_typed_normalization_anchored_to_exact_delimited_source_math",
+                  "literal_exactly_present_in_linked_math": false,
+                  "synthetic_formula_without_provenance": false
+                },
+                "normalization_relation": "typed_formula_interpretation",
+                "formula_disposition": "proof_step",
+                "scope_id": "SCOPE.OLP0073.U05.PROOF",
+                "proof_claim_bindings": []
+              },
+              "literal": "\\Gamma, \\Pi \\Sequent \\Delta, \\Lambda"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "hash_bound_contrast_only",
+          "semantic_authority": false,
+          "note": "The Turkish witness may corroborate or expose source problems but cannot override frozen English formulas or claims."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 5 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-80",
+    "formula_replay": "16 ordered active delimited source math segments retained one-for-one with exact bytes; fully commented TeX is excluded from active formula counts",
+    "structure_replay": "52 ordered structural lines retain every raw source line bearing a TeX command; active environments, imports, labels, references, citations, comments, branches, tables, assets, and document boundaries are inventoried; exact active branches=1",
+    "proof_command_replay": "44 ordered proof-tree commands retain premise, inference, label, alignment, and display topology",
+    "asset_replay": "0 frozen asset dependencies retained in manifest order",
+    "proof_replay": "0 proof, rejected-tree, omitted-case, and exercise dispositions retained without upgrading incomplete material",
+    "mathematical_audit": "1 independent rule, proof, or semantic audit records the exact verification scope",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "defish:4|document:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 16,
+      "asset_dependency_count": 0
+    },
+    "replayed": {
+      "newline_style": "CRLF",
+      "terminal_newline": true,
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 25,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 35,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 39,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 49,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 53,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 63,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 70,
+          "event": "begin",
+          "name": "defish",
+          "literal": "\\begin{defish}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 78,
+          "event": "end",
+          "name": "defish",
+          "literal": "\\end{defish}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 80,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_tabular_environment_events": [],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_comment_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 1,
+          "literal": "% Part: first-order-logic",
+          "line_literal": "% Part: first-order-logic"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 2,
+          "literal": "% Chapter: sequent-calculus",
+          "line_literal": "% Chapter: sequent-calculus"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 3,
+          "literal": "% Section: structural-rules",
+          "line_literal": "% Section: structural-rules"
+        }
+      ],
+      "ordered_branch_control_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 9,
+          "literal": "\\iftag",
+          "line_literal": "\\iftag{FOL}"
+        }
+      ],
+      "ordered_proof_command_events": [
+        {
+          "occurrence": 1,
+          "source_line": 26,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 26,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 27,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\LeftR{\\Weakening}}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 28,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 28,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 29,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 31,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 31,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 32,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\RightR{\\Weakening}}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 33,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 33,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 34,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 40,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ !A, !A, \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 40,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ !A, !A, \\Gamma \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 41,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\LeftR{\\Contraction}}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 42,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 42,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 43,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 19,
+          "source_line": 45,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !A$"
+        },
+        {
+          "occurrence": 20,
+          "source_line": 45,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !A$"
+        },
+        {
+          "occurrence": 21,
+          "source_line": 46,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\RightR{\\Contraction}}"
+        },
+        {
+          "occurrence": 22,
+          "source_line": 47,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 23,
+          "source_line": 47,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 24,
+          "source_line": 48,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 25,
+          "source_line": 54,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 26,
+          "source_line": 54,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $"
+        },
+        {
+          "occurrence": 27,
+          "source_line": 55,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\LeftR{\\Exchange}}"
+        },
+        {
+          "occurrence": 28,
+          "source_line": 56,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 29,
+          "source_line": 56,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta$"
+        },
+        {
+          "occurrence": 30,
+          "source_line": 57,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 31,
+          "source_line": 59,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !B, \\Lambda$"
+        },
+        {
+          "occurrence": 32,
+          "source_line": 59,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A, !B, \\Lambda$"
+        },
+        {
+          "occurrence": 33,
+          "source_line": 60,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\RightR{\\Exchange}}"
+        },
+        {
+          "occurrence": 34,
+          "source_line": 61,
+          "command": "\\UnaryInf",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !B, !A, \\Lambda$"
+        },
+        {
+          "occurrence": 35,
+          "source_line": 61,
+          "command": "\\fCenter",
+          "line_literal": "\\UnaryInf$ \\Gamma \\fCenter \\Delta, !B, !A, \\Lambda$"
+        },
+        {
+          "occurrence": 36,
+          "source_line": 62,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        },
+        {
+          "occurrence": 37,
+          "source_line": 72,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 38,
+          "source_line": 72,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ \\Gamma \\fCenter \\Delta, !A$"
+        },
+        {
+          "occurrence": 39,
+          "source_line": 73,
+          "command": "\\Axiom",
+          "line_literal": "\\Axiom$ !A, \\Pi \\fCenter \\Lambda $"
+        },
+        {
+          "occurrence": 40,
+          "source_line": 73,
+          "command": "\\fCenter",
+          "line_literal": "\\Axiom$ !A, \\Pi \\fCenter \\Lambda $"
+        },
+        {
+          "occurrence": 41,
+          "source_line": 74,
+          "command": "\\RightLabel",
+          "line_literal": "\\RightLabel{\\Cut}"
+        },
+        {
+          "occurrence": 42,
+          "source_line": 75,
+          "command": "\\BinaryInf",
+          "line_literal": "\\BinaryInf$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$"
+        },
+        {
+          "occurrence": 43,
+          "source_line": 75,
+          "command": "\\fCenter",
+          "line_literal": "\\BinaryInf$ \\Gamma, \\Pi \\fCenter \\Delta, \\Lambda$"
+        },
+        {
+          "occurrence": 44,
+          "source_line": 76,
+          "command": "\\DisplayProof",
+          "line_literal": "\\DisplayProof"
+        }
+      ],
+      "ordered_asset_dependencies": null,
+      "ordered_structural_line_count": 52,
+      "ordered_math_segment_count": 16
+    }
+  },
+  "proof_disposition_inventory": [],
+  "mathematical_audit": [
+    {
+      "audit_id": "OLP0073-M01",
+      "source_lines": "23-80",
+      "subject": "Structural LK rules and cut",
+      "status": "verified_rule_by_rule",
+      "method": "Compare premise and conclusion sequences for weakening, contraction, exchange, and cut, including the double-line abbreviation.",
+      "result": "Every structural schema has exact side placement; cut removes the shared formula and concatenates the remaining contexts."
+    }
+  ],
+  "source_defects": [],
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "formula_eligibility": "typed_formula_interpretation plus nonempty same-unit ordered exact SRC.MATH provenance",
+    "formula_dispositions": "deterministically audited from unit role, proof command, proof inventory, branch condition, and source-defect ledger",
+    "conditional_semantics": "Condition ASTs and mutually exclusive scopes preserve source tag controls; fragmentary or conditional macro-bearing math remains exact machine metadata.",
+    "builder": "04_pipeline/build_lk_sequent_semantics.ps1",
+    "builder_version": "lk-sequent-normalization-v1"
+  }
+}

@@ -1,0 +1,133 @@
+ОЛП-0560
+
+1. Транссонлу рекурсия теорема-лары бөлим-и-ни ач.
+
+2. Рекурсия-ның мешрулуқ-ы-ны индуксия ве Алмаштырма-дан мотивле. Донмуш жүмле рекурсия арқалы анықлама ҳаққында бичимсиз бир ифаде сақла-йар.
+
+3. Рекурсив терм үчүн алфа-йақынлама-ны анықла.
+
+4. Ҳер алфа үчүн алфа-йақынлама бар ве тек-дир деп билдир.
+
+5. Йақынлама-лар өз домен-ләр-и-ниң кесишим-и үстинде уйғун екен-и-ни исбатла.
+
+6. Бош, ардыл ве лимит йақынлама-лар-ны транссонлу индуксия менен қур.
+
+7. Ҳер ординал үстинде бир терм анықла-ган сыныр-сыз рекурсия сжҳема-сы-ны билдир.
+
+8. Ҳер қиймат-ны тек ардыл-йақынлама арқалы анықла ве рекурсия теңлеме-си-ни тексер.
+
+9. Рекурсив анықлан-ган терм ничин топлам қылып кодлан-ган функция бол-а алма-ушы-ны изаҳла ве даҳа саде рекурсия сжҳема-сы-н мотивле.
+
+10. Сыфыр, ардыл ве лимит ординал-лар үчүн үч бәнд-ли рекурсия теорема-сы-ны билдир.
+
+11. Көмәкчи рекурсия оператор-у-н анықла. Донмуш анықлама домен-и бош ординал бол-ган функция үчүн бир хал-ны түшир-ер.
+
+12. Умумий рекурсия-ны қуллан ве үч теңлеме-ни тексер; донмуш көмәкчи анықлама изин бер-ме-ген темел теңлеме-ни де сақла.
+
+13. В-алфа анықлама-сы-ны герекчелендирмек үчүн саде рекурсия-ны қуллан ве бөлим-ни сонландыр.
+
+Там формула қайта-йазым:
+⁦$\tau(x)$⁩
+⁦$f$⁩
+⁦$\alpha$⁩
+⁦$f$⁩
+⁦$\alpha$⁩
+⁦$\tau$⁩
+⁦$\dom{f} = \alpha$⁩
+⁦$(\forall \beta \in \alpha)f(\beta) = \tau(\funrestrictionto{f}{\beta})$⁩
+⁦$\tau(x)$⁩
+⁦$\alpha$⁩
+⁦$\alpha$⁩
+⁦$\tau$⁩
+⁦$\gamma \leq \alpha$⁩
+⁦$\gamma$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦$\gamma$⁩
+⁦$\delta$⁩
+⁦$g(\beta) = h(\beta)$⁩
+⁦$\beta \in \dom{g} \cap \dom{h} =
+\gamma \cap \delta = \min(\gamma, \delta)$⁩
+⁦$\delta \leq \alpha$⁩
+⁦$\emptyset$⁩
+⁦$g$⁩
+⁦$\gamma$⁩
+⁦$g \cup
+\{\tuple{\gamma, \tau(g)}\}$⁩
+⁦$\ordsucc{\gamma}$⁩
+⁦$\gamma$⁩
+⁦$g_\delta$⁩
+⁦$\delta$⁩
+⁦$\delta < \gamma$⁩
+⁦$g = \bigcup_{\delta \in \gamma} g_\delta$⁩
+⁦$g_\delta$⁩
+⁦$\delta \in \gamma$⁩
+⁦$g(\delta) = g_{\ordsucc{\delta}}(\delta) =
+\tau(\funrestrictionto{g_{\ordsucc{\delta}}}{\delta}) =
+\tau(\funrestrictionto{g}{\delta})$⁩
+⁦$\alpha$⁩
+⁦$\sigma$⁩
+⁦$\funrestrictionto{\sigma}{\alpha} = \Setabs{\tuple{\beta,
+\sigma(\beta)}}{\beta \in \alpha}$⁩
+⁦$\tau(x)$⁩
+⁦$\sigma(x)$⁩
+⁦$\sigma(\alpha) = \tau(\funrestrictionto{\sigma}{\alpha})$⁩
+⁦$\alpha$⁩
+⁦$\alpha$⁩
+⁦$\alpha$⁩
+⁦$f_\alpha$⁩
+⁦$\tau$⁩
+⁦$\sigma(\alpha)$⁩
+⁦$f_{\ordsucc{\alpha}}(\alpha)$⁩
+⁦\begin{align*}
+		\sigma(\alpha) &= 
+		f_{\ordsucc{\alpha}}(\alpha) \\&= 
+		\tau(\funrestrictionto{f_{\ordsucc{\alpha}}}{\alpha}) \\&= 
+		\tau(\Setabs{\tuple{\beta, f_{\ordsucc{\alpha}}(\beta)}}{\beta \in \alpha}) \\&= 
+		\tau(\Setabs{\tuple{\beta, f_{\ordsucc{\beta}}(\beta)}}{\beta \in \alpha})\\&=
+		\tau(\funrestrictionto{\sigma}{\alpha})
+	\end{align*}⁩
+⁦$f_{\ordsucc{\beta}}(\beta) = f_{\ordsucc{\alpha}}(\beta)$⁩
+⁦$\beta < \alpha$⁩
+⁦$\sigma$⁩
+⁦$\dom{\sigma}$⁩
+⁦$V_\alpha$⁩
+⁦$\tau(x)$⁩
+⁦$\theta(x)$⁩
+⁦$A$⁩
+⁦$\sigma(x)$⁩
+⁦\begin{align*}
+	\sigma(\emptyset) &= A\\
+	\sigma(\ordsucc{\alpha}) &= \tau(\sigma(\alpha)) &&
+		\text{for any ordinal }\alpha\\
+	\sigma(\alpha) &= \theta(\ran{\funrestrictionto{\sigma}{\alpha}})&&
+	\text{when }\alpha\text{ is a limit ordinal}
+\end{align*}⁩
+⁦$\xi(x)$⁩
+⁦\[
+	\xi(x) = 
+	\begin{cases}
+			A &\text{if $x$ is not a function whose}\\
+			&\hspace{1em}\text{domain is an ordinal; otherwise:}\\
+			\tau(x(\alpha)) & \text{if $\dom{x} = \ordsucc{\alpha}$}\\
+			\theta(\ran{x}) & \text{if $\dom{x}$ is a limit ordinal}
+	\end{cases}
+\]⁩
+⁦$x$⁩
+⁦$\dom{x} = \ordsucc{\alpha}$⁩
+⁦$\dom{x}$⁩
+⁦$\sigma(x)$⁩
+⁦$\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha})$⁩
+⁦$\alpha$⁩
+⁦$\funrestrictionto{\sigma}{\alpha}$⁩
+⁦$\alpha$⁩
+⁦$\sigma$⁩
+⁦$\sigma(\emptyset) = \xi(\emptyset) = A$⁩
+⁦$\sigma(\ordsucc{\alpha}) = \xi(\funrestrictionto{\sigma}{\ordsucc{\alpha}}) = \tau(\funrestrictionto{\sigma}{\ordsucc{\alpha}}(\alpha)) = \tau(\sigma(\alpha))$⁩
+⁦$\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha}) = \theta(\ran{\funrestrictionto{\sigma}{\alpha}})$⁩
+⁦$\alpha$⁩
+⁦$A
+= \emptyset$⁩
+⁦$\tau(x) = \Pow{x}$⁩
+⁦$\theta(x) = \bigcup x$⁩
+⁦$V_\alpha$⁩

@@ -1,0 +1,221 @@
+OLP-0288
+
+1. Aksiomatik türetim-lər-ni Kodlama bölim-i-ni aç.
+
+2. Aksiomatik türetim-ni doğrudan onun formula kod-ları dizi-si-niñ kod-ı menen temsil et.
+
+3. Aksiomatik türetim-niñ Goedel san-ı-nı sətir formula-ları-nıñ Goedel san-ları kortej-i dep anıqla.
+
+4. Üç-sətir-li türetim-ni onun üç formula Goedel san-ı menen kodla.
+
+5. Boş-olma-gan kodlan-gan dizi-den son formula-nı çıxar ve primitiv-rekursiv isbat tanı-w hedef-i-ni qoy.
+
+6. Aksioma nusqa-sı-nı, modus-ponens sətir-i-ni, miqdarlağıç-qayda sətir-i-ni ve doğru türetim-ni tanı-w predikat-ları-n tiz.
+
+7. B-den C-den B-ge şartlı-bağlağıç nusqa-sı-nıñ komponent cümle-lər-i-ni sınırla, onun simvol dizi-si-ni yeniden qur ve IsAx-ni anıqla-w üçün sonlu aksioma-qalıp tanıyıcı-ları-n ya-baylanıs men birleştir.
+
+8. Modus ponens men gerekçelen-gen sətir-ni öncül ve ondan cari sətir-ge şartlı-bağlağıç üçün sınır-lı aldınkı indeks-lər menen tanı.
+
+9. Taze sabit ve yer-almaştırma nusqa-sı menen birinçi miqdarlağıç-qayda-sı-ni tasvirle ve kodla. Donmuş qaynaq, yoxluq bildir-en `not` söz-i-ni `on` biçim-i-də ters yaz-ar, sabit c-niñ sınır-ı-n a düstur kod-ı-na yanlış at-ar ve lazım aldınkı-sətir indeks-i j-ni miqdarlama-dan bıraq-ar.
+
+10. Deriv-ni kodlan-gan her sətir aksioma ya modus ponens ya miqdarlağıç-qayda-sı menen gerekçelen-gen bol-uw-ı şart-ı menen anıqla.
+
+11. Eki qosımça aksioma-qalıp tanıyıcı-sı-n ve ekinçi miqdarlağıç-qayda tanıyıcı-sı-n qur-uw-nı tapşırıq et.
+
+12. Primitiv-rekursiv Gamma üçün Prf-ni A-nı Gamma-dan çıqar-gan aksiomatik türetim kod-ları tanıyıcı-sı dep bildir.
+
+13. Gamma-dan türetim-ni faraz-ları Gamma içinde bol-gan iç-içe şartlı-bağlağıç-nıñ boş teoriya-dan türetim-i-ne indir ve eigen-sabit kayıt-ı-n doğrudan tutma-w-dan qaç.
+
+14. İç-içe şartlı-bağlağıç-lar-nı primitiv rekursiya menen qur ve son sətir üçün sınır-lı Gamma-dizi-si-ni miqdarla. Donmuş rekursiv bənd anıqlay-atqan hCond yardımçı-sı yerine Cond dış funksiya-sı-nı çağırıp çevrim-li ve yanlış arity-li anıqlama doğur-ar.
+
+15. Her öncül kod-ı-nı son-sətir kod-ı men, öncül-dizi-si-niñ uzunlıq-ı-nı son-sətir uzunlıq-ı men sınırla.
+
+16. Aksiomatik türetim-lər-ni Kodlama dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\delta$⁩
+⁦$!A_1$⁩
+⁦$!A_n$⁩
+⁦$\Gn{\delta}$⁩
+⁦\[
+\tuple{\Gn{!A_1}, \dots, \Gn{!A_n}}.
+\]⁩
+⁦$!B \lif (!B \lor !A)$⁩
+⁦$(!B \lif (!B \lor !A)) \lif (!A  \lif (!B \lif (!B \lor !A)))$⁩
+⁦$!A  \lif (!B \lif (!B \lor !A))$⁩
+⁦\begin{align*}
+  \openTuple\, 
+    & \Gn{!B \lif (!B \lor !A)}, \\
+    &\Gn{(!B \lif (!B \lor !A)) \lif (!A  \lif (!B \lif (!B \lor !A)))},\\
+    & \Gn{!A  \lif (!B \lif (!B \lor !A))} \,\closeTuple.
+  \end{align*}⁩
+⁦$d$⁩
+⁦$(d)_{\len{d}-1}$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$i$⁩
+⁦$\delta$⁩
+⁦$i$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦\[
+  !B \lif (!C \lif !B).
+  \]⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$($⁩
+⁦$!B$⁩
+⁦$\lif$⁩
+⁦$($⁩
+⁦$!C$⁩
+⁦$\lif$⁩
+⁦$!B$⁩
+⁦$))$⁩
+⁦$n$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦\begin{multline*}
+  \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
+    \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
+  \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(} \concat c \concat
+  \Gn{\lif} \concat b \concat \Gn{))}).
+  \end{multline*}⁩
+⁦$\fn{IsAx}(n)$⁩
+⁦$n$⁩
+⁦$i$⁩
+⁦$\delta$⁩
+⁦$j$⁩
+⁦$k < i$⁩
+⁦$j$⁩
+⁦$!A$⁩
+⁦$k$⁩
+⁦$!A \lif !B$⁩
+⁦$i$⁩
+⁦$!B$⁩
+⁦\begin{multline*}
+    \fn{MP}(d, i) \defiff \bexists{j < i}{\bexists{k < i}{}}\\
+    (d)_k = \Gn{(} \concat (d)_j
+      \concat \Gn{\lif} \concat (d)_i \concat \Gn{)}
+  \end{multline*}⁩
+⁦$=$⁩
+⁦$\delta$⁩
+⁦$!B \lif \lforall[x][!A(x)]$⁩
+⁦$!B \lif !A(c)$⁩
+⁦$c$⁩
+⁦$c$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!A(x)$⁩
+⁦$x$⁩
+⁦$i$⁩
+⁦$!B \lif \lforall[x][!A(x)]$⁩
+⁦$j < i$⁩
+⁦$!B \lif \Subst{!A}{c}{x}$⁩
+⁦$c$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$!A(x)$⁩
+⁦$x$⁩
+⁦$i$⁩
+⁦$a$⁩
+⁦$j$⁩
+⁦\begin{multline*}
+    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
+        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}
+    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+    (d)_i = \Gn{(} \concat
+    b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
+    \concat \Gn{)} \land {}\\
+    (d)_j = \Gn{(} \concat b \concat
+    \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Sent}(b)
+    \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
+      \len{b}}{(b)_k \neq (c)_0})
+  \end{multline*}⁩
+⁦$c$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$!A(x)$⁩
+⁦$\Subst{!A(x)}{c}{x}$⁩
+⁦$c$⁩
+⁦$!B$⁩
+⁦$!B$⁩
+⁦$c$⁩
+⁦$d$⁩
+⁦\[
+  \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
+    \fn{MP}(d,i) \lor \fn{QR}(d, i))}
+  \]⁩
+⁦$\fn{IsAx}_{!A \lif (!B \lif (!A \land !B))}(n)$⁩
+⁦$\fn{IsAx}_{\lforall[x][!A(x)] \lif !A(t)}(n)$⁩
+⁦$\fn{QR}_{2}(d, i)$⁩
+⁦$\Gamma$⁩
+⁦$\Prf[\Gamma](x, y)$⁩
+⁦$x$⁩
+⁦$\delta$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$y$⁩
+⁦$!A$⁩
+⁦$y \in \Gamma$⁩
+⁦$R_\Gamma(y)$⁩
+⁦$\Prf[\Gamma](x, y)$⁩
+⁦$\Prf[\Gamma](x,
+y)$⁩
+⁦$y$⁩
+⁦$!A$⁩
+⁦$x$⁩
+⁦$!A$⁩
+⁦$\Gamma$⁩
+⁦$\fn{Deriv}(x)$⁩
+⁦$x$⁩
+⁦$\delta$⁩
+⁦$\Gamma$⁩
+⁦$c$⁩
+⁦$\Gamma$⁩
+⁦$\Gamma$⁩
+⁦$\fn{Deriv}$⁩
+⁦$\Gamma \Proves !A$⁩
+⁦$!B_1$⁩
+⁦$!B_n \in
+\Gamma$⁩
+⁦$\{!B_1, \dots, !B_n\} \Proves !A$⁩
+⁦$\Proves (!B_1 \lif (!B_2 \lif
+\cdots (!B_n \lif !A)\cdots))$⁩
+⁦$z$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\Gamma$⁩
+⁦$x$⁩
+⁦$\emptyset$⁩
+⁦\begin{align*}
+  \fn{hCond}(s, y, 0) & = y \\
+  \fn{hCond}(s, y, n+1) & = \Gn{(} \concat (s)_{n} \concat \Gn{\lif}
+  \concat \fn{Cond}(s, y, n) \concat \Gn{)}\\
+  \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
+  \intertext{So we can define $\Prf[\Gamma](x, y)$ by}
+  \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
+  &\qquad (x)_{\len{x}-1} = \fn{Cond}(s,y) \land {} \\
+  &\qquad\bforall{i<\len{s}}{(s)_i \in \Gamma} \land {} \\
+  &\qquad\fn{Deriv}(x)).
+\end{align*}⁩
+⁦$\Prf[\Gamma](x, y)$⁩
+⁦$s$⁩
+⁦$(s)_i$⁩
+⁦$(x)_{\len{x}-1}$⁩
+⁦$!B
+\in \Gamma$⁩
+⁦$s$⁩
+⁦$x$⁩

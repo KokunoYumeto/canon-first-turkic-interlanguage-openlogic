@@ -1,0 +1,75 @@
+Bölim: Türetile-bilirlik ve önerme bağlayıcı-lar-ı
+
+1. Bölim kimlik-i ve tamamlıq maqsad-ı
+Bu ortak bölim ⁦FOL⁩ yaki ⁦PL⁩ build lane-ı-na göre exact kimlik ⁦\olfileid{fol}{seq}{ppr}⁩ yaki ⁦\olfileid{pl}{seq}{ppr}⁩ al-ar. Sekvent hesab-ı-nıñ türetile-bilirlik ilişki-si ⁦$\Proves$⁩, önerme bağlayıcı-lar-ı üçün lazım əsas olgu-lar-nı ber-er. Misal olaraq ⁦$!A \land !B \Proves !A$⁩ ve modus ponens biçim-i ⁦$!A, !A \lif !B \Proves !B$⁩ göstəril-er. Bu olgu-lar sonra-kı tamamlıq teorem-i-nin isbat-ı üçün qullanıl-ar; burada yeni tamamlıq isbat-ı icad edil-mes.
+
+2. Birleşim üçün türetim-lär
+İlk önerme üç nəticə ber-er: ⁦$!A \land !B \Proves !A$⁩, ⁦$!A \land !B \Proves !B$⁩, ve tərs yön-də ⁦$!A, !B \Proves !A \land !B$⁩. Birinci iki ağaç başlanğıc ⁦$!A \Sequent !A$⁩ ve ⁦$!B \Sequent !B$⁩-dən ⁦\LeftR{\land}⁩ bilen çıx-ar; bu iki türetim düzgündür.
+Sağ birleşim üçün frozen ağaç iki yalın premise — ⁦$!A \Sequent !A$⁩ ve ⁦$!B \Sequent !B$⁩ — üstüne doğrudan ⁦\RightR{\land}⁩ qoy-ar. Bu, context-lär eyni olma-dığı üçün qa'de-nin bir instance-ı deyil. OLP0079-SRC-01 defect-i exact source-da saqlan-ar. En kiçi bounded düzetiş əvvəl structural qa'de-lär bilen ⁦$!A,!B \Sequent !A$⁩ ve ⁦$!A,!B \Sequent !B$⁩ qur-maq, sonra ⁦\RightR{\land}⁩ tətbiq et-mek-dir. Teorem doğru qal-ar, amma basıl-an ağaç ⁦proved_with_one_printed_tree_defect⁩ status-ı bilen oxun-ar.
+
+3. Ayrışım ve tutarsızlıq
+İkinci önerme ⁦$!A \lor !B, \lnot !A, \lnot !B$⁩ çoxluq-ı-nı tutarsız dep göstər-er. Ağaç ⁦$!A \Sequent !A$⁩ ve ⁦$!B \Sequent !B$⁩ başlanğıc-lar-ı-na ⁦\LeftR{\lnot}⁩ tətbiq et-er; ikiqat xətt-lär zəiflətme, kontraksiya ve mübadilə addım-lar-ı-nı qısalt-ar. Sonra ⁦\LeftR{\lor}⁩ iki qol-u ⁦$!A \lor !B, \lnot !A, \lnot !B \Sequent$⁩ nəticə-si-də birleştir-er.
+Ayrıca ⁦$!A \Proves !A \lor !B$⁩ ve ⁦$!B \Proves !A \lor !B$⁩ beril-er. Her iki ağaç öz başlanğıc sekvent-i-nə ⁦\RightR{\lor}⁩ tətbiq et-er. İkiqat xətt tek primitive qa'de deyil; üç structural inference ailə-si-nin açıq qısaltma-sı olaraq saqlan-ar.
+
+4. Şərtli bağlayıcı ve modus ponens
+Üçüncü önerme əvvəl ⁦$!A, !A \lif !B \Proves !B$⁩ bildir-er. Ağaç ⁦$!A \Sequent !A$⁩ ve ⁦$!B \Sequent !B$⁩ premise-lər-i-ni ⁦\LeftR{\lif}⁩ bilen birleştir-ip ⁦$!A \lif !B, !A \Sequent !B$⁩ al-ar.
+Sonra iki ayrı nəticə var: ⁦$\lnot !A \Proves !A \lif !B$⁩ ve ⁦$!B \Proves !A \lif !B$⁩. Birinci-si sol inkar, sol mübadilə, sağ zəiflətme ve sağ şərtli addım-lar-ı-nı bu sıra-da qullan-ar: ⁦$\lnot !A, !A \Sequent$⁩, ⁦$!A, \lnot !A \Sequent$⁩, ⁦$!A, \lnot !A \Sequent !B$⁩, ve ⁦$\lnot !A \Sequent !A \lif !B$⁩. İkinci-si ⁦$!B \Sequent !B$⁩-dən sol zəiflətme ve ⁦\RightR{\lif}⁩ bilen ⁦$!B \Sequent !A \lif !B$⁩ al-ar. Bütün lemma-lar derivable qal-ar; yalnız əvvəlki sağ-birleşim display-i defect-li-dir. Qaynaq exact ⁦\end{document}⁩ bilen bağlan-ar.
+
+Tam formula qayta-yazım:
+⁦$\Proves$⁩
+⁦$!A \land !B
+  \Proves !A$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$!A \land !B \Proves
+    !A$⁩
+⁦$!A \land !B \Proves !B$⁩
+⁦$!A, !B \Proves !A \land
+    !B$⁩
+⁦$!A \land !B \Sequent !A$⁩
+⁦$!A \land !B \Sequent
+    !B$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A \land !B \fCenter !A$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A \land !B \fCenter !B$⁩
+⁦$!A, !B \Sequent !A \land !B$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !A \land !B$⁩
+⁦$!A \lor !B, \lnot !A, \lnot !B$⁩
+⁦$!A \Proves !A \lor !B$⁩
+⁦$!B \Proves !A \lor !B$⁩
+⁦$!A \lor !B, \lnot !A,
+    \lnot !B \Sequent$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\lnot !A, !A \fCenter$⁩
+⁦$!A, \lnot !A, \lnot !B \fCenter$⁩
+⁦$!B \fCenter !B$⁩
+⁦$\lnot !B, !B \fCenter$⁩
+⁦$!B, \lnot !A, \lnot !B \fCenter$⁩
+⁦$ !A \lor !B, \lnot !A, \lnot !B \fCenter $⁩
+⁦$!A \Sequent !A \lor !B$⁩
+⁦$!B \Sequent !A
+    \lor !B$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A \fCenter !A \lor !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!B \fCenter !A \lor !B$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$\lnot !A \Proves !A \lif !B$⁩
+⁦$!B \Proves !A \lif !B$⁩
+⁦$!A \lif !B, !A \Sequent !B$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A \lif !B, !A  \fCenter !B$⁩
+⁦$\lnot !A \Sequent !A \lif !B$⁩
+⁦$!B
+      \Sequent !A \lif !B$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\lnot !A, !A \fCenter$⁩
+⁦$!A, \lnot !A \fCenter$⁩
+⁦$!A, \lnot !A \fCenter !B$⁩
+⁦$\lnot !A \fCenter !A \lif !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B \fCenter !A \lif !B$⁩

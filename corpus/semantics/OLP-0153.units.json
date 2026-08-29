@@ -1,0 +1,3714 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0153",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+    "source_sha256": "f2ad2961312808ef6c8dedc884c9f8e00a2be9ef993cfb7be748a9d253d84e66",
+    "source_bytes": 7867,
+    "manifest_source_lines": 204,
+    "numbered_source_span": "1-203; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+    "turkish_sha256": "1ec53462a2ac245383cc581d47199d15e25cea7db9a67cebd933b7300f2c25c0",
+    "turkish_bytes": 8062,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0153-U01",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:1-12",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "FORMULA.UNIQUE_READABILITY"
+      ],
+      "semantic_core": "Open unique readability.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-12",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: syntax-and-semantics\r\n% Section: unique-readability\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{fol}{syn}{unq}\r\n\r\n\\olsection{Unique Readability}\r\n"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{fol}{syn}{unq}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 11,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Unique Readability}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0153-U02",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:13-54",
+      "discourse_role": "ambiguity motivation",
+      "concepts": [
+        "FORMULA.AMBIGUITY",
+        "PARENTHESIS",
+        "PROOF.SOURCE_DEFECT"
+      ],
+      "semantic_core": "Unique formation prevents ambiguous readings; omitting connective parentheses makes D→D→D admit two constructions and destroys uniqueness of the main-operator occurrence. The frozen text misspells interpretation.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "13-54",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\\begin{explain}\r\nThe way we defined !!{formula}s guarantees that every !!{formula} has\r\na \\emph{unique reading}, i.e., there is essentially only one way of\r\nconstructing it according to our formation rules for !!{formula}s and\r\nonly one way of ``interpreting'' it.  If this were not so, we would\r\nhave ambiguous !!{formula}s, i.e., !!{formula}s that have more than\r\none reading or intepretation---and that is clearly something we want\r\nto avoid.  But more importantly, without this property, most of the\r\ndefinitions and proofs we are going to give will not go through.\r\n\r\nPerhaps the best way to make this clear is to see what would happen if\r\nwe had given bad rules for forming !!{formula}s that would not\r\nguarantee unique readability.  For instance, we could have forgotten\r\nthe parentheses in the formation rules for connectives, e.g., we might\r\nhave allowed this:\r\n\\begin{quote}\r\nIf $!A$ and $!B$ are !!{formula}s, then so is $!A \\lif !B$.\r\n\\end{quote}\r\nStarting from an atomic formula $!D$, this would allow us to form $!D\r\n\\lif !D$. From this, together with $!D$, we would get $!D \\lif !D\r\n\\lif !D$.  But there are two ways to do this:\r\n\\begin{enumerate}\r\n\\item We take $!D$ to be $!A$ and $!D \\lif !D$ to be $!B$.\r\n\\item We take $!A$ to be $!D \\lif !D$ and $!B$ is~$!D$.  \r\n\\end{enumerate}\r\nCorrespondingly, there are two ways to\r\n``read'' the !!{formula}~$!D \\lif !D \\lif !D$. It is of the form $!B\r\n\\lif !C$ where $!B$ is $!D$ and $!C$ is $!D \\lif !D$, but \\emph{it is\r\n  also} of the form $!B \\lif !C$ with $!B$ being $!D \\lif !D$ and $!C$\r\nbeing~$!D$.\r\n\r\nIf this happens, our definitions will not always work. For instance,\r\nwhen we define the !!{main operator} of a formula, we say: in a\r\nformula of the form $!B \\lif !C$, the !!{main operator} is the\r\nindicated occurrence of~$\\lif$. But if we can match the formula $!D\r\n\\lif !D \\lif !D$ with $!B \\lif !C$ in the two different ways mentioned\r\nabove, then in one case we get the first occurrence of $\\lif$ as the\r\n!!{main operator}, and in the second case the second occurrence.  But\r\nwe intend the !!{main operator} to be a \\emph{function} of the\r\n!!{formula}, i.e., every !!{formula} must have exactly one !!{main\r\n  operator} occurrence.\r\n\\end{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{explain}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "a \\emph{unique reading}, i.e., there is essentially only one way of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "If $!A$ and $!B$ are !!{formula}s, then so is $!A \\lif !B$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{quote}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "\\lif !D$. From this, together with $!D$, we would get $!D \\lif !D"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "\\lif !D$.  But there are two ways to do this:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "item",
+                  "lif"
+                ]
+              },
+              "literal": "\\item We take $!D$ to be $!A$ and $!D \\lif !D$ to be $!B$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "item",
+                  "lif"
+                ]
+              },
+              "literal": "\\item We take $!A$ to be $!D \\lif !D$ and $!B$ is~$!D$.  "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "``read'' the !!{formula}~$!D \\lif !D \\lif !D$. It is of the form $!B"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "lif",
+                  "emph"
+                ]
+              },
+              "literal": "\\lif !C$ where $!B$ is $!D$ and $!C$ is $!D \\lif !D$, but \\emph{it is"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 41,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "  also} of the form $!B \\lif !C$ with $!B$ being $!D \\lif !D$ and $!C$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "formula of the form $!B \\lif !C$, the !!{main operator} is the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "indicated occurrence of~$\\lif$. But if we can match the formula $!D"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "\\lif !D \\lif !D$ with $!B \\lif !C$ in the two different ways mentioned"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "lif"
+                ]
+              },
+              "literal": "above, then in one case we get the first occurrence of $\\lif$ as the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "we intend the !!{main operator} to be a \\emph{function} of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 54,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{explain}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\lif !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "31-32",
+                "delimiter": "inline"
+              },
+              "literal": "$!D\r\n\\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": "32-33",
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D\r\n\\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 35,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 39,
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": "39-40",
+                "delimiter": "inline"
+              },
+              "literal": "$!B\r\n\\lif !C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 40,
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\lif !C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$!D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\lif !C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": "47-48",
+                "delimiter": "inline"
+              },
+              "literal": "$!D\r\n\\lif !D \\lif !D$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\lif !C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lif$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0153-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0153-U03",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:55-74",
+      "discourse_role": "balanced-parentheses lemma setup",
+      "concepts": [
+        "PARENTHESIS.BALANCE",
+        "PROOF.STRUCTURAL_INDUCTION",
+        "EXERCISE.PROOF"
+      ],
+      "semantic_core": "Every formula has equally many opening and closing parentheses; structural induction reduces this to a term-parenthesis exercise and constructor cases.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "55-74",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{lem}\r\nThe number of left and right parentheses in !!a{formula}~$!A$ are\r\nequal.\r\n\\end{lem}\r\n\r\n\\begin{proof}\r\nWe prove this by induction on the way $!A$ is constructed. This\r\nrequires two things: (a) We have to prove first that all atomic\r\nformulas have the property in question (the induction basis). (b) Then\r\nwe have to prove that when we construct new formulas out of given\r\nformulas, the new formulas have the property provided the old ones do.\r\n\r\nLet $l(!A)$ be the number of left parentheses, and $r(!A)$ the number\r\nof right parentheses in~$!A$, and $l(t)$ and $r(t)$ similarly the\r\nnumber of left and right parentheses in a term~$t$.\r\n\r\n\\begin{prob}\r\n    Prove that for any term~$t$, $l(t) = r(t)$.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 62,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$l(!A)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$r(!A)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$l(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$r(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$l(t) = r(t)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0153-U04",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:75-111",
+      "discourse_role": "balanced-parentheses constructor cases",
+      "concepts": [
+        "PARENTHESIS.BALANCE",
+        "TAG.QUANTIFIER",
+        "PROOF.SOURCE_DEFECT",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Atomic, identity, negation, binary, and quantifier constructors preserve balance, using the assigned term-balance exercise in the predicate and identity cases. The two existential tag conditions do not implement the branch partition stated by their comments.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U04-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "75-111",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{enumerate}\r\n\\tagitem{prvFalse}{\\indcase{!A}{\\lfalse}{$\\indfrm$ has $0$ left and $0$\r\n    right parentheses.}}{}\r\n\r\n\\tagitem{prvTrue}{\\indcase{!A}{\\ltrue}{$\\indfrm$ has $0$ left and $0$\r\n    right parentheses.}}{}\r\n\r\n\\item \\indcase{!A}{\\Atom{R}{t_1,\\dots,t_n}}{$l(\\indfrm) = 1 + l(t_1) +\r\n  \\dots + l(t_n) = 1 + r(t_1) + \\dots + r(t_n) = r(\\indfrm)$. Here we\r\n  make use of the fact, left as an exercise, that $l(t) = r(t)$ for\r\n  any term~$t$.}\r\n\r\n\\item \\indcase{!A}{\\eq[t_1][t_2]}{$l(\\indfrm) = l(t_1) + l(t_2) =\r\n  r(t_1) + r(t_2) = r(\\indfrm)$.}\r\n\r\n\\tagitem{prvNot}{\\indcase{!A}{\\lnot !B}{By induction hypothesis,\r\n    $l(!B) = r(!B)$. Thus $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}{}\r\n\r\n\\item \\indcase{!A}{(!B \\ast !C)}{By induction hypothesis, $l(!B) =\r\n  r(!B)$ and $l(!C) = r(!C)$.  Thus $l(\\indfrm) = 1 + l(!B) + l(!C) =\r\n  1 + r(!B) + r(!C) = r(\\indfrm)$.}\r\n\r\n\\tagitem{prvAll}{\\indcase{!A}{\\lforall[x][!B]}{By induction\r\n    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}{}\r\n\r\n% Print case for \\lexists if prvEx and not prvAll\r\n\\tagitem{prvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{By induction\r\n    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}\r\n\r\n% Just say similarly if prvEx and prvAll\r\n\\tagitem{notprvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{Similarly.}}\r\n\\end{enumerate}\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 77,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "lfalse",
+                  "indfrm"
+                ]
+              },
+              "literal": "\\tagitem{prvFalse}{\\indcase{!A}{\\lfalse}{$\\indfrm$ has $0$ left and $0$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "ltrue",
+                  "indfrm"
+                ]
+              },
+              "literal": "\\tagitem{prvTrue}{\\indcase{!A}{\\ltrue}{$\\indfrm$ has $0$ left and $0$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "item",
+                  "indcase",
+                  "Atom",
+                  "dots",
+                  "indfrm"
+                ]
+              },
+              "literal": "\\item \\indcase{!A}{\\Atom{R}{t_1,\\dots,t_n}}{$l(\\indfrm) = 1 + l(t_1) +"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "dots",
+                  "indfrm"
+                ]
+              },
+              "literal": "  \\dots + l(t_n) = 1 + r(t_1) + \\dots + r(t_n) = r(\\indfrm)$. Here we"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "item",
+                  "indcase",
+                  "eq",
+                  "indfrm"
+                ]
+              },
+              "literal": "\\item \\indcase{!A}{\\eq[t_1][t_2]}{$l(\\indfrm) = l(t_1) + l(t_2) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "  r(t_1) + r(t_2) = r(\\indfrm)$.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "lnot"
+                ]
+              },
+              "literal": "\\tagitem{prvNot}{\\indcase{!A}{\\lnot !B}{By induction hypothesis,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    $l(!B) = r(!B)$. Thus $l(\\indfrm) = l(!B) = r(!B) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    r(\\indfrm)$.}}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "item",
+                  "indcase",
+                  "ast"
+                ]
+              },
+              "literal": "\\item \\indcase{!A}{(!B \\ast !C)}{By induction hypothesis, $l(!B) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "  r(!B)$ and $l(!C) = r(!C)$.  Thus $l(\\indfrm) = 1 + l(!B) + l(!C) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "  1 + r(!B) + r(!C) = r(\\indfrm)$.}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 99,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "lforall"
+                ]
+              },
+              "literal": "\\tagitem{prvAll}{\\indcase{!A}{\\lforall[x][!B]}{By induction"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    r(\\indfrm)$.}}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "lexists"
+                ]
+              },
+              "literal": "% Print case for \\lexists if prvEx and not prvAll"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "lexists"
+                ]
+              },
+              "literal": "\\tagitem{prvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{By induction"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 105,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 106,
+                "commands": [
+                  "indfrm"
+                ]
+              },
+              "literal": "    r(\\indfrm)$.}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "tagitem",
+                  "indcase",
+                  "lexists"
+                ]
+              },
+              "literal": "\\tagitem{notprvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{Similarly.}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$\\indfrm$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$\\indfrm$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 80,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": "83-84",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = 1 + l(t_1) +\r\n  \\dots + l(t_n) = 1 + r(t_1) + \\dots + r(t_n) = r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$l(t) = r(t)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$t$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": "88-89",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = l(t_1) + l(t_2) =\r\n  r(t_1) + r(t_2) = r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 92,
+                "delimiter": "inline"
+              },
+              "literal": "$l(!B) = r(!B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": "92-93",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": "95-96",
+                "delimiter": "inline"
+              },
+              "literal": "$l(!B) =\r\n  r(!B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 96,
+                "delimiter": "inline"
+              },
+              "literal": "$l(!C) = r(!C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": "96-97",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = 1 + l(!B) + l(!C) =\r\n  1 + r(!B) + r(!C) = r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$l(!B) = r(!B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": "100-101",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$l(!B) = r(!B)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": "105-106",
+                "delimiter": "inline"
+              },
+              "literal": "$l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "77-78",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvFalse}{\\indcase{!A}{\\lfalse}{$\\indfrm$ has $0$ left and $0$\r\n    right parentheses.}}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "80-81",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvTrue}{\\indcase{!A}{\\ltrue}{$\\indfrm$ has $0$ left and $0$\r\n    right parentheses.}}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.003",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "91-93",
+                "ordinal": 3,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvNot}{\\indcase{!A}{\\lnot !B}{By induction hypothesis,\r\n    $l(!B) = r(!B)$. Thus $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.004",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "99-101",
+                "ordinal": 4,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvAll",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvAll}{\\indcase{!A}{\\lforall[x][!B]}{By induction\r\n    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.005",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "104-106",
+                "ordinal": 5,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvAll,notprvEx",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{By induction\r\n    hypothesis, $l(!B) = r(!B)$. Thus, $l(\\indfrm) = l(!B) = r(!B) =\r\n    r(\\indfrm)$.}}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.006",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "109",
+                "ordinal": 6,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "notprvAll,notprvEx",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{notprvAll,notprvEx}{}{\\indcase{!A}{\\lexists[x][!B]}{Similarly.}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0153-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.001",
+          "condition_operand": "prvFalse",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "77-78",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.002",
+          "condition_operand": "prvTrue",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "80-81",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.003",
+          "condition_operand": "prvNot",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "91-93",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.004",
+          "condition_operand": "prvAll",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "99-101",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.005",
+          "condition_operand": "prvAll,notprvEx",
+          "macro": "tagitem",
+          "arm": "false",
+          "source_lines": "104-106",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.006",
+          "condition_operand": "notprvAll,notprvEx",
+          "macro": "tagitem",
+          "arm": "false",
+          "source_lines": "109",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0153-U05",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:112-129",
+      "discourse_role": "proper-prefix lemma and exercise",
+      "concepts": [
+        "STRING.PREFIX",
+        "FORMULA.FORMATION",
+        "EXERCISE.PROOF"
+      ],
+      "semantic_core": "A proper prefix becomes a larger string after nonempty concatenation; no proper prefix of a formula is itself a formula, and an exercise requests the proof.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "112-129",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{defn}[Proper prefix]\r\nA string of symbols $!B$ is a \\emph{proper prefix} of a string of symbols~$!A$ if\r\nconcatenating $!B$ and a non-empty string of symbols yields~$!A$.\r\n\\end{defn}\r\n\r\n\\begin{lem}\\ollabel{lem:no-prefix}\r\nIf $!A$ is !!a{formula}, and $!B$ is a proper prefix of $!A$, then\r\n$!B$ is not !!a{formula}.\r\n\\end{lem}\r\n\r\n\\begin{proof}\r\nExercise.\r\n\\end{proof}\r\n\r\n\\begin{prob}\r\nProve \\olref[fol][syn][unq]{lem:no-prefix}.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{defn}[Proper prefix]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "A string of symbols $!B$ is a \\emph{proper prefix} of a string of symbols~$!A$ if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 116,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{defn}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "begin",
+                  "ollabel"
+                ]
+              },
+              "literal": "\\begin{lem}\\ollabel{lem:no-prefix}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{lem}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 125,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "Prove \\olref[fol][syn][unq]{lem:no-prefix}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 119,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 119,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 119,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 120,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0153-U06",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:130-153",
+      "discourse_role": "unique atomic readability",
+      "concepts": [
+        "FORMULA.ATOMIC",
+        "FORMULA.UNIQUE_READABILITY",
+        "TERM.UNIQUENESS",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Every atom is uniquely a truth constant, predicate application with uniquely determined symbol and terms, or identity with uniquely determined terms; an exercise requests the proof and hints at a term analogue of the no-proper-prefix lemma.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "130-153",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n\\ollabel{prop:unique-atomic}\r\nIf $!A$ is an atomic !!{formula}, then it satisfies one, and only one\r\nof the following conditions.\r\n\\begin{enumerate}\r\n\\tagitem{prvFalse}{$!A \\ident \\lfalse$.}{}\r\n\\tagitem{prvTrue}{$!A \\ident \\ltrue$.}{}\r\n\\item $!A \\ident \\Atom{R}{t_1,\\dots,t_n}$ where $R$ is an $n$-place\r\n  !!{predicate}, $t_1$, \\dots, $t_n$ are terms, and each of $R$,\r\n  $t_1$, \\dots, $t_n$ is uniquely determined.\r\n\\item $!A \\ident \\eq[t_1][t_2]$ where $t_1$ and $t_2$ are uniquely\r\n  determined terms.\r\n\\end{enumerate}\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\nExercise.\r\n\\end{proof}\r\n\r\n\\begin{prob}\r\nProve \\olref[fol][syn][unq]{prop:unique-atomic} (Hint: Formulate and\r\nprove a version of \\olref[fol][syn][unq]{lem:no-prefix} for terms.)\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 131,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{prop:unique-atomic}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 135,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 136,
+                "commands": [
+                  "tagitem",
+                  "ident",
+                  "lfalse"
+                ]
+              },
+              "literal": "\\tagitem{prvFalse}{$!A \\ident \\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 137,
+                "commands": [
+                  "tagitem",
+                  "ident",
+                  "ltrue"
+                ]
+              },
+              "literal": "\\tagitem{prvTrue}{$!A \\ident \\ltrue$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 138,
+                "commands": [
+                  "item",
+                  "ident",
+                  "Atom",
+                  "dots"
+                ]
+              },
+              "literal": "\\item $!A \\ident \\Atom{R}{t_1,\\dots,t_n}$ where $R$ is an $n$-place"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 139,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  !!{predicate}, $t_1$, \\dots, $t_n$ are terms, and each of $R$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 140,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  $t_1$, \\dots, $t_n$ is uniquely determined."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 141,
+                "commands": [
+                  "item",
+                  "ident",
+                  "eq"
+                ]
+              },
+              "literal": "\\item $!A \\ident \\eq[t_1][t_2]$ where $t_1$ and $t_2$ are uniquely"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 143,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 144,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 146,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.075",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 148,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.076",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 150,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.077",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 151,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "Prove \\olref[fol][syn][unq]{prop:unique-atomic} (Hint: Formulate and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.078",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 152,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "prove a version of \\olref[fol][syn][unq]{lem:no-prefix} for terms.)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.079",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 153,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 133,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 136,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident \\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 137,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident \\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 138,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident \\Atom{R}{t_1,\\dots,t_n}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 138,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 138,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$t_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$t_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 139,
+                "delimiter": "inline"
+              },
+              "literal": "$R$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 140,
+                "delimiter": "inline"
+              },
+              "literal": "$t_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 140,
+                "delimiter": "inline"
+              },
+              "literal": "$t_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 141,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident \\eq[t_1][t_2]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 141,
+                "delimiter": "inline"
+              },
+              "literal": "$t_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 141,
+                "delimiter": "inline"
+              },
+              "literal": "$t_2$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.007",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "136",
+                "ordinal": 7,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvFalse}{$!A \\ident \\lfalse$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.008",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "137",
+                "ordinal": 8,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvTrue}{$!A \\ident \\ltrue$.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.007",
+          "condition_operand": "prvFalse",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "136",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.008",
+          "condition_operand": "prvTrue",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "137",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0153-U07",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:154-180",
+      "discourse_role": "unique readability theorem",
+      "concepts": [
+        "FORMULA.UNIQUE_READABILITY",
+        "FORMULA.MAIN_OPERATOR",
+        "SYNTAX.DECOMPOSITION",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Every formula has exactly one atomic, unary, binary, or quantified outer form, with uniquely determined immediate components.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "154-180",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}[Unique Readability]\r\nEvery !!{formula} satisfies one, and only one of the following conditions.\r\n\\begin{enumerate}\r\n\\item $!A$ is atomic.\r\n\r\n\\tagitem{prvNot}{$!A$ is of the form $\\lnot !B$.}{}\r\n\r\n\\tagitem{prvAnd}{$!A$ is of the form $(!B \\land !C)$.}{}\r\n\r\n\\tagitem{prvOr}{$!A$ is of the form $(!B \\lor !C)$.}{}\r\n\r\n\\tagitem{prvIf}{$!A$ is of the form $(!B \\lif !C)$.}{}\r\n\r\n\\tagitem{prvIff}{$!A$ is of the form $(!B \\liff !C)$.}{}\r\n\r\n\\tagitem{prvAll}{$!A$ is of the form $\\lforall[x][!B]$.}{}\r\n\r\n\\tagitem{prvEx}{$!A$ is of the form $\\lexists[x][!B]$.}{}\r\n\\end{enumerate}\r\nMoreover, in each case $!B$, or $!B$ and $!C$, are uniquely\r\ndetermined.  This means that, e.g., there are no different pairs $!B$,\r\n$!C$ and $!B'$, $!C'$ so that $!A$ is both of the form \r\n\\iftag{prvIf}{$(!B \\lif !C)$ and $(!B' \\lif !C')$.}{\r\n    \\iftag{prvOr}{$(!B \\lor !C)$ and $(!B' \\lor !C')$.}{\r\n      \\iftag{prvAnd}{$(!B \\land !C)$ and $(!B' \\land !C')$.}{}}}\r\n\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.080",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 155,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}[Unique Readability]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.081",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 157,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.082",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 158,
+                "commands": [
+                  "item"
+                ]
+              },
+              "literal": "\\item $!A$ is atomic."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.083",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 160,
+                "commands": [
+                  "tagitem",
+                  "lnot"
+                ]
+              },
+              "literal": "\\tagitem{prvNot}{$!A$ is of the form $\\lnot !B$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.084",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 162,
+                "commands": [
+                  "tagitem",
+                  "land"
+                ]
+              },
+              "literal": "\\tagitem{prvAnd}{$!A$ is of the form $(!B \\land !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.085",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 164,
+                "commands": [
+                  "tagitem",
+                  "lor"
+                ]
+              },
+              "literal": "\\tagitem{prvOr}{$!A$ is of the form $(!B \\lor !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.086",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 166,
+                "commands": [
+                  "tagitem",
+                  "lif"
+                ]
+              },
+              "literal": "\\tagitem{prvIf}{$!A$ is of the form $(!B \\lif !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.087",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 168,
+                "commands": [
+                  "tagitem",
+                  "liff"
+                ]
+              },
+              "literal": "\\tagitem{prvIff}{$!A$ is of the form $(!B \\liff !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.088",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 170,
+                "commands": [
+                  "tagitem",
+                  "lforall"
+                ]
+              },
+              "literal": "\\tagitem{prvAll}{$!A$ is of the form $\\lforall[x][!B]$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.089",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 172,
+                "commands": [
+                  "tagitem",
+                  "lexists"
+                ]
+              },
+              "literal": "\\tagitem{prvEx}{$!A$ is of the form $\\lexists[x][!B]$.}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.090",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 173,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{enumerate}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.091",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 177,
+                "commands": [
+                  "iftag",
+                  "lif"
+                ]
+              },
+              "literal": "\\iftag{prvIf}{$(!B \\lif !C)$ and $(!B' \\lif !C')$.}{"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.092",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 178,
+                "commands": [
+                  "iftag",
+                  "lor"
+                ]
+              },
+              "literal": "    \\iftag{prvOr}{$(!B \\lor !C)$ and $(!B' \\lor !C')$.}{"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.093",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 179,
+                "commands": [
+                  "iftag",
+                  "land"
+                ]
+              },
+              "literal": "      \\iftag{prvAnd}{$(!B \\land !C)$ and $(!B' \\land !C')$.}{}}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.094",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 180,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 158,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 160,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 160,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 162,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\land !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 164,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\lor !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 166,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\lif !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 168,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 168,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\liff !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 170,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 170,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lforall[x][!B]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 172,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lexists[x][!B]$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 174,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": 174,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.100",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 100,
+                "source_lines": 174,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.101",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 101,
+                "source_lines": 175,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.102",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 102,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$!C$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.103",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 103,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$!B'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.104",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 104,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$!C'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.105",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 105,
+                "source_lines": 176,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.106",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 106,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\lif !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.107",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 107,
+                "source_lines": 177,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B' \\lif !C')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.108",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 108,
+                "source_lines": 178,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\lor !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.109",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 109,
+                "source_lines": 178,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B' \\lor !C')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.110",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 110,
+                "source_lines": 179,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\land !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.111",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 111,
+                "source_lines": 179,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B' \\land !C')$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.009",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "160",
+                "ordinal": 9,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvNot}{$!A$ is of the form $\\lnot !B$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.010",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "162",
+                "ordinal": 10,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvAnd}{$!A$ is of the form $(!B \\land !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.011",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "164",
+                "ordinal": 11,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvOr}{$!A$ is of the form $(!B \\lor !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.012",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "166",
+                "ordinal": 12,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvIf",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvIf}{$!A$ is of the form $(!B \\lif !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.013",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "168",
+                "ordinal": 13,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvIff",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvIff}{$!A$ is of the form $(!B \\liff !C)$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.014",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "170",
+                "ordinal": 14,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvAll",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvAll}{$!A$ is of the form $\\lforall[x][!B]$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.015",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "172",
+                "ordinal": 15,
+                "active": true,
+                "source_authority": true,
+                "macro": "tagitem",
+                "condition_operand": "prvEx",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\tagitem{prvEx}{$!A$ is of the form $\\lexists[x][!B]$.}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.016",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "177-179",
+                "ordinal": 16,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvIf",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvIf}{$(!B \\lif !C)$ and $(!B' \\lif !C')$.}{\r\n    \\iftag{prvOr}{$(!B \\lor !C)$ and $(!B' \\lor !C')$.}{\r\n      \\iftag{prvAnd}{$(!B \\land !C)$ and $(!B' \\land !C')$.}{}}}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.017",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "178-179",
+                "ordinal": 17,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvOr",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvOr}{$(!B \\lor !C)$ and $(!B' \\lor !C')$.}{\r\n      \\iftag{prvAnd}{$(!B \\land !C)$ and $(!B' \\land !C')$.}{}}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.018",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "179",
+                "ordinal": 18,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvAnd",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvAnd}{$(!B \\land !C)$ and $(!B' \\land !C')$.}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.009",
+          "condition_operand": "prvNot",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "160",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.010",
+          "condition_operand": "prvAnd",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "162",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.011",
+          "condition_operand": "prvOr",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "164",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.012",
+          "condition_operand": "prvIf",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "166",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.013",
+          "condition_operand": "prvIff",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "168",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.014",
+          "condition_operand": "prvAll",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "170",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.015",
+          "condition_operand": "prvEx",
+          "macro": "tagitem",
+          "arm": "true",
+          "source_lines": "172",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.016",
+          "condition_operand": "prvIf",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "177",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.016",
+          "condition_operand": "prvIf",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "177-179",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.017",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "178",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.017",
+          "condition_operand": "prvOr",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "178-179",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.018",
+          "condition_operand": "prvAnd",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "179",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0153-U08",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:181-200",
+      "discourse_role": "unique readability proof",
+      "concepts": [
+        "PROOF.PREFIX",
+        "FORMULA.ATOMIC",
+        "PROOF.SOURCE_DEFECT",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "Initial symbols separate atomic from non-atomic forms, and the no-proper-prefix lemma forces binary components and operators to agree. Frozen English omits variables from its atomic-initial-symbol list.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U08-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "181-200",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{proof}\r\nThe formation rules require that if !!a{formula} is not atomic, it\r\nmust start with an opening parenthesis~(, \\iftag{prvNot}{$\\lnot$,}{}\r\nor a quantifier. On the other hand, every !!{formula} that starts with\r\none of the following symbols must be atomic: !!a{predicate}, !!a{function}, !!a{constant}\\iftag{prvFalse}{, $\\lfalse$}{}\\iftag{prvTrue}{, $\\ltrue$}{}.\r\n\r\nSo we really only have to show that if $!A$ is of the form $(!B \\ast\r\n!C)$ and also of the form $(!B' \\mathbin{\\ast'} !C')$, then $!B \\ident\r\n!B'$, $!C \\ident !C'$, and $\\ast = {\\ast'}$.\r\n\r\nSo suppose both $!A \\ident (!B \\ast !C)$ and $!A \\ident (!B'\r\n\\mathbin{\\ast'} !C')$.  Then either $!B \\ident !B'$ or not.  If it is,\r\nclearly $\\ast = {\\ast'}$ and $!C \\ident !C'$, since they then are\r\nsubstrings of $!A$ that begin in the same place and are of the same\r\nlength.  The other case is $!B \\not\\ident !B'$.  Since $!B$ and\r\n$!B'$ are both substrings of $!A$ that begin at the same place, one\r\nmust be a proper prefix of the other.  But this is impossible by\r\n\\olref{lem:no-prefix}.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.095",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 182,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.096",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 184,
+                "commands": [
+                  "iftag",
+                  "lnot"
+                ]
+              },
+              "literal": "must start with an opening parenthesis~(, \\iftag{prvNot}{$\\lnot$,}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.097",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 186,
+                "commands": [
+                  "iftag",
+                  "lfalse",
+                  "ltrue"
+                ]
+              },
+              "literal": "one of the following symbols must be atomic: !!a{predicate}, !!a{function}, !!a{constant}\\iftag{prvFalse}{, $\\lfalse$}{}\\iftag{prvTrue}{, $\\ltrue$}{}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.098",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 188,
+                "commands": [
+                  "ast"
+                ]
+              },
+              "literal": "So we really only have to show that if $!A$ is of the form $(!B \\ast"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.099",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 189,
+                "commands": [
+                  "mathbin",
+                  "ast",
+                  "ident"
+                ]
+              },
+              "literal": "!C)$ and also of the form $(!B' \\mathbin{\\ast'} !C')$, then $!B \\ident"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.100",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 190,
+                "commands": [
+                  "ident",
+                  "ast"
+                ]
+              },
+              "literal": "!B'$, $!C \\ident !C'$, and $\\ast = {\\ast'}$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.101",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 192,
+                "commands": [
+                  "ident",
+                  "ast"
+                ]
+              },
+              "literal": "So suppose both $!A \\ident (!B \\ast !C)$ and $!A \\ident (!B'"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.102",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 193,
+                "commands": [
+                  "mathbin",
+                  "ast",
+                  "ident"
+                ]
+              },
+              "literal": "\\mathbin{\\ast'} !C')$.  Then either $!B \\ident !B'$ or not.  If it is,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.103",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 194,
+                "commands": [
+                  "ast",
+                  "ident"
+                ]
+              },
+              "literal": "clearly $\\ast = {\\ast'}$ and $!C \\ident !C'$, since they then are"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.104",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 196,
+                "commands": [
+                  "not",
+                  "ident"
+                ]
+              },
+              "literal": "length.  The other case is $!B \\not\\ident !B'$.  Since $!B$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.105",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 199,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "\\olref{lem:no-prefix}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.106",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 200,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.112",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 112,
+                "source_lines": 184,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.113",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 113,
+                "source_lines": 186,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lfalse$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.114",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 114,
+                "source_lines": 186,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ltrue$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.115",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 115,
+                "source_lines": 188,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.116",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 116,
+                "source_lines": "188-189",
+                "delimiter": "inline"
+              },
+              "literal": "$(!B \\ast\r\n!C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.117",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 117,
+                "source_lines": 189,
+                "delimiter": "inline"
+              },
+              "literal": "$(!B' \\mathbin{\\ast'} !C')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.118",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 118,
+                "source_lines": "189-190",
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\ident\r\n!B'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.119",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 119,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$!C \\ident !C'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.120",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 120,
+                "source_lines": 190,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ast = {\\ast'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.121",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 121,
+                "source_lines": 192,
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident (!B \\ast !C)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.122",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 122,
+                "source_lines": "192-193",
+                "delimiter": "inline"
+              },
+              "literal": "$!A \\ident (!B'\r\n\\mathbin{\\ast'} !C')$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.123",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 123,
+                "source_lines": 193,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\ident !B'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.124",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 124,
+                "source_lines": 194,
+                "delimiter": "inline"
+              },
+              "literal": "$\\ast = {\\ast'}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.125",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 125,
+                "source_lines": 194,
+                "delimiter": "inline"
+              },
+              "literal": "$!C \\ident !C'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.126",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 126,
+                "source_lines": 195,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.127",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 127,
+                "source_lines": 196,
+                "delimiter": "inline"
+              },
+              "literal": "$!B \\not\\ident !B'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.128",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 128,
+                "source_lines": 196,
+                "delimiter": "inline"
+              },
+              "literal": "$!B$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.129",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 129,
+                "source_lines": 197,
+                "delimiter": "inline"
+              },
+              "literal": "$!B'$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0153.130",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 130,
+                "source_lines": 197,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.019",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "184",
+                "ordinal": 19,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvNot",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvNot}{$\\lnot$,}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.020",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "186",
+                "ordinal": 20,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvFalse",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvFalse}{, $\\lfalse$}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0153.021",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "186",
+                "ordinal": 21,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "prvTrue",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{prvTrue}{, $\\ltrue$}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0153-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ],
+      "semantic_frame": {
+        "concept_arguments": [
+          "BRANCH.CONDITIONAL"
+        ]
+      },
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.019",
+          "condition_operand": "prvNot",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "184",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.020",
+          "condition_operand": "prvFalse",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "186",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0153.021",
+          "condition_operand": "prvTrue",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "186",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0153-U09",
+      "source_locator": "content/first-order-logic/syntax-and-semantics/unique-readability.tex:201-203",
+      "discourse_role": "document termination",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close unique readability.",
+      "segments": [
+        {
+          "segment_id": "OLP0153-U09-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0153.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "201-203",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0153.107",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 203,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 9 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-203",
+    "formula_replay": "130 ordered delimited source math segments retained one-for-one with exact bytes",
+    "structure_replay": "107 ordered structural lines retain all source command-bearing lines, environments, tags, imports, labels, references, citations, and document boundaries; exact active branches=21",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0153-SRC-01",
+      "status": "misspelled_interpretation",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "17-20"
+      },
+      "original": "reading or intepretation",
+      "rationale": "Interpretation is misspelled.",
+      "independent_replay": "Turkish renders the concept correctly.",
+      "smallest_correction": "replace intepretation with interpretation",
+      "semantic_effect": "Reader-facing spelling error only.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "17-20",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0153-SRC-02",
+      "status": "existential_parenthesis_case_tag_partition_mismatch",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "103-109"
+      },
+      "original": "comments require prvEx∧notprvAll and prvEx∧prvAll, but tagitem tests prvAll,notprvEx and notprvAll,notprvEx through else branches",
+      "rationale": "The literal tag conditions are not the conjunctions described by the adjacent source comments and activate under unintended configurations.",
+      "independent_replay": "Turkish lines 101-107 retains the same tag expressions.",
+      "smallest_correction": "use explicit conditions selecting prvEx with notprvAll for the full case and prvEx with prvAll for the Similar case",
+      "semantic_effect": "Tag projection can omit, duplicate, or expose the existential induction case under the wrong primitive-operator configuration.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "101-107",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0153-SRC-03",
+      "status": "variable_omitted_from_atomic_initial_symbol_list",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "183-190"
+      },
+      "original": "every formula beginning with predicate, function, constant, truth, or falsity is atomic",
+      "rationale": "An identity atom may begin with a variable term. The proof uses initial symbols to exhaust atomic versus non-atomic outer forms, so variables must be included.",
+      "independent_replay": "Turkish lines 184-192 independently includes a variable in the list.",
+      "smallest_correction": "insert variable among the atomic-initial symbols",
+      "semantic_effect": "The unique-readability proof leaves uncovered identity formulas whose left term is a variable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/first-order-logic/syntax-and-semantics/unique-readability.tex",
+        "lines": "184-192",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

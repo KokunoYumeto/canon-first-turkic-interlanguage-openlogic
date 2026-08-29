@@ -1,0 +1,75 @@
+OLP-0260
+
+1. Disiplin-li Turing maşina-ları bölim-i-ni aç. Donmuş manba kommentar-ı bölim kimlik at-ı-n eskir-gen başka at menen yanlış sınıfla-yar.
+
+2. Tek toqta-w durum-ı, şerit son belgi-si-ni saqla-w, sıfır-inçi hüjre-den sola hereket etme-w ve birinçi hüjre üstinde toqta-w sınır-ları-n motivle. Donmuş eş-biçim-li cümle qurul-ıw-ı yanlış fiil biçim-i-ni saqla-yar.
+
+3. Bir maşina-nı tam bir belgilen-gen toqta-w durum-ı bar, birinçi hüjre üstinde toqta-yar, sıfır-inçi hüjre-de son belgi-si-ni saqla-yar ve oradan sola hareket etme-ge çalışmaz bolsa disiplin-li dep anıqla.
+
+4. Anıqlanma-gan ötüş-ler-ni taze toqta-w durum-ı-na yönelt-uw-ni ve ihtiyari maşina-nı toqta-w davranış-ı hem çıxış-ı saqlan-gan halda birinçi hüjre-de toqta-yacaq biçim-ge normal-laştır-uw-ni izahla; qalan disiplin şart-ları-n necə sağla-w-nı oxucu qur-sın.
+
+5. Temizle-w yol-ı son belgi-ge qayt-gan, sağa birinçi hüjre-ge hereket et-gen ve h-ge kir-gen öneril-miş disiplin-li toplaw maşina-sı-n diaqram-da göster. Donmuş diaqram birinçi durum-daki çızıq ötüş-i-ni öz-i-ne halqa-ilmek yerine q_1-ge gönder-ip aldınkı toplaw qüsur-u-n qaytala-yar; buna görə adi boş-olma-gan giriş-lerde toplam-nı hesablamaz ve qüsur ayrı qeyd edil-er.
+
+6. Her Turing maşina-sı M üçün eyni toqta-w çıxış-ları-na ve eyni son-suz işletme davranış-ı-na iye disiplin-li M' bar dep bildir; demek disiplin-li maşina-lar her Turing-hesablan-a bilir san funksiya-sı-n hesabla-yar.
+
+7. Giriş doğal san-ı-na bir qos-gan funksiya-nı hesabla-yar disiplin-li maşina qur-uw-nı tapşırıq et.
+
+8. Birli n blok-ı-n bir boş simvol menen ayrıl-gan eki nusqa-ğa dönüştür-gen disiplin-li nusqa-layıcı maşina qur-uw-nı tapşırıq et.
+
+9. Disiplin-li maşina-lar dokument-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$h$⁩
+⁦$h$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$M$⁩
+⁦$h$⁩
+⁦$1$⁩
+⁦$\TMendtape$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦$h$⁩
+⁦$\delta(q, \sigma) = \tuple{h, \sigma, N}$⁩
+⁦$\tuple{q,\sigma}$⁩
+⁦$\delta$⁩
+⁦$M$⁩
+⁦$M'$⁩
+⁦$1$⁩
+⁦\[
+\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
+                    semithick]
+  \tikzstyle{every state}=[fill=none,draw=black,text=black]
+
+  \node[initial,state]         (A)              {$q_0$};
+  \node[state]         (B) [right of=A] {$q_1$};
+  \node[state]         (C) [below right of=B] {$q_2$};
+  \node[state]         (D) [below left of=C] {$q_3$};
+  \node[state]         (H) [left of=D] {$h$};
+
+  \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
+           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+        (B) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
+            edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
+        (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
+        (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
+        edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
+\end{tikzpicture}
+\]⁩
+⁦$q_0$⁩
+⁦$q_1$⁩
+⁦$q_2$⁩
+⁦$q_3$⁩
+⁦$h$⁩
+⁦$M$⁩
+⁦$M'$⁩
+⁦$O$⁩
+⁦$M$⁩
+⁦$O$⁩
+⁦$M$⁩
+⁦$f\colon\Nat^n \to \Nat$⁩
+⁦$f(x) = x+1$⁩
+⁦$\TMstroke^n$⁩
+⁦$\TMstroke^n \concat \TMblank \concat \TMstroke^n$⁩

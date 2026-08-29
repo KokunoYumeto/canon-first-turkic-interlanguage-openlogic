@@ -1,0 +1,2045 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0219",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/primes.tex",
+    "source_sha256": "02365c0e9de7f0df4bfae770dc311f59c8947e48422a8570de4c5e2c2d6a9157",
+    "source_bytes": 3434,
+    "manifest_source_lines": 81,
+    "numbered_source_span": "1-80; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/primes.tex",
+    "turkish_sha256": "bd9232060a6f0277ee9a2ffebc506b0b8db792592411d53faf2603e882bdecee",
+    "turkish_bytes": 3666,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0219-U01",
+      "source_locator": "content/computability/recursive-functions/primes.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "NUMBER_THEORY.PRIME"
+      ],
+      "semantic_core": "Open Primes.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n% Section: primes\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{rec}{pri}\r\n\\olsection{Primes}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{rec}{pri}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Primes}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0219-U02",
+      "source_locator": "content/computability/recursive-functions/primes.tex:11-27",
+      "discourse_role": "divisibility by bounded existential quantification",
+      "concepts": [
+        "RELATION.DIVIDES",
+        "QUANTIFIER.BOUNDED",
+        "RELATION.PRIMITIVE_RECURSIVE",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Define x divides y by existence of z with xz=y, restrict the existential search to z at most y, and conclude divisibility primitive recursive. The frozen remainder gloss reverses dividend and divisor, fails at zero divisor, and overstates the bound as applying to every witness.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-27",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nBounded quantification and bounded minimization provide us with a good\r\ndeal of machinery to show that natural functions and relations are\r\nprimitive recursive. For example, consider the relation ``$x$\r\ndivides $y$'', written $x \\mid y$.  The relation $x \\mid y$ holds if\r\ndivision of $y$ by~$x$ is possible without remainder, i.e., if $y$ is\r\nan integer multiple of~$x$.  (If it doesn't hold, i.e., the remainder\r\nwhen dividing $x$ by $y$ is $> 0$, we write $x \\nmid y$.) In other\r\nwords, $x \\mid y$ iff for some~$z$, $x \\cdot z = y$.  Obviously, any\r\nsuch $z$, if it exists, must be $\\leq y$. So, we have that $x \\mid y$\r\niff for some $z \\le y$, $x \\cdot z = y$.  We can define the relation\r\n$x \\mid y$ by bounded existential quantification from $=$ and\r\nmultiplication by\r\n\\[\r\nx \\mid y \\defiff \\bexists{z \\leq y}{(x \\cdot z) = y}.\r\n\\]\r\nWe've thus shown that $x \\mid y$ is primitive recursive."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "divides $y$'', written $x \\mid y$.  The relation $x \\mid y$ holds if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "nmid"
+                ]
+              },
+              "literal": "when dividing $x$ by $y$ is $> 0$, we write $x \\nmid y$.) In other"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "mid",
+                  "cdot"
+                ]
+              },
+              "literal": "words, $x \\mid y$ iff for some~$z$, $x \\cdot z = y$.  Obviously, any"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "leq",
+                  "mid"
+                ]
+              },
+              "literal": "such $z$, if it exists, must be $\\leq y$. So, we have that $x \\mid y$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "le",
+                  "cdot"
+                ]
+              },
+              "literal": "iff for some $z \\le y$, $x \\cdot z = y$.  We can define the relation"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "$x \\mid y$ by bounded existential quantification from $=$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "mid",
+                  "defiff",
+                  "bexists",
+                  "leq",
+                  "cdot"
+                ]
+              },
+              "literal": "x \\mid y \\defiff \\bexists{z \\leq y}{(x \\cdot z) = y}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 27,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "We've thus shown that $x \\mid y$ is primitive recursive."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$> 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\nmid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\cdot z = y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$z$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\leq y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$z \\le y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\cdot z = y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$=$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": "24-26",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\nx \\mid y \\defiff \\bexists{z \\leq y}{(x \\cdot z) = y}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 27,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\mid y$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0219-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0219-SRC-02",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0219-SRC-03",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0219-U03",
+      "source_locator": "content/computability/recursive-functions/primes.tex:28-39",
+      "discourse_role": "prime relation by bounded universal quantification",
+      "concepts": [
+        "RELATION.PRIME",
+        "QUANTIFIER.BOUNDED",
+        "RELATION.PRIMITIVE_RECURSIVE"
+      ],
+      "semantic_core": "Define Prime(x) by x at least two and the bounded condition that every divisor y at most x is either one or x; conclude the prime relation primitive recursive.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "28-39",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nA natural number~$x$ is \\emph{prime} if it is neither $0$ nor $1$ and\r\nis only divisible by $1$ and itself. In other words, prime numbers are\r\nsuch that, whenever $y \\mid x$, either $y = 1$ or~$y=x$.  To test if\r\n$x$~is prime, we only have to check if $y \\mid x$ for all $y \\le x$,\r\nsince if $y > x$, then automatically~$y \\nmid x$.  So, the relation\r\n$\\fn{Prime}(x)$, which holds iff $x$ is prime, can be defined by\r\n\\[\r\n\\fn{Prime}(x) \\defiff x \\geq 2 \\land \\bforall{y \\leq x}{(y \\mid x \\lif y\r\n  = 1 \\lor y = x)}\r\n\\]\r\nand is thus primitive recursive."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "A natural number~$x$ is \\emph{prime} if it is neither $0$ nor $1$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "such that, whenever $y \\mid x$, either $y = 1$ or~$y=x$.  To test if"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "mid",
+                  "le"
+                ]
+              },
+              "literal": "$x$~is prime, we only have to check if $y \\mid x$ for all $y \\le x$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "nmid"
+                ]
+              },
+              "literal": "since if $y > x$, then automatically~$y \\nmid x$.  So, the relation"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 34,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{Prime}(x)$, which holds iff $x$ is prime, can be defined by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "fn",
+                  "defiff",
+                  "geq",
+                  "land",
+                  "bforall",
+                  "leq",
+                  "mid",
+                  "lif"
+                ]
+              },
+              "literal": "\\fn{Prime}(x) \\defiff x \\geq 2 \\land \\bforall{y \\leq x}{(y \\mid x \\lif y"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "lor"
+                ]
+              },
+              "literal": "  = 1 \\lor y = x)}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 29,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$y \\mid x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$y = 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$y=x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$y \\mid x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 32,
+                "delimiter": "inline"
+              },
+              "literal": "$y \\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$y > x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 33,
+                "delimiter": "inline"
+              },
+              "literal": "$y \\nmid x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{Prime}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 34,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": "35-38",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n\\fn{Prime}(x) \\defiff x \\geq 2 \\land \\bforall{y \\leq x}{(y \\mid x \\lif y\r\n  = 1 \\lor y = x)}\r\n\\]"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0219-U04",
+      "source_locator": "content/computability/recursive-functions/primes.tex:40-62",
+      "discourse_role": "prime enumeration and next-prime construction",
+      "concepts": [
+        "FUNCTION.PRIME_ENUMERATION",
+        "FUNCTION.NEXT_PRIME",
+        "MINIMIZATION.BOUNDED",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Enumerate primes by p(0)=2 and p(x+1)=nextPrime(p(x)); obtain nextPrime by bounded minimization at most x-factorial-plus-one using Euclid's bound. The frozen convenience parenthesis is not closed, and its concluding sentence places an erroneous comma between shows and its that-clause.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "40-62",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe primes are $2$, $3$, $5$, $7$, $11$, etc. Consider the function\r\n$p(x)$ which returns the $x$th prime in that sequence, i.e., $p(0) =\r\n2$, $p(1) = 3$, $p(2) = 5$, etc. (For convenience we will often write\r\n$p(x)$ as $p_x$ ($p_0=2$, $p_1=3$, etc.)\r\n\r\nIf we had a function\r\n$\\fn{nextPrime(x)}$, which returns the first prime number larger\r\nthan~$x$, $p$~can be easily defined using primitive recursion:\r\n\\begin{align*}\r\n  p(0) & = 2\\\\\r\n  p(x+1) & = \\fn{nextPrime}(p(x))\r\n\\end{align*}\r\nSince $\\fn{nextPrime}(x)$ is the least $y$ such that $y > x$ and\r\n$y$~is prime, it can be easily computed by unbounded search. But it\r\ncan also be defined by bounded minimization, thanks to a result due to\r\nEuclid: there is always a prime number between $x$ and $\\fact{x}+1$.\r\n\\[\r\n  \\fn{nextPrime(x)} =\r\n  \\bmin{y \\leq \\fact{x}+1}{(y > x \\land \\fn{Prime}(y))}.\r\n\\]\r\nThis shows, that $\\fn{nextPrime}(x)$ and hence $p(x)$ are (not just\r\ncomputable but) primitive recursive."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 47,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "$\\fn{nextPrime(x)}$, which returns the first prime number larger"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "\\"
+                ]
+              },
+              "literal": "  p(0) & = 2\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  p(x+1) & = \\fn{nextPrime}(p(x))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 52,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "Since $\\fn{nextPrime}(x)$ is the least $y$ such that $y > x$ and"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 56,
+                "commands": [
+                  "fact"
+                ]
+              },
+              "literal": "Euclid: there is always a prime number between $x$ and $\\fact{x}+1$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "["
+                ]
+              },
+              "literal": "\\["
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 58,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "  \\fn{nextPrime(x)} ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 59,
+                "commands": [
+                  "bmin",
+                  "leq",
+                  "fact",
+                  "land",
+                  "fn"
+                ]
+              },
+              "literal": "  \\bmin{y \\leq \\fact{x}+1}{(y > x \\land \\fn{Prime}(y))}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "]"
+                ]
+              },
+              "literal": "\\]"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "fn"
+                ]
+              },
+              "literal": "This shows, that $\\fn{nextPrime}(x)$ and hence $p(x)$ are (not just"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$5$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$7$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$11$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$p(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 42,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": "42-43",
+                "delimiter": "inline"
+              },
+              "literal": "$p(0) =\r\n2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$p(1) = 3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 43,
+                "delimiter": "inline"
+              },
+              "literal": "$p(2) = 5$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$p(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$p_x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$p_0=2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$p_1=3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 47,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{nextPrime(x)}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": "49-52",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  p(0) & = 2\\\\\r\n  p(x+1) & = \\fn{nextPrime}(p(x))\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{nextPrime}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 53,
+                "delimiter": "inline"
+              },
+              "literal": "$y > x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": 54,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 56,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fact{x}+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": "57-60",
+                "delimiter": "display"
+              },
+              "literal": "\\[\r\n  \\fn{nextPrime(x)} =\r\n  \\bmin{y \\leq \\fact{x}+1}{(y > x \\land \\fn{Prime}(y))}.\r\n\\]"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$\\fn{nextPrime}(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 61,
+                "delimiter": "inline"
+              },
+              "literal": "$p(x)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0219-SRC-04",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        },
+        {
+          "issue_id": "OLP0219-SRC-05",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0219-U05",
+      "source_locator": "content/computability/recursive-functions/primes.tex:63-74",
+      "discourse_role": "Euclid bound proof",
+      "concepts": [
+        "THEOREM.EUCLID",
+        "NUMBER_THEORY.PRIME",
+        "FUNCTION.FACTORIAL"
+      ],
+      "semantic_core": "For x at least two, multiply all primes at most x, observe that either the product plus one is prime or has a prime divisor exceeding x, and bound the product by x factorial to obtain a prime greater than x and at most x-factorial-plus-one. The frozen proof does not handle x=0 or x=1, where its largest-prime premise is undefined even though the claimed bound remains true.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U05-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "63-74",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n(If you're curious, here's a quick proof of Euclid's theorem. Suppose\r\n$p_n$ is the largest prime $\\le x$ and consider the product $p =\r\np_0\\cdot p_1 \\cdot \\dots \\cdot p_n$ of all primes~$\\le x$. Either\r\n$p+1$ is prime or there is a prime between $x$ and~$p+1$.  Why?\r\nSuppose $p+1$ is not prime. Then some prime number $q \\mid p+1$ where\r\n$q < p+1$. None of the primes $\\le x$ divide $p+1$. (By definition\r\nof~$p$, each of the primes $p_i \\le x$ divides~$p$, i.e., with\r\nremainder~$0$. So, each of the primes $p_i \\le x$ divides $p+1$ with\r\nremainder~$1$, and so $p_i \\nmid p+1$.)  Hence, $q$ is a prime $>\r\nx$ and $< p+1$.  And $p \\le \\fact{x}$, so there is a prime $> x$ and $\\le\r\n\\fact{x}+1$.)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "$p_n$ is the largest prime $\\le x$ and consider the product $p ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 66,
+                "commands": [
+                  "cdot",
+                  "dots",
+                  "le"
+                ]
+              },
+              "literal": "p_0\\cdot p_1 \\cdot \\dots \\cdot p_n$ of all primes~$\\le x$. Either"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "mid"
+                ]
+              },
+              "literal": "Suppose $p+1$ is not prime. Then some prime number $q \\mid p+1$ where"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 69,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "$q < p+1$. None of the primes $\\le x$ divide $p+1$. (By definition"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 70,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "of~$p$, each of the primes $p_i \\le x$ divides~$p$, i.e., with"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "le"
+                ]
+              },
+              "literal": "remainder~$0$. So, each of the primes $p_i \\le x$ divides $p+1$ with"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 72,
+                "commands": [
+                  "nmid"
+                ]
+              },
+              "literal": "remainder~$1$, and so $p_i \\nmid p+1$.)  Hence, $q$ is a prime $>"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "le",
+                  "fact"
+                ]
+              },
+              "literal": "x$ and $< p+1$.  And $p \\le \\fact{x}$, so there is a prime $> x$ and $\\le"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "fact"
+                ]
+              },
+              "literal": "\\fact{x}+1$.)"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$p_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": "65-66",
+                "delimiter": "inline"
+              },
+              "literal": "$p =\r\np_0\\cdot p_1 \\cdot \\dots \\cdot p_n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$q \\mid p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$q < p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$\\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": 69,
+                "delimiter": "inline"
+              },
+              "literal": "$p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i \\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 70,
+                "delimiter": "inline"
+              },
+              "literal": "$p$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i \\le x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$p_i \\nmid p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$q$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": "72-73",
+                "delimiter": "inline"
+              },
+              "literal": "$>\r\nx$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$< p+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$p \\le \\fact{x}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$> x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": "73-74",
+                "delimiter": "inline"
+              },
+              "literal": "$\\le\r\n\\fact{x}+1$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0219-SRC-06",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0219-U06",
+      "source_locator": "content/computability/recursive-functions/primes.tex:75-78",
+      "discourse_role": "integer-division minimization problem",
+      "concepts": [
+        "DIVISION.INTEGER",
+        "MINIMIZATION.BOUNDED",
+        "EXERCISE.CONSTRUCTION"
+      ],
+      "semantic_core": "Ask for a bounded-minimization definition of integer division.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U06-S01",
+          "kind": "list_item",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "75-78",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prob}\r\nDefine integer division $d(x, y)$ using bounded minimization.\r\n\\end{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 76,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prob}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 78,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prob}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0219.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": 77,
+                "delimiter": "inline"
+              },
+              "literal": "$d(x, y)$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0219-U07",
+      "source_locator": "content/computability/recursive-functions/primes.tex:79-80",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Primes.",
+      "segments": [
+        {
+          "segment_id": "OLP0219-U07-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0219.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "79-80",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0219.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:1|document:1|prob:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 93
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 49,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 52,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 76,
+          "event": "begin",
+          "name": "prob",
+          "literal": "\\begin{prob}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 78,
+          "event": "end",
+          "name": "prob",
+          "literal": "\\end{prob}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 80,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 47,
+      "ordered_math_segment_count": 93
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 7 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-80",
+    "formula_replay": "93 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "47 ordered structural lines retain all source command-bearing lines; 6 environment boundary events, 0 active imports, 0 labels, 0 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0219-SRC-01",
+      "status": "dividend_and_divisor_reversed_in_remainder_gloss",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "15-18"
+      },
+      "original": "the remainder\nwhen dividing $x$ by $y$ is $> 0$",
+      "rationale": "For x divides y, the relevant division is y divided by x, not x divided by y.",
+      "independent_replay": "The Turkish witness at lines 14-17 independently says the remainder from dividing y by x.",
+      "smallest_correction": "replace dividing x by y with dividing y by x",
+      "semantic_effect": "The informal failure test describes the converse division operation.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "14-17",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0219-SRC-02",
+      "status": "remainder_gloss_undefined_for_zero_divisor",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "15-18"
+      },
+      "original": "The relation $x \\mid y$ holds if\ndivision of $y$ by~$x$ is possible without remainder",
+      "rationale": "Natural-number divisibility as later defined allows x=0, but division by zero has no remainder. In particular, 0 does not divide a positive y even though the stated remainder test is undefined.",
+      "independent_replay": "The Turkish witness at lines 14-17 corrects operand order but retains the unqualified remainder characterization at x=0.",
+      "smallest_correction": "qualify the remainder characterization by x>0 and use the existential product definition for x=0",
+      "semantic_effect": "The gloss is not total over the stated natural-number domain.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "14-17",
+        "status": "partially_corrected_operand_order_only"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0219-SRC-03",
+      "status": "universal_witness_bound_false_at_zero_zero",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "19-21"
+      },
+      "original": "Obviously, any\nsuch $z$, if it exists, must be $\\leq y$.",
+      "rationale": "At x=0 and y=0, every natural z satisfies x times z equals y, including z>y. The bounded equivalence still holds because z=0 is a bounded witness, but not every witness is bounded.",
+      "independent_replay": "The Turkish witness at lines 18-20 retains the same universal claim.",
+      "smallest_correction": "state that whenever a witness exists, some witness z at most y exists",
+      "semantic_effect": "The justification is false at the zero-zero edge case although the following bounded-existence equivalence is repairable.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "18-20",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0219-SRC-04",
+      "status": "unclosed_outer_parenthesis_in_prime_enumeration",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "41-44"
+      },
+      "original": "(For convenience we will often write\n$p(x)$ as $p_x$ ($p_0=2$, $p_1=3$, etc.)",
+      "rationale": "The sentence opens an outer parenthesis before For convenience and an inner parenthesis before the examples, but supplies only one closing parenthesis.",
+      "independent_replay": "The Turkish witness at lines 41-44 independently removes the outer parenthetical wrapper and closes the examples parenthesis.",
+      "smallest_correction": "add a second closing parenthesis at the end of the sentence or remove the outer opening parenthesis",
+      "semantic_effect": "Reader-facing punctuation has an unmatched delimiter.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "41-44",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0219-SRC-05",
+      "status": "comma_splits_verb_from_that_clause",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "61-62"
+      },
+      "original": "This shows, that $\\fn{nextPrime}(x)$ and hence $p(x)$ are (not just\ncomputable but) primitive recursive.",
+      "rationale": "The comma incorrectly separates the verb shows from its that-clause complement.",
+      "independent_replay": "The Turkish witness at lines 60-61 independently gives the conclusion without the spurious internal punctuation.",
+      "smallest_correction": "delete the comma after shows",
+      "semantic_effect": "Reader-facing punctuation defect only; the primitive-recursiveness conclusion remains clear.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "60-61",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    },
+    {
+      "defect_id": "OLP0219-SRC-06",
+      "status": "euclid_bound_proof_omits_zero_and_one_cases",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primes.tex",
+        "lines": "64-74"
+      },
+      "original": "Suppose\n$p_n$ is the largest prime $\\le x$ and consider the product $p =\np_0\\cdot p_1 \\cdot \\dots \\cdot p_n$ of all primes~$\\le x$.",
+      "rationale": "For x=0 or x=1 there is no largest prime at most x, so the proof's initial p_n and product are undefined. The preceding next-prime construction applies to every natural x, including these two cases.",
+      "independent_replay": "The Turkish witness at lines 63-73 retains the same largest-prime premise without separate zero and one cases.",
+      "smallest_correction": "handle x=0 and x=1 directly with the prime 2, then run the product argument for x at least 2",
+      "semantic_effect": "The Euclid bound is true, but the supplied proof omits the two smallest natural-number inputs used by the stated construction.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primes.tex",
+        "lines": "63-73",
+        "status": "same_base_case_gap_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

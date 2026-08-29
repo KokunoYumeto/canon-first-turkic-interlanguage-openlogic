@@ -1,0 +1,856 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0186",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/model-theory/basics/overspill.tex",
+    "source_sha256": "c0bcbf30f27166ac4d28caa048c645701e64a64407184b553c37666ecdf7fbc5",
+    "source_bytes": 1468,
+    "manifest_source_lines": 43,
+    "numbered_source_span": "1-42; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/model-theory/basics/overspill.tex",
+    "turkish_sha256": "642d08ae35b44e2e99207c98871cab71bac07154515344791a1324df7b239c98",
+    "turkish_bytes": 1495,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0186-U01",
+      "source_locator": "content/model-theory/basics/overspill.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "COMPACTNESS.OVERSPILL",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Open Overspill. The frozen part and chapter comments are stale.",
+      "segments": [
+        {
+          "segment_id": "OLP0186-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0186.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: model-theory\r\n% Section: overspill\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{mod}{bas}{ove}\r\n\\olsection{Overspill}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{mod}{bas}{ove}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Overspill}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0186-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0186-U02",
+      "source_locator": "content/model-theory/basics/overspill.tex:11-26",
+      "discourse_role": "arbitrarily large finite models theorem",
+      "concepts": [
+        "THEOREM.COMPACTNESS",
+        "MODEL.FINITE",
+        "MODEL.INFINITE",
+        "CONSTANT.DISTINCTNESS"
+      ],
+      "semantic_core": "If Gamma has arbitrarily large finite models, add countably many pairwise-distinct constants; every finite subset is satisfiable, so compactness supplies a model with infinitely many distinct interpretations.",
+      "segments": [
+        {
+          "segment_id": "OLP0186-U02-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0186.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-26",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{thm}\r\n\\ollabel{overspill} If a set $\\Gamma$ of sentences has arbitrarily\r\nlarge finite models, then it has an infinite model.\r\n\\end{thm}\r\n\r\n\\begin{proof}\r\nExpand the language of $\\Gamma$ by adding countably many new constants\r\n$c_0$, $c_1$, \\dots and consider the set $\\Gamma \\cup \\{c_i \\neq c_j :\r\ni \\neq j\\}$. To say that $\\Gamma$ has arbitrarily large finite models\r\nmeans that for every $m >0$ there is $n\\ge m$ such that $\\Gamma$ has a\r\nmodel of cardinality~$n$. This implies that $\\Gamma \\cup \\{c_i \\neq\r\nc_j : i \\neq j\\}$ is finitely satisfiable. By compactness, $\\Gamma\r\n\\cup \\{c_i \\neq c_j : i \\neq j\\}$ has a model $\\Struct M$ whose domain\r\nmust be infinite, since it satisfies all inequalities $c_i \\neq c_j$.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 13,
+                "commands": [
+                  "ollabel",
+                  "Gamma"
+                ]
+              },
+              "literal": "\\ollabel{overspill} If a set $\\Gamma$ of sentences has arbitrarily"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{thm}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 17,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "Gamma"
+                ]
+              },
+              "literal": "Expand the language of $\\Gamma$ by adding countably many new constants"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 19,
+                "commands": [
+                  "dots",
+                  "Gamma",
+                  "cup",
+                  "{",
+                  "neq"
+                ]
+              },
+              "literal": "$c_0$, $c_1$, \\dots and consider the set $\\Gamma \\cup \\{c_i \\neq c_j :"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "neq",
+                  "}",
+                  "Gamma"
+                ]
+              },
+              "literal": "i \\neq j\\}$. To say that $\\Gamma$ has arbitrarily large finite models"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 21,
+                "commands": [
+                  "ge",
+                  "Gamma"
+                ]
+              },
+              "literal": "means that for every $m >0$ there is $n\\ge m$ such that $\\Gamma$ has a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "Gamma",
+                  "cup",
+                  "{",
+                  "neq"
+                ]
+              },
+              "literal": "model of cardinality~$n$. This implies that $\\Gamma \\cup \\{c_i \\neq"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 23,
+                "commands": [
+                  "neq",
+                  "}",
+                  "Gamma"
+                ]
+              },
+              "literal": "c_j : i \\neq j\\}$ is finitely satisfiable. By compactness, $\\Gamma"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "cup",
+                  "{",
+                  "neq",
+                  "}",
+                  "Struct"
+                ]
+              },
+              "literal": "\\cup \\{c_i \\neq c_j : i \\neq j\\}$ has a model $\\Struct M$ whose domain"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "neq"
+                ]
+              },
+              "literal": "must be infinite, since it satisfies all inequalities $c_i \\neq c_j$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$c_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$c_1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": "19-20",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\cup \\{c_i \\neq c_j :\r\ni \\neq j\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$m >0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$n\\ge m$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$n$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": "22-23",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma \\cup \\{c_i \\neq\r\nc_j : i \\neq j\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": "23-24",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Gamma\r\n\\cup \\{c_i \\neq c_j : i \\neq j\\}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 25,
+                "delimiter": "inline"
+              },
+              "literal": "$c_i \\neq c_j$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0186-U03",
+      "source_locator": "content/model-theory/basics/overspill.tex:27-40",
+      "discourse_role": "nondefinability of infinitude",
+      "concepts": [
+        "EXPRESSIBILITY.NONDEFINABILITY",
+        "MODEL.INFINITE",
+        "PROOF.CONTRADICTION"
+      ],
+      "semantic_core": "No first-order sentence defines exactly the infinite structures: otherwise its negation would have arbitrarily large finite models but no infinite model, contradicting the preceding theorem.",
+      "segments": [
+        {
+          "segment_id": "OLP0186-U03-S01",
+          "kind": "proof_step",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0186.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "27-40",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{prop}\r\n\\ollabel{inf-not-fo} \r\nThere is no sentence $!A$ of any first-order language that is true in\r\n!!a{structure}~$\\Struct M$ if and only if the domain $\\Domain{M}$ of\r\nthe !!{structure} is infinite.\r\n\\end{prop}\r\n\r\n\\begin{proof}\r\nIf there were such a $!A$, its negation $\\lnot !A$ would be true in\r\nall and only the finite !!{structure}s, and it would therefore have\r\narbitrarily large finite models but it would lack an infinite model,\r\ncontradicting \\olref{overspill}.\r\n\\end{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "ollabel"
+                ]
+              },
+              "literal": "\\ollabel{inf-not-fo} "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "Struct",
+                  "Domain"
+                ]
+              },
+              "literal": "!!a{structure}~$\\Struct M$ if and only if the domain $\\Domain{M}$ of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{prop}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{proof}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "lnot"
+                ]
+              },
+              "literal": "If there were such a $!A$, its negation $\\lnot !A$ would be true in"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "olref"
+                ]
+              },
+              "literal": "contradicting \\olref{overspill}."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{proof}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 30,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Struct M$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 31,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Domain{M}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$!A$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0186.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 36,
+                "delimiter": "inline"
+              },
+              "literal": "$\\lnot !A$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0186-U04",
+      "source_locator": "content/model-theory/basics/overspill.tex:41-42",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Overspill.",
+      "segments": [
+        {
+          "segment_id": "OLP0186-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0186.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "41-42",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0186.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "document:1|proof:2|prop:1|thm:1",
+      "import_count": 0,
+      "label_count": 2,
+      "reference_count": 1,
+      "citation_count": 0,
+      "math_segment_count": 19
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 12,
+          "event": "begin",
+          "name": "thm",
+          "literal": "\\begin{thm}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 15,
+          "event": "end",
+          "name": "thm",
+          "literal": "\\end{thm}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 17,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 26,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 28,
+          "event": "begin",
+          "name": "prop",
+          "literal": "\\begin{prop}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 33,
+          "event": "end",
+          "name": "prop",
+          "literal": "\\end{prop}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 35,
+          "event": "begin",
+          "name": "proof",
+          "literal": "\\begin{proof}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 40,
+          "event": "end",
+          "name": "proof",
+          "literal": "\\end{proof}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 42,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 13,
+          "literal": "\\ollabel{overspill}",
+          "line_literal": "\\ollabel{overspill} If a set $\\Gamma$ of sentences has arbitrarily"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 29,
+          "literal": "\\ollabel{inf-not-fo}",
+          "line_literal": "\\ollabel{inf-not-fo} "
+        }
+      ],
+      "ordered_reference_lines": [
+        {
+          "occurrence": 1,
+          "source_line": 39,
+          "literal": "\\olref{overspill}",
+          "line_literal": "contradicting \\olref{overspill}."
+        }
+      ],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 26,
+      "ordered_math_segment_count": 19
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-42",
+    "formula_replay": "19 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "26 ordered structural lines retain all source command-bearing lines; 10 environment boundary events, 0 active imports, 2 labels, 1 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0186-SRC-01",
+      "status": "stale_part_and_chapter_source_metadata",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/model-theory/basics/overspill.tex",
+        "lines": "1-3"
+      },
+      "original": "% Part: first-order-logic; % Chapter: model-theory",
+      "rationale": "The file is imported by the Model Theory part driver under the Basics chapter; its source path and enclosing driver identify part model-theory and chapter basics.",
+      "independent_replay": "The Turkish witness retains the same stale comments at lines 1-3.",
+      "smallest_correction": "replace the part value by model-theory and the chapter value by basics",
+      "semantic_effect": "Provenance comments misclassify the reader location; mathematical content is unaffected.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/model-theory/basics/overspill.tex",
+        "lines": "1-3",
+        "status": "same_defect_retained_as_non_authoritative_witness"
+      },
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,2493 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0211",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/computability/recursive-functions/primitive-recursion.tex",
+    "source_sha256": "e98c274a0ab979761d083f4c9ad1486d440c7933a13c1c0d99ac1a52d8996fcc",
+    "source_bytes": 5960,
+    "manifest_source_lines": 133,
+    "numbered_source_span": "1-132; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/computability/recursive-functions/primitive-recursion.tex",
+    "turkish_sha256": "fb20eb63843ba8684fb1c76a7c216f04b3e8c7e64386ad3c8100bfa023d3a366",
+    "turkish_bytes": 5623,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0211-U01",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:1-10",
+      "discourse_role": "section metadata and heading",
+      "concepts": [
+        "DOCUMENT.SECTION",
+        "PRIMITIVE_RECURSION"
+      ],
+      "semantic_core": "Open Primitive Recursion.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U01-S01",
+          "kind": "heading",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: computability\r\n% Chapter: recursive-functions\r\n% Section: primitive-recursion\r\n\r\n\\documentclass[../../../include/open-logic-section]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\olfileid{cmp}{rec}{pre}\r\n\\olsection{Primitive Recursion}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 5,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-section]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 7,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olfileid"
+                ]
+              },
+              "literal": "\\olfileid{cmp}{rec}{pre}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olsection"
+                ]
+              },
+              "literal": "\\olsection{Primitive Recursion}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U02",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:11-24",
+      "discourse_role": "successor induction motivation",
+      "concepts": [
+        "NATURAL.SUCCESSOR",
+        "PRIMITIVE_RECURSION",
+        "SOURCE.DEFECT"
+      ],
+      "semantic_core": "Use generation of every natural from zero by successor to motivate a base value h(0) and a step computing h(x+1) from h(x). The frozen final dependency sentence reverses that direction.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-24",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nA characteristic of the natural numbers is that every natural number\r\ncan be reached from~$0$ by applying the successor operation~$+1$\r\nfinitely many times---any natural number is either~$0$ or the\r\nsuccessor of \\dots{} the successor of~$0$. One way to specify a\r\nfunction~$h\\colon\\Nat \\to \\Nat$ that makes use of this fact is this:\r\n(a)~specify what the value of $h$ is for argument~$0$, and (b)~also\r\nspecify how to, given the value of $h(x)$, compute the value of\r\n$h(x+1)$. For (a) tells us directly what $h(0)$ is, so $h$~is defined\r\nfor~$0$. Now, using the instruction given by (b) for $x=0$, we can\r\ncompute $h(1) = h(0+1)$ from~$h(0)$. Using the same instructions for\r\n$x=1$, we compute $h(2) = h(1+1)$ from~$h(1)$, and so on. For every\r\nnatural number~$x$, we'll eventually reach the step where we define\r\n$h(x)$ from $h(x+1)$, and so $h(x)$ is defined for all $x \\in \\Nat$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 15,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "successor of \\dots{} the successor of~$0$. One way to specify a"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 16,
+                "commands": [
+                  "colon",
+                  "Nat",
+                  "to"
+                ]
+              },
+              "literal": "function~$h\\colon\\Nat \\to \\Nat$ that makes use of this fact is this:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "in",
+                  "Nat"
+                ]
+              },
+              "literal": "$h(x)$ from $h(x+1)$, and so $h(x)$ is defined for all $x \\in \\Nat$."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.001",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 1,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.002",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 2,
+                "source_lines": 13,
+                "delimiter": "inline"
+              },
+              "literal": "$+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.003",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 3,
+                "source_lines": 14,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.004",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 4,
+                "source_lines": 15,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.005",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 5,
+                "source_lines": 16,
+                "delimiter": "inline"
+              },
+              "literal": "$h\\colon\\Nat \\to \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.006",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 6,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.007",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 7,
+                "source_lines": 17,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.008",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 8,
+                "source_lines": 18,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.009",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 9,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.010",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 10,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$h(0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.011",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 11,
+                "source_lines": 19,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.012",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 12,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.013",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 13,
+                "source_lines": 20,
+                "delimiter": "inline"
+              },
+              "literal": "$x=0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.014",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 14,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$h(1) = h(0+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.015",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 15,
+                "source_lines": 21,
+                "delimiter": "inline"
+              },
+              "literal": "$h(0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.016",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 16,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$x=1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.017",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 17,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$h(2) = h(1+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.018",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 18,
+                "source_lines": 22,
+                "delimiter": "inline"
+              },
+              "literal": "$h(1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.019",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 19,
+                "source_lines": 23,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.020",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 20,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.021",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 21,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.022",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 22,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.023",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 23,
+                "source_lines": 24,
+                "delimiter": "inline"
+              },
+              "literal": "$x \\in \\Nat$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [
+        {
+          "issue_id": "OLP0211-SRC-01",
+          "status": "source_defect_ledgered",
+          "resolution": "Frozen source bytes remain in the ordered token stream; intended correction is isolated in root adverse metadata."
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0211-U03",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:25-41",
+      "discourse_role": "powers-of-two recursion example",
+      "concepts": [
+        "PRIMITIVE_RECURSION",
+        "EXPONENTIATION",
+        "EXAMPLE.COMPUTATION"
+      ],
+      "semantic_core": "Define h(0)=1 and h(x+1)=2h(x), iterate the equations through h(1), h(2), and h(3), and identify the resulting function as h(x)=2^x.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U03-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "25-41",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nFor instance, suppose we specify $h\\colon \\Nat \\to \\Nat$ by the following\r\ntwo equations:\r\n\\begin{align*}\r\nh(0) & =  1\\\\\r\nh(x+1) & =  2 \\cdot h(x)\r\n\\end{align*}\r\nIf we already know how to multiply, then these equations give us the\r\ninformation required for (a) and~(b) above. By successively applying\r\nthe second equation, we get that\r\n\\begin{align*}\r\n  h(1) & = 2\\cdot h(0) = 2,\\\\\r\n  h(2) & = 2\\cdot h(1) = 2\\cdot 2,\\\\\r\n  h(3) & = 2 \\cdot h(2) = 2\\cdot 2 \\cdot 2,\\\\\r\n  & \\vdots\r\n\\end{align*}\r\nWe see that the function~$h$ we have specified is $h(x) = 2^x$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 26,
+                "commands": [
+                  "colon",
+                  "Nat",
+                  "to"
+                ]
+              },
+              "literal": "For instance, suppose we specify $h\\colon \\Nat \\to \\Nat$ by the following"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 29,
+                "commands": [
+                  "\\"
+                ]
+              },
+              "literal": "h(0) & =  1\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "cdot"
+                ]
+              },
+              "literal": "h(x+1) & =  2 \\cdot h(x)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 31,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 35,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "  h(1) & = 2\\cdot h(0) = 2,\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 37,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "  h(2) & = 2\\cdot h(1) = 2\\cdot 2,\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "cdot",
+                  "\\"
+                ]
+              },
+              "literal": "  h(3) & = 2 \\cdot h(2) = 2\\cdot 2 \\cdot 2,\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 39,
+                "commands": [
+                  "vdots"
+                ]
+              },
+              "literal": "  & \\vdots"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.024",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 24,
+                "source_lines": 26,
+                "delimiter": "inline"
+              },
+              "literal": "$h\\colon \\Nat \\to \\Nat$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.025",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 25,
+                "source_lines": "28-31",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\nh(0) & =  1\\\\\r\nh(x+1) & =  2 \\cdot h(x)\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.026",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 26,
+                "source_lines": "35-40",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  h(1) & = 2\\cdot h(0) = 2,\\\\\r\n  h(2) & = 2\\cdot h(1) = 2\\cdot 2,\\\\\r\n  h(3) & = 2 \\cdot h(2) = 2\\cdot 2 \\cdot 2,\\\\\r\n  & \\vdots\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.027",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 27,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.028",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 28,
+                "source_lines": 41,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x) = 2^x$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U04",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:42-51",
+      "discourse_role": "primitive-recursion terminology and uniqueness",
+      "concepts": [
+        "PRIMITIVE_RECURSION",
+        "FUNCTION.UNIQUENESS",
+        "RECURSION.DEPENDENCY"
+      ],
+      "semantic_core": "Explain that the natural-number successor structure makes the base-and-step equations determine a unique function; recursive means the right side refers to h, and primitive means only the immediately preceding value is used.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U04-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "42-51",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe characteristic feature of the natural numbers guarantees that\r\nthere is only one function~$h$ that meets these two criteria.  A pair\r\nof equations like these is called a \\emph{definition by primitive\r\nrecursion} of the function~$h$. It is so-called because we define~$h$\r\n``recursively,'' i.e., the definition, specifically the second\r\nequation, involves $h$ itself on the right-hand-side. It is\r\n``primitive'' because in defining $h(x+1)$ we only use the\r\nvalue~$h(x)$, i.e., the immediately preceding value. This is the\r\nsimplest way of defining a function on~$\\Nat$ recursively."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 45,
+                "commands": [
+                  "emph"
+                ]
+              },
+              "literal": "of equations like these is called a \\emph{definition by primitive"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 51,
+                "commands": [
+                  "Nat"
+                ]
+              },
+              "literal": "simplest way of defining a function on~$\\Nat$ recursively."
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.029",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 29,
+                "source_lines": 44,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.030",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 30,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.031",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 31,
+                "source_lines": 46,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.032",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 32,
+                "source_lines": 48,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.033",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 33,
+                "source_lines": 49,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.034",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 34,
+                "source_lines": 50,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.035",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 35,
+                "source_lines": 51,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Nat$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U05",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:52-69",
+      "discourse_role": "addition by primitive recursion",
+      "concepts": [
+        "ADDITION",
+        "PRIMITIVE_RECURSION",
+        "FUNCTION.BINARY"
+      ],
+      "semantic_core": "Hold x fixed and define Add(x,0)=x and Add(x,y+1)=Add(x,y)+1, thereby defining addition for every pair and computing Add(2,3)=5.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U05-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.05",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "52-69",
+                "ordinal": 5,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nWe can define even more fundamental functions like addition and\r\nmultiplication by primitive recursion. In these cases, however, the\r\nfunctions in question are $2$-place. We fix one of the argument\r\nplaces, and use the other for the recursion. E.g, to define\r\n$\\Add(x, y)$ we can fix~$x$ and define the value first for $y=0$\r\nand then for $y+1$ in terms of~$y$. Since $x$ is fixed, it will appear\r\non the left and on the right side of the defining equations.\r\n\\begin{align*}\r\n\\Add(x,0) & =  x\\\\\r\n\\Add(x,y+1) & =  \\Add(x,y)+1\r\n\\end{align*}\r\nThese equations specify the value of $\\Add$ for all $x$\r\n\\emph{and}~$y$. To find $\\Add(2,3)$, for instance, we apply the\r\ndefining equations for $x = 2$, using the first to find\r\n$\\Add(2,0) = 2$, then using the second to successively find\r\n$\\Add(2,1) = 2 + 1 = 3$, $\\Add(2, 2) = 3 + 1 = 4$, $\\Add(2,\r\n3) = 4 + 1 = 5$."
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 57,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "$\\Add(x, y)$ we can fix~$x$ and define the value first for $y=0$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 60,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 61,
+                "commands": [
+                  "Add",
+                  "\\"
+                ]
+              },
+              "literal": "\\Add(x,0) & =  x\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 62,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "\\Add(x,y+1) & =  \\Add(x,y)+1"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 63,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 64,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "These equations specify the value of $\\Add$ for all $x$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.027",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 65,
+                "commands": [
+                  "emph",
+                  "Add"
+                ]
+              },
+              "literal": "\\emph{and}~$y$. To find $\\Add(2,3)$, for instance, we apply the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.028",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 67,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "$\\Add(2,0) = 2$, then using the second to successively find"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.029",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 68,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "$\\Add(2,1) = 2 + 1 = 3$, $\\Add(2, 2) = 3 + 1 = 4$, $\\Add(2,"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.036",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 36,
+                "source_lines": 55,
+                "delimiter": "inline"
+              },
+              "literal": "$2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.037",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 37,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(x, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.038",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 38,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.039",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 39,
+                "source_lines": 57,
+                "delimiter": "inline"
+              },
+              "literal": "$y=0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.040",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 40,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$y+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.041",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 41,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.042",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 42,
+                "source_lines": 58,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.043",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 43,
+                "source_lines": "60-63",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n\\Add(x,0) & =  x\\\\\r\n\\Add(x,y+1) & =  \\Add(x,y)+1\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.044",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 44,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.045",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 45,
+                "source_lines": 64,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.046",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 46,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.047",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 47,
+                "source_lines": 65,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(2,3)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.048",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 48,
+                "source_lines": 66,
+                "delimiter": "inline"
+              },
+              "literal": "$x = 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.049",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 49,
+                "source_lines": 67,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(2,0) = 2$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.050",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 50,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(2,1) = 2 + 1 = 3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.051",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 51,
+                "source_lines": 68,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(2, 2) = 3 + 1 = 4$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.052",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 52,
+                "source_lines": "68-69",
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(2,\r\n3) = 4 + 1 = 5$"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U06",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:70-97",
+      "discourse_role": "multiplication by primitive recursion",
+      "concepts": [
+        "MULTIPLICATION",
+        "PRIMITIVE_RECURSION",
+        "ADDITION"
+      ],
+      "semantic_core": "Recast the addition step as successor applied to the preceding value, explain that a primitive-recursion step may also depend on the fixed parameters and recursion index, then define Mult(x,0)=0 and Mult(x,y+1)=Add(Mult(x,y),x) and compute the chain through Mult(2,3)=6.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U06-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.06",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "70-97",
+                "ordinal": 6,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nIn the definition of $\\Add$ we used $+$ on the right-hand-side of\r\nthe second equation, but only to add~$1$. In other words, we used the\r\nsuccessor function $\\Succ(z) = z+1$ and applied it to the previous value\r\n$\\Add(x,y)$ to define $\\Add(x,y+1)$. So we can think of the\r\nrecursive definition as given in terms of a single function which we\r\napply to the previous value. However, it doesn't hurt---and sometimes\r\nis necessary---to allow the function to depend not just on the previous\r\nvalue but also on $x$ and~$y$. Consider:\r\n\\begin{align*}\r\n  \\Mult(x,0) & =  0 \\\\\r\n  \\Mult(x,y+1) & =  \\Add(\\Mult(x,y),x)\r\n\\end{align*}\r\nThis is a primitive recursive definition of a function $\\Mult$ by\r\napplying the function $\\Add$ to both the preceding value\r\n$\\Mult(x,y)$ and the first argument~$x$. It also defines the\r\nfunction~$\\Mult(x,y)$ for all arguments $x$ and~$y$. For instance,\r\n$\\Mult(2,3)$ is determined by successively computing $\\Mult(2,0)$,\r\n$\\Mult(2,1)$, $\\Mult(2,2)$, and~$\\Mult(2,3)$:\r\n\\begin{align*}\r\n  \\Mult(2,0) & = 0\\\\\r\n  \\Mult(2,1) & = \\Mult(2,0+1) =\r\n  \\Add(\\Mult(2,0), 2) = \\Add(0, 2) = 2\\\\\r\n  \\Mult(2,2) & = \\Mult(2,1+1) =\r\n  \\Add(\\Mult(2,1), 2) = \\Add(2, 2) = 4\\\\\r\n  \\Mult(2,3) & = \\Mult(2,2+1) =\r\n  \\Add(\\Mult(2,2), 2) = \\Add(4, 2) = 6\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.030",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 71,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "In the definition of $\\Add$ we used $+$ on the right-hand-side of"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.031",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 73,
+                "commands": [
+                  "Succ"
+                ]
+              },
+              "literal": "successor function $\\Succ(z) = z+1$ and applied it to the previous value"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.032",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 74,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "$\\Add(x,y)$ to define $\\Add(x,y+1)$. So we can think of the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.033",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 79,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.034",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 80,
+                "commands": [
+                  "Mult",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Mult(x,0) & =  0 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.035",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 81,
+                "commands": [
+                  "Mult",
+                  "Add"
+                ]
+              },
+              "literal": "  \\Mult(x,y+1) & =  \\Add(\\Mult(x,y),x)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.036",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 82,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.037",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 83,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "This is a primitive recursive definition of a function $\\Mult$ by"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.038",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 84,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "applying the function $\\Add$ to both the preceding value"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.039",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 85,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "$\\Mult(x,y)$ and the first argument~$x$. It also defines the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.040",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 86,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "function~$\\Mult(x,y)$ for all arguments $x$ and~$y$. For instance,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.041",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 87,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "$\\Mult(2,3)$ is determined by successively computing $\\Mult(2,0)$,"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.042",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 88,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "$\\Mult(2,1)$, $\\Mult(2,2)$, and~$\\Mult(2,3)$:"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.043",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 89,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.044",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 90,
+                "commands": [
+                  "Mult",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Mult(2,0) & = 0\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.045",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 91,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Mult(2,1) & = \\Mult(2,0+1) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.046",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 92,
+                "commands": [
+                  "Add",
+                  "Mult",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Add(\\Mult(2,0), 2) = \\Add(0, 2) = 2\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.047",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 93,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Mult(2,2) & = \\Mult(2,1+1) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.048",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 94,
+                "commands": [
+                  "Add",
+                  "Mult",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Add(\\Mult(2,1), 2) = \\Add(2, 2) = 4\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.049",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 95,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Mult(2,3) & = \\Mult(2,2+1) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.050",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 96,
+                "commands": [
+                  "Add",
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Add(\\Mult(2,2), 2) = \\Add(4, 2) = 6"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.051",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 97,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.053",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 53,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.054",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 54,
+                "source_lines": 71,
+                "delimiter": "inline"
+              },
+              "literal": "$+$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.055",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 55,
+                "source_lines": 72,
+                "delimiter": "inline"
+              },
+              "literal": "$1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.056",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 56,
+                "source_lines": 73,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Succ(z) = z+1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.057",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 57,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.058",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 58,
+                "source_lines": 74,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add(x,y+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.059",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 59,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.060",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 60,
+                "source_lines": 78,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.061",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 61,
+                "source_lines": "79-82",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\Mult(x,0) & =  0 \\\\\r\n  \\Mult(x,y+1) & =  \\Add(\\Mult(x,y),x)\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.062",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 62,
+                "source_lines": 83,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.063",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 63,
+                "source_lines": 84,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.064",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 64,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.065",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 65,
+                "source_lines": 85,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.066",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 66,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(x,y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.067",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 67,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$x$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.068",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 68,
+                "source_lines": 86,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.069",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 69,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(2,3)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.070",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 70,
+                "source_lines": 87,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(2,0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.071",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 71,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(2,1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.072",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 72,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(2,2)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.073",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 73,
+                "source_lines": 88,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult(2,3)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.074",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 74,
+                "source_lines": "89-97",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\Mult(2,0) & = 0\\\\\r\n  \\Mult(2,1) & = \\Mult(2,0+1) =\r\n  \\Add(\\Mult(2,0), 2) = \\Add(0, 2) = 2\\\\\r\n  \\Mult(2,2) & = \\Mult(2,1+1) =\r\n  \\Add(\\Mult(2,1), 2) = \\Add(2, 2) = 4\\\\\r\n  \\Mult(2,3) & = \\Mult(2,2+1) =\r\n  \\Add(\\Mult(2,2), 2) = \\Add(4, 2) = 6\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U07",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:98-113",
+      "discourse_role": "general primitive-recursion schema",
+      "concepts": [
+        "PRIMITIVE_RECURSION.SCHEMA",
+        "FUNCTION.ARITY",
+        "RECURSION.BASE_STEP"
+      ],
+      "semantic_core": "For k fixed parameters and recursion variable y, define h at zero by a k-place function f and at y+1 by a (k+2)-place function g applied to the parameters, y, and the preceding h-value.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U07-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.07",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "98-113",
+                "ordinal": 7,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\nThe general pattern then is this: to give a primitive recursive\r\ndefinition of a function~$h(x_0, \\dots, x_{k-1}, y)$, we provide two\r\nequations. The first defines the value of $h(x_0, \\dots, x_{k-1}, 0)$\r\nwithout reference to~$h$. The second defines the value of $h(x_0,\r\n\\dots, x_{k-1}, y+1)$ in terms of $h(x_0, \\dots, x_{k-1}, y)$, the\r\nother arguments $x_0$, \\dots,~$x_{k-1}$, and~$y$. Only the immediately\r\npreceding value of~$h$ may be used in that second equation.  If we\r\nthink of the operations given by the right-hand-sides of these two\r\nequations as themselves being functions $f$ and~$g$, then the general\r\npattern to define a new function~$h$ by primitive recursion is this:\r\n\\begin{align*}\r\n  h(x_0, \\dots, x_{k-1}, 0) & = f(x_0, \\dots, x_{k-1})\\\\\r\n  h(x_0, \\dots, x_{k-1}, y+1) & =\r\n  g(x_0, \\dots, x_{k-1}, y, h(x_0, \\dots, x_{k-1}, y))\r\n\\end{align*}  "
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.052",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 100,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "definition of a function~$h(x_0, \\dots, x_{k-1}, y)$, we provide two"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.053",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 101,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "equations. The first defines the value of $h(x_0, \\dots, x_{k-1}, 0)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.054",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 103,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "\\dots, x_{k-1}, y+1)$ in terms of $h(x_0, \\dots, x_{k-1}, y)$, the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.055",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 104,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "other arguments $x_0$, \\dots,~$x_{k-1}$, and~$y$. Only the immediately"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.056",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 109,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.057",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 110,
+                "commands": [
+                  "dots",
+                  "\\"
+                ]
+              },
+              "literal": "  h(x_0, \\dots, x_{k-1}, 0) & = f(x_0, \\dots, x_{k-1})\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.058",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 111,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  h(x_0, \\dots, x_{k-1}, y+1) & ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.059",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 112,
+                "commands": [
+                  "dots"
+                ]
+              },
+              "literal": "  g(x_0, \\dots, x_{k-1}, y, h(x_0, \\dots, x_{k-1}, y))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.060",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 113,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}  "
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.075",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 75,
+                "source_lines": 100,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x_0, \\dots, x_{k-1}, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.076",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 76,
+                "source_lines": 101,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x_0, \\dots, x_{k-1}, 0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.077",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 77,
+                "source_lines": 102,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.078",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 78,
+                "source_lines": "102-103",
+                "delimiter": "inline"
+              },
+              "literal": "$h(x_0,\r\n\\dots, x_{k-1}, y+1)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.079",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 79,
+                "source_lines": 103,
+                "delimiter": "inline"
+              },
+              "literal": "$h(x_0, \\dots, x_{k-1}, y)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.080",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 80,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.081",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 81,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$x_{k-1}$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.082",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 82,
+                "source_lines": 104,
+                "delimiter": "inline"
+              },
+              "literal": "$y$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.083",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 83,
+                "source_lines": 105,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.084",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 84,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$f$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.085",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 85,
+                "source_lines": 107,
+                "delimiter": "inline"
+              },
+              "literal": "$g$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.086",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 86,
+                "source_lines": 108,
+                "delimiter": "inline"
+              },
+              "literal": "$h$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.087",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 87,
+                "source_lines": "109-113",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  h(x_0, \\dots, x_{k-1}, 0) & = f(x_0, \\dots, x_{k-1})\\\\\r\n  h(x_0, \\dots, x_{k-1}, y+1) & =\r\n  g(x_0, \\dots, x_{k-1}, y, h(x_0, \\dots, x_{k-1}, y))\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U08",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:114-121",
+      "discourse_role": "addition as an instance of the schema",
+      "concepts": [
+        "ADDITION",
+        "PRIMITIVE_RECURSION.SCHEMA",
+        "FUNCTION.IDENTITY"
+      ],
+      "semantic_core": "Instantiate the schema for addition with k=1, identity base f(x0)=x0, and step g(x0,y,z)=z+1, equivalently successor of the preceding addition value.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U08-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.08",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "114-121",
+                "ordinal": 8,
+                "exact_literal_replay": true
+              },
+              "literal": "In the case of $\\Add$, we have $k=1$ and $f(x_0) = x_0$ (the\r\nidentity function), and $g(x_0, y, z) = z + 1$ (the $3$-place function\r\nthat returns the successor of its third argument):\r\n\\begin{align*}\r\n  \\Add(x_0, 0) & = f(x_0) = x_0\\\\\r\n  \\Add(x_0, y+1) & = g(x_0, y, \\Add(x_0, y)) =\r\n  \\Succ(\\Add(x_0, y))\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.061",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 114,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "In the case of $\\Add$, we have $k=1$ and $f(x_0) = x_0$ (the"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.062",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 117,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.063",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 118,
+                "commands": [
+                  "Add",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Add(x_0, 0) & = f(x_0) = x_0\\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.064",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 119,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "  \\Add(x_0, y+1) & = g(x_0, y, \\Add(x_0, y)) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.065",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 120,
+                "commands": [
+                  "Succ",
+                  "Add"
+                ]
+              },
+              "literal": "  \\Succ(\\Add(x_0, y))"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.066",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 121,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.088",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 88,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Add$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.089",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 89,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$k=1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.090",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 90,
+                "source_lines": 114,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x_0) = x_0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.091",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 91,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x_0, y, z) = z + 1$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.092",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 92,
+                "source_lines": 115,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.093",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 93,
+                "source_lines": "117-121",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\Add(x_0, 0) & = f(x_0) = x_0\\\\\r\n  \\Add(x_0, y+1) & = g(x_0, y, \\Add(x_0, y)) =\r\n  \\Succ(\\Add(x_0, y))\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U09",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:122-130",
+      "discourse_role": "multiplication as an instance of the schema",
+      "concepts": [
+        "MULTIPLICATION",
+        "PRIMITIVE_RECURSION.SCHEMA",
+        "FUNCTION.CONSTANT"
+      ],
+      "semantic_core": "Instantiate multiplication with constant-zero base and step g(x0,y,z)=Add(z,x0), yielding repeated addition.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U09-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.09",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "122-130",
+                "ordinal": 9,
+                "exact_literal_replay": true
+              },
+              "literal": "In the case of $\\Mult$, we have $f(x_0) = 0$ (the constant\r\nfunction always returning~$0$) and $g(x_0, y, z) = \\Add(z,x_0)$\r\n(the $3$-place function that returns the sum of its last and first\r\nargument):\r\n\\begin{align*}\r\n  \\Mult(x_0,0) & =  f(x_0) = 0 \\\\\r\n  \\Mult(x_0,y+1) & =  g(x_0, y, \\Mult(x_0,y)) =\r\n  \\Add(\\Mult(x_0,y), x_0)\r\n\\end{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.067",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 122,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "In the case of $\\Mult$, we have $f(x_0) = 0$ (the constant"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.068",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 123,
+                "commands": [
+                  "Add"
+                ]
+              },
+              "literal": "function always returning~$0$) and $g(x_0, y, z) = \\Add(z,x_0)$"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.069",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 126,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{align*}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.070",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 127,
+                "commands": [
+                  "Mult",
+                  "\\"
+                ]
+              },
+              "literal": "  \\Mult(x_0,0) & =  f(x_0) = 0 \\\\"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.071",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 128,
+                "commands": [
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Mult(x_0,y+1) & =  g(x_0, y, \\Mult(x_0,y)) ="
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.072",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 129,
+                "commands": [
+                  "Add",
+                  "Mult"
+                ]
+              },
+              "literal": "  \\Add(\\Mult(x_0,y), x_0)"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.073",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 130,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{align*}"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.094",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 94,
+                "source_lines": 122,
+                "delimiter": "inline"
+              },
+              "literal": "$\\Mult$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.095",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 95,
+                "source_lines": 122,
+                "delimiter": "inline"
+              },
+              "literal": "$f(x_0) = 0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.096",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 96,
+                "source_lines": 123,
+                "delimiter": "inline"
+              },
+              "literal": "$0$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.097",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 97,
+                "source_lines": 123,
+                "delimiter": "inline"
+              },
+              "literal": "$g(x_0, y, z) = \\Add(z,x_0)$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.098",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 98,
+                "source_lines": 124,
+                "delimiter": "inline"
+              },
+              "literal": "$3$"
+            },
+            {
+              "token_id": "SRC.MATH.OLP0211.099",
+              "role": "ordered_source_math_segment",
+              "features": {
+                "math_occurrence": 99,
+                "source_lines": "126-130",
+                "delimiter": "environment"
+              },
+              "literal": "\\begin{align*}\r\n  \\Mult(x_0,0) & =  f(x_0) = 0 \\\\\r\n  \\Mult(x_0,y+1) & =  g(x_0, y, \\Mult(x_0,y)) =\r\n  \\Add(\\Mult(x_0,y), x_0)\r\n\\end{align*}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0211-U10",
+      "source_locator": "content/computability/recursive-functions/primitive-recursion.tex:131-132",
+      "discourse_role": "document close",
+      "concepts": [
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Close Primitive Recursion.",
+      "segments": [
+        {
+          "segment_id": "OLP0211-U10-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0211.10",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "131-132",
+                "ordinal": 10,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0211.074",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 132,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "source_topology": {
+    "manifest": {
+      "source_role": "reader_unit",
+      "reader_reachable": true,
+      "environment_counts": "align*:8|document:1",
+      "import_count": 0,
+      "label_count": 0,
+      "reference_count": 0,
+      "citation_count": 0,
+      "math_segment_count": 99
+    },
+    "replayed": {
+      "ordered_environment_events": [
+        {
+          "occurrence": 1,
+          "source_line": 7,
+          "event": "begin",
+          "name": "document",
+          "literal": "\\begin{document}"
+        },
+        {
+          "occurrence": 2,
+          "source_line": 28,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 3,
+          "source_line": 31,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 4,
+          "source_line": 35,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 5,
+          "source_line": 40,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 6,
+          "source_line": 60,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 7,
+          "source_line": 63,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 8,
+          "source_line": 79,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 9,
+          "source_line": 82,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 10,
+          "source_line": 89,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 11,
+          "source_line": 97,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 12,
+          "source_line": 109,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 13,
+          "source_line": 113,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 14,
+          "source_line": 117,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 15,
+          "source_line": 121,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 16,
+          "source_line": 126,
+          "event": "begin",
+          "name": "align*",
+          "literal": "\\begin{align*}"
+        },
+        {
+          "occurrence": 17,
+          "source_line": 130,
+          "event": "end",
+          "name": "align*",
+          "literal": "\\end{align*}"
+        },
+        {
+          "occurrence": 18,
+          "source_line": 132,
+          "event": "end",
+          "name": "document",
+          "literal": "\\end{document}"
+        }
+      ],
+      "ordered_imports": [],
+      "resolved_imports_ordered": null,
+      "ordered_label_lines": [],
+      "ordered_reference_lines": [],
+      "ordered_citation_lines": [],
+      "ordered_tag_control_lines": [],
+      "ordered_structural_line_count": 74,
+      "ordered_math_segment_count": 99
+    }
+  },
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and structural syntax remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 10 typed micro-units; exact ordered reader-bearing blocks partition numbered lines 1-132",
+    "formula_replay": "99 ordered delimited source math segments retained one-for-one with exact bytes and closure count",
+    "structure_replay": "74 ordered structural lines retain all source command-bearing lines; 18 environment boundary events, 0 active imports, 0 labels, 0 references, and 0 citations replay in order",
+    "script_replay": "not applicable: no surface wording generated",
+    "branch_replay": "0 active tag-control source occurrences retained exactly; no branch normalization performed"
+  },
+  "source_defects": [
+    {
+      "defect_id": "OLP0211-SRC-01",
+      "status": "recursion_direction_reversed_in_totality_sentence",
+      "source_artifact": {
+        "commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+        "path": "content/computability/recursive-functions/primitive-recursion.tex",
+        "lines": "23-24"
+      },
+      "original": "we'll eventually reach the step where we define\n$h(x)$ from $h(x+1)$",
+      "rationale": "The base-and-step construction computes a successor value from its immediately preceding value; the frozen sentence reverses that dependency and would not establish totality from the base case.",
+      "independent_replay": "The Turkish witness at lines 22-23 independently states that h(x+1) is defined from h(x).",
+      "smallest_correction": "replace h(x) from h(x+1) with h(x+1) from h(x)",
+      "semantic_effect": "The explanatory induction step points in the wrong computational direction.",
+      "turkish_witness_disposition": {
+        "path": "locale/tr/content/computability/recursive-functions/primitive-recursion.tex",
+        "lines": "22-23",
+        "status": "independently_corrected"
+      },
+      "confidence": "high"
+    }
+  ]
+}

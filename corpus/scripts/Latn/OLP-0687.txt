@@ -1,0 +1,747 @@
+OLP-0687
+
+1. tipli lambda normalizatsiya-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. tipli lambda normalizatsiya-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. tipli lambda normalizatsiya-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. Bu saf yapı qadam-i önerme-tip qısım-i-nın normalizatsiya alt-fayl kimlik-i-ni belgile-ir. Heç beta-qısqartıw ya teorema iddia-sı qos-ma-ir; yalnız source graf-i-de tipli lambda normalizatsiya material-i-nın däqiq·aniq yer-i-ni sabitler.
+
+5. tipli lambda normalizatsiya-i bölim-i aç-il-ir.
+
+6. Normalizatsiya özelliği her çıqarım·qorıtım·türetim-ni bəzi qısqartıw·reduksiya sırası men normal çıqarım-ga endir-etin-i-ni bildir-ir. İspat önerme-tip qarşılıq-i arqalı qurıl-ir: avval her ispat term·atama-sı normal biçim-ge qısqar-a-bil-etin-i göster-il-ir; sonra karşı tabiiy netijelew ispat-lar-i-nın normal-lıq-i elde-et-il-ir.
+
+7. Ölçew-lar rekursiv belgile-il-ir: atom formula uzunluq-i sıfır, iki bileşenli bağlağıç formula uzunluq-i bileşen uzunluq-lar-i toplam-i üstüne bir. Her beta, proyeksiya ya case redex-i-nın kesim-dereje-si onun qurıcı tip-i-nın formula uzunluq-i bol-ir. Bir ispat term-i-nın karmaşıqlıq-i içindeki redex dereje-lar-i-nın maksimum-i; normal term iç-in sıfır alın-ir.
+
+7.F1 ⁦$\len{!A}$⁩
+
+7.F2 ⁦\begin{align*}
+  \len{p} &= 0\\
+  \len{!A \land !B} &= \len{!A} + \len{!B} + 1\\
+  \len{!A \lor !B} &= \len{!A} + \len{!B} + 1 \\
+  \len{!A \lif !B} &= \len{!A} + \len{!B} + 1.
+\end{align*}⁩
+
+7.F3 ⁦$M$⁩
+
+7.F4 ⁦$\cutrank{M}$⁩
+
+7.F5 ⁦\begin{align*}
+  \cutrank{(\lambd[\typeof{x}{!A}][\typeof{N}{!B}])Q} &=
+  \len{!A} + \len{!B} + 1 \\
+  \cutrank{\ande{i}{\andi{\typeof{M}{!A}}{\typeof{N}{!B}}}} &=
+  \len{!A} + \len{!B} + 1 \\
+  \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
+    {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+    {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
+  \len{!A} + \len{!B} + 1
+\end{align*}⁩
+
+7.F6 ⁦$0$⁩
+
+7.F7 ⁦\[
+  \maxrank{M} = \max \{\cutrank{N} | N \text{ is a sub term of } M \text{
+    and is redex}\}
+\]⁩
+
+8. Almastırıw·yerine-qoyma bir redex yaratsa, iki imkan bar: redex artıq original term-de bulun-ir ve dereje-si değiş-me-ir; ya yerleştir-il-gen term bir funksiya, ürün ya toplam qurıcı-sı olaraq dış qollanım, proyeksiya ya case kontekst-i men yeni redex qur-ir. Son hal-lar-da yeni redex dereje-si almastırıl-ğan terim-ni bağla-ğan dış tip dereje-si-dan tömen bol-ir. Bu ayrım term qurılım-i üstüne induksiya men göster-il-ir.
+
+8.F1 ⁦$\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$⁩
+
+8.F2 ⁦$M
+  \not\ident x$⁩
+
+8.F3 ⁦$M$⁩
+
+8.F4 ⁦$M$⁩
+
+8.F5 ⁦$\ande{i}{x}$⁩
+
+8.F6 ⁦$N$⁩
+
+8.F7 ⁦$\andi{P_1}{P_2}$⁩
+
+8.F8 ⁦$M$⁩
+
+8.F9 ⁦$\ore{i}{x_1}{P_1}{x_2}{P_2}$⁩
+
+8.F10 ⁦$N$⁩
+
+8.F11 ⁦$\ori{i}{}{Q}$⁩
+
+8.F12 ⁦$M$⁩
+
+8.F13 ⁦$x Q$⁩
+
+8.F14 ⁦$N$⁩
+
+8.F15 ⁦$\lambd[x][P]$⁩
+
+8.F16 ⁦$\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$⁩
+
+8.F17 ⁦$\cutrank{\Subst{M}{N}{x}} = \len{!A})$⁩
+
+8.F18 ⁦$M$⁩
+
+8.F19 ⁦$M$⁩
+
+8.F20 ⁦$y$⁩
+
+8.F21 ⁦$y \not\ident x$⁩
+
+8.F22 ⁦$\Subst{y}{N}{x}$⁩
+
+8.F23 ⁦$y$⁩
+
+8.F24 ⁦$M$⁩
+
+8.F25 ⁦$\andi{N_1}{N_2}$⁩
+
+8.F26 ⁦$\lambd[x][N]$⁩
+
+8.F27 ⁦$\ori{i}{!A}{N}$⁩
+
+8.F28 ⁦$\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$⁩
+
+8.F29 ⁦$M$⁩
+
+8.F30 ⁦$\ande{i}{P}$⁩
+
+8.F31 ⁦$P$⁩
+
+8.F32 ⁦$\andi{P_1}{P_2}$⁩
+
+8.F33 ⁦$M \ident
+        \ande{i}{\andi{P_1}{P_2}}$⁩
+
+8.F34 ⁦\[
+        \Subst{M}{N}{x} \ident
+        \ande{i}{\andi{\Subst{P_1}{N}{x}}{\Subst{P_2}{N}{x}}}
+        \]⁩
+
+8.F35 ⁦$P$⁩
+
+8.F36 ⁦$x$⁩
+
+8.F37 ⁦$N$⁩
+
+8.F38 ⁦$\andi{P_1}{P_2}$⁩
+
+8.F39 ⁦\[
+        \Subst{M}{N}{x} \ident \Subst{\ande{i}{x}}{\andi{P_1}{P_2}}{x},
+        \]⁩
+
+8.F40 ⁦$\ande{i}{\andi{P_1}{P_2}}$⁩
+
+8.F41 ⁦$\cutrank{x}$⁩
+
+8.F42 ⁦$\len{!A}$⁩
+
+8.F43 ⁦$\ore{N}{x_1}{N_1}{x_2}{N_2}$⁩
+
+8.F44 ⁦$P Q$⁩
+
+9. Eger bir ispat term·atama-sı bir qadam-da qısqarıp yeni term ber-se ve original term-nın barça doğru redex alt-term-lar-i-nın kesim-dereje-si seçil-gen dış redex dereje-si-dan tömen bolsa, yeni term-degi maksimum redex dereje-si de seçil-gen dereje-den qat'iy tömen bol-ir.
+
+9.F1 ⁦$M$⁩
+
+9.F2 ⁦$M'$⁩
+
+9.F3 ⁦$\cutrank{M} > \cutrank{N}$⁩
+
+9.F4 ⁦$N$⁩
+
+9.F5 ⁦$M$⁩
+
+9.F6 ⁦$\cutrank{M} >
+  \maxrank{M'}$⁩
+
+10. Lemma redex tür-i-ne göre ispat-lan-ir. Beta hal-i-da reduct içindeki her redex ya original gövde-degi bir redex-ge aynı dereje men karşı kel-ir, ya almastırıw sebebi men yeni yaral-ip bağlayıcı tip dereje-si-dan tömen bol-ir. Ürün proyeksiya ve toplam case hal-lar-i-da aynı ayrım qollan-ir; faraz bütün doğru alt-redex dereje-lar-i-ni seçil-gen dereje-den aşağı tut-ir.
+
+10.F1 ⁦$M$⁩
+
+10.F2 ⁦$\ande{i}{\andi{M_1}{M_2}}$⁩
+
+10.F3 ⁦$M'$⁩
+
+10.F4 ⁦$M_i$⁩
+
+10.F5 ⁦$M_i$⁩
+
+10.F6 ⁦$M$⁩
+
+10.F7 ⁦$M$⁩
+
+10.F8 ⁦$(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$⁩
+
+10.F9 ⁦$M'$⁩
+
+10.F10 ⁦$\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$⁩
+
+10.F11 ⁦$M'$⁩
+
+10.F12 ⁦$N$⁩
+
+10.F13 ⁦$\cutrank{M}$⁩
+
+10.F14 ⁦$\len{!A}$⁩
+
+10.F15 ⁦$\cutrank{(\lambd[x^{!A}][N])Q}$⁩
+
+10.F16 ⁦$M$⁩
+
+10.F17 ⁦\[
+    \ore{\ori{i}{}{\typeof{N}{!A_i}}}
+        {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+        {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}},
+    \]⁩
+
+10.F18 ⁦$M' \ident \Subst{N_i}{N}{\typeof{x_i}{!A_i}}$⁩
+
+10.F19 ⁦$M'$⁩
+
+10.F20 ⁦$N_i$⁩
+
+10.F21 ⁦$\cutrank{M}$⁩
+
+10.F22 ⁦$\len{!A_i}$⁩
+
+10.F23 ⁦$\cutrank{\ore{\ori{i}{}{\typeof{N}{!A_i}}}
+      {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+      {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}}$⁩
+
+11. Her tipli ispat term·atama-sı sonlu qısqartıw·reduksiya qadam-lar-i men normal biçim-ge çat-ir. Curry–Howard qarşılıq-i-na göre her tabiiy netijelew çıqarım·qorıtım·türetim-i de aynı netije ve açıq faraz-lar-ni saqla-ğan normal çıqarım-ga çevril-ir.
+
+12. İkinci iddia ispat-term normalizatsiya-sı-dan Curry–Howard arqalı kel-ir. Birinci iddia term·atama-nın maksimum redex kesim-dereje-si üstüne tam induksiya men göster-il-ir; sabit dereje içinde maksimum-derejeli redex san-i iç-in ek sonlu induksiya qollan-ir.
+
+12.F1 ⁦$m=\maxrank{M}$⁩
+
+12.F2 ⁦$M$⁩
+
+13. Maksimum redex dereje-si sıfır bolsa term artıq normal. Aksi halda usı maksimum dereje-degi redex san-i üstüne induksiya qollan-ir. Musbat san-da, içinde aynı ya büyük derejeli doğru redex alt-term-i bulun-ma-ğan en iç maksimum redex seç-il-ir; sonlu alt-term-lar sebebi men böyle seçim her zaman bar bol-ir.
+
+13.F1 ⁦$m=0$⁩
+
+13.F2 ⁦$M$⁩
+
+13.F3 ⁦$n$⁩
+
+13.F4 ⁦$M$⁩
+
+13.F5 ⁦$m$⁩
+
+13.F6 ⁦$n=1$⁩
+
+13.F7 ⁦$N$⁩
+
+13.F8 ⁦$m = \cutrank{N} >
+      \cutrank{P}$⁩
+
+13.F9 ⁦$P$⁩
+
+14. Seçili en iç maksimum redex qısqartıl-ip reduct term alın-ir. Dereje lemma-sı bu reduct içinde yeni maksimum-derejeli redex yaral-ma-ğan-i-ni göstər-ir; buna görə maksimum derejeli redex san-i en az bir azay-ir. San musbat qal-sa iç induksiya davam-et-ir; sıfır-a in-se bütün term-nın maksimum dereje-si tömenle-ir ve dış tam induksiya qollan-ir.
+
+14.F1 ⁦$N'$⁩
+
+14.F2 ⁦$N$⁩
+
+14.F3 ⁦$\maxrank{N'} < \maxrank{N}$⁩
+
+14.F4 ⁦$n$⁩
+
+14.F5 ⁦$\cutrank=m$⁩
+
+14.F6 ⁦$m$⁩
+
+14.F7 ⁦$1$⁩
+
+14.F8 ⁦$m$⁩
+
+14.F9 ⁦$n>1$⁩
+
+14.F10 ⁦$n$⁩
+
+14.F11 ⁦$m$⁩
+
+14.F12 ⁦$n$⁩
+
+15. Tipli lambda term-lar normalizatsiya bol-ğan iç-in her beta-hesap·eseptew sonlu qısqartıw yolu men bir normal biçim-ge çat-a-bil-ir ve hesap toqta-ir. Tip saqlanıw-i netije normal term-nın başlangıç tipi-ni saqla-ğan-i-ni təmin-et-ir: funksiya tip-li term uyğun giriş tip-li argument-ge qollan-sa, alınğan normal çıxış belgili netije tip-i-de bol-ir.
+
+15.F1 ⁦$\lambd$⁩
+
+15.F2 ⁦$\beta$⁩
+
+15.F3 ⁦$\lambd$⁩
+
+15.F4 ⁦$\lambd$⁩
+
+15.F5 ⁦$N$⁩
+
+15.F6 ⁦$!A \lif !B$⁩
+
+15.F7 ⁦$!A$⁩
+
+15.F8 ⁦$!B$⁩
+
+15.F9 ⁦$M$⁩
+
+15.F10 ⁦$!A$⁩
+
+15.F11 ⁦$(NM)$⁩
+
+15.F12 ⁦$N'$⁩
+
+15.F13 ⁦$!B$⁩
+
+16. Küçlü normalizatsiya daha kuvvetli iddia: tipli lambda term·atama iç-in yalnız bəzi yaxşı qısqartıw sırası emes, izinli redex-lar-ni seç-etin her qısqartıw sırası sonlu bolup normal biçim-de bit-ir. Demek hesap-nı hansı qollanım sırası men yürüt-se de sonsuz run yaral-ma-ir ve bir değer alın-ir.
+
+16.F1 ⁦$\lambd$⁩
+
+16.F2 ⁦$\beta$⁩
+
+16.F3 ⁦$\beta$⁩
+
+17. Konfluent ya Church–Rosser özelliği bir term eki ayrı çox-qadamlı qısqartıw yolu men eki term-ge barsa, bu eki qol-nın yenə ortak bir term-ge qısqar-a-bil-etin-i-ni bildir-ir. Çox-qadamlı bağlanıs sıfır ya daha fazla beta-qısqartıw qadam-i-na izin ber-ir. Eki son term normal bolsa ortak reduct yalnız özleri bol-a-bil-ir; dolayısıyla onlar birdey. Küçlü normalizatsiya her yol-nın bitiw-ni, confluence isə seçil-gen yol-dan bağımsız bir-tek normal değer-ni təmin-et-ir.
+
+17.F1 ⁦$\lambd$⁩
+
+17.F2 ⁦$N \red N_1$⁩
+
+17.F3 ⁦$N \red
+N_2$⁩
+
+17.F4 ⁦$N'$⁩
+
+17.F5 ⁦$N_1 \red N'$⁩
+
+17.F6 ⁦$N_2 \red
+N'$⁩
+
+17.F7 ⁦$N \red N'$⁩
+
+17.F8 ⁦$N'$⁩
+
+17.F9 ⁦$\redone$⁩
+
+17.F10 ⁦$N_1$⁩
+
+17.F11 ⁦$N'$⁩
+
+17.F12 ⁦$N_1 \red N'$⁩
+
+17.F13 ⁦$N_1$⁩
+
+17.F14 ⁦$\redone$⁩
+
+17.F15 ⁦$N_1$⁩
+
+17.F16 ⁦$N_2$⁩
+
+17.F17 ⁦$N_1 = N' = N_2$⁩
+
+17.F18 ⁦$\red$⁩
+
+17.F19 ⁦$\red$⁩
+
+17.F20 ⁦$\lambd$⁩
+
+18. Tam konfluence doğrudan ispat-lan-ma-sı qıyın bol-a-bil-ir. Buna hazırlıq olaraq yalnız bir-qadamlıq iki ayrılma iç-in ortak devam qadam-lar-i bar ekan-i-ni bildir-gen zəif Church–Rosser, ya local diamond, şart-i belgile-il-ir.
+
+19. Zəif Church–Rosser özelliği: bir term bir qısqartıw qadam-i men iki ayrı term-ge bar-sa, bu eki term-dan her biri sıfır ya birden qadam men eyni ortak term-ge qısqar-a-bil-ir. Böylece her bir-qadamlıq ayrılma bir yerli elmas-da yeniden birleş-ir.
+
+19.F1 ⁦$N \redone N_1$⁩
+
+19.F2 ⁦$N \redone N_2$⁩
+
+19.F3 ⁦$N'$⁩
+
+19.F4 ⁦$N_1 \red N'$⁩
+
+19.F5 ⁦$N_2 \red N'$⁩
+
+20. Eki bir-qadamlıq reduct original term-degi eki redex-ni qısqartıw-dan kel-ir. Redex-lar ayrı yer-de bolsa qısqartıw-lar bir-biri-ne bağımsız ve sıra awıs-qanda aynı term alın-ir. Biri ekinci içinde bolsa dış redex tür-i-ne göre hal ayrıl-ir; iç qısqartıw-dan sonra dış qısqartıw ya dıştan sonra qarşı iç qısqartıw eyni almastırıl-ğan term-ge çat-ir. Böylece local diamond qurıl-ir.
+
+20.F1 ⁦$N_1$⁩
+
+20.F2 ⁦$N_2$⁩
+
+20.F3 ⁦$N$⁩
+
+20.F4 ⁦$M_1$⁩
+
+20.F5 ⁦$M_2$⁩
+
+20.F6 ⁦$M_1$⁩
+
+20.F7 ⁦$M_2$⁩
+
+20.F8 ⁦$N$⁩
+
+20.F9 ⁦$N$⁩
+
+20.F10 ⁦$N$⁩
+
+20.F11 ⁦$N(M_1,M_2)$⁩
+
+20.F12 ⁦$M_1$⁩
+
+20.F13 ⁦$M_1'$⁩
+
+20.F14 ⁦$N_1$⁩
+
+20.F15 ⁦$N(M_1',M_2)$⁩
+
+20.F16 ⁦$M_2$⁩
+
+20.F17 ⁦$M_2'$⁩
+
+20.F18 ⁦$N_2$⁩
+
+20.F19 ⁦$N(M_1,M_2')$⁩
+
+20.F20 ⁦$N(M_1',M_2')$⁩
+
+20.F21 ⁦$M_2$⁩
+
+20.F22 ⁦$M_1$⁩
+
+20.F23 ⁦$M_1$⁩
+
+20.F24 ⁦$M_1 \ident
+  \proj{1}{\pair{O_1}{O_2}}$⁩
+
+20.F25 ⁦$O_1$⁩
+
+20.F26 ⁦$M_2$⁩
+
+20.F27 ⁦$O_1$⁩
+
+20.F28 ⁦$M_2$⁩
+
+20.F29 ⁦$O_1'$⁩
+
+20.F30 ⁦$M_1$⁩
+
+20.F31 ⁦$M_2$⁩
+
+20.F32 ⁦$O_1'$⁩
+
+20.F33 ⁦$M_2$⁩
+
+20.F34 ⁦$\proj{1}{\pair{O_1'}{O_2}}$⁩
+
+20.F35 ⁦$O_2$⁩
+
+21. Newman lemma-sı bildir-ir: bir qısqartıw əlaqesi güçlü normalizatsiya bolıp zəif Church–Rosser özelliği-ne sahip bolsa, əlaqə tam konfluent bol-ir. Sonlanma sonsuz ayrılma-nı önler; yerli elmas-lar sonlu qısqartıw daraht-i-da barça qol-lar-ni yeniden birleştir-ir.
+
+21.F1 ⁦$\red$⁩
+
+22. Güçlü normalizatsiya sebebi men her qısqartıw tizimi bir normal biçim-de bit-ir; confluence ise normal biçim bir-tek-liği men teñ. Qarşıtlıq iç-in bir term-nın eki ayrı normal biçim-i bar dep faraz-et-il-ir ve original term-den bu iki netije-ge barğan musbat uzunluqlu qısqartıw tizim-lar-i seç-il-ir.
+
+22.F1 ⁦$\red$⁩
+
+22.F2 ⁦$\red$⁩
+
+22.F3 ⁦$N$⁩
+
+22.F4 ⁦$N'$⁩
+
+22.F5 ⁦$N''$⁩
+
+22.F6 ⁦\begin{align*}
+  N & = N_1' \redone N_2' \redone \dots \redone N_k' = N' \text{ and}\\
+  N & = N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''
+  \end{align*}⁩
+
+22.F7 ⁦$>0$⁩
+
+22.F8 ⁦$N$⁩
+
+23. Eki tizm-nın ilk reduct-lar-i birdey bolsa usı reduct da eki ayrı normal biçim taşır. Ayrı bolsa zəif Church–Rosser bir ortak sonrakı term ber-ir; en az bir ilk reduct original eki normal biçim-ni saqla-ir. Bu qadam tekrar-et-il-se sonsuz qısqartıw tizimi qurıl-ir, ama güçlü normalizatsiya buna izin ber-me-ir. Demek ayrı normal biçim-lar mümkün emes ve əlaqə konfluent bol-ir.
+
+23.F1 ⁦$N_1' = N_1''$⁩
+
+23.F2 ⁦$N'$⁩
+
+23.F3 ⁦$N''$⁩
+
+23.F4 ⁦$N_1' \neq N_1''$⁩
+
+23.F5 ⁦$N'''$⁩
+
+23.F6 ⁦$N_1' \red N'''$⁩
+
+23.F7 ⁦$N_1'' \red N'''$⁩
+
+23.F8 ⁦$N' \neq N''$⁩
+
+23.F9 ⁦$N''' \neq N'$⁩
+
+23.F10 ⁦$N''' \neq N''$⁩
+
+23.F11 ⁦$N_1'$⁩
+
+23.F12 ⁦$N_1''$⁩
+
+23.F13 ⁦$N$⁩
+
+23.F14 ⁦$N_1$⁩
+
+23.F15 ⁦$N \redone N_1$⁩
+
+23.F16 ⁦$N_1$⁩
+
+23.F17 ⁦$N \redone N_1
+  \redone N_2 \redone \dots$⁩
+
+23.F18 ⁦$\redone$⁩
+
+24. tipli lambda normalizatsiya-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦$\len{!A}$⁩
+⁦\begin{align*}
+  \len{p} &= 0\\
+  \len{!A \land !B} &= \len{!A} + \len{!B} + 1\\
+  \len{!A \lor !B} &= \len{!A} + \len{!B} + 1 \\
+  \len{!A \lif !B} &= \len{!A} + \len{!B} + 1.
+\end{align*}⁩
+⁦$M$⁩
+⁦$\cutrank{M}$⁩
+⁦\begin{align*}
+  \cutrank{(\lambd[\typeof{x}{!A}][\typeof{N}{!B}])Q} &=
+  \len{!A} + \len{!B} + 1 \\
+  \cutrank{\ande{i}{\andi{\typeof{M}{!A}}{\typeof{N}{!B}}}} &=
+  \len{!A} + \len{!B} + 1 \\
+  \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
+    {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+    {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
+  \len{!A} + \len{!B} + 1
+\end{align*}⁩
+⁦$0$⁩
+⁦\[
+  \maxrank{M} = \max \{\cutrank{N} | N \text{ is a sub term of } M \text{
+    and is redex}\}
+\]⁩
+⁦$\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$⁩
+⁦$M
+  \not\ident x$⁩
+⁦$M$⁩
+⁦$M$⁩
+⁦$\ande{i}{x}$⁩
+⁦$N$⁩
+⁦$\andi{P_1}{P_2}$⁩
+⁦$M$⁩
+⁦$\ore{i}{x_1}{P_1}{x_2}{P_2}$⁩
+⁦$N$⁩
+⁦$\ori{i}{}{Q}$⁩
+⁦$M$⁩
+⁦$x Q$⁩
+⁦$N$⁩
+⁦$\lambd[x][P]$⁩
+⁦$\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$⁩
+⁦$\cutrank{\Subst{M}{N}{x}} = \len{!A})$⁩
+⁦$M$⁩
+⁦$M$⁩
+⁦$y$⁩
+⁦$y \not\ident x$⁩
+⁦$\Subst{y}{N}{x}$⁩
+⁦$y$⁩
+⁦$M$⁩
+⁦$\andi{N_1}{N_2}$⁩
+⁦$\lambd[x][N]$⁩
+⁦$\ori{i}{!A}{N}$⁩
+⁦$\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$⁩
+⁦$M$⁩
+⁦$\ande{i}{P}$⁩
+⁦$P$⁩
+⁦$\andi{P_1}{P_2}$⁩
+⁦$M \ident
+        \ande{i}{\andi{P_1}{P_2}}$⁩
+⁦\[
+        \Subst{M}{N}{x} \ident
+        \ande{i}{\andi{\Subst{P_1}{N}{x}}{\Subst{P_2}{N}{x}}}
+        \]⁩
+⁦$P$⁩
+⁦$x$⁩
+⁦$N$⁩
+⁦$\andi{P_1}{P_2}$⁩
+⁦\[
+        \Subst{M}{N}{x} \ident \Subst{\ande{i}{x}}{\andi{P_1}{P_2}}{x},
+        \]⁩
+⁦$\ande{i}{\andi{P_1}{P_2}}$⁩
+⁦$\cutrank{x}$⁩
+⁦$\len{!A}$⁩
+⁦$\ore{N}{x_1}{N_1}{x_2}{N_2}$⁩
+⁦$P Q$⁩
+⁦$M$⁩
+⁦$M'$⁩
+⁦$\cutrank{M} > \cutrank{N}$⁩
+⁦$N$⁩
+⁦$M$⁩
+⁦$\cutrank{M} >
+  \maxrank{M'}$⁩
+⁦$M$⁩
+⁦$\ande{i}{\andi{M_1}{M_2}}$⁩
+⁦$M'$⁩
+⁦$M_i$⁩
+⁦$M_i$⁩
+⁦$M$⁩
+⁦$M$⁩
+⁦$(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$⁩
+⁦$M'$⁩
+⁦$\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$⁩
+⁦$M'$⁩
+⁦$N$⁩
+⁦$\cutrank{M}$⁩
+⁦$\len{!A}$⁩
+⁦$\cutrank{(\lambd[x^{!A}][N])Q}$⁩
+⁦$M$⁩
+⁦\[
+    \ore{\ori{i}{}{\typeof{N}{!A_i}}}
+        {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+        {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}},
+    \]⁩
+⁦$M' \ident \Subst{N_i}{N}{\typeof{x_i}{!A_i}}$⁩
+⁦$M'$⁩
+⁦$N_i$⁩
+⁦$\cutrank{M}$⁩
+⁦$\len{!A_i}$⁩
+⁦$\cutrank{\ore{\ori{i}{}{\typeof{N}{!A_i}}}
+      {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
+      {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}}$⁩
+⁦$m=\maxrank{M}$⁩
+⁦$M$⁩
+⁦$m=0$⁩
+⁦$M$⁩
+⁦$n$⁩
+⁦$M$⁩
+⁦$m$⁩
+⁦$n=1$⁩
+⁦$N$⁩
+⁦$m = \cutrank{N} >
+      \cutrank{P}$⁩
+⁦$P$⁩
+⁦$N'$⁩
+⁦$N$⁩
+⁦$\maxrank{N'} < \maxrank{N}$⁩
+⁦$n$⁩
+⁦$\cutrank=m$⁩
+⁦$m$⁩
+⁦$1$⁩
+⁦$m$⁩
+⁦$n>1$⁩
+⁦$n$⁩
+⁦$m$⁩
+⁦$n$⁩
+⁦$\lambd$⁩
+⁦$\beta$⁩
+⁦$\lambd$⁩
+⁦$\lambd$⁩
+⁦$N$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$M$⁩
+⁦$!A$⁩
+⁦$(NM)$⁩
+⁦$N'$⁩
+⁦$!B$⁩
+⁦$\lambd$⁩
+⁦$\beta$⁩
+⁦$\beta$⁩
+⁦$\lambd$⁩
+⁦$N \red N_1$⁩
+⁦$N \red
+N_2$⁩
+⁦$N'$⁩
+⁦$N_1 \red N'$⁩
+⁦$N_2 \red
+N'$⁩
+⁦$N \red N'$⁩
+⁦$N'$⁩
+⁦$\redone$⁩
+⁦$N_1$⁩
+⁦$N'$⁩
+⁦$N_1 \red N'$⁩
+⁦$N_1$⁩
+⁦$\redone$⁩
+⁦$N_1$⁩
+⁦$N_2$⁩
+⁦$N_1 = N' = N_2$⁩
+⁦$\red$⁩
+⁦$\red$⁩
+⁦$\lambd$⁩
+⁦$N \redone N_1$⁩
+⁦$N \redone N_2$⁩
+⁦$N'$⁩
+⁦$N_1 \red N'$⁩
+⁦$N_2 \red N'$⁩
+⁦$N_1$⁩
+⁦$N_2$⁩
+⁦$N$⁩
+⁦$M_1$⁩
+⁦$M_2$⁩
+⁦$M_1$⁩
+⁦$M_2$⁩
+⁦$N$⁩
+⁦$N$⁩
+⁦$N$⁩
+⁦$N(M_1,M_2)$⁩
+⁦$M_1$⁩
+⁦$M_1'$⁩
+⁦$N_1$⁩
+⁦$N(M_1',M_2)$⁩
+⁦$M_2$⁩
+⁦$M_2'$⁩
+⁦$N_2$⁩
+⁦$N(M_1,M_2')$⁩
+⁦$N(M_1',M_2')$⁩
+⁦$M_2$⁩
+⁦$M_1$⁩
+⁦$M_1$⁩
+⁦$M_1 \ident
+  \proj{1}{\pair{O_1}{O_2}}$⁩
+⁦$O_1$⁩
+⁦$M_2$⁩
+⁦$O_1$⁩
+⁦$M_2$⁩
+⁦$O_1'$⁩
+⁦$M_1$⁩
+⁦$M_2$⁩
+⁦$O_1'$⁩
+⁦$M_2$⁩
+⁦$\proj{1}{\pair{O_1'}{O_2}}$⁩
+⁦$O_2$⁩
+⁦$\red$⁩
+⁦$\red$⁩
+⁦$\red$⁩
+⁦$N$⁩
+⁦$N'$⁩
+⁦$N''$⁩
+⁦\begin{align*}
+  N & = N_1' \redone N_2' \redone \dots \redone N_k' = N' \text{ and}\\
+  N & = N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''
+  \end{align*}⁩
+⁦$>0$⁩
+⁦$N$⁩
+⁦$N_1' = N_1''$⁩
+⁦$N'$⁩
+⁦$N''$⁩
+⁦$N_1' \neq N_1''$⁩
+⁦$N'''$⁩
+⁦$N_1' \red N'''$⁩
+⁦$N_1'' \red N'''$⁩
+⁦$N' \neq N''$⁩
+⁦$N''' \neq N'$⁩
+⁦$N''' \neq N''$⁩
+⁦$N_1'$⁩
+⁦$N_1''$⁩
+⁦$N$⁩
+⁦$N_1$⁩
+⁦$N \redone N_1$⁩
+⁦$N_1$⁩
+⁦$N \redone N_1
+  \redone N_2 \redone \dots$⁩
+⁦$\redone$⁩

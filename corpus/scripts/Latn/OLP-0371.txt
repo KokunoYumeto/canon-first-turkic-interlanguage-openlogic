@@ -1,0 +1,99 @@
+OLP-0371
+
+1. Parallel beta-eta reduksiya bölim-i-ni aç ve Church–Rosser xasiyet-i-ni isbatla-w hedef-i-ni bildir.
+
+2. Parallel beta-eta reduksiya üçün deyişken, abstraksiya, qullanım ve beta qısqartma qa'de-ler-i-ni ber. Donmuş abstraksiya qa'de-si farz-da beta-eta munasibet-i ornı-na yalış olaraq ancaq beta munasibet-i-ni qullan-ar.
+
+3. N parallel beta-eta arqalu N-prim-ge kel-se, x N-de azat bolma-gan şart altında lambda x dot biçim-i-ndeki N x-ni N-prim-ge indir-gen parallel eta qa'de-si-ni qos.
+
+4. Parallel beta-eta reduksiya refleksiv-dir dep bildir ve isbat-nı tapşırıq hem mesele dep bıraq; amma donmuş abstraksiya qa'de-si teorema-nı abstraksiya-lar üçün yalğan qıl-ar.
+
+5. Beta-eta tam gelişim-i üçün beş rekursiv teñleme ber. Donmuş anıqlama-daki genel abstraksiya hal-i eta-redex hal-i menen üst-üste tüş-er ve eki-si bir-bir-i-ne uyuşma-yar.
+
+6. Tutul-uw-dan qorun-gan yer almaştırma niyet etil-gen parallel beta-eta reduksiya-nı saqla-yar dep bildir; donmuş abstraksiya qa'de-si induksiya-nı destek-le-meydi.
+
+7. Ilk dört çıqarım hal-i-ni bıraq ve eta qısqartma hal-i-ni hesapla. Bıraqıl-gan abstraksiya hal-i donmuş qa'de xata-sı-n taşır; eta hal-i de gösteril-gen yer almaştırma teñlik-i ve yan-şart üçün gerek alfa-tazelik şart-ları-n tüşir-er.
+
+8. Niyet etil-gen her parallel beta-eta redukt bir ortaq tam-gelişim hedef-i-ne jet-er dep bildir; amma donmuş munasibet ve üst-üste tüş-gen tam-gelişim teñleme-ler-i bu iddia-nı yazıl-gan halda belirsiz qıl-ar.
+
+9. Beta-ge oxşaş hal-lar-nı bıraq; eta qısqartma hal-i-ni induksiya farz-ı ve eta tam-gelişim teñleme-si menen tekser. Bu teñleme belirsiz ve formal olaraq doğrulan-ma-gan anıqlama-nıñ bir parça-sı-dır.
+
+10. Iddia etil-gen ortaq tam-gelişim hedef-i-nden Church–Rosser xasiyet-i-ni çıqar; donmuş munasibet ve belirsiz hedef bu qısqa isbat-nı geçersiz qıl-ar.
+
+11. Parallel beta-eta reduksiya bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦$\beta\eta$⁩
+⁦$\beta\eta$⁩
+⁦$\beta\eta$⁩
+⁦$\beta\eta$⁩
+⁦$\beredpar$⁩
+⁦$\beta\eta$⁩
+⁦$\beredpar$⁩
+⁦$x \beredpar x$⁩
+⁦$N \xrightarrow{\beta} N'$⁩
+⁦$\lambd[x][N] \beredpar
+      \lambd[x][N']$⁩
+⁦$P \beredpar P'$⁩
+⁦$Q \beredpar Q'$⁩
+⁦$PQ \beredpar
+      P'Q'$⁩
+⁦$N \beredpar N'$⁩
+⁦$Q \beredpar Q'$⁩
+⁦$(\lambd[x][N])Q \beredpar \Subst{N'}{Q'}{x}$⁩
+⁦$N \beredpar N'$⁩
+⁦$\lambd[x][Nx]
+      \beredpar N'$⁩
+⁦$x \notin FV(N)$⁩
+⁦$M \beredpar M$⁩
+⁦$\beta\eta$⁩
+⁦$\beta\eta$⁩
+⁦$\becd{M}$⁩
+⁦$M$⁩
+⁦\begin{align}
+    \becd{x} &= x \ollabel{defn:becd1} \\
+    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
+    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{if $P$ is not a $\lambd$-abstract} 
+    \ollabel{defn:becd3} \\
+    \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
+                             \ollabel{defn:becd4} \\
+    \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} & \text{if $x
+                                                      \notin FV(N)$}
+  \end{align}⁩
+⁦$P$⁩
+⁦$\lambd$⁩
+⁦$x
+                                                      \notin FV(N)$⁩
+⁦$M \beredpar M'$⁩
+⁦$R \beredpar R'$⁩
+⁦$\Subst{M}{R}{y}
+  \beredpar \Subst{M'}{R'}{y}$⁩
+⁦$M \beredpar M'$⁩
+⁦$M$⁩
+⁦$\lambd[x][Nx]$⁩
+⁦$M'$⁩
+⁦$N'$⁩
+⁦$x$⁩
+⁦$N'$⁩
+⁦$x \notin
+  FV(N)$⁩
+⁦$N \beredpar N'$⁩
+⁦$\Subst{(\lambd[x][Nx])}{R}{y} \beredpar \Subst{N'}{R'}{y}$⁩
+⁦$\lambd[x][\Subst{N}{R}{y} x] \beredpar \Subst{N'}{R'}{y}$⁩
+⁦$M \beredpar M'$⁩
+⁦$M' \beredpar \becd{M}$⁩
+⁦$M \beredpar M'$⁩
+⁦$M$⁩
+⁦$\lambd[x][Nx]$⁩
+⁦$M'$⁩
+⁦$N'$⁩
+⁦$x$⁩
+⁦$N$⁩
+⁦$N'$⁩
+⁦$x \notin FV(N)$⁩
+⁦$N
+  \beredpar N'$⁩
+⁦$N' \beredpar
+  \becd{(\lambd[x][Nx])}$⁩
+⁦$N' \beredpar \becd{N}$⁩
+⁦$\beredpar$⁩

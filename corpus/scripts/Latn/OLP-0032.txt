@@ -1,0 +1,135 @@
+Bölim: Alternativ cütleme funksiya-sı
+
+1. Başlıq
+Bu bölim natural san cüt-ler-i üçün başqa bir kodla-w/enumerasiya quruluş-ı ber-er.
+
+2. Birinci sıra-nı boş yer-ler-ge qoy-uw
+Pozitif pozitsiya-lar ⁦$1,2,3,\dots$⁩ bilen başla. ⁦$\tuple{0,m}$⁩ cüt-ler-in her ikinci boş pozitsiya-ya qoy: ⁦$\tuple{0,0}$⁩ pozitsiya 1-de, ⁦$\tuple{0,1}$⁩ pozitsiya 3-de, ⁦$\tuple{0,2}$⁩ pozitsiya 5-de, ve belə davam eder. İngiliz prose ikinci cüt-ni yanlış ⁦$\tuple{0,2}$⁩ dey-er; göstəril-gen sıra ve indeks qayda-sı onun ⁦$\tuple{0,1}$⁩ ol-gan-ın zorunlu eder.
+
+3. Qalan boşluq-lar-nı ardıcıl doldur-uw
+Qalan pozitsiya-lar-nıñ her ikinci-si-ne ⁦$\tuple{1,m}$⁩ qoy; sonra aynı usul bilen ⁦$\tuple{2,m}$⁩, ⁦$\tuple{3,m}$⁩, ve davamı-nı qoy. Kaynak prose ⁦$\tuple{2,m}$⁩ sıra-sın iki dəfə yazar ve «place» söz-in tekil qullan-ar; tamamlan-gan sıra bunı ardıcıl sıra-lar ve çoxlu boş pozitsiya-lar olaraq düzelt-er.
+
+Alın-gan enumerasiya başı:
+⁦\[
+\tuple{0,0},\tuple{1,0},\tuple{0,1},\tuple{2,0},\tuple{0,2},
+\tuple{1,1},\tuple{0,3},\tuple{3,0},\tuple{0,4},\tuple{1,2},\dots
+\]⁩
+
+4. San nəzəriyyəsi formulu
+Pozitif pozitsiya cedvel-i-de sıra 0 tək san-lar-dır: ⁦$2m+1$⁩. Sıra 1: ⁦$2(2m+1)$⁩; sıra 2: ⁦$4(2m+1)$⁩; ümumi ⁦$\tuple{n,m}$⁩ pozitsiya-sı ⁦$2^n(2m+1)$⁩. Pozitif pozitsiya-dan bir çıx-ar-ip natural kod alın-ar.
+
+5. Cütleme funksiya-sı
+⁦$h\colon\Nat^2\to\Nat$⁩:
+⁦\[
+h(n,m)=2^n(2m+1)-1.
+\]⁩
+Bu injektiv-dır; əslində her pozitif san-nıñ biricik ⁦$2^n$⁩ dəfə tək san faktorizasiya-sı quruluş-nı bijektiv eder.
+
+6. Hesab mısal-lar-ı
+⁦$h(0,0)=2^0(2\cdot0+1)-1=0$⁩.
+⁦$h(1,2)=2^1(2\cdot2+1)-1=2\cdot5-1=9$⁩.
+⁦$h(2,6)=2^2(2\cdot6+1)-1=51$⁩.
+
+7. Surjektiv olmayan kod-lar
+⁦$\Nat^2$⁩-den natural kod-lar-ga injektiv eşleme bütün kod-lar üstine örte-mey bil-er. Bu halda ters funksiya yalnız görüntü toplam-ı-da ta'rifli qısmi funksiya-dır.
+
+8. Asal qüvvet kod-ı
+⁦$j\colon\Nat^2\to\Nat^+$⁩:
+⁦\[
+j(n,m)=2^n3^m.
+\]⁩
+Asal faktorizasiya-nıñ biricik-lik-i bu eşleme-ni injektiv eder; dolayısıyla ⁦$\Nat^2\to\Nat$⁩ kod-ı da ber-er. Surjektivlik iddia edil-mes.
+
+Tam formula qayta-yazım:
+⁦$\Nat^2$⁩
+⁦$\tuple{n,m}$⁩
+⁦$0$⁩
+⁦$\tuple{0,m}$⁩
+⁦$\tuple{0,0}$⁩
+⁦$\tuple{0,2}$⁩
+⁦\[\small
+\begin{array}{@{}c c c c c c c c c c c@{}}
+\mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
+\tuple{0,0} &  & \tuple{0,1} &  & \tuple{0,2} &  & \tuple{0,3} & & \tuple{0,4} &  & \dots \\
+\end{array}
+\]⁩
+⁦$\tuple{1,m}$⁩
+⁦\[\small
+\begin{array}{@{}c c c c c c c c c c c@{}}
+\mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
+\tuple{0,0} & \tuple{1,0} & \tuple{0,1} &  & \tuple{0,2} & \tuple{1,1} & 
+\tuple{0,3} & & \tuple{0,4} &  \tuple{1,2} & \dots \\
+\end{array}
+\]⁩
+⁦$\tuple{2,m}$⁩
+⁦$\tuple{2,m}$⁩
+⁦\[\small
+\begin{array}{@{}cc c c c c c c c c c@{}}
+\mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
+\tuple{0,0} & \tuple{1,0} & \tuple{0,1} & \tuple{2,0}  & \tuple{0,2} & 
+\tuple{1,1} & \tuple{0,3} & \tuple{3,0}  & \tuple{0,4} &  \tuple{1,2} & \dots \\
+\end{array}
+\]⁩
+⁦\[
+\begin{array}{ c | c | c | c | c | c | c | c }
+& \mathbf 0 & \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \dots \\
+\hline
+\mathbf 0 & 1 & 3 & 5 & 7 & 9 & 11 & \dots \\
+\hline
+\mathbf 1 & 2 & 6 & 10 & 14 & 18 & \dots & \dots \\
+\hline
+\mathbf 2 & 4 & 12 & 20 & 28 & \dots & \dots & \dots \\
+\hline
+\mathbf 3 & 8 & 24 & 40 & \dots & \dots & \dots & \dots \\
+\hline
+\mathbf 4 & 16 & 48 & \dots & \dots & \dots & \dots & \dots \\
+\hline
+\mathbf 5 & 32 & \dots & \dots & \dots & \dots & \dots & \dots \\
+\hline
+\vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \vdots & \ddots\\
+\end{array}
+\]⁩
+⁦$0$⁩
+⁦$\tuple{0,m}$⁩
+⁦$2m+1$⁩
+⁦$\tuple{1,m}$⁩
+⁦$2 \cdot (2m+1)$⁩
+⁦$\tuple{2,m}$⁩
+⁦$4 \cdot (2m+1)$⁩
+⁦$(2m+1)$⁩
+⁦$1$⁩
+⁦$2$⁩
+⁦$4$⁩
+⁦$8$⁩
+⁦$2$⁩
+⁦$1= 2^0$⁩
+⁦$2 = 2^1$⁩
+⁦$4 = 2^2$⁩
+⁦$8 = 2^3$⁩
+⁦$\tuple{n,m}$⁩
+⁦$2^n$⁩
+⁦$2^n \cdot (2m+1)$⁩
+⁦$\tuple{0,0}$⁩
+⁦$1$⁩
+⁦$0$⁩
+⁦$1$⁩
+⁦$h\colon \Nat^2 \to \Nat$⁩
+⁦\[
+h(n,m) = 2^n (2m+1) - 1
+\]⁩
+⁦$\Nat^2$⁩
+⁦$\Nat^2$⁩
+⁦$\tuple{0,0}$⁩
+⁦$h(0,0) = 2^0(2\cdot 0+1) - 1 = 0$⁩
+⁦$\tuple{1,2}$⁩
+⁦$2^{1} \cdot (2 \cdot 2 + 1) - 1 = 2
+\cdot 5 - 1 = 9$⁩
+⁦$\tuple{2,6}$⁩
+⁦$2^{2} \cdot (2
+\cdot 6 + 1) - 1 = 51$⁩
+⁦$\Nat^2$⁩
+⁦$j\colon \Nat^2 \to \Nat^+$⁩
+⁦\[
+j(n,m) = 2^n3^m
+\]⁩
+⁦$\Nat^2 \to \Nat$⁩

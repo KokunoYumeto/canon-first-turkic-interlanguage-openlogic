@@ -1,0 +1,140 @@
+Bölim: Propozisional formula
+
+1. Bölim başlığı
+Bu bölim-niñ atı propozisional formula-dır; formula ataması qaynaqta P termin token-i men beril-er.
+
+2. Formula neler-den qurıl-ar
+Propozisional formula-lar propozisional deyişken-ler-den ve mantıq bağlağıç-ları men qurıl-ar. ⁦prvFalse⁩ aktiv bolsa yalğanlıq sabiti ⁦$\lfalse$⁩ da kir-er; ⁦prvTrue⁩ aktiv bolsa haqiqat sabiti ⁦$\ltrue$⁩ da kir-er. Qaynaqta vergül men ve bağlağıçınıñ tartibi bu eki tag-niñ qaysısı açıq bolğanına bağlı iç-içe butaq-lar men belgilen-er.
+
+3. Alfabe
+Bu til-niñ alfabe-si sayılabilir deyişken kümesi ⁦$\PVar=\{\Obj p_0,\Obj p_1,\dots\}$⁩ men başlar. ⁦prvFalse⁩ ve ⁦prvTrue⁩ açıq bolsa sabit-lar sırasıyla ⁦$\lfalse$⁩ ve ⁦$\ltrue$⁩ körün-er; ⁦prvNot⁩, ⁦prvAnd⁩, ⁦prvOr⁩, ⁦prvIf⁩, ⁦prvIff⁩ açıq bolsa bağlağıç-lar ⁦$\lnot$⁩, ⁦$\land$⁩, ⁦$\lor$⁩, ⁦$\lif$⁩, ⁦$\liff$⁩ da kir-er. Tinış belgileri açıq qavs, yapıq qavs, ve vergül-dür.
+
+4. Til adı
+Bu propozisional mantıq tili ⁦$\Lang L_0$⁩ dep belgilen-er.
+
+5. Anıqlanğan simvol-lar
+Eger ⁦defNot, defOr, defAnd, defIf, defIff, defTrue, defFalse, defEx, defAll⁩ dizisinden her-hansı tag aktiv bolsa, qaynaq başlanğıç simvol men anıqlanğan qısqa-yazımnı ajrata-dı. Şunda sırasıyla ⁦$\lnot$⁩, ⁦$\land$⁩, ⁦$\lor$⁩, ⁦$\lif$⁩, ⁦$\liff$⁩, ⁦$\lfalse$⁩, ve ⁦$\ltrue$⁩ anıqlanğan simvol sıpatında körsətil-e bil-er. ⁦defEx⁩ ve ⁦defAll⁩ bu proposisional envanter-de müvafiq kiritiş bermey-di, ama tag listesi içinde saqlan-ar.
+
+6. Qısqa-yazımnıñ vazifesi
+Aynı tag-blok içinde anıqlanğan simvol til-niñ başlanğıç hissesi emes; ol qeyri-resmi qısqa-yazım vazifesi kör-er. Formula-larnı qısqart-ıp qana qalmay, ispat-larda her başlanğıç simvol üçün ayrı hal isbatı talabını da azalt-ar.
+
+7. Alternativ atamalar
+Qaynaq terislew üçün ⁦$\{\sim,\neg,!\}$⁩, ve-bağlağıç üçün ⁦$\{\wedge,\cdot,\&\}$⁩, şartlı üçün ⁦$\{\rightarrow,\Rightarrow,\supset\}$⁩ alternativlerin yaza-dı. Eger ⁦prvIff⁩ ya ⁦defIff⁩ aktiv bolsa, eki-yönlü şartlı üçün ⁦$\{\leftrightarrow,\Leftrightarrow,\equiv\}$⁩ da beril-er. Eger ⁦prvFalse⁩ ya ⁦defFalse⁩ aktiv bolsa ⁦$\lfalse$⁩ yalğanlıq, falsum, bottom ataları men; eger ⁦prvTrue⁩ ya ⁦defTrue⁩ aktiv bolsa ⁦$\ltrue$⁩ haqiqat, verum, top ataları men atala-dı.
+
+8. Formula-larnıñ induktiv kümesi
+Formula kümesi ⁦$\Frm[L_0]$⁩ en kiçi induktiv küme-dir. ⁦prvFalse⁩ aktiv bolsa ⁦$\lfalse\in\Frm[L_0]$⁩, ⁦prvTrue⁩ aktiv bolsa ⁦$\ltrue\in\Frm[L_0]$⁩, ve her halda ⁦$\Obj p_i\in\PVar\Longrightarrow\Obj p_i\in\Frm[L_0]$⁩. Aktiv bağlağıç-lar qurılış bənd-ları men küme-ni yap-ar: ⁦$!A\in\Frm[L_0]\Longrightarrow\lnot !A\in\Frm[L_0]$⁩, ⁦$!A,!B\in\Frm[L_0]\Longrightarrow(!A\land !B)\in\Frm[L_0]$⁩, ⁦$!A,!B\in\Frm[L_0]\Longrightarrow(!A\lor !B)\in\Frm[L_0]$⁩, ⁦$!A,!B\in\Frm[L_0]\Longrightarrow(!A\lif !B)\in\Frm[L_0]$⁩, ve ⁦$!A,!B\in\Frm[L_0]\Longrightarrow(!A\liff !B)\in\Frm[L_0]$⁩. Ayrıca ⁦limitClause⁩ aktiv bolsa, qaynaq ⁦$\Frm[L_0]\text{ contains nothing except outputs of the enabled clauses}$⁩ şertini de açıq qoya-dı.
+
+9. Basamak basamak qurılış
+Bu induktiv ta'rif formula-larnı sonsuz köp basamaqta qurar. Başlangıç basamağında aktiv sabit-lar ⁦$\ltrue$⁩ ve ⁦$\lfalse$⁩ atomik-dir, deyişken nümunesi sıpatında ⁦$\Obj p_i$⁩ da atomik-dir; sonrakı basamaq-lar avvalkı natijelerge qurılış qa'deleri-ni tatbiq et-er. Demek bir satr-nıñ formula bol-uşı tam şu şert men tutul-ar: ⁦$!A\in\Frm[L_0]\Longleftrightarrow(\exists n<\omega)\;!A\text{ is constructed at stage }n$⁩.
+
+10. Dış qavs-nı tüşürüw
+İkili bağlağıç men qurılğan tam şekil ⁦$(!B\ast !C)$⁩ körüniş üçün dış qavs-larsız ⁦$!B\ast !C$⁩ sıpatında da yazıla bil-er. Bu yalnız yazılışnı yengilleştir-er; sintaktik aynılıq özger-mez.
+
+11. Qısqa-yazılmış operator ta'rifleri
+Bu ta'rifler yalnız ⁦defNot, defOr, defAnd, defIf, defIff, defTrue, defFalse, defEx, defAll⁩ tag-blokı aktiv iken ishləy-er. ⁦defTrue⁩ aktiv bolsa, ⁦$\ltrue$⁩ ya ⁦$\ltrue\ident\lnot\lfalse$⁩ men, ya da ⁦$\ltrue\ident(!A\lor\lnot !A)$⁩ men anıqlan-ar; ⁦defFalse⁩ aktiv bolsa, ⁦$\lfalse$⁩ ya ⁦$\lfalse\ident\lnot\ltrue$⁩ men, ya da ⁦$\lfalse\ident(!A\land\lnot !A)$⁩ men anıqlan-ar. Negatsiya üçün ⁦$\lnot !A\ident(!A\lif\lfalse)$⁩ beril-er. Disjunksiya üçün ⁦$!A\lor !B\ident\lnot(\lnot !A\land\lnot !B)$⁩ yahut ⁦$!A\lor !B\ident(\lnot !A\lif !B)$⁩; konjunksiya üçün ⁦$!A\land !B\ident\lnot(\lnot !A\lor\lnot !B)$⁩ yahut ⁦$!A\land !B\ident\lnot(!A\lif\lnot !B)$⁩ beril-er. Şartlı ta'rif-te manba qatası açıq qal-ar: ⁦defIf⁩ ve ⁦prvOr⁩ birge aktiv iken qaynaqtaki exact satr ⁦$!A\lif !B\ident\lnot !A\lor !B)$⁩ dep bir artıq yapıq qavs bas-ar. Oquw metni buni audit-ten gizlemey-di; en kiçi tuzatış sıpatında ⁦$!A\lif !B\ident\lnot !A\lor !B$⁩ oqılışın ayır-ar. ⁦prvOr⁩ aktiv emes bolsa alternativ şartlı ta'rif ⁦$!A\lif !B\ident\lnot(!A\land\lnot !B)$⁩, ve bikoşul ta'rifi ⁦$!A\liff !B\ident((!A\lif !B)\land(!B\lif !A))$⁩ bol-ar.
+
+12. Sintaktik aynılıq
+Metatil-däki ⁦$\ident$⁩ simvolı semantik eşdegerlikni emes, satr-lar arasındaki tam sintaktik aynılıqnı bildir-er. Onuñ açıq ta'rifi şu-dur: ⁦$!A\ident !B\Longleftrightarrow(|!A|=|!B|\land(\forall i<|!A|)\,!A_i=!B_i)$⁩.
+
+13. Qoşma satr örnegi
+Aynılıq nişanı qoşma satr-lar arasynda da qullanıl-ar. Mesela ⁦$!A\ident(!B\lor !C)$⁩ demek, ⁦$!A$⁩ satrı açıq qavs, ⁦$!B$⁩, ⁦$\lor$⁩, ⁦$!C$⁩, ve yapıq qavs-ni aynen şu sıra men ber-er. Bundan birinci belginiñ açıq qavs bol-uşı ve ⁦$!B$⁩ niñ ekinçi orın-dan başlayan alt-satr bol-uşı kimi neticeler chiq-ar.
+
+Tam formula qayta-yazım:
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\PVar$⁩
+⁦$\Obj p_0$⁩
+⁦$\Obj p_1$⁩
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\liff$⁩
+⁦$\Lang L_0$⁩
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\liff$⁩
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\sim$⁩
+⁦$\neg$⁩
+⁦$\wedge$⁩
+⁦$\cdot$⁩
+⁦$\&$⁩
+⁦$\rightarrow$⁩
+⁦$\Rightarrow$⁩
+⁦$\supset$⁩
+⁦$\leftrightarrow$⁩
+⁦$\Leftrightarrow$⁩
+⁦$\equiv$⁩
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\Frm[L_0]$⁩
+⁦$\lfalse$⁩
+⁦$\ltrue$⁩
+⁦$\Obj p_i$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \land
+  !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \lor !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \lif !B)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$(!A \liff !B)$⁩
+⁦$\ltrue$⁩
+⁦$\lfalse$⁩
+⁦$\Obj p_i$⁩
+⁦$(!B \ast !C)$⁩
+⁦$!B$⁩
+⁦$!C$⁩
+⁦$\ast$⁩
+⁦$!B \ast !C$⁩
+⁦$\ltrue$⁩
+⁦$\lnot\lfalse$⁩
+⁦$(!A \lor \lnot !A)$⁩
+⁦$!A$⁩
+⁦$\lfalse$⁩
+⁦$\lnot\ltrue$⁩
+⁦$(!A \land \lnot !A)$⁩
+⁦$!A$⁩
+⁦$\lnot !A$⁩
+⁦$!A \lif \lfalse$⁩
+⁦$!A \lor !B$⁩
+⁦$\lnot(\lnot !A \land \lnot !B)$⁩
+⁦$\lnot !A \lif
+    !B$⁩
+⁦$!A \land !B$⁩
+⁦$\lnot(\lnot !A \lor \lnot !B)$⁩
+⁦$\lnot (!A \lif
+    \lnot !B)$⁩
+⁦$!A \lif !B$⁩
+⁦$\lnot !A \lor !B)$⁩
+⁦$\lnot (!A \land \lnot !B)$⁩
+⁦$!A \liff !B$⁩
+⁦$(!A \lif !B) \land (!B
+  \lif !A)$⁩
+⁦$\ident$⁩
+⁦$!A \ident !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\ident$⁩
+⁦$!A \ident (!B \lor !C)$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\lor$⁩
+⁦$!C$⁩
+⁦$!A$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\lor$⁩

@@ -1,0 +1,85 @@
+OLP-0377
+
+1. Haqıqat qiymat-ları ve munasibet-ler bölim-i-ni aç.
+
+2. Doğru-nı birinçi argument-ni, yalğan-nı ekinçi argument-ni seç-gen lambda seçici-ler-i menen kodla.
+
+3. Eki Boolean seçici-niñ nece işle-gen-i-ni ve eki argument üstindegi reduksiya-ları-n izahla. Donmuş izah bir ortaç uyuşma xata-sı-n saqla-yar.
+
+4. San-sal munasibet-ni, kodlan-gan kir-iw-ler üstinde kod doğru ya kod yalğan-a reduksiya et-gen term arqalu lambda-anıqlan-a bilir dep anıqla. Donmuş anıqlama n-argument-li ve k-argument-li indeks-ler-ni uyuştur-ma-yar.
+
+5. IsZero term-i-ni doğru-dan başlat ve numeral idarä et-gen her iterasiya-da qiymat-nı yalğan menen almaştır; böylece ancaq sıfır doğru qaytar-ar.
+
+6. Boolean inkâr ve birleşim term-ler-i-ni seçici davranış-ı arqalu anıqla.
+
+7. Not bir seçici-ni ters-i-ne çevir-er; And ancaq ilk argument doğru bolsa y-ni seç-er dep reduksiya menen tekser.
+
+8. And-niñ niyet etil-gen yorum-ı-n Boolean kir-iw-ler menen sınırla; tip-siz sistem-de ihtiyari term-ler Boolean normal biçim-i-ne jet-me-yebilir.
+
+9. Qamra-yıcı ya-ve ve istisna-lı ya-ve üçün lambda term-ler qur.
+
+10. Haqıqat-qiymat bölim-i-ni sonlandır.
+
+Tam formula qayta-yazım:
+⁦\begin{align*}
+  \fn{true} & \ident \lambd[x][\lambd[y][x]]\\
+  \fn{false} & \ident \lambd[x][\lambd[y][y]]
+\end{align*}⁩
+⁦$\fn{true}$⁩
+⁦$\fn{false}$⁩
+⁦$\fn{true}\, M N$⁩
+⁦$M$⁩
+⁦$\fn{false}\, M N$⁩
+⁦$N$⁩
+⁦$R \subseteq \Nat^n$⁩
+⁦$R$⁩
+⁦\begin{align*}
+  R\, \num{n_1} \dots \num{n_k} & \bred \fn{true}
+  \intertext{whenever $R(n_1, \dots, n_k)$ and}
+  R\, \num{n_1} \dots \num{n_k} & \bred \fn{false}
+\end{align*}⁩
+⁦$R(n_1, \dots, n_k)$⁩
+⁦$\fn{IsZero} = \{0\}$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦\[
+  \fn{IsZero} \ident \lambd[n][n (\lambd[x][\fn{false}])\, \fn{true}].
+\]⁩
+⁦$n$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{false}$⁩
+⁦$n$⁩
+⁦$\fn{true}$⁩
+⁦$n = 0$⁩
+⁦\begin{align*}
+  \fn{Not} & \ident \lambd[x][x\, \fn{false}\, \fn{true}]\\
+  \fn{And} & \ident \lambd[x][\lambd[y][xy \,\fn{false}]]
+\end{align*}⁩
+⁦$\fn{Not}$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{false}$⁩
+⁦$\fn{false}$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{And}$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{true}$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{And}$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$y$⁩
+⁦$\fn{false}$⁩
+⁦$x$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦$\fn{true}$⁩
+⁦$\fn{false}$⁩
+⁦$x$⁩
+⁦$\fn{false}$⁩
+⁦$\fn{And}$⁩
+⁦$\fn{Or}$⁩
+⁦$\fn{Xor}$⁩
+⁦$\lambd$⁩

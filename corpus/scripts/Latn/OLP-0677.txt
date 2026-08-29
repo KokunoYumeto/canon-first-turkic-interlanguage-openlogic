@@ -1,0 +1,246 @@
+OLP-0677
+
+1. segment ve normalizatsiya-kesim tüsünik-lar-i manba·derek-köz qısım·bölim, bob·taraw ve bölim meta-bağlanıs-i belgile-il-ir.
+
+2. segment ve normalizatsiya-kesim tüsünik-lar-i için açıq-manba bölim alt-fayl qurılım-i yükle-il-ir.
+
+3. segment ve normalizatsiya-kesim tüsünik-lar-i manba·derek-köz metin·mätin-i başla-il-ir.
+
+4. segment ve normalizatsiya-kesim tüsünik-lar-i manba·derek-köz alt-fayl kimlik-i bağla-il-ir.
+
+5. segment ve normalizatsiya-kesim tüsünik-lar-i bölim-i aç-il-ir.
+
+6. Kirgiziw dərhal joq-etüw men izlen-se detur açıqtır, ama ayırıw ve varlıqsallıq joq-etüw qadam-lar-i eki qadam arasına gir-e-bil-ir. Bir kirgiziw-den kel-gen formula birden fazla ayırıw yolu men keç-ip birkaç detur-ga qatıl-a-bil-ir. Bu hal-lar-ni birlikte belgilew iç-in aynı formula-nın, yan-öncül-den uyğun qayda netije-si-ne uzan-ğan ardıcıl uçraş-lar-i segment dep tanımlan-ir.
+
+6.F1 ⁦\[
+\AxiomC{}
+\DeduceC{$\lexists[x][!C(x)]$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\DischargeRule{\Elim{\lexists}}{y}
+\BinaryInfC{$!A \lif !B$}
+\AxiomC{}
+\DeduceC{$!A$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+6.F2 ⁦$\lexists[x][!C(x)]$⁩
+
+6.F3 ⁦$\Discharge{!A}{x}$⁩
+
+6.F4 ⁦$!B$⁩
+
+6.F5 ⁦$!A \lif !B$⁩
+
+6.F6 ⁦$!A \lif !B$⁩
+
+6.F7 ⁦$!A$⁩
+
+6.F8 ⁦$!B$⁩
+
+6.F9 ⁦\[
+\AxiomC{}
+\DeduceC{$\lexists[x][!C(x)]$}
+\AxiomC{}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\RightLabel{\Elim{\lor}}
+\TrinaryInfC{$!A \lif !B$}
+\DischargeRule{\Elim{\lexists}}{y}
+\BinaryInfC{$!A \lif !B$}
+\AxiomC{}
+\DeduceC{$!A$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+
+6.F10 ⁦$\lexists[x][!C(x)]$⁩
+
+6.F11 ⁦$!D \lor !E$⁩
+
+6.F12 ⁦$\Discharge{!A}{x}$⁩
+
+6.F13 ⁦$!B$⁩
+
+6.F14 ⁦$!A \lif !B$⁩
+
+6.F15 ⁦$\Discharge{!A}{x}$⁩
+
+6.F16 ⁦$!B$⁩
+
+6.F17 ⁦$!A \lif !B$⁩
+
+6.F18 ⁦$!A \lif !B$⁩
+
+6.F19 ⁦$!A \lif !B$⁩
+
+6.F20 ⁦$!A$⁩
+
+6.F21 ⁦$!B$⁩
+
+6.F22 ⁦$!A \lif !B$⁩
+
+6.F23 ⁦$\Elim{\lor}$⁩
+
+6.F24 ⁦$\Elim{\lexists}$⁩
+
+6.F25 ⁦$!A \lif !B$⁩
+
+7. N1i ispat·delil-de segment aynı formula-nın ardıcıl uçraş-lar-i-dan tur-ir. Birinci uçraş ayırıw ya varlıqsallıq joq-etüw netije-si bol-ma-ir; son uçraş bu qayda-lar-nın yan-öncül-i bol-ma-ir. Aradakı her uçraş bir usı türdegi qayda-nın yan-öncül-i, keyingi uçraş usı qayda-nın netije-si bol-ir. Segment uzunluq-i uçraş san-i-na teñ.
+
+7.F1 ⁦$\delta$⁩
+
+7.F2 ⁦$!A_1$⁩
+
+7.F3 ⁦$!A_n$⁩
+
+7.F4 ⁦$!A$⁩
+
+7.F5 ⁦$\delta$⁩
+
+7.F6 ⁦$!A_1$⁩
+
+7.F7 ⁦$!A_n$⁩
+
+7.F8 ⁦$i = 1$⁩
+
+7.F9 ⁦$n-1$⁩
+
+7.F10 ⁦$!A_i$⁩
+
+7.F11 ⁦$A_{i+1}$⁩
+
+7.F12 ⁦$n$⁩
+
+8. Her segment joq-et-il-etin detur emes. Segment-nın son uçraş-i joq-etüw ana-öncül-i bolıp, başlangıç-i uyğun kirgiziw ya falsity-kapanıs men bağlı bolsa, normalizatsiya hedef-i bol-ir; böyle segment kesim dep at-il-ir.
+
+9. Kesim bir segment bolıp onun son formula uçraş-i joq-etüw-ereje·çıqarma-qaydası-nın ana-öncül-i bol-ir. Segment uzunluq-i bir bolsa usı tek uçraş kirgiziw qadam-i ya falsity-kapanıs netije-si bol-mak kerek; uzunluq birden artıq bolsa ara ayırıw ya varlıqsallıq qadam-lar-i özü detur başlanıs-i-ni yeterli qil-ir.
+
+9.F1 ⁦$!A_n$⁩
+
+9.F2 ⁦$n=1$⁩
+
+9.F3 ⁦$!A_1 = !A_n$⁩
+
+9.F4 ⁦$n>1$⁩
+
+10. Uzun segment biçim-degi kesim kirgiziw qadam-i netije-si men başla-ma-sı zorunlı emes; son uçraş-nın joq-etüw ana-öncül-i bol-ma-sı yeterli. Ama uzunluq-i bir segment ara qadam taşımay-tın iç-in kesim sayıl-maq üzere tek uçraş uyğun kirgiziw ya falsity-kapanıs netije-si de bol-mak kerek.
+
+10.F1 ⁦$1$⁩
+
+11. Bir kesim dereje-si onun kesim-formula-sı-nın bağlağıç teränlik·derinlik-i bol-ir. İspat·delil kesim-dereje-si içindeki kesim dereje-lar-i-nın maksimum-i; usı maksimum-ga teñ kesim-lar maksimum kesim bol-ir. İspat kesim-uzunluq-i barça maksimum kesim segment-lar-i-nın uzunluq toplam-i bol-ir.
+
+11.F1 ⁦$\depth{!A}$⁩
+
+11.F2 ⁦$\cutrank{\delta}$⁩
+
+11.F3 ⁦$\delta$⁩
+
+11.F4 ⁦$\delta$⁩
+
+11.F5 ⁦$\delta$⁩
+
+11.F6 ⁦$\cutrank{\delta}$⁩
+
+11.F7 ⁦$\delta$⁩
+
+12. segment ve normalizatsiya-kesim tüsünik-lar-i manba·derek-köz metin·mätin-i sonla-il-ir.
+
+Tam formula qayta-yazım:
+⁦\[
+\AxiomC{}
+\DeduceC{$\lexists[x][!C(x)]$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\DischargeRule{\Elim{\lexists}}{y}
+\BinaryInfC{$!A \lif !B$}
+\AxiomC{}
+\DeduceC{$!A$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\lexists[x][!C(x)]$⁩
+⁦$\Discharge{!A}{x}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦\[
+\AxiomC{}
+\DeduceC{$\lexists[x][!C(x)]$}
+\AxiomC{}
+\DeduceC{$!D \lor !E$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\AxiomC{$\Discharge{!A}{x}$}
+\DeduceC{$!B$}
+\DischargeRule{\Intro{\lif}}{x}
+\UnaryInfC{$!A \lif !B$}
+\RightLabel{\Elim{\lor}}
+\TrinaryInfC{$!A \lif !B$}
+\DischargeRule{\Elim{\lexists}}{y}
+\BinaryInfC{$!A \lif !B$}
+\AxiomC{}
+\DeduceC{$!A$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!B$}
+\DisplayProof
+\]⁩
+⁦$\lexists[x][!C(x)]$⁩
+⁦$!D \lor !E$⁩
+⁦$\Discharge{!A}{x}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Discharge{!A}{x}$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Elim{\lor}$⁩
+⁦$\Elim{\lexists}$⁩
+⁦$!A \lif !B$⁩
+⁦$\delta$⁩
+⁦$!A_1$⁩
+⁦$!A_n$⁩
+⁦$!A$⁩
+⁦$\delta$⁩
+⁦$!A_1$⁩
+⁦$!A_n$⁩
+⁦$i = 1$⁩
+⁦$n-1$⁩
+⁦$!A_i$⁩
+⁦$A_{i+1}$⁩
+⁦$n$⁩
+⁦$!A_n$⁩
+⁦$n=1$⁩
+⁦$!A_1 = !A_n$⁩
+⁦$n>1$⁩
+⁦$1$⁩
+⁦$\depth{!A}$⁩
+⁦$\cutrank{\delta}$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$\delta$⁩
+⁦$\cutrank{\delta}$⁩
+⁦$\delta$⁩

@@ -1,0 +1,67 @@
+Bölim: Türetile-bilirlik ve önerme bağlayıcı-lar-ı
+
+1. Bölim kimlik-i ve maqsad-ı
+Bu ortaq bölim ⁦FOL⁩ üçün dəqiq ⁦\olfileid{fol}{ntd}{ppr}⁩, ⁦PL⁩ üçün dəqiq ⁦\olfileid{pl}{ntd}{ppr}⁩ kimlik-i-ni seç-er. Təbii türetim-in ⁦$\Proves$⁩ ilişki-si, önerme bağlayıcı-lar-ı haqqında tamamlıq isbat-ı-na lazım olan temel olgu-lar-ı ber-er. Bunlar arasında ⁦$!A \land !B \Proves !A$⁩ ve modus ponens ⁦$!A, !A \lif !B \Proves !B$⁩ var. Bu bölim yalnız həmin bağlayıcı-lar üçün göstəril-en türetim-lər-i iddia et-er.
+
+2. Birləşim üçün türetim-lər
+Birləşim-dən hər iki hissə ayrıca çıxarıl-ar: ⁦$!A \land !B \Proves !A$⁩ ve ⁦$!A \land !B \Proves !B$⁩. İki ağaç eyni ⁦$!A \land !B$⁩ fərz-i-ne ⁦\Elim{\land}⁩ tətbiq et-ip sırası ile ⁦$!A$⁩ ve ⁦$!B$⁩ ber-er. Əks yönde, iki açıq fərz ⁦$!A$⁩, ⁦$!B$⁩ üzərinə ⁦\Intro{\land}⁩ tətbiq edil-ip ⁦$!A, !B \Proves !A \land !B$⁩ alın-ar. Beləliklə üç ağaç həm hissə çıxarış-lar-ı-nı, həm birləşim qurma-sı-nı tam göstər-er.
+
+3. Ayrışım: tutarsızlıq ve giriş
+⁦$!A \lor !B$⁩, ⁦$\lnot !A$⁩ ve ⁦$\lnot !B$⁩ birlikdə tutarsız-dır. ⁦\Elim{\lor}⁩ iki hal aç-ar: ⁦$!A$⁩ qol-ı ⁦$\lnot !A$⁩ bilen, ⁦$!B$⁩ qol-ı isə ⁦$\lnot !B$⁩ bilen ziddiyyət ber-ip hər ikisində ⁦$\lfalse$⁩ çıxar-ar; sonra iki işaretli hal bağlan-ar. Ayrı iki giriş ağaç-ı ⁦$!A \Proves !A \lor !B$⁩ ve ⁦$!B \Proves !A \lor !B$⁩ göstər-er. Bunlar fərqli giriş variant-lar-ı-dır ve bir-bir-i-ne çevril-mes.
+
+4. Şərtli üçün türetim-lər
+Modus ponens ağaç-ı ⁦$!A \lif !B$⁩ ve ⁦$!A$⁩ premis-lər-i-ne ⁦\Elim{\lif}⁩ tətbiq et-ip ⁦$!B$⁩ ber-er; yəni ⁦$!A, !A \lif !B \Proves !B$⁩. Bundan başqa iki yol ⁦$!A \lif !B$⁩ ber-er. Birinci-də ⁦$\lnot !A$⁩ açıq fərz-i ve işaretli ⁦$!A$⁩ ziddiyyət-dən ⁦$\lfalse$⁩, sonra falsum-dan ⁦$!B$⁩ çıxar-ar; ⁦\Intro{\lif}⁩ işaretli ⁦$!A$⁩-nı boşalt-ar. Buna görə ⁦$\lnot !A \Proves !A \lif !B$⁩. İkinci-də yalnız ⁦$!B$⁩ fərz-i var ve ⁦\Intro{\lif}⁩ sıfır ⁦$!A$⁩ fərz-i boşalt-mağa izin ber-ip ⁦$!B \Proves !A \lif !B$⁩ göstər-er. Boşaltma izin-dir, məcburiyyət deyil.
+
+5. Bölim son-ı
+Önerme bağlayıcı-lar-ı üçün türetile-bilirlik bölim-i altı tam ağaç-dan sonra bit-er ve qaynaq dəqiq ⁦\end{document}⁩ bilen bağlan-ar. Son sətir yeni teorem, fərz yaki isbat əlavə et-mes.
+
+Tam formula qayta-yazım:
+⁦$\Proves$⁩
+⁦$!A \land !B
+  \Proves !A$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$!A \land !B \Proves
+    !A$⁩
+⁦$!A \land !B \Proves !B$⁩
+⁦$!A, !B \Proves !A \land !B$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!A \land !B$⁩
+⁦$!B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A \land !B$⁩
+⁦$!A \lor !B, \lnot !A, \lnot !B$⁩
+⁦$!A \Proves !A \lor !B$⁩
+⁦$!B \Proves !A \lor !B$⁩
+⁦$!A \lor !B$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{!A}{1}$⁩
+⁦$\lfalse$⁩
+⁦$\lnot !B$⁩
+⁦$\Discharge{!B}{1}$⁩
+⁦$\lfalse$⁩
+⁦$\lfalse$⁩
+⁦$\lfalse$⁩
+⁦$!A \lor !B$⁩
+⁦$\lnot !A$⁩
+⁦$\lnot !B$⁩
+⁦$!A$⁩
+⁦$!A \lor !B$⁩
+⁦$!B$⁩
+⁦$!A \lor !B$⁩
+⁦$!A, !A \lif !B \Proves !B$⁩
+⁦$\lnot !A \Proves !A \lif !B$⁩
+⁦$!B \Proves !A \lif !B$⁩
+⁦$!A \lif !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\lnot !A$⁩
+⁦$\Discharge{!A}{1}$⁩
+⁦$\lfalse$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$!B$⁩
+⁦$!A \lif !B$⁩
+⁦$\Intro{\lif}$⁩
+⁦$!A$⁩

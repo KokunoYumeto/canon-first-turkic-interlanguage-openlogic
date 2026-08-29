@@ -1,0 +1,431 @@
+⁧بۆلۈم: سەكۋەنت چىقارىم ئۆرنەك-لەر-ى
+
+1. ئورتاق بۆلۈم كىملىك-ى
+قايناق سۈرۈجۈ-سى ئەخاجت ⁦\documentclass[../../../include/open-logic-section]{subfiles}⁩ سەنەد سىنىف-ى مەن ئاچىل-ار ۋە ⁦\begin{document}⁩ مەن باشلا-يار. ⁦\iftag{FOL}⁩ بۇداغى ⁦FOL⁩ ئاكتىۋ بولسا ⁦\olfileid{fol}{seq}{pro}⁩، باشقا ھالدا ⁦\olfileid{pl}{seq}{pro}⁩ كىملىك-ى-نى سەچ-ەر. ئورتاق باشلىق ئەخاجت ⁦\olsection{Examples of \usetoken{P}{derivation}}⁩ قايناق باشلىغى-نى ‘سەكۋەنت چىقارىم ئۆرنەك-لەر-ى’ دەپ بەر-ەر. بۇ بۆلۈم تامام چىقارىم-لار-نى، ئۇغۇرسۇز ئاختارىش بۇداق-لار-ى-نى ۋە ئىسپاتلان-ماغان تاپشىرىق-لار-نى بىر-بىرى-نە قارىشدىر-ماي-دى؛ تۈركچە يالنىز شاھىد-دىر.
+
+2. ئۆرنەك 1: كونجۇنكسىيا-دىن پرويەكسىيا
+تاپشىرىق ⁦LK⁩ سىستەم-ى-دە ⁦A∧B ⇒ A⁩ سەكۋەنت-ى ئۈچۈن چىقارىم قۇر-ۇۋ-دىر. ئاختارىش ئەۋۋەل ئىستەل-گەن سون سەكۋەنت-نى ئاغاچ-نىڭ ئالت-ى-نا يازار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+ئالت سەكۋەنت-دەكى تەك مانتىقى باغلاغىچ كونجۇنكسىيا-دىر ۋە ئانتەجەدەنت-دە تۇر-ار. سترۇكتۇرال قا'دە مۈمكۈن ئولسا دا، قايناق ئەۋۋەل مانتىقى قا'دە-نى سىنا-ماق-نى سەچ-ەر؛ سون ئاددىم سول كونجۇنكسىيا قا'دە-سى ئول-ا بىل-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+بۇ قا'دە-نىڭ ئۈست سەكۋەنت-ى ئۈچۈن ئەكى سەچىم بار-دىر: ⁦A ⇒ A⁩ ياكى ⁦B ⇒ A⁩. بىرىنجى-سى ئىنىتىال سەكۋەنت-دىر؛ ئەكى-نجى-سى ئۈمۇمى ھالدا چىقارىلا-بىل-ەن ئەمەس. بۇنا گۆرە ئىنىتىال ⁦A ⇒ A⁩ سەچىل-ىپ تامام ئاغاچ ئالىن-ار:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A\land !B \fCenter !A$
+\end{prooftree}⁩
+قايناق بۇ سون ئاغاچ-نى ⁦A∧B ⇒ A⁩ ئۈچۈن تامام ⁦LK⁩ چىقارىم-ى ئولاراق تانىتىر؛ تاسلاق باشقا پرەمىسا ياكى ئاددىم قوش-ماي-دى.
+ئەخاجت قايناق پروسە-فورمۇلا رەپلاي-ى: ⁦$\Log{LK}$⁩  ⁦$!A \land !B \Sequent !A$⁩  ⁦$\land$⁩  ⁦$!A
+\Sequent !A$⁩  ⁦$!B \Sequent !A$⁩  ⁦$!A \Sequent !A$⁩  ⁦$!A
+\land !B \Sequent !A$⁩
+
+3. ئۆرنەك 2: دىزجۇنكسىيا-دىن شەرتلى-گە
+ھەدەف ⁦¬A∨B ⇒ A→B⁩-دىر. ئەۋۋەل بوش سون سەكۋەنت يازىل-ار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A \lor !B \fCenter !A \lif !B$
+\end{prooftree}⁩
+سون سەكۋەنت-دە نەگاتسىيا، دىزجۇنكسىيا ۋە شەرتلى بار-دىر؛ ئانجاق سون ئاددىم ئۈچۈن باش ئوپېراتور-لار دىزجۇنكسىيا ۋە شەرتلى-دىر. قايناق ئەكى مۈمكۈن قا'دە ئاراسىندان ساغ شەرتلى قا'دە-سى-نى سەچ-ەر كى، بۇداقلان-ىۋ بىراز گەجىك-سىن:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}} \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+دىزجۇنكسىيا ئانتەجەدەنت-نىڭ دىش-ى-نا ئالىندىقدان سونرا سول دىزجۇنكسىيا قا'دە-سى ئەكى ئۈست سەكۋەنت بەر-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\AxiomC{}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+بۇ ۋە سونراكى ئۈچ فروزەن ئاغاچ-تا ئانتەجەدەنت فورمۇلا-لار-ى يەر دەيىش-تىر-گەن ھالدا لابەل ئەخاجت ⁦\RightLabel{\RightR{\Exchange}}⁩ دەپ ساغ ئەخجھانگە يازار. بۇ ⁦OLP0075-SRC-01⁩-دىر؛ بوۇندەد رەادەر دۈزەتىشى دۆرت يەردە ⁦\RightLabel{\LeftR{\Exchange}}⁩ ئول-ار. فروزەن لابەل-لار ئاغاچ-لار-دا دەيىشدىرىل-مەس، تۈركچە دۈزەتىشى ئاۇتھورىتي ئەمەس. ساغ ⁦B⁩ بۇداغى ئىنىتىال ⁦B ⇒ B⁩-دىن سول زەىفلەت-ىۋ ۋە سول ئەخجھانگە مەن ياپىل-ار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+سول بۇداق-تا ئانتەجەدەنت ئىچىندەكى نەگاتسىيا سول نەگاتسىيا قا'دە-سى-نى تالاپ ئەت-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ !A \fCenter !B, !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+سون ئولاراق ئىنىتىال ⁦A ⇒ A⁩ ئۈست-ى-نە ساغ زەىفلەت-ىۋ ۋە ساغ ئەخجھانگە قوسىل-ار؛ ئىكى بۇداق بىرلەشتىر-ىل-ىپ سوۇرجە-ىنتەندەد تامام چىقارىم ئالىن-ار:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\RightR{\Weakening}}
+\UnaryInf$ !A \fCenter !A, !B$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A \fCenter !B, !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \fCenter !B$
+\Axiom$!B \fCenter !B$
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$!A, !B \fCenter !B$
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!B, !A \fCenter !B$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
+\RightLabel{\RightR{\lif}}
+\UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
+\end{prooftree}⁩
+بۇ دىسپوسىتىون پروۋەد ئولاراق قال-ار؛ دۆرت يانلىش-سىدە لابەل فورمۇلۇ ياكى ئىنفەرەنجە يۆنۈ-نى دەيىشدىر-مەس، ئانجاق ئادلاندىرىۋ دەفەجت-ى ئولاراق ئاچىق ساقلان-ار.
+ئەخاجت قايناق پروسە-فورمۇلا رەپلاي-ى: ⁦$\Log{LK}$⁩  ⁦$\lnot !A \lor !B
+\Sequent !A \lif !B$⁩  ⁦$\lnot$⁩  ⁦$\lor$⁩  ⁦$\lif$⁩  ⁦$\lnot !A \lor !B$⁩
+
+4. ئۆرنەك 3: دە مورگان ئاختارىش-ى ۋە گەرى دۆن-ۈۋ
+ھەدەف ⁦¬A∨¬B ⇒ ¬(A∧B)⁩-دىر. ئەۋۋەل سون سەكۋەنت بوش ئاغاچ-تا يازىل-ار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $
+\end{prooftree}⁩
+باش ئوپېراتور-لار سول دىزجۇنكسىيا ۋە ساغ نەگاتسىيا-دىر. قايناق بۇداقلان-ىۋ-نى گەجىكتىر-مەك ئۈچۈن ئەۋۋەل ساغ نەگاتسىيا-نى سەچ-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+سونرا سول كونجۇنكسىيا-نى ئەۋۋەل ئىشلەت-ىۋ سىناق-ى ئىزاھ ئەدىل-ەر. فروزەن پروسە جاندىداتە-لەر-ى نەگاتسىيا-نى يانلىش تۈشۈر-ىپ ئەخاجت ⁦$!A, \lnot !A \lor !B \Sequent \quad$⁩ ۋە ⁦$!B, \lnot !A \lor !B \Sequent \quad$⁩ يازار؛ فروزەن لىنە-برەاك ۋارىئانت-لار ئەخاجت ماتھ رەپلاي-دە قال-ار. ئەن كىچى، نون-اۇتھورىتاتىۋە دۈزەتىش-لەر ⁦$!A, \lnot !A \lor \lnot !B \Sequent \quad$⁩ ۋە ⁦$!B, \lnot !A \lor \lnot !B \Sequent \quad$⁩-دىر. قايناق-داكى ئەخاجت ⁦with regards to⁩ ئىدىوم-ى ئايرىجا ⁦OLP0075-SRC-02⁩-دىر؛ گرامماتىجال بىچىم ⁦with regard to⁩-دىر. ئەكى پروسە دۈزەتىشى دە ئاۇتھورىتي ئەمەس. قايناق ئا-لى ۋارىئانت-نى سىنا-يار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+ئاختارىش داۋام ئەت-گەن-دە ساغ ئۈست بۇداق ⁦A ⇒ B⁩ يەرىندە قال-ار؛ قۇەستىون لابەل-ى ئونۇ تاماملان-ماغان كۆرسەت-ەر:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$ \lnot !A, !A \fCenter$
+\AxiomC{}
+\RightLabel{?}
+\UnaryInf$!A \fCenter !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$ \lnot !B, !A \fCenter$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+بۇ بۇداق ئىنىتىال سەكۋەنت-گە سترۇكتۇرال ئاددىم-لار مەن دا چاتماز. ئونا گۆرە بۇ ئاغاچ پروۋەد ئەمەس؛ دىسپوسىتىون فاىلەد_برانجھ_تھەن_باجكتراجكەد-دىر. ئاختارىش سول كونجۇنكسىيا سەچىم-ى-نى گەرى ئال-ار ۋە ئەۋۋەل سول دىزجۇنكسىيا-نى ئىشلەت-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$\lnot !A, !A \land !B \fCenter $
+
+\AxiomC{}
+\UnaryInf$\lnot !B, !A \land !B \fCenter $
+
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \land !B \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+ھەر بۇداق-دا كونجۇنكسىيا ۋە نەگاتسىيا ئۇيغۇن سىرا مەن ئىشلەت-ىل-ىپ تامام چىقارىم ئالىن-ار:
+⁦\begin{prooftree}
+\Axiom$ !A \fCenter!A$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B \fCenter !A$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !A, !A \land !B \fCenter $
+
+\Axiom$ !B \fCenter !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!A \land !B \fCenter !B$
+\RightLabel{\LeftR{\lnot}}
+\UnaryInf$\lnot !B, !A \land !B \fCenter $
+
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$\lnot !A \lor \lnot !B, !A \land !B \fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$!A \land !B, \lnot !A \lor \lnot !B \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
+\end{prooftree}⁩
+قايناق كونجۇنكسىيا قا'دە-لەر-ى-نى نەگاتسىيا قا'دە-لەر-ى-دەن داھا ئاشاغى قوي-ان باشقا دوغرۇ سىرا-نىڭ دا مۈمكۈن ئەكەن-ى-نى قەيد ئەت-ەر. فاىلەد ئاغاچ، گەرى دۆن-ۈۋ ۋە تامام ئاغاچ ئايرى قال-ار؛ ھېچ بىرى گىزلى رەپاىر مەن ئەۋەزلەن-مەس.
+ئەخاجت قايناق پروسە-فورمۇلا رەپلاي-ى: ⁦$\Log{LK}$⁩  ⁦$\lnot !A \lor \lnot !B
+\Sequent \lnot (!A \land !B)$⁩  ⁦$\lor$⁩  ⁦$\lnot$⁩  ⁦$!A,
+\lnot !A \lor !B \Sequent \quad$⁩  ⁦$!B, \lnot !A
+\lor !B \Sequent \quad$⁩  ⁦$!A$⁩  ⁦$!B$⁩  ⁦$\land$⁩
+
+5. ئۆرنەك 4: ئۈچۈنجۈ ھال ۋە قىسقارت-ىۋ
+ھەدەف ئۈچۈنجۈ ھال سەكۋەنت-ى ⁦⇒ A∨¬A⁩-دىر. تەك نۇسقا مەن گەرى ئاختارىش-تا ساغ دىزجۇنكسىيا-نىڭ ھەر ئەكى سەچىمى ئايرى-ايرى تىخان-ار:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \fCenter !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\DisplayProof\qquad\bottomAlignProof
+\AxiomC{}
+\UnaryInf$!A \fCenter $
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$ \fCenter \lnot !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+بۇ ئەكى ئاغاچ ئىنىتىال سەكۋەنت مەن بىت-مەس ۋە سوۇرجە دىسپوسىتىون-ى فاىلەد_برانجھ_تھەن_باجكتراجكەد ئولاراق قال-ار. ھىيلە ساغ قىسقارت-ىۋ قا'دە-سى ئاشاغى-دىن يۇخارى ئاختارىش-تا ⁦A∨¬A⁩-نىڭ ئەكى نۇسقا-سى-نى ساقلا-ماغا ئىزىن بەر-گەن-ى-دىر. بىر نۇسقا-دىن ساغ دىزجۇنكسىيا ئىشلەت-ىل-ەر، سونرا ئەكى نۇسقا ساغ قىسقارت-ىۋ مەن بىرلەشتىر-ىل-ەر:
+⁦\begin{prooftree}
+\AxiomC{}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Contraction}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+ئەكى-نجى ساغ دىزجۇنكسىيا سەچىمى ⁦¬A⁩-نى چىخار-ار. ئىنىتىال ⁦A ⇒ A⁩-دىن ساغ نەگاتسىيا، ساغ دىزجۇنكسىيا، ساغ ئەخجھانگە، يىنە ساغ دىزجۇنكسىيا ۋە سوندا ساغ قىسقارت-ىۋ مەن تامام چىقارىم ئالىن-ار:
+⁦\begin{prooftree}
+\Axiom$!A \fCenter !A$
+\RightLabel{\RightR{\lnot}}
+\UnaryInf$\fCenter !A, \lnot !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$\fCenter !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$
+\RightLabel{\RightR{\Contraction}}
+\UnaryInf$ \fCenter !A \lor \lnot !A$
+\end{prooftree}⁩
+يالنىز بۇ سون ئاغاچ پروۋەد دىسپوسىتىون-ى ئال-ار؛ ئىكى تەك-نۇسقا ئاغاچ ھەدەف ئۈچۈن ئىسپات سايىل-ماس.
+ئەخاجت قايناق پروسە-فورمۇلا رەپلاي-ى: ⁦$\quad \Sequent !A \lor \lnot !A$⁩  ⁦$\RightR{\lor}$⁩  ⁦$!A \lor \lnot
+!A$⁩  ⁦$\lnot
+!A$⁩
+
+6. دۆرت تەمەل چىقارىم تاپشىرىق-ى
+ئاشاغى-داغى دۆرت سەكۋەنت ئۈچۈن چىقارىم قۇر-ۇۋ ئىستەل-ەر. ئونلار كونجۇنكسىيا ۋە دىزجۇنكسىيا ئاسسوتسىاتىۋ سىرا-سى، شەرتلى ئانتەجەدەنت-لەر-ى-نىڭ پەرمۇتاتسىيا-سى ۋە ئىكى-قات نەگاتسىيا گىرىش-ى-دىر. ئەخاجت سىرا ۋە فورمۇلا-لار:
+⁦\begin{enumerate}
+\item $!A \land (!B \land !C) \Sequent (!A \land !B) \land !C$.
+\item $!A \lor (!B \lor !C) \Sequent (!A \lor !B) \lor !C$.
+\item $!A \lif (!B \lif !C) \Sequent !B \lif (!A \lif !C)$.
+\item $!A \Sequent \lnot\lnot !A$.
+\end{enumerate}⁩
+بۇ دۆرت ماددە يالنىز ئەخەرجئىسە پرومپت-ى-دىر؛ ھېچ بىر چۆزىم ياكى پرووف ئاددىم-ى قايناق-تا بەرىل-مە-گەن ۋە تاسلاق-تا ئىجاد ئەت-ىل-مەس.
+
+7. ئون ئەكى قوشما پروپوزىتسىونال تاپشىرىق
+سونراكى ئون ئەكى سەكۋەنت دىسترىبۇتىۋ بىچىم-لەر، نونجونترادىجتىون، كونتراپوزىتسىيا، پەىرجە-بەنزەر فورمۇلا-لار، نەگاتسىيالى شەرتلى-لەر، دىزجۇنكتىۋ سىللوگىزم ۋە دە مورگان يۆن-لەر-ى-نى سىناي-ار. ئەخاجت سىرا ۋە فورمۇلا-لار:
+⁦\begin{enumerate}
+\item $(!A \lor !B) \lif !C \Sequent !A \lif !C$.
+\item $(!A \lif !C) \land (!B \lif !C) \Sequent (!A \lor !B) \lif !C$.
+\item $\Sequent \lnot(!A \land \lnot !A)$.
+\item $!B \lif !A \Sequent \lnot !A \lif \lnot !B$.
+\item $\Sequent (!A \lif \lnot !A) \lif \lnot !A$.
+\item $\Sequent \lnot(!A \lif !B) \lif \lnot !B$.
+\item $!A \lif !C \Sequent \lnot (!A \land \lnot !C)$.
+\item $!A \land \lnot !C \Sequent \lnot (!A \lif !C)$.
+\item $!A \lor !B, \lnot !B \Sequent !A$.
+\item $\lnot !A \lor \lnot !B \Sequent \lnot(!A \land !B)$.
+\item $\Sequent (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$.
+\item $\Sequent \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$.
+\end{enumerate}⁩
+بۈتۈن ئون ئەكى ماددە ئەخەرجئىسە_ۇنپروۋەد ئولاراق قال-ار؛ لىست سىرا-سى دەيىشدىرىل-مەس ۋە ھېچ بىرى تامام چىقارىم كىمى بەرىل-مەس.
+
+8. قىسقارت-ىۋ تالاپ ئەت-ەن سەككىز تاپشىرىق
+سون سەككىز سەكۋەنت ئەخپلىجىت ساغ قىسقارت-ىۋ قا'دە-سى-نى تالاپ ئەت-ەر. ئەخاجت سىرا ۋە فورمۇلا-لار:
+⁦\begin{enumerate}
+\item $\lnot(!A \lif !B) \Sequent !A$.
+\item $\lnot(!A \land !B) \Sequent \lnot !A \lor \lnot !B$.
+\item $!A \lif !B \Sequent \lnot !A \lor !B$.
+\item $\Sequent \lnot \lnot !A \lif !A$.
+\item $!A \lif !B, \lnot !A \lif !B \Sequent !B$.
+\item $(!A \land !B) \lif !C \Sequent (!A \lif !C) \lor (!B \lif !C)$.
+\item $(!A \lif !B) \lif !A \Sequent !A$.
+\item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
+\end{enumerate}⁩
+قايناق-داكى تالاب ئەخاجت ⁦$\RightR{\Contraction}$⁩-دىر. بۇ سەككىز ماددە دە ئەخەرجئىسە_ۇنپروۋەد ئولاراق قال-ار؛ تاسلاق چۆزىم، ئاغاچ ياكى گىزلى ئىسپات قوش-ماي-دى. سونۇندا ئەخاجت ⁦\end{document}⁩ سەنەد-نى قاپات-ار.
+ئەخاجت قايناق پروسە-فورمۇلا رەپلاي-ى: ⁦$\RightR{\Contraction}$⁩
+
+تام فورمۇلا قايتا-يازىم:
+⁦$\Log{LK}$⁩
+⁦$!A \land !B \Sequent !A$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$\land$⁩
+⁦$\land$⁩
+⁦$\land$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$!A
+\Sequent !A$⁩
+⁦$!B \Sequent !A$⁩
+⁦$!A \Sequent !A$⁩
+⁦$!B \Sequent !A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$!A\land !B \fCenter !A$⁩
+⁦$\Log{LK}$⁩
+⁦$!A
+\land !B \Sequent !A$⁩
+⁦$\Log{LK}$⁩
+⁦$\lnot !A \lor !B
+\Sequent !A \lif !B$⁩
+⁦$\lnot !A \lor !B \fCenter !A \lif !B$⁩
+⁦$\lnot$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\lnot$⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot !A \lor !B$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$ \lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\lnot$⁩
+⁦$ !A \fCenter !B, !A$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$!A \fCenter !A$⁩
+⁦$ !A \fCenter !A, !B$⁩
+⁦$ !A \fCenter !B, !A$⁩
+⁦$\lnot !A, !A \fCenter !B$⁩
+⁦$!B \fCenter !B$⁩
+⁦$!A, !B \fCenter !B$⁩
+⁦$!B, !A \fCenter !B$⁩
+⁦$\lnot !A \lor !B, !A \fCenter !B $⁩
+⁦$ !A, \lnot !A \lor !B \fCenter !B $⁩
+⁦$ \lnot !A \lor !B \fCenter !A \lif !B $⁩
+⁦$\Log{LK}$⁩
+⁦$\lnot !A \lor \lnot !B
+\Sequent \lnot (!A \land !B)$⁩
+⁦$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $⁩
+⁦$\lor$⁩
+⁦$\lnot$⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$!A,
+\lnot !A \lor !B \Sequent \quad$⁩
+⁦$!B, \lnot !A
+\lor !B \Sequent \quad$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$!A, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$!A \fCenter !A$⁩
+⁦$ \lnot !A, !A \fCenter$⁩
+⁦$!A \fCenter !B$⁩
+⁦$ \lnot !B, !A \fCenter$⁩
+⁦$\lnot !A \lor \lnot !B, !A \fCenter $⁩
+⁦$!A, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$\lnot !A, !A \land !B \fCenter $⁩
+⁦$\lnot !B, !A \land !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B, !A \land !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$ !A \fCenter!A$⁩
+⁦$!A \land !B \fCenter !A$⁩
+⁦$\lnot !A, !A \land !B \fCenter $⁩
+⁦$ !B \fCenter !B$⁩
+⁦$!A \land !B \fCenter !B$⁩
+⁦$\lnot !B, !A \land !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B, !A \land !B \fCenter $⁩
+⁦$!A \land !B, \lnot !A \lor \lnot !B \fCenter $⁩
+⁦$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$⁩
+⁦$\land$⁩
+⁦$\lnot$⁩
+⁦$\quad \Sequent !A \lor \lnot !A$⁩
+⁦$\RightR{\lor}$⁩
+⁦$ \fCenter !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \fCenter $⁩
+⁦$ \fCenter \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \lor \lnot
+!A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$\RightR{\lor}$⁩
+⁦$\lnot
+!A$⁩
+⁦$!A \fCenter !A$⁩
+⁦$\fCenter !A, \lnot !A$⁩
+⁦$\fCenter !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A$⁩
+⁦$ \fCenter !A \lor \lnot !A, !A \lor \lnot !A$⁩
+⁦$ \fCenter !A \lor \lnot !A$⁩
+⁦$!A \land (!B \land !C) \Sequent (!A \land !B) \land !C$⁩
+⁦$!A \lor (!B \lor !C) \Sequent (!A \lor !B) \lor !C$⁩
+⁦$!A \lif (!B \lif !C) \Sequent !B \lif (!A \lif !C)$⁩
+⁦$!A \Sequent \lnot\lnot !A$⁩
+⁦$(!A \lor !B) \lif !C \Sequent !A \lif !C$⁩
+⁦$(!A \lif !C) \land (!B \lif !C) \Sequent (!A \lor !B) \lif !C$⁩
+⁦$\Sequent \lnot(!A \land \lnot !A)$⁩
+⁦$!B \lif !A \Sequent \lnot !A \lif \lnot !B$⁩
+⁦$\Sequent (!A \lif \lnot !A) \lif \lnot !A$⁩
+⁦$\Sequent \lnot(!A \lif !B) \lif \lnot !B$⁩
+⁦$!A \lif !C \Sequent \lnot (!A \land \lnot !C)$⁩
+⁦$!A \land \lnot !C \Sequent \lnot (!A \lif !C)$⁩
+⁦$!A \lor !B, \lnot !B \Sequent !A$⁩
+⁦$\lnot !A \lor \lnot !B \Sequent \lnot(!A \land !B)$⁩
+⁦$\Sequent (\lnot !A \land \lnot !B) \lif\lnot(!A \lor !B)$⁩
+⁦$\Sequent \lnot(!A \lor !B) \lif (\lnot !A \land \lnot !B)$⁩
+⁦$\lnot(!A \lif !B) \Sequent !A$⁩
+⁦$\lnot(!A \land !B) \Sequent \lnot !A \lor \lnot !B$⁩
+⁦$!A \lif !B \Sequent \lnot !A \lor !B$⁩
+⁦$\Sequent \lnot \lnot !A \lif !A$⁩
+⁦$!A \lif !B, \lnot !A \lif !B \Sequent !B$⁩
+⁦$(!A \land !B) \lif !C \Sequent (!A \lif !C) \lor (!B \lif !C)$⁩
+⁦$(!A \lif !B) \lif !A \Sequent !A$⁩
+⁦$\Sequent (!A \lif !B) \lor (!B \lif !C)$⁩
+⁦$\RightR{\Contraction}$⁩
+⁩

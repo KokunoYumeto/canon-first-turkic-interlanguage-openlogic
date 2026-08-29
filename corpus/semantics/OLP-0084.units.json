@@ -1,0 +1,1148 @@
+{
+  "$schema": "../INTERLANGUAGE_UNIT_SCHEMA.json",
+  "olp_id": "OLP-0084",
+  "artifact_status": "typed_semantic_micro_units_only; no canonical interlanguage wording",
+  "authority": {
+    "source_commit": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "source_path": "content/first-order-logic/natural-deduction/natural-deduction.tex",
+    "source_sha256": "8fa1e5a3e1211ce9c55e0ff66acbb8d5a6a9af360529d7775587a626fbe49b8e",
+    "source_bytes": 1032,
+    "manifest_source_lines": 56,
+    "numbered_source_span": "1-55; source has terminal newline and manifest counts the trailing empty line",
+    "turkish_path": "locale/tr/content/first-order-logic/natural-deduction/natural-deduction.tex",
+    "turkish_sha256": "944747bac1139da1fcc7538194bf8b79077d3b4abc08f637f012316fee001486",
+    "turkish_bytes": 1023,
+    "semantic_authority": "frozen English source and formulas only; Turkish is an independent contrast witness"
+  },
+  "register_version": "semantic-extraction-v1; canonical register not applied",
+  "units": [
+    {
+      "unit_id": "OLP0084-U01",
+      "source_locator": "content/first-order-logic/natural-deduction/natural-deduction.tex:1-10",
+      "discourse_role": "chapter identity and FOL/PL heading branch",
+      "concepts": [
+        "DOCUMENT.CHAPTER",
+        "TAG.FOL",
+        "TAG.PL",
+        "PROOF.NATURAL_DEDUCTION",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "The chapter driver selects the FOL or propositional-logic Natural Deduction chapter identity.",
+      "segments": [
+        {
+          "segment_id": "OLP0084-U01-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0084.01",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "1-10",
+                "ordinal": 1,
+                "exact_literal_replay": true
+              },
+              "literal": "% Part: first-order-logic\r\n% Chapter: natural-deduction\r\n\r\n\\documentclass[../../../include/open-logic-chapter]{subfiles}\r\n\r\n\\begin{document}\r\n\r\n\\iftag{FOL}\r\n      {\\olchapter{fol}{ntd}{Natural Deduction}}\r\n      {\\olchapter{pl}{ntd}{Natural Deduction}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.001",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 4,
+                "commands": [
+                  "documentclass"
+                ]
+              },
+              "literal": "\\documentclass[../../../include/open-logic-chapter]{subfiles}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.002",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 6,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.003",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 8,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.004",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 9,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{fol}{ntd}{Natural Deduction}}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.005",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 10,
+                "commands": [
+                  "olchapter"
+                ]
+              },
+              "literal": "      {\\olchapter{pl}{ntd}{Natural Deduction}}"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0084.001",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 8,
+                "source_control": "\\iftag{FOL}",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.003"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0084.001.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0084.001.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0084.001",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "8-10",
+                "ordinal": 1,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}\r\n      {\\olchapter{fol}{ntd}{Natural Deduction}}\r\n      {\\olchapter{pl}{ntd}{Natural Deduction}}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "9",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.001",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "false",
+          "source_lines": "10",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0084-U02",
+      "source_locator": "content/first-order-logic/natural-deduction/natural-deduction.tex:11-18",
+      "discourse_role": "editorial scope and compilation tag",
+      "concepts": [
+        "PROOF.NATURAL_DEDUCTION",
+        "HISTORY.GENTZEN",
+        "HISTORY.PRAWITZ",
+        "TAG.PRF_ND"
+      ],
+      "semantic_core": "The chapter presents a Gentzen/Prawitz-style natural-deduction system; the prfND tag controls proof-system-specific material.",
+      "segments": [
+        {
+          "segment_id": "OLP0084-U02-S01",
+          "kind": "prose",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0084.02",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "11-18",
+                "ordinal": 2,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\begin{editorial}\r\nThis chapter presents a natural deduction system in the style of\r\nGentzen/Prawitz.\r\n  \r\nTo include or exclude material relevant to natural deduction as a\r\nproof system, use the ``prfND'' tag.\r\n\\end{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.006",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 12,
+                "commands": [
+                  "begin"
+                ]
+              },
+              "literal": "\\begin{editorial}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.007",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 18,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{editorial}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    },
+    {
+      "unit_id": "OLP0084-U03",
+      "source_locator": "content/first-order-logic/natural-deduction/natural-deduction.tex:19-51",
+      "discourse_role": "ordered chapter import graph with FOL-only branches",
+      "concepts": [
+        "DOCUMENT.IMPORT_GRAPH",
+        "TAG.FOL",
+        "TAG.PL",
+        "PROOF.IDENTITY",
+        "BRANCH.CONDITIONAL"
+      ],
+      "semantic_core": "The driver imports rules, propositional rules, derivations, examples, proof-theoretic notions, consistency, propositional provability, and soundness in fixed order; quantifier material is FOL-only, and identity plus identity soundness are additionally FOL-only.",
+      "segments": [
+        {
+          "segment_id": "OLP0084-U03-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0084.03",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "19-51",
+                "ordinal": 3,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\olimport{rules-and-proofs}\r\n\r\n\\olimport{propositional-rules}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{quantifier-rules}\r\n}{}\r\n\r\n\\olimport{derivations}\r\n\r\n\\olimport{proving-things}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{proving-things-quant}\r\n}{}\r\n\r\n\\olimport{proof-theoretic-notions}\r\n\r\n\\olimport{provability-consistency}\r\n\r\n\\olimport{provability-propositional}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{provability-quantifiers}\r\n}{}\r\n\r\n\\olimport{soundness}\r\n\r\n\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n  \\olimport{soundness-identity}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.008",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 20,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{rules-and-proofs}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.009",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 22,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{propositional-rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.010",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 24,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.011",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 25,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{quantifier-rules}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.012",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 28,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{derivations}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.013",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 30,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{proving-things}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.014",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 32,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.015",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 33,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{proving-things-quant}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.016",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 36,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{proof-theoretic-notions}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.017",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 38,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{provability-consistency}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.018",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 40,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{provability-propositional}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.019",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 42,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.020",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 43,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{provability-quantifiers}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.021",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 46,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "\\olimport{soundness}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.022",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 48,
+                "commands": [
+                  "iftag"
+                ]
+              },
+              "literal": "\\iftag{FOL}{%"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.023",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 49,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{identity}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.024",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 50,
+                "commands": [
+                  "olimport"
+                ]
+              },
+              "literal": "  \\olimport{soundness-identity}"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0084.002",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 24,
+                "source_control": "\\iftag{FOL}{%",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.010"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0084.002.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0084.002.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0084.003",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 32,
+                "source_control": "\\iftag{FOL}{%",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.014"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0084.003.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0084.003.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0084.004",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 42,
+                "source_control": "\\iftag{FOL}{%",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.019"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0084.004.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0084.004.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "NORM.BRANCH.OLP0084.005",
+              "role": "conditional_render_branch",
+              "features": {
+                "source_line": 48,
+                "source_control": "\\iftag{FOL}{%",
+                "source_authority": false,
+                "normalization_relation": "typed_conditional_structure",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.022"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "true_scope_id": "SCOPE.NORM.BRANCH.OLP0084.005.TRUE",
+                "false_scope_id": "SCOPE.NORM.BRANCH.OLP0084.005.FALSE"
+              },
+              "literal": "tag:FOL"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.01",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 20,
+                "ordinal": 1,
+                "target": "rules-and-proofs",
+                "resolved_path": "content/first-order-logic/natural-deduction/rules-and-proofs.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.008",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.008"
+                  ]
+                }
+              },
+              "literal": "rules-and-proofs"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.02",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 22,
+                "ordinal": 2,
+                "target": "propositional-rules",
+                "resolved_path": "content/first-order-logic/natural-deduction/propositional-rules.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.009",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.009"
+                  ]
+                }
+              },
+              "literal": "propositional-rules"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.03",
+              "role": "ordered_conditional_import",
+              "features": {
+                "source_line": 25,
+                "ordinal": 3,
+                "target": "quantifier-rules",
+                "resolved_path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.011",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.011"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "governed_by_branch_token_ids": [
+                  "NORM.BRANCH.OLP0084.002"
+                ]
+              },
+              "literal": "quantifier-rules"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.04",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 28,
+                "ordinal": 4,
+                "target": "derivations",
+                "resolved_path": "content/first-order-logic/natural-deduction/derivations.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.012",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.012"
+                  ]
+                }
+              },
+              "literal": "derivations"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.05",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 30,
+                "ordinal": 5,
+                "target": "proving-things",
+                "resolved_path": "content/first-order-logic/natural-deduction/proving-things.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.013",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.013"
+                  ]
+                }
+              },
+              "literal": "proving-things"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.06",
+              "role": "ordered_conditional_import",
+              "features": {
+                "source_line": 33,
+                "ordinal": 6,
+                "target": "proving-things-quant",
+                "resolved_path": "content/first-order-logic/natural-deduction/proving-things-quant.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.015",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.015"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "governed_by_branch_token_ids": [
+                  "NORM.BRANCH.OLP0084.003"
+                ]
+              },
+              "literal": "proving-things-quant"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.07",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 36,
+                "ordinal": 7,
+                "target": "proof-theoretic-notions",
+                "resolved_path": "content/first-order-logic/natural-deduction/proof-theoretic-notions.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.016",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.016"
+                  ]
+                }
+              },
+              "literal": "proof-theoretic-notions"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.08",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 38,
+                "ordinal": 8,
+                "target": "provability-consistency",
+                "resolved_path": "content/first-order-logic/natural-deduction/provability-consistency.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.017",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.017"
+                  ]
+                }
+              },
+              "literal": "provability-consistency"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.09",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 40,
+                "ordinal": 9,
+                "target": "provability-propositional",
+                "resolved_path": "content/first-order-logic/natural-deduction/provability-propositional.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.018",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.018"
+                  ]
+                }
+              },
+              "literal": "provability-propositional"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.10",
+              "role": "ordered_conditional_import",
+              "features": {
+                "source_line": 43,
+                "ordinal": 10,
+                "target": "provability-quantifiers",
+                "resolved_path": "content/first-order-logic/natural-deduction/provability-quantifiers.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.020",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.020"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "governed_by_branch_token_ids": [
+                  "NORM.BRANCH.OLP0084.004"
+                ]
+              },
+              "literal": "provability-quantifiers"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.11",
+              "role": "ordered_import",
+              "features": {
+                "source_line": 46,
+                "ordinal": 11,
+                "target": "soundness",
+                "resolved_path": "content/first-order-logic/natural-deduction/soundness.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.021",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.021"
+                  ]
+                }
+              },
+              "literal": "soundness"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.12",
+              "role": "ordered_conditional_import",
+              "features": {
+                "source_line": 49,
+                "ordinal": 12,
+                "target": "identity",
+                "resolved_path": "content/first-order-logic/natural-deduction/identity.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.023",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.023"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "governed_by_branch_token_ids": [
+                  "NORM.BRANCH.OLP0084.005"
+                ]
+              },
+              "literal": "identity"
+            },
+            {
+              "token_id": "NORM.IMPORT.OLP0084.13",
+              "role": "ordered_conditional_import",
+              "features": {
+                "source_line": 50,
+                "ordinal": 13,
+                "target": "soundness-identity",
+                "resolved_path": "content/first-order-logic/natural-deduction/soundness-identity.tex",
+                "legacy_token_id": "SRC.STRUCT.OLP0084.024",
+                "source_authority": false,
+                "normalization_relation": "typed_import_interpretation",
+                "normalization_provenance": {
+                  "kind": "typed_semantic_normalization",
+                  "method": "deterministic_natural_deduction_audit_v1",
+                  "source_authority": false,
+                  "exact_source_token_ids": [
+                    "SRC.STRUCT.OLP0084.024"
+                  ]
+                },
+                "condition_ast": {
+                  "kind": "tag_state",
+                  "tag": "FOL",
+                  "enabled": true,
+                  "source_expression": "FOL"
+                },
+                "governed_by_branch_token_ids": [
+                  "NORM.BRANCH.OLP0084.005"
+                ]
+              },
+              "literal": "soundness-identity"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0084.002",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "24-26",
+                "ordinal": 2,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{quantifier-rules}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0084.003",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "32-34",
+                "ordinal": 3,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{proving-things-quant}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0084.004",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "42-44",
+                "ordinal": 4,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{provability-quantifiers}\r\n}{}"
+            },
+            {
+              "token_id": "SRC.BRANCH.OLP0084.005",
+              "role": "ordered_source_branch_guard",
+              "features": {
+                "source_lines": "48-51",
+                "ordinal": 5,
+                "active": true,
+                "source_authority": true,
+                "macro": "iftag",
+                "condition_operand": "FOL",
+                "branch_argument_count": 2,
+                "expected_branch_argument_count": 2,
+                "argument_grouping": [
+                  "braced_group",
+                  "braced_group",
+                  "braced_group"
+                ],
+                "balanced_argument_replay": true
+              },
+              "literal": "\\iftag{FOL}{%\r\n  \\olimport{identity}\r\n  \\olimport{soundness-identity}\r\n}{}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": [],
+      "branch_contexts": [
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.002",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "24-25",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.003",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "32-33",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.004",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "42-43",
+          "source_authority": false
+        },
+        {
+          "branch_token_id": "SRC.BRANCH.OLP0084.005",
+          "condition_operand": "FOL",
+          "macro": "iftag",
+          "arm": "true",
+          "source_lines": "48-50",
+          "source_authority": false
+        }
+      ]
+    },
+    {
+      "unit_id": "OLP0084-U04",
+      "source_locator": "content/first-order-logic/natural-deduction/natural-deduction.tex:52-55",
+      "discourse_role": "chapter hook and document termination",
+      "concepts": [
+        "DOCUMENT.CHAPTER_HOOK",
+        "DOCUMENT.END"
+      ],
+      "semantic_core": "Run the end-of-chapter hook and close the chapter document.",
+      "segments": [
+        {
+          "segment_id": "OLP0084-U04-S01",
+          "kind": "metadata",
+          "tokens": [
+            {
+              "token_id": "SRC.TEXT.OLP0084.04",
+              "role": "ordered_reader_bearing_source_block",
+              "features": {
+                "source_lines": "52-55",
+                "ordinal": 4,
+                "exact_literal_replay": true
+              },
+              "literal": "\r\n\\OLEndChapterHook\r\n\r\n\\end{document}"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.025",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 53,
+                "commands": [
+                  "OLEndChapterHook"
+                ]
+              },
+              "literal": "\\OLEndChapterHook"
+            },
+            {
+              "token_id": "SRC.STRUCT.OLP0084.026",
+              "role": "ordered_source_structure_line",
+              "features": {
+                "source_line": 55,
+                "commands": [
+                  "end"
+                ]
+              },
+              "literal": "\\end{document}"
+            }
+          ]
+        }
+      ],
+      "contrast_evidence": {
+        "tr": {
+          "status": "contrast_checked",
+          "semantic_authority": false,
+          "note": "Turkish witness was replayed only as independent contrast; frozen English and formulas remain authoritative."
+        },
+        "uz": {
+          "status": "deferred",
+          "semantic_authority": false
+        },
+        "kk": {
+          "status": "deferred",
+          "semantic_authority": false
+        }
+      },
+      "unresolved": []
+    }
+  ],
+  "script_profiles": {
+    "Latn": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Cyrl": {
+      "status": "not_realized",
+      "reason": "semantic extraction only"
+    },
+    "Arab": {
+      "status": "not_realized",
+      "reason": "semantic extraction only; formulas and proof structures remain LTR"
+    }
+  },
+  "qa": {
+    "semantic_roundtrip": "frozen-source replay complete for 4 typed micro-units; 4 exact ordered reader-bearing blocks partition numbered lines 1-55",
+    "formula_replay": "0 ordered source math segments retained one-for-one with exact delimiters and bytes",
+    "structure_replay": "26 ordered structural lines retain environments, proof commands, branches/tags, imports, labels, references, citations, and document boundaries; exact active branches=5",
+    "script_replay": "not applicable: no surface wording generated"
+  },
+  "source_defects": [],
+  "normalization_policy": {
+    "exact_source_roles": [
+      "ordered_reader_bearing_source_block",
+      "ordered_source_structure_line",
+      "ordered_source_math_segment"
+    ],
+    "normalized_prefix": "NORM.",
+    "normalized_tokens_are_source_authority": false,
+    "formula_eligibility": "typed_formula_interpretation plus nonempty same-unit ordered exact SRC.MATH provenance",
+    "formula_dispositions": "deterministically audited from formula completeness, proof-tree position, environment, proof inventory, branch condition, and source-defect ledger",
+    "conditional_semantics": "Conditional math expands to provenance-identical branch-scoped FOL and PL formula interpretations; fragments and control macros remain exact machine metadata.",
+    "builder": "04_pipeline/build_natural_deduction_semantics.ps1",
+    "builder_version": "natural-deduction-normalization-v1"
+  }
+}

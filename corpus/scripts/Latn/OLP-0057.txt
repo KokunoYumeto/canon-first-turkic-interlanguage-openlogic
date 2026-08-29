@@ -1,0 +1,46 @@
+Bölim: Kiriş
+
+1. Bölim başlıq-ı
+Bu bölim-niñ adı ‘Kiriş’-tir. O, önerme mantiq-i-niñ sintaksis ve semantika bölümü üçün qısa kiris ber-er ve keyingi ta'rif-lär-ge yol aç-ar.
+
+2. Doğruluq-funksiyalı çärçivä
+Önerme formula-lar-ı deyişken-lär-dän ve ⁦$\{\lnot,\land,\lor,\lif,\liff\}$⁩ bağlağıç-lar-ı-dän qurıl-ar. Bir deyişken, mäsälän ⁦$p$⁩, doğru ya yalğan bol-a bil-en bir cümle yaki proposition ornı-na tur-ar; deyişken-lär-niñ doğruluq-qiymat-lar-ı sabit bolğanda, qurılma formula-nıñ qiymat-ı da sabit bol-ar. Bu semantika yalñız ⁦$\{\True,\False\}$⁩ eki qiymat-ı bilen işläy-er: modal, epistemik ve zamanlıq ayrım-lar-nı, doğruluq boşluq-lar-ı-nı, yarım-doğru hal-lar-nı ve parça-lar doğruluğ-ı-dan artıq ma'na-nı bir yana qoy-ar. Gündälik til-dä şartlı-lar daima doğruluq-funksiyalı bol-may-a bil-er, amma material şartlı ⁦$\lif$⁩ bu çärçivä içi-dä doğruluq-funksiyalı-dır.
+
+3. Sintaksis, notatsiya ve bir-mänli oquluş
+Metin avval sintaksis-ni, soŋra semantika-nı sabit qil-ar. Başqa simvol inventar-lar-ı, başlanğıç bağlağıç toplamlär-ı ve qavs adät-lär-i, hatta Polish notatsiya-sı mümkin; lekin formula-lar formation rule-lar boyınça induktiv ravışta qurıl-maq kerek. Buni reader tarafı-dan ⁦$\Frm[L_0]=\operatorname{InductiveClosure}(\PVar,\text{formation rules})$⁩ formulası ile bağlay-mız. Qayda-lar dürüst qurılğanda, ⁦!A\text{ has a unique formation parse}⁩; şu bir-mänli oquluş keyin ma'na-nı hem qurılımlıq induksiya bilen ta'rif et-mek-ge imkan ber-er.
+
+4. Män-beriw, bahalaw ve qanaatlandırıw
+Semantika-niñ märkaz-i män-beriw ve qanaatlandırıw-dır. Bir män-beriw ⁦$\pAssign{v}:\PVar\to\{\True,\False\}$⁩ her deyişken-ge doğru yaki yalğan ber-er; bundan ⁦$\pValue{v}:\Frm[L_0]\to\{\True,\False\}$⁩ her formula üçün bahalaw çıx-ar. Formula tam ve tek o halda qanaatlandırılğan bol-ar ki, ⁦$\pSat{v}{!A}\Longleftrightarrow\pValue{v}(!A)=\True$⁩. Bu ta'rif-ni qurılımlıq induksiya men de ber-mek mümkin; bağlanma misal-ı şudur: ⁦$\pSat{v}{!A\land !B}\Longleftrightarrow(\pSat{v}{!A}\land\pSat{v}{!B})$⁩.
+
+5. Tautologiya, netijälik ve qanaat-mümkinlik
+Qanaatlandırıw-dan üç asasi anlayış alın-ar. Formula tautologiya-dır tam ve tek o halda ki ⁦$\Entails !A\Longleftrightarrow(\forall\pAssign{v})\,\pSat{v}{!A}$⁩; bu eyni zamanda ⁦$(\forall\pAssign{v})\;\pValue{v}(!A)=\True$⁩ demek-dır. Toplam semantik netijäsi ⁦$\Gamma\Entails !A\Longleftrightarrow(\forall\pAssign{v})(\pSat{v}{\Gamma}\rightarrow\pSat{v}{!A})$⁩ bilen, qanaat-mümkinligi ise ⁦$\operatorname{Sat}(\Gamma)\Longleftrightarrow(\exists\pAssign{v})\,\pSat{v}{\Gamma}$⁩ bilen ifada et-il-er. Formula-lar hem qanaatlandırıw ta'rifi hem induktiv bolğanı üçün, semantik xassä-lar ve alaqa-lar qurılımlıq induksiya bilen ispat et-il-er.
+
+Tam formula qayta-yazım:
+⁦$\lnot$⁩
+⁦$\land$⁩
+⁦$\lor$⁩
+⁦$\lif$⁩
+⁦$\liff$⁩
+⁦$p$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\lif$⁩
+⁦$\pAssign{v}$⁩
+⁦$\True$⁩
+⁦$\False$⁩
+⁦$\pValue{v}(!A)$⁩
+⁦$!A$⁩
+⁦$\pAssign{v}$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$!A$⁩
+⁦$!A \land !B$⁩
+⁦$!A$⁩
+⁦$!B$⁩
+⁦$\pSat{v}{!A}$⁩
+⁦$\Entails !A$⁩
+⁦$\pValue{v}(!A) = \True$⁩
+⁦$\pAssign{v}$⁩
+⁦$\Gamma \Entails !A$⁩
+⁦$\Gamma$⁩
+⁦$!A$⁩

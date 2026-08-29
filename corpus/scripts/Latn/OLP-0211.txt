@@ -1,0 +1,158 @@
+OLP-0211
+
+1. Başlanğıç rekursiya bölüm-i açıl-ar.
+
+2. Hər natural san-nıñ sıfır-dan ardıl men üret-ilmä-si, h-niñ sıfır-dakı negiz qiymat-ı ve növbät-dəki qiymat-ı əvvəlki qiymat-dan hesabla-yan adım qa'dä-si-ni motivlə-yär. Dondurul-muş son bağlılıq cümle-si bu yön-i tərs çevir-er.
+
+3. h-niñ sıfır-dakı qiymat-ı bir alın-ar ve hər sonrakı qiymat əvvəlki-niñ eki qat-ı olaraq tanımlan-ar; qa'dä bir, eki ve üç giriş-lär-i-ne qadar yürütül-er ve alın-an tek funksiya eki-niñ x qüvvät-i olaraq belgilen-er.
+
+4. Natural san-lar-nıñ ardıl quruluş-ı negiz ve adım eşitlik-lär-i-niñ tek funksiya belgile-mä-si-ni təmin et-er. Rekursiv söz-i sağ tərəf-niñ h-gä istinad et-mä-si-ni, başlanğıç söz-i isə yalnız dərhal əvvəlki qiymat-nıñ qullanılma-sı-nı bildir-er.
+
+5. x sabit tutul-ar; toplama-nıñ sıfır-dakı qiymat-ı x, y ardıl-ı-dakı qiymat-ı isə əvvəlki toplama qiymat-ı-na bir eklemäk olaraq tanımlan-ar. Beləliklə hər cüt üçün toplama qurıl-ar ve eki men üç-niñ toplam-ı beş olaraq hesablan-ar.
+
+6. Toplama adım-ı əvvəlki qiymat-qa ardıl funksiya-sı-nı tətbiq et-mäk olaraq yenidən yazıl-ar; başlanğıç rekursiya adım-ı-nıñ sabit parametr-lär-ä ve rekursiya indeks-i-ne də bağlı ola-biläcäk-i izah edil-er. Çarpma sıfır-da sıfır, y ardıl-ı-da isə əvvəlki çarpma qiymat-ı-na x-ni eklemäk olaraq tanımlan-ar; eki men üç üçün zəncir altı nəticä-si-ne qadar hesablan-ar.
+
+7. k sabit parametr ve y rekursiya deyişken-i üçün h-niñ sıfır qiymat-ı k-yer-li f men, y ardıl-ı qiymat-ı isə parametr-lär, y ve əvvəlki h qiymat-ı-na tətbiq edil-än k-artı-eki-yer-li g men tanımlan-ar.
+
+8. Şema toplama üçün k bir alın-araq örnäklän-er: negiz f ilk parametr-ni qaytar-ar, adım g isə əvvəlki qiymat-nıñ ardıl-ı-nı ver-er.
+
+9. Çarpma sıfır-sabit negiz ve əvvəlki qiymat-a ilk parametr-ni ekle-yän adım men örnäklän-er; nəticä təkrar toplama-dır.
+
+10. Başlanğıç rekursiya belgesi qapatıl-ar.
+
+Tam formula qayta-yazım:
+⁦$0$⁩
+⁦$+1$⁩
+⁦$0$⁩
+⁦$0$⁩
+⁦$h\colon\Nat \to \Nat$⁩
+⁦$h$⁩
+⁦$0$⁩
+⁦$h(x)$⁩
+⁦$h(x+1)$⁩
+⁦$h(0)$⁩
+⁦$h$⁩
+⁦$0$⁩
+⁦$x=0$⁩
+⁦$h(1) = h(0+1)$⁩
+⁦$h(0)$⁩
+⁦$x=1$⁩
+⁦$h(2) = h(1+1)$⁩
+⁦$h(1)$⁩
+⁦$x$⁩
+⁦$h(x)$⁩
+⁦$h(x+1)$⁩
+⁦$h(x)$⁩
+⁦$x \in \Nat$⁩
+⁦$h\colon \Nat \to \Nat$⁩
+⁦\begin{align*}
+h(0) & =  1\\
+h(x+1) & =  2 \cdot h(x)
+\end{align*}⁩
+⁦\begin{align*}
+  h(1) & = 2\cdot h(0) = 2,\\
+  h(2) & = 2\cdot h(1) = 2\cdot 2,\\
+  h(3) & = 2 \cdot h(2) = 2\cdot 2 \cdot 2,\\
+  & \vdots
+\end{align*}⁩
+⁦$h$⁩
+⁦$h(x) = 2^x$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦$h$⁩
+⁦$h(x+1)$⁩
+⁦$h(x)$⁩
+⁦$\Nat$⁩
+⁦$2$⁩
+⁦$\Add(x, y)$⁩
+⁦$x$⁩
+⁦$y=0$⁩
+⁦$y+1$⁩
+⁦$y$⁩
+⁦$x$⁩
+⁦\begin{align*}
+\Add(x,0) & =  x\\
+\Add(x,y+1) & =  \Add(x,y)+1
+\end{align*}⁩
+⁦$\Add$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\Add(2,3)$⁩
+⁦$x = 2$⁩
+⁦$\Add(2,0) = 2$⁩
+⁦$\Add(2,1) = 2 + 1 = 3$⁩
+⁦$\Add(2, 2) = 3 + 1 = 4$⁩
+⁦$\Add(2,
+3) = 4 + 1 = 5$⁩
+⁦$\Add$⁩
+⁦$+$⁩
+⁦$1$⁩
+⁦$\Succ(z) = z+1$⁩
+⁦$\Add(x,y)$⁩
+⁦$\Add(x,y+1)$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦\begin{align*}
+  \Mult(x,0) & =  0 \\
+  \Mult(x,y+1) & =  \Add(\Mult(x,y),x)
+\end{align*}⁩
+⁦$\Mult$⁩
+⁦$\Add$⁩
+⁦$\Mult(x,y)$⁩
+⁦$x$⁩
+⁦$\Mult(x,y)$⁩
+⁦$x$⁩
+⁦$y$⁩
+⁦$\Mult(2,3)$⁩
+⁦$\Mult(2,0)$⁩
+⁦$\Mult(2,1)$⁩
+⁦$\Mult(2,2)$⁩
+⁦$\Mult(2,3)$⁩
+⁦\begin{align*}
+  \Mult(2,0) & = 0\\
+  \Mult(2,1) & = \Mult(2,0+1) =
+  \Add(\Mult(2,0), 2) = \Add(0, 2) = 2\\
+  \Mult(2,2) & = \Mult(2,1+1) =
+  \Add(\Mult(2,1), 2) = \Add(2, 2) = 4\\
+  \Mult(2,3) & = \Mult(2,2+1) =
+  \Add(\Mult(2,2), 2) = \Add(4, 2) = 6
+\end{align*}⁩
+⁦$h(x_0, \dots, x_{k-1}, y)$⁩
+⁦$h(x_0, \dots, x_{k-1}, 0)$⁩
+⁦$h$⁩
+⁦$h(x_0,
+\dots, x_{k-1}, y+1)$⁩
+⁦$h(x_0, \dots, x_{k-1}, y)$⁩
+⁦$x_0$⁩
+⁦$x_{k-1}$⁩
+⁦$y$⁩
+⁦$h$⁩
+⁦$f$⁩
+⁦$g$⁩
+⁦$h$⁩
+⁦\begin{align*}
+  h(x_0, \dots, x_{k-1}, 0) & = f(x_0, \dots, x_{k-1})\\
+  h(x_0, \dots, x_{k-1}, y+1) & =
+  g(x_0, \dots, x_{k-1}, y, h(x_0, \dots, x_{k-1}, y))
+\end{align*}⁩
+⁦$\Add$⁩
+⁦$k=1$⁩
+⁦$f(x_0) = x_0$⁩
+⁦$g(x_0, y, z) = z + 1$⁩
+⁦$3$⁩
+⁦\begin{align*}
+  \Add(x_0, 0) & = f(x_0) = x_0\\
+  \Add(x_0, y+1) & = g(x_0, y, \Add(x_0, y)) =
+  \Succ(\Add(x_0, y))
+\end{align*}⁩
+⁦$\Mult$⁩
+⁦$f(x_0) = 0$⁩
+⁦$0$⁩
+⁦$g(x_0, y, z) = \Add(z,x_0)$⁩
+⁦$3$⁩
+⁦\begin{align*}
+  \Mult(x_0,0) & =  f(x_0) = 0 \\
+  \Mult(x_0,y+1) & =  g(x_0, y, \Mult(x_0,y)) =
+  \Add(\Mult(x_0,y), x_0)
+\end{align*}⁩

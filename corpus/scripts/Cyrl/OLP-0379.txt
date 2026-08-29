@@ -1,0 +1,188 @@
+ОЛП-0379
+
+1. Сабит ноқталар бөлим-и-ни ач.
+
+2. Өз-и-не йөнелт-ген факторийел теңлеме-си не үчүн доғрудан саф ламбда терм-и анықлама-сы дегил екен-и-ни изаҳла ве адий ата-лы қысалтма-лар менен қаршылаштыр. Донмуш көбейт-ув мисал-и код нумерал орны-на ҳам сыфыр қулланып гечерсиз бол-ар.
+
+3. Рекурсив факторийел ифаде-си-ни өз беден-и-не бир кез йерлештир ве метин-ни қайта-қайта ач-увның факторийел ат-ы-н ҳич қачан йоқ ет-ме-ген-и-ни изаҳла. Донмуш абстраксийа вақыты-ндан өн жабыл-ган.
+
+4. Рекурсив қулланым-ны Фаж-приме функсионал-ы ичине абстраксийа ет ве бир сабит ноқта-ны өз функсионал гөрүнтү-сү-не бета-тең терм деп анықла.
+
+5. Туринг сабит-ноқта комбинатор-у Й-ни өз-и-не қулланым қурул-ыв-ы менен анықла.
+
+6. Й-ни иҳтийари г-ге қулланым-ы-н г-ни Йг-ге қулланым-ы-на индир ве ортақ редукт себеп-и менен еки терм-ниң бета-тең екен-и-ни чықар.
+
+7. г-ниң сонсуз ич-иче ачыл-ыв-ы-н гөстер ве сонсуз итерасийа-да бир артық г қулланым-ы-ның нетиже-ни дейиштир-ме-ген-и сезги-си-ни бер.
+
+8. Гөстерил-ген сонсуз редуксийа йол-у башқа бир стратегийа-ның нормал бичим-ге жет-ив-и-ни инкар ет-мейди деп ескерт.
+
+9. Факторийел сабит ноқта-сы-н үч кир-ив-и-нде сыфыр-га қадар ач ве көбейт-ув ифаде-си-ни бирлештир; ҳесап бу баб-даки арифметик темсилчи-лер-ге бағлы-дыр.
+
+10. Иҳтийари рекурсив беден-ни абстраксийа ет-ип Й-ге қуллан; нетижениң қулланым-лары-н тутул-ув-дан қорун-ган йер алмаштырма арқалу қурул-ган сабит ноқта-га индир.
+
+11. Жҳуржҳ-ниң алтернатив сабит-ноқта комбинатор-у-н анықла ве Туринг комбинатор-у менен ортақ редукт арқалу бета-тең-лик-и-ни гөстер. Донмуш қаршылаштырма иддиа-сы Й-ни алт-индекс-сиз яз-ар.
+
+12. Сабит-ноқта бөлим-и-ни сонландыр ве донмуш сон бош сатыр-ны сақла.
+
+Там формула қайта-йазым:
+⁦$\fn{Fac}$⁩
+⁦\[
+\fn{Fac} \ident \lambd[n][\fn{IsZero}\, n\, \num 1 (\fn{Mult}\, n (\fn{Fac}(\fn{Pred} \, n)))]
+\]⁩
+⁦$n$⁩
+⁦$1$⁩
+⁦$n = 0$⁩
+⁦$n$⁩
+⁦$n-1$⁩
+⁦$\fn{Fac}$⁩
+⁦$\fn{Fac}$⁩
+⁦\[
+\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, a) 0]
+\]⁩
+⁦$\fn{Add}$⁩
+⁦$\fn{Add}$⁩
+⁦$\fn{Mult}$⁩
+⁦$\fn{Add}$⁩
+⁦$\fn{Add}'$⁩
+⁦$\fn{Fac}$⁩
+⁦$\fn{Fac}$⁩
+⁦$\fn{Fac}$⁩
+⁦\begin{align*}
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
+    & \qquad (\fn{Mult}\, n
+  ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
+\end{align*}⁩
+⁦$\fn{Fac}$⁩
+⁦$f$⁩
+⁦\[
+\fn{Fac}' \ident \lambd[g][\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult} \, n\, (g (\fn{Pred} n)))]]
+\]⁩
+⁦$f$⁩
+⁦$\fn{Fac}'\,f$⁩
+⁦$\fn{Fac}'$⁩
+⁦$\fn{Fac'}\, f$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$f$⁩
+⁦$\fn{Fac}' \, f \equal[\beta] f$⁩
+⁦$\fn{Fac}'$⁩
+⁦$\fn{Fac}'$⁩
+⁦$\fn{Fac}'$⁩
+⁦\[
+  Y \ident (\lambd[ux][x(uux)])(\lambd[ux][x(uux)]).
+  \]⁩
+⁦$Y$⁩
+⁦$Yg \red g(Yg)$⁩
+⁦$g$⁩
+⁦$Yg$⁩
+⁦$g$⁩
+⁦$(\lambd[ux][x(uux)])$⁩
+⁦$U$⁩
+⁦$Y \ident UU$⁩
+⁦\begin{align*}
+    Y g &\ident (\lambd[ux][x(uux)])U\,g \\
+    &\red (\lambd[x][x(UUx)])g\\
+    & \red g(UUg) \ident g(Yg).
+  \end{align*}⁩
+⁦$g(Yg)$⁩
+⁦$Yg$⁩
+⁦$g(Yg)$⁩
+⁦$g(Yg) \equal[\beta]
+  Yg$⁩
+⁦$Yg$⁩
+⁦$g$⁩
+⁦$Yg$⁩
+⁦\begin{align*}
+  Y g &\red g (Y g) \\
+    &\red g (g (Y g)) \\
+    &\red g(g (g (Y g)))\\
+    &\ldots
+\end{align*}⁩
+⁦$Yg$⁩
+⁦$g$⁩
+⁦$g$⁩
+⁦$g$⁩
+⁦$g$⁩
+⁦$Yg$⁩
+⁦$g$⁩
+⁦$Yg$⁩
+⁦$\beta$⁩
+⁦$Yg$⁩
+⁦$Yg$⁩
+⁦$(Yg)N$⁩
+⁦$(g(Yg))N$⁩
+⁦$(g(g(Yg)))N$⁩
+⁦$\fn{Fac}$⁩
+⁦$Y\, \fn{Fac}'$⁩
+⁦$\fn{Fac'}$⁩
+⁦\begin{align*}
+  \fn{Fac}\,\num 3
+  &\red Y\, \fn{Fac}' \, \num 3 \\
+  &\red \fn{Fac}' (Y \,\fn{Fac}') \, \num 3 \\
+  &\ident (\lambd[x][\lambd[n][\fn{IsZero} \, n\, \num 1\,
+      (\fn{Mult}\, n\, (x (\fn{Pred}\, n)))]]) \, \fn{Fac} \, \num 3\\
+  & \red \fn{IsZero} \, \num 3\, \num 1\,
+      (\fn{Mult}\, \num 3\, (\fn{Fac} (\fn{Pred}\, \num 3))) \\
+  &\red  \fn{Mult}\, \num 3 \, (\fn{Fac} \, \num 2).
+  \intertext{Similarly,}
+  \fn{Fac}\,\num 2
+  &\red  \fn{Mult}\, \num 2 \, (\fn{Fac} \, \num 1) \\
+  \fn{Fac}\,\num 1
+  &\red  \fn{Mult}\, \num 1 \, (\fn{Fac} \, \num 0)
+  \intertext{but}
+  \fn{Fac}\,\num 0
+  &\red \fn{Fac}' (Y \,\fn{Fac}') \, \num 0 \\
+  &\ident (\lambd[x][\lambd[n][\fn{IsZero} \, n\, \num 1\,
+      (\fn{Mult}\, n\, (x (\fn{Pred}\, n)))]]) \, \fn{Fac} \, \num 0\\
+  & \red \fn{IsZero} \, \num 0\, \num 1\,
+      (\fn{Mult}\, \num 0\, (\fn{Fac} (\fn{Pred}\, \num 0))).\\
+  &\red \num 1.
+  \intertext{So together}
+  \fn{Fac}\,\num 3
+  &\red  \fn{Mult}\, \num 3 \,
+  (\fn{Mult} \, \num 2\, (\fn{Mult} \, \num 1\, \num 1)).
+\end{align*}⁩
+⁦$\fn{Fac'}$⁩
+⁦\begin{align*}
+g\,x_1\dots x_n & \equal[\beta] N
+\intertext{where $N$ may contain~$g$ and $x_1$, \dots,~$x_n$. Then there is
+always a term~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$ such
+that}
+G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
+\intertext{For by the fixpoint theorem,}
+G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red \lambd[g][\lambd[x_1\dots x_n][N]](Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
+& \ident (\lambd[g][\lambd[x_1\dots x_n][N]])\,G
+\intertext{and consequently}
+G\,x_1 \dots x_n 
+& \red (\lambd[g][\lambd[x_1\dots x_n][N]])\,G\,x_1\dots x_n\\
+& \red (\lambd[x_1\dots x_n][\Subst{N}{G}{g}])\,x_1\dots x_n\\
+  & \red \Subst{N}{G}{g}.
+\end{align*}⁩
+⁦$N$⁩
+⁦$g$⁩
+⁦$x_1$⁩
+⁦$x_n$⁩
+⁦$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$⁩
+⁦$Y$⁩
+⁦$Y_C$⁩
+⁦\[
+Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
+\]⁩
+⁦$Yg
+\equal[\beta] g(Yg)$⁩
+⁦$Yg \bred g(Yg)$⁩
+⁦$V$⁩
+⁦$\lambd[x][g(xx)]$⁩
+⁦$Y_C \ident \lambd[g][VV]$⁩
+⁦\begin{align*}
+  VV & \ident (\lambd[x][g(xx)])V \red g(VV)
+  \text{ and thus}\\
+  Y_C g & \ident (\lambd[g][VV])g \red VV \red g(VV), \text{ but also}\\
+  g(Y_C g) & \ident g((\lambd[g][VV])g) \red g(VV).
+\end{align*}⁩
+⁦$Y_Cg$⁩
+⁦$g(Y_Cg)$⁩
+⁦$g(VV)$⁩
+⁦$Y_Cg
+\equal[\beta] g(Y_Cg)$⁩
