@@ -1,77 +1,92 @@
 # Canon-First Inter-Turkic Open Logic
 
-## Oquwşı PDF-lar · Reader PDFs
+**Inter-Turkic (Latn).** Open Logic Project-niñ OLP-0001–0722 tolıq oquw edition-ı: 722 record, 6,443 semantic unit ve bir Inter-Turkic register-niñ üç senkron yazuw-ı.
 
-### [Latin yazuwı · Latin script](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [Kiril yazuwı · Cyrillic script](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [Arab yazuwı · Arabic script](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
+**English.** A complete reader edition of Open Logic Project OLP-0001–0722: 722 records, 6,443 semantic units, and three synchronized scripts for one constructed Inter-Turkic register.
 
-[Zenodo concept DOI — 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592)
+## Oquw-nı başla · Read the edition
 
-[Edition haqqında · About the edition](docs/ABOUT_THE_EDITION.md) · [Provenance izleme · Provenance guide](docs/PROVENANCE_GUIDE.md) · [Global seçim-lär · Global decisions](docs/GLOBAL_DECISIONS.md) · [Register qayda-ları · Register specification](register/REGISTER_SPEC.md)
+[**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
 
-## Bu ne? · What is this?
+> **Inter-Turkic (Latn) — v2.2 render düzetiş-i.** Formula-lar, derivation-lar, proof tree-lar ve structural matematika endi haqiqiy typeset edil-gen. Oquw PDF-ları raw LaTeX-ni prose olaraq göster-mes. Her yazuw üçün exact 40,123 source formula literal-ı structured provenance inventory-si içinde saqlan-ar.
+>
+> **English — v2.2 rendering correction.** Formulas, derivations, proof trees, and structural mathematics are now genuinely typeset. The reader PDFs no longer expose raw LaTeX as prose. A structured provenance inventory for each script preserves the exact 40,123 source formula literals.
 
-**Inter-Turkic (Latn).** Bu, Open Logic Project-niñ OLP-0001-dan OLP-0722-ge qadar tolıq 722-record oquw edition-ı. İngiliz manba mazmun-ı bir qurılğan Inter-Turkic register-ge geçiril-gen. Bu register Türkçe emes, bir doğal til emes, ve hazır pan-Türkik standart dep iddia edil-mes. Maqsad — formal mantiq ve matematika mazmun-ı-nı açıq, sabit ve audit-etile-bilir biçim-de oquwğa ber-maq.
+[**Version DOI 10.5281/zenodo.22167937**](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592) · [Frozen English authority](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0)
 
-**English.** This is a complete 722-record reader edition of the Open Logic Project, from OLP-0001 through OLP-0722, rendered in a constructed Inter-Turkic register. The register is not Turkish, not a natural language, and not presented as an existing pan-Turkic standard. Its purpose is to make the formal logic and mathematics readable while keeping the source, choices, and revisions auditable.
+[Edition haqqında · About](docs/ABOUT_THE_EDITION.md) · [v2.2 render düzetiş-i · Rendering correction](docs/RENDERING_CORRECTION_V2_2.md) · [Provenance guide](docs/PROVENANCE_GUIDE.md) · [Qamtuw matrix-i · Coverage matrix](docs/PROVENANCE_COVERAGE_MATRIX_V2_2.md) · [Global seçim-lär · Global decisions](docs/GLOBAL_DECISIONS.md)
 
-**Inter-Turkic (Latn).** Oquw-nı PDF-lar-dan başla. Repo-da ilgili metin, manba bağı, til evidence-si, seçim izah-ları ve edition-nı qayta qurma araç-ları bar.
+## Bu ne — ve ne emes? · What is this—and what is it not?
 
-**English.** Start with the PDFs. The repository then supplies the corresponding text, source links, linguistic evidence, explanations of the choices, and everything needed to rebuild the edition.
+**Inter-Turkic (Latn).** Bu, dondurılğan İngiliz source-ni formal ma'na-sı-na bağlı qal-ıp qurılğan Inter-Turkic logic reader-dir. Ol Türkçe emes, doğal til emes ve hazır pan-Türkik standard dep iddia edil-mes. Maqsad — formal mantiq ve matematika-nı oqula-bilir qıl-maq ve her material seçim-ni tekşür-e-bilir saqla-maq.
 
-## Ne tercüme edil-di? · What was translated?
+**English.** This is an Inter-Turkic logic reader constructed under the semantic authority of one frozen English source. It is not Turkish, not a natural language, and not claimed to be an existing pan-Turkic standard. Its purpose is to make formal logic and mathematics readable while keeping every material choice open to audit.
 
-**Inter-Turkic (Latn).** OLP-0001–0642 adetteki Open Logic reader graph-ı-dan jetile-bilir 642 module-ni qamtı-r. OLP-0643–0722 graph dışı-da qal-ğan, amma dondurılğan 722-file source closure içinde saqlan-ğan 80 module-dir. Üç PDF de barça 722 record-nı qamtı-r. Semantic authority — Open Logic-niñ exact İngiliz commit-i [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
+## Edition bir qaraw-da · The edition at a glance
 
-**English.** OLP-0001–0642 are the 642 modules reachable through the ordinary Open Logic reader graph. OLP-0643–0722 are 80 additional modules retained in the frozen 722-file source closure even though they sit outside that graph. Every PDF contains all 722 records. The sole semantic authority is the exact English source at Open Logic commit [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
+| Nerse · Item | Tekşür-e-bilir fakt · Verifiable fact |
+|---|---|
+| Qamtuw · Coverage | OLP-0001–0722: **722 records** and **6,443 semantic units** |
+| Formula provenance-i · Formula provenance | **40,123 exact source formula literals per script inventory** |
+| Yazuw-lar · Scripts | Latin, Cyrillic, and Arabic: synchronized views of one register |
+| Ma'na authority-si · Semantic authority | Frozen English Open Logic commit [`9620cc73…`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0) |
+| Til evidence-si · Linguistic evidence | Uzbek, Kazakh, Kyrgyz, Azerbaijani, Turkmen, and Uyghur as six equal service canons |
+| Türkçe · Turkish | Witness-only; never pivot, default, weight, or tie-break |
+| Architecture | One base register plus the sparse 22-record `riyaziyyat` variant |
+| Litsenziya · Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Til qanday qurıl-dı? · How was the register built?
 
-**Inter-Turkic (Latn).** Özbek, Qazaq, Qırğız, Azerbaycan, Türkmen ve Uyğur — altı teñ hizmet kanon-ı. Heç biri pivot, default ya tie-break emes. Türkçe yalnız şahid-dir: ol namizäd-ni tekşür-e bil-er, amma seçim-ge ağırlıq ber-mes. Bir semantic core, bir base reader register ve `LX.MATHEMATICS` üçün 22 record-lıq seyreks `riyaziyyat` variant-ı bar. Latin, Kiril ve Arab yazuw-ları aynı söz ve grammatika-nıñ senkron körünüş-lär-i-dir; üç ayrı tercüme emes.
+**Inter-Turkic (Latn).** Özbek, Qazaq, Qırğız, Azerbaycan, Türkmen ve Uyğur — altı teñ service canon-dır. Heç biri pivot, default ya tie-break emes. Türkçe yalnız şahid-dir: candidate-ni tekşür-e bil-er, amma seçim-ge ağırlıq ber-mes. Precedent project-lär method ve warning ber-di; bu 722 source block üçün wording authority-si ber-me-di.
 
-**English.** Uzbek, Kazakh, Kyrgyz, Azerbaijani, Turkmen, and Uyghur are six equally weighted service canons. None is a pivot, default, or tie-breaker. Turkish is witness-only: it may test a candidate but cannot decide it. The edition has one semantic core, one base reader register, and a sparse `riyaziyyat` alternative for the 22 records that use `LX.MATHEMATICS`. Latin, Cyrillic, and Arabic are synchronized views of the same words and grammar, not three separate translations.
+**English.** Uzbek, Kazakh, Kyrgyz, Azerbaijani, Turkmen, and Uyghur are six equally weighted service canons. None is a pivot, default, or tie-breaker. Turkish is witness-only: it may test a candidate but cannot decide it. Earlier interlanguage projects informed the method and its cautions; they did not supply wording authority for these 722 source passages.
 
-**Inter-Turkic (Latn).** Recorded architecture study bir, eki ve üç full register-ni, ayrıca seyreks subject-level variant-nı sına-dı. Tekşüril-gen evidence recurring eki-ya üç-yollı canon partition göstər-me-di; exact conflict matematika label-ı ile sınır-lı qaldı. Hazır seçim bu sebep-ten bir reversible base register ve şol dar variant-dır; bu, ikinci register hiçbir zaman faydalı bol-mas dep iddia emes.
+**Inter-Turkic (Latn).** Recorded architecture study bir, eki ve üç full register-ni, ayrıca subject-scope variant-lar-nı sına-dı. Tekşüril-gen evidence recurring eki-ya üç-yollı canon ayrım-ı göster-me-di. Exact conflict yalnız matematika label-ı çevre-si-də qaldı; bu sebep-ten edition bir reversible base register ve 22 applicable record üçün seyreks `riyaziyyat` variant-ı-nı saqla-r. Bu, future ikinci register-ge qarşı universal iddia emes.
 
-**English.** The recorded architecture study tested one, two, and three full registers as well as sparse subject-level variation. It found no recurring two-way or three-way canon partition in the tested evidence; the exact conflict was confined to the mathematics label. The current choice is therefore one reversible base register plus that narrow variant, not an assumption that a second register could never be useful.
+**English.** The recorded architecture study tested one, two, and three full registers as well as subject-scoped variants. The examined evidence showed no recurring two-way or three-way canon split. The exact conflict was confined to the mathematics label, so the edition keeps one reversible base register and a sparse `riyaziyyat` alternative for 22 applicable records. This is not a universal claim against a future second register.
 
-## Oquw misal-ları · Reading examples
+## Evidence ne-ni prove et-er? · What does the evidence prove?
 
-**Inter-Turkic (Latn).** `toʻplam·jıyın·küme` bir üç-lane cue bundle-dir: orta nokta alternativ kelime-lär arasynda “birini seç” demes; barça bundle birge `MATH.SET` anlayış-ı-na işaret et-er, exact ma'na-nı formula ve ta'rif bağla-r. `element-teñlik prinsip-i` qısqa miras terim yerine açıq extensionality izah-ı-nı ber-ir. `matematika` base form-dır; `riyaziyyat` canon-supported seyreks variant-dır. `-lar`, `-niñ`, `-ni`, `-ga`, `-da`, `-dan` kibi işaret-lär qasden körin-er, çünki grammatika bağları gizli qal-ma-sın.
+| Qamtuw band-ı · Coverage band | Durable record ne göster-ir? · What the durable record shows |
+|---|---|
+| OLP-0001–0113 | **3,212 canon-closed** and **24,540 canon-open** investigated groups. Ledger-de olmaq, her seçim closed demek emes. · Presence in the ledger does not make every choice canon-closed. |
+| OLP-0114–0642 | **34,545 exact register matches** and **77,570 residual lexical occurrences** across 4,343 units. Residual occurrence-lar explicit uncertainty olaraq qal-ar. · Residual occurrences remain explicitly uncertain. |
+| OLP-0643–0722 | 1,167 units with structured motivations, alternatives, six-canon basis, Turkish witness role, uncertainty, and frozen-source binding. |
 
-**English.** `toʻplam·jıyın·küme` is a three-lane cue bundle: the middle dots do not ask the reader to choose one synonym; the bundle as a whole points to `MATH.SET`, while the formula and definition fix the exact meaning. `element-teñlik prinsip-i` is a transparent description of extensionality rather than an opaque inherited label. `matematika` is the base form; `riyaziyyat` is the canon-supported sparse alternative. Markers such as `-lar`, `-niñ`, `-ni`, `-ga`, `-da`, and `-dan` remain visibly segmented so grammatical relations do not disappear inside inherited inflection.
+**Inter-Turkic (Latn).** Bu edition her linguistic seçim-ni canon-closed dep iddia et-mes. Unknown evidence unknown qal-ar; recoverable derivation, full six-canon closure yerine qoyul-mas.
 
-**Inter-Turkic (Latn).** Exact rule-lar [register specification](register/REGISTER_SPEC.md), [lexicon](register/LEXICON.tsv) ve [morpheme table](register/MORPHEMES.tsv) içinde.
+**English.** This edition does not claim that every linguistic choice is canon-closed. Unknown evidence remains unknown; a recoverable derivation is not substituted for full six-canon closure.
 
-**English.** The exact rules are in the [register specification](register/REGISTER_SPEC.md), [lexicon](register/LEXICON.tsv), and [morpheme table](register/MORPHEMES.tsv).
+## Oquwşı, tilşinas ve matematikçi üçün · For readers, linguists, and mathematicians
 
-## Tilşinas ve matematikçi üçün · For linguists and mathematicians
+**Inter-Turkic (Latn).** Oquwşı üç PDF arasında yalnız yazuw-nı seç-er: lexical ve grammatical content aynı-dır. PDF-lar bookmark, selectable text ve embedded font-lar taşır. Arab edition-da prose right-to-left, formula ve source isolate-ları left-to-right qal-ar.
 
-**Inter-Turkic (Latn).** Tilşinas burada tek “qarışıq söz listesi” emes, qatlam-larğa ayrıl-ğan bir construction tab-ar: concept, lexeme seçimi, açıq morfologiya, script projection, alternativ, evidence ve revision bağı ayrı saqlan-ar. Ortatürk auditable layer ve multiscript usul-ı-na; Gaspıralı qısqa, şeffaf sintaksis-ge metodik evidence ber-di. Weighted pan-Turkic işler demographic ya Türkçe-dominant seçim-ge qarşı caution ber-di. Amma heç precedent Open Logic üçün exact formal wording ber-me-di; reader cümle-lär-i dondurılğan İngiliz source, altı kanon ve her parça-nıñ formal structure-ı-dan yeni qurıl-dı.
+**English.** Readers choose a script, not a different translation: the lexical and grammatical content is the same in all three PDFs. The readers provide bookmarks, selectable text, and embedded fonts. In the Arabic edition, prose runs right-to-left while formulas and source excerpts remain left-to-right.
 
-**English.** A linguist will find a layered construction rather than a blended word list: concepts, lexical choices, visible morphology, script projection, alternatives, evidence, and revision history remain distinct. Ortatürk informed the layered, multiscript method; Gaspıralı supported short, transparent syntax. Weighted pan-Turkic proposals supplied cautions against demographic or Turkish-dominant selection. None supplied Open Logic wording, so the reader sentences were newly constructed from the frozen English source, the six canons, and the formal structure of each passage.
+**Inter-Turkic (Latn).** Tilşinas concept, lexeme, açıq morfologiya, script projection, alternativ ve evidence-ni ayrı qatlam-lar-da tekşür-e bil-er. [`LEXICON.tsv`](register/LEXICON.tsv), [`MORPHEMES.tsv`](register/MORPHEMES.tsv), [precedent binding](register/INTERLANGUAGE_PRECEDENT_BINDING_V02.json) ve [global seçim-lär](docs/GLOBAL_DECISIONS.md) birge oqul-ar.
 
-**Inter-Turkic (Latn).** Matematikçi üçün semantic scope, quantifier force, existence ve uniqueness, proof yön-i, object/type ayrım-ı ve formula-lar esas-dır. TeX formula satır-ları structured record-lar-da exact saqlan-ar ve üç yazuw profil-i-də left-to-right island olaraq körsetil-er. Source-da çözül-me-gen exercise çözül-mes; itkin proof uydurıl-mas; reader düzetiş-i bar bolsa, source ile correction ayrı izlen-er.
+**English.** Linguists can inspect concepts, lexemes, visible morphology, script projection, alternatives, and evidence as separate layers. Read [`LEXICON.tsv`](register/LEXICON.tsv), [`MORPHEMES.tsv`](register/MORPHEMES.tsv), the [precedent binding](register/INTERLANGUAGE_PRECEDENT_BINDING_V02.json), and the [global decisions](docs/GLOBAL_DECISIONS.md) together.
 
-**English.** For a mathematician, semantic scope, quantifier force, existence and uniqueness, proof direction, object/type distinctions, and formulas are the invariants. TeX formula strings are preserved exactly in the structured records and shown as left-to-right islands in all three script profiles. Unsolved exercises are not silently solved, missing proofs are not invented, and any reader-facing correction is tracked separately from the frozen source.
+**Inter-Turkic (Latn).** Matematikçi üçün formula, scope, quantifier force, existence, uniqueness, proof yön-i ve object/type ayrım-ı source-ge bağlı invariant-lar-dır. Formula-lar reader-de typeset edil-ir; exact source literal-ları ve qasden code olaraq gösteril-gen incomplete directive-lär provenance-da ayrıca saqlan-ar.
 
-**Inter-Turkic (Latn).** Human account üçün [Edition haqqında](docs/ABOUT_THE_EDITION.md), qısqa global rationale üçün [Global seçim-lär](docs/GLOBAL_DECISIONS.md), bir unit-ni izlemek üçün [Provenance guide](docs/PROVENANCE_GUIDE.md) page-i-ni oqu.
+**English.** For mathematicians, formulas, scope, quantifier force, existence and uniqueness, proof direction, and object/type distinctions remain source-bound invariants. Formulas are typeset in the reader; the exact source literals and the incomplete directives deliberately shown as code are preserved separately in provenance.
 
-**English.** Read [About the edition](docs/ABOUT_THE_EDITION.md) for the human account, [Global decisions](docs/GLOBAL_DECISIONS.md) for the compact decision-by-decision rationale, and the [Provenance guide](docs/PROVENANCE_GUIDE.md) to trace one unit end to end.
+## Bir seçim-ni baştan sona tekşür · Audit one choice end to end
 
-## Provenance status-ı · Provenance status
+1. **Inter-Turkic (Latn).** OLP ID ve source locator-ı [`CLOSURE_0722.csv`](provenance/source-closure/CLOSURE_0722.csv)-da tap. **English.** Find the OLP ID and source locator in [`CLOSURE_0722.csv`](provenance/source-closure/CLOSURE_0722.csv).
+2. **Inter-Turkic (Latn).** `corpus/semantics/OLP-nnnn.units.json` içinde ma'na, discourse role ve formula-lar-nı oqu. **English.** Read the meaning, discourse role, and formulas in `corpus/semantics/OLP-nnnn.units.json`.
+3. **Inter-Turkic (Latn).** İlgili coverage band-ı decision record-ı, [`LEXICON.tsv`](register/LEXICON.tsv) ve [`MORPHEMES.tsv`](register/MORPHEMES.tsv) men seçim evidence-si-ni karşılaştır. **English.** Compare the relevant coverage-band decision record with [`LEXICON.tsv`](register/LEXICON.tsv) and [`MORPHEMES.tsv`](register/MORPHEMES.tsv).
+4. **Inter-Turkic (Latn).** Latin, Kiril ve Arab surface-lär-i-ni, formula inventory-si-ni, intentional code exception-lar-ı-nı ve typeset PDF-ni karşılaştır. **English.** Compare the Latin, Cyrillic, and Arabic surfaces, the formula inventory, the intentional code exceptions, and the typeset PDF.
+5. **Inter-Turkic (Latn).** [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json), `SHA256SUMS` ve public QA receipt men exact file identity-si-ni doğrula. **English.** Verify exact file identity through [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json), `SHA256SUMS`, and the public QA receipt.
 
-**Inter-Turkic (Latn).** v2.0.0-da per-unit izah qamtuw-ı teñ emes edi: OLP-0114–0642 üçün generic not exact söz ve morfema seçim-lär-i-ni tek tek izah et-mes edi. v2.1.0 şol 529 record ve 4,343 unit üçün [unit-by-unit decision ledger](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.manifest.json) qos-ar. [Independent validation](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER_VALIDATION_RECEIPT.json) exact qamtuw-nı doğrula-r ve unknown evidence-ni canon closure dep göster-mes.
+The [provenance guide](docs/PROVENANCE_GUIDE.md) gives the complete path and a worked example. The [coverage matrix](docs/PROVENANCE_COVERAGE_MATRIX_V2_2.md) states exactly what each evidence band can and cannot support.
 
-**English.** v2.0.0 did not provide equally detailed per-unit explanations: for OLP-0114–0642, a generic note did not account for the actual lexical and morphological choices one by one. v2.1.0 adds a [unit-by-unit decision ledger](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.manifest.json) for all 529 records and 4,343 units. Its [independent validation](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER_VALIDATION_RECEIPT.json) proves coverage while leaving unsupported canon evidence explicitly unknown.
+## Qayta qurma, cite etme ve reuse · Rebuild, cite, and reuse
 
-## Repo içinde yol · Where to look
+**Inter-Turkic (Latn).** [`CITATION.cff`](CITATION.cff) citation metadata-sı-nı, [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json) release identity-si-ni, `SHA256SUMS` public byte hash-ları-nı ve [`toolchain/`](toolchain/) deterministic build ve validation araç-ları-nı ber-ir. v2.2 correction detail-i [rendering note](docs/RENDERING_CORRECTION_V2_2.md)-da; public tekşür-lär [PDF QA](provenance/qa/PDF_QA_V2.2.0.json), [rendered-page review](provenance/qa/PDF_VISUAL_QA_V2.2.0.json) ve [release validation](provenance/qa/VALIDATION_RECEIPT_V2.2.0.json) içinde record edil-ir.
 
-**Inter-Turkic (Latn).** [Oquw metin-lär-i](corpus/scripts/) üç yazuw-da; [matematika variant-ı](corpus/variants/V02-SPARSE-LX.MATHEMATICS/) 22 record-da; [semantic record-lar](corpus/semantics/) 722 OLP ID boyu beril-gen. [Decision evidence](provenance/decisions/), [exact source list-i](provenance/source-closure/CLOSURE_0722.csv), [register tablolar-ı](register/) ve [qayta qurma araç-ları](toolchain/) da repo içindedir.
+**English.** [`CITATION.cff`](CITATION.cff) supplies citation metadata, [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json) identifies the release, `SHA256SUMS` records public byte hashes, and [`toolchain/`](toolchain/) contains the deterministic build and validation tools. The [rendering note](docs/RENDERING_CORRECTION_V2_2.md) documents the v2.2 correction; the [deterministic PDF QA](provenance/qa/PDF_QA_V2.2.0.json), [rendered-page review](provenance/qa/PDF_VISUAL_QA_V2.2.0.json), and [release validation](provenance/qa/VALIDATION_RECEIPT_V2.2.0.json) record the public checks.
 
-**English.** Explore the [reader texts](corpus/scripts/) in all three scripts, the 22-record [mathematics variant](corpus/variants/V02-SPARSE-LX.MATHEMATICS/), and [semantic records](corpus/semantics/) for all 722 OLP IDs. The repository also contains the [decision evidence](provenance/decisions/), [exact source list](provenance/source-closure/CLOSURE_0722.csv), [register tables](register/), and [rebuild tools](toolchain/).
+**Inter-Turkic (Latn).** Adaptatsiya [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) altında yayınlan-ar ve Open Logic Project-ge attribution ber-ir. Bu adaptatsiya asıl project-niñ endorsement-ı dep tüşünil-mes.
 
-## Litsenziya · License
-
-**Inter-Turkic (Latn).** Bu adaptatsiya [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) altında taratıl-ar. Asıl material Open Logic Project-ge atıf al-ar. Bu adaptatsiya asıl project-niñ endorsement-ı dep tüşünil-mes.
-
-**English.** This adaptation is distributed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The original material is attributed to the Open Logic Project. This adaptation does not imply endorsement by the original project.
+**English.** The adaptation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to the Open Logic Project. The adaptation does not imply endorsement by the original project.

@@ -1,35 +1,65 @@
-# v2.1.0 — Oquw ve provenance düzetiş-i · Reader and provenance revision
+# v2.2.0 — Typeset reader düzetiş-i · Typeset reader correction
 
-[Latin PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [Kiril PDF · Cyrillic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [Arab PDF · Arabic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/latest/download/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.22104592)
+[**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
 
-## Ne özgertildi? · What changed?
+[Version DOI 10.5281/zenodo.22167937](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592) · [v2.2 render izah-ı · Rendering note](docs/RENDERING_CORRECTION_V2_2.md)
 
-**Inter-Turkic (Latn).** v2.1.0 corpus meaning-ni özgert-mes. Ol edition-ni oquw ve anlama-nı asan et-er: PDF-lar ilk körin-er; README, edition izah-ı, global seçim-lär, register qayda-ları ve provenance guide-ı Inter-Turkic ile İngiliz-ni aynı page-də ber-ir. Zenodo preview sırası Latin, Kiril, sonra Arab PDF-dir.
+## Ne düzeltildi? · What was corrected?
 
-**English.** v2.1.0 does not change the meaning of the corpus. It makes the edition easier to read and understand: PDFs come first, while the README, edition account, global decisions, register specification, and provenance guide place Inter-Turkic and English on the same page. Zenodo previews the Latin PDF first, followed by Cyrillic and Arabic.
+**Inter-Turkic (Latn).** v2.1.0 reader PDF-ları formula prose-si içinde escaped TeX-ni ve formula block-ları üçün verbatim source-ni göster-gen edi. Bu human reader edition-ı üçün qabul edil-e-bilir render emes edi. v2.2.0 şol üç PDF-ni actual mathematical typesetting men tam almas-tır-ar.
 
-## v2.0.0 claim-i düzeltildi · The v2.0.0 claim is corrected
+**English.** The v2.1.0 reader PDFs exposed escaped TeX inside prose and printed formula blocks as verbatim source. That was not acceptable rendering for a human reader edition. v2.2.0 completely replaces those three PDFs with actual mathematical typesetting.
 
-**Inter-Turkic (Latn).** v2.0.0 “complete per-unit motivations” dep artıq geniş iddia et-ti. Gerçekte qamtuw üç band edi: OLP-0001–0113-de geniş choice ledger bar, amma köp canon slot açıq qal-ar; OLP-0114–0642-de 4,343 unit yalnız generic not men qal-ğan edi; OLP-0643–0722-deki 1,167 unit daha ayrıntılı motivation, alternativ, altı-canon basis, Türkçe witness role ve uncertainty record-ları-na sahip.
+**Inter-Turkic (Latn).** Inline ve display formula-lar, aligned equation-lar, derivation-lar, proof tree-lar ve structural environment-lar endi reader-də typeset edil-ir. Incomplete source directive qasden code misal-ı olaraq qal-sa, ol `Source directive` dep açık label al-ar; executable matematika kibi sunıl-mas. Arab prose right-to-left, formula ve source isolate-ları left-to-right qal-ar.
 
-**English.** v2.0.0 overreached by claiming “complete per-unit motivations.” Coverage actually had three bands: OLP-0001–0113 has a large choice ledger, but many canon slots remain open; the 4,343 units in OLP-0114–0642 had only a generic note; and the 1,167 units in OLP-0643–0722 have more detailed records of motivation, alternatives, six-canon basis, Turkish witness use, and uncertainty.
+**English.** Inline and display formulas, aligned equations, derivations, proof trees, and structural environments are now typeset in the reader. When an incomplete source directive deliberately remains as a code example, it is explicitly labelled `Source directive`; it is never presented as executable mathematics. Arabic prose runs right-to-left, while formulas and source excerpts remain left-to-right.
 
-[Üç band izahı · Explanation of the three bands](docs/PROVENANCE_GUIDE.md)
+## Ne özgertil-me-di? · What did not change?
 
-## OLP-0114–0642 izah-ı · The OLP-0114–0642 account
+**Inter-Turkic (Latn).** Semantic content, OLP-0001–0722 qamtuw-ı, 722 record, 6,443 semantic unit ve frozen English authority özgertil-me-di. Semantic authority Open Logic commit [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0)-dır.
 
-**Inter-Turkic (Latn).** v2.1.0 şol 529 record ve 4,343 unit üçün [decision ledger](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.manifest.json) ve [independent validation receipt](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER_VALIDATION_RECEIPT.json) qos-ar. Her unit source locator, meaning record-ı, Latin surface-i, formula-lar, lexicon ve morpheme match-ları ve residual uncertainty men bağlan-ar. 112,115 lexical occurrence-niñ 34,545-i exact register match men qamtıl-ğan; qal-ğan 77,570 occurrence explicit residual uncertainty taşır. Bu recoverable trace-dir, item-level canon closure iddia-sı emes.
+**English.** Semantic content, OLP-0001–0722 coverage, 722 records, 6,443 semantic units, and the frozen English authority are unchanged. Semantic authority remains Open Logic commit [`9620cc73f9c8e0ad003c514a5d3748f29611c4c0`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
 
-**English.** v2.1.0 adds a [decision ledger](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER.manifest.json) and an [independent validation receipt](provenance/decisions/OLP-0114-0642/SURFACE_DECISION_LEDGER_VALIDATION_RECEIPT.json) for all 529 records and 4,343 units. Each unit is tied to its source location, meaning record, Latin surface, formulas, lexicon and morpheme matches, and residual uncertainty. Of 112,115 lexical occurrences, 34,545 have exact register matches; the remaining 77,570 are explicitly marked as residual and uncertain. This is a recoverable trace, not a claim of item-level canon closure.
+**Inter-Turkic (Latn).** Özbek, Qazaq, Qırğız, Azerbaycan, Türkmen ve Uyğur altı teñ service canon olaraq qal-ar. Türkçe yalnız witness-dir. Bir base register, 22-record seyreks `riyaziyyat` variant-ı ve üç synchronized script profile architecture-sı saqlan-ar.
 
-## Public history · Public history
+**English.** Uzbek, Kazakh, Kyrgyz, Azerbaijani, Turkmen, and Uyghur remain six equally weighted service canons. Turkish remains witness-only. The architecture remains one base register, a sparse 22-record `riyaziyyat` alternative, and three synchronized script profiles.
 
-**Inter-Turkic (Latn).** [Public history inventory](provenance/history/PUBLIC_HISTORY_INVENTORY.json) material project seçim-lär-i, notebook-lar, logbook-lar, qayta qurma araç-ları ve eski publication receipt-lär-i-ni izlen-e-bilir biçim-de listeler. [Sanitization receipt](provenance/history/SANITIZATION_RECEIPT.json) private correspondence, credential ve local environment detail-lär-i-niñ çıxarıl-ğan-ın doğrula-r. Her public file byte count ve SHA-256 men tanımlan-ar.
+## Almas-tırıl-ğan public artifact-lar · Replaced public artifacts
 
-**English.** The [public history inventory](provenance/history/PUBLIC_HISTORY_INVENTORY.json) lists the material project decisions, notebooks, logbooks, rebuild tools, and earlier publication receipts in a traceable form. The [sanitization receipt](provenance/history/SANITIZATION_RECEIPT.json) confirms that private correspondence, credentials, and local environment details were removed. Every public file is identified by byte count and SHA-256.
+| Yazuw · Script | v2.2.0 reader | Exact byte identity |
+|---|---|---|
+| Latin | `OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf` | [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json) and [`SHA256SUMS`](SHA256SUMS) |
+| Kiril · Cyrillic | `OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf` | [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json) and [`SHA256SUMS`](SHA256SUMS) |
+| Arab · Arabic | `OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf` | [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json) and [`SHA256SUMS`](SHA256SUMS) |
 
-## Corpus ve authority · Corpus and authority
+**Inter-Turkic (Latn).** Latin PDF public inventory ve preview sırası-da birinci-dir; Kiril ve Arab PDF-ları aynı release page-də direct link men beril-ir. Exact public SHA-256 hash-lar hand-written prose-da emes, release manifest ve checksum file-ı-da saqlan-ar.
 
-**Inter-Turkic (Latn).** Üç reader aynı 722 record-nı qamtı-r: reader graph içindeki 642 record ve frozen closure-daki 80 retained record. Latin, Kiril ve Arab edition-lar bir linguistic surface-niñ synchronized view-larıdır. Semantic authority Open Logic commit `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`-daki frozen İngiliz source-dır. Altı service canon teñ-dir; Türkçe yalnız witness-dir. Bir base register, 22-record seyreks `riyaziyyat` variant-ı ve üç script profile saqlan-ar.
+**English.** The Latin PDF is listed first in the public inventory and preview order; the Cyrillic and Arabic PDFs remain direct downloads on the same release page. Exact public SHA-256 hashes live in the release manifest and checksum file rather than in hand-maintained prose.
 
-**English.** All three readers contain the same 722 records: 642 in the reader graph and 80 additional records in the frozen closure. Latin, Cyrillic, and Arabic are synchronized views of one linguistic surface. Semantic authority remains the frozen English source at Open Logic commit `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`. The six service canons remain equal, and Turkish remains witness-only. The edition retains one base register, a sparse 22-record `riyaziyyat` alternative, and three script profiles.
+## Formula fidelity-si · Formula fidelity
+
+**Inter-Turkic (Latn).** Her script provenance inventory-si **40,123 exact source formula literal-ı** saqla-r. Bu literal-lar reader page-lär-i-ne raw TeX dump olaraq qoyul-mas; onlar source identity-si ve audit üçün structured record-lar-da qal-ar. PDF reader-de şol structure-nıñ oqula-bilir typeset netice-si körin-er.
+
+**English.** Each script provenance inventory preserves **40,123 exact source formula literals**. Those literals are not dumped into reader pages as raw TeX; they remain in structured records for source identity and audit. The PDFs show the readable typeset result of that structure.
+
+[Latin inventory](provenance/qa/FORMULA_LITERAL_INVENTORY_LATN.json) · [Cyrillic inventory](provenance/qa/FORMULA_LITERAL_INVENTORY_CYRL.json) · [Arabic inventory](provenance/qa/FORMULA_LITERAL_INVENTORY_ARAB.json)
+
+## Provenance qamtuw-ı · Provenance coverage
+
+**Inter-Turkic (Latn).** v2.2.0 evidence sınır-ı-nı özgert-mes ya gizle-mes. OLP-0001–0113 study-si 3,212 investigated group-nı canon-closed, 24,540 group-nı canon-open dep record et-er. OLP-0114–0642 ledger-i 34,545 exact register match ve 77,570 residual occurrence-ni ayrı göster-ir. OLP-0643–0722 üçün structured motivation, alternativ, six-canon basis, Turkish witness role, uncertainty ve source binding record-ları qal-ar.
+
+**English.** v2.2.0 neither changes nor hides the evidentiary boundary. The OLP-0001–0113 study records 3,212 investigated groups as canon-closed and 24,540 as canon-open. The OLP-0114–0642 ledger separates 34,545 exact register matches from 77,570 residual occurrences. OLP-0643–0722 retains structured records of motivation, alternatives, six-canon basis, Turkish witness use, uncertainty, and source binding.
+
+**Inter-Turkic (Latn).** Bu release her seçim canon-closed dep iddia et-mes.
+
+**English.** This release does not claim that every choice is canon-closed.
+
+See the [provenance coverage matrix](docs/PROVENANCE_COVERAGE_MATRIX_V2_2.md) and [provenance guide](docs/PROVENANCE_GUIDE.md).
+
+## Validation ve correction izi · Validation and correction trail
+
+**Inter-Turkic (Latn).** v2.2 QA record count, unit count, formula inventory-si, PDF outline-lar, reference-lär, font embedding, missing glyph-lar, text extraction, raw-TeX leakage, Arab bidi ve seçil-gen adversarial page-lär-ni tekşür-er. Public release exact manifest, checksum ve sanitized receipt-lär men doğrulan-ar.
+
+**English.** v2.2 QA checks record and unit counts, formula inventories, PDF outlines, references, font embedding, missing glyphs, text extraction, raw-TeX leakage, Arabic bidirectionality, and selected adversarial pages. The public release is verified through exact manifests, checksums, and sanitized receipts.
+
+The full human-readable account is in [Rendering correction v2.2](docs/RENDERING_CORRECTION_V2_2.md). Public evidence is in the [deterministic PDF QA](provenance/qa/PDF_QA_V2.2.0.json), [rendered-page visual QA](provenance/qa/PDF_VISUAL_QA_V2.2.0.json), and [final package validation](provenance/qa/VALIDATION_RECEIPT_V2.2.0.json).
