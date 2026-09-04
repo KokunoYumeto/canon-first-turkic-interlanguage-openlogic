@@ -1,5 +1,7 @@
 # Canon-First Inter-Turkic Open Logic
 
+> This research edition is listed in the [central Open Logic translations catalogue](https://github.com/KokunoYumeto/OpenLogic-translations), which reports translated-source, standalone-reader, script, provenance, and uncertainty claims separately.
+
 **Inter-Turkic (Latn).** Open Logic Project-niñ OLP-0001–0722 tolıq oquw edition-ı: 722 record, 6,443 semantic unit ve bir Inter-Turkic register-niñ üç senkron yazuw-ı.
 
 **English.** A complete reader edition of Open Logic Project OLP-0001–0722: 722 records, 6,443 semantic units, and three synchronized scripts for one constructed Inter-Turkic register.
