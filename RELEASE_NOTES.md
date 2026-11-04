@@ -2,7 +2,7 @@
 
 [**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
 
-[Version DOI 10.5281/zenodo.22167937](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592) · [v2.2 render izah-ı · Rendering note](docs/RENDERING_CORRECTION_V2_2.md)
+[v2.2 render izah-ı · Rendering note](docs/RENDERING_CORRECTION_V2_2.md)
 
 ## Ne düzeltildi? · What was corrected?
 

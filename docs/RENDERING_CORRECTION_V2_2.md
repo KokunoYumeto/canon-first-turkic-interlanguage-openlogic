@@ -80,7 +80,7 @@
 | Extraction | Selectable text retains OLP identifiers and reader prose; no formula-inventory dump |
 | Layout | No clipping, overlap, blank body, reversed head, or broken proof structure on adversarial pages |
 | Arabic bidi | RTL prose with explicit LTR mathematics, identifiers, URLs, and source excerpts |
-| Public bytes | GitHub and Zenodo downloads match `RELEASE_MANIFEST.json` and `SHA256SUMS` by byte count and SHA-256 |
+| Public bytes | GitHub downloads match `RELEASE_MANIFEST.json` and `SHA256SUMS` by byte count and SHA-256 |
 
 **Public receipts:** [deterministic PDF QA](../provenance/qa/PDF_QA_V2.2.0.json) · [rendered-page visual QA](../provenance/qa/PDF_VISUAL_QA_V2.2.0.json) · [final package validation](../provenance/qa/VALIDATION_RECEIPT_V2.2.0.json)
 
@@ -96,11 +96,11 @@
 | `OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf` | Synchronized Cyrillic reader | [`RELEASE_MANIFEST.json`](../RELEASE_MANIFEST.json), [`SHA256SUMS`](../SHA256SUMS), [QA receipt](../provenance/qa/PDF_QA_V2.2.0.json) |
 | `OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf` | Synchronized Arabic reader | [`RELEASE_MANIFEST.json`](../RELEASE_MANIFEST.json), [`SHA256SUMS`](../SHA256SUMS), [QA receipt](../provenance/qa/PDF_QA_V2.2.0.json) |
 
-**Inter-Turkic (Latn).** Latin PDF release inventory-si ve Zenodo preview order-ı-da birinci qoyul-ar. Kiril ve Arab edition-lar aynı public page-də direct link men qal-ar. Publication-dan sonra her new artifact anonymous download edil-ip byte count, SHA-256, PDF render-i, DOI ve Git ref yeniden tekşüril-ir.
+**Inter-Turkic (Latn).** Latin PDF release inventory-si-da birinci qoyul-ar. Kiril ve Arab edition-lar aynı public page-də direct link men qal-ar. Publication-dan sonra her new artifact anonymous download edil-ip byte count, SHA-256, PDF render-i, DOI ve Git ref yeniden tekşüril-ir.
 
-**English.** The Latin PDF is placed first in the release inventory and Zenodo preview order. The Cyrillic and Arabic editions remain direct downloads on the same public page. After publication, every new artifact is downloaded anonymously and rechecked for byte count, SHA-256, PDF rendering, DOI, and Git reference.
+**English.** The Latin PDF is placed first in the release inventory. The Cyrillic and Arabic editions remain direct downloads on the same public page. After publication, every new artifact is downloaded anonymously and rechecked for byte count, SHA-256, PDF rendering, DOI, and Git reference.
 
-[Version DOI 10.5281/zenodo.22167937](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592) · [Release notes](../RELEASE_NOTES.md) · [Provenance guide](PROVENANCE_GUIDE.md)
+[Release notes](../RELEASE_NOTES.md) · [Provenance guide](PROVENANCE_GUIDE.md)
 
 ## Qısqa netice · Bottom line
 

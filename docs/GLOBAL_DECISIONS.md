@@ -2,8 +2,6 @@
 
 [Latin PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [Kiril PDF · Cyrillic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [Arab PDF · Arabic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf) · [Baş page · Home](../README.md)
 
-[Version DOI 10.5281/zenodo.22167937](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592)
-
 **Inter-Turkic (Latn).** Bu page edition boyu tekrar qullanıl-ğan esas seçim-lär-ni qısqa ve human-readable biçim-de ber-ir.
 
 **English.** This page gives a concise, human-readable account of the decisions applied across the edition.

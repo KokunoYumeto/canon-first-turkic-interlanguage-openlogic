@@ -86,7 +86,7 @@
 5. **Script projection.** Compare `corpus/scripts/Latn/`, `corpus/scripts/Cyrl/`, and `corpus/scripts/Arab/`; inspect the sparse [`riyaziyyat` variant](../corpus/variants/V02-SPARSE-LX.MATHEMATICS/) where `LX.MATHEMATICS` applies.
 6. **Formula/rendering evidence.** Compare the script formula inventory and intentional-exception inventory with the OLP bookmark in the corresponding typeset PDF.
 7. **Release identity.** Verify file size and SHA-256 in [`RELEASE_MANIFEST.json`](../RELEASE_MANIFEST.json) and [`SHA256SUMS`](../SHA256SUMS), then consult the deterministic and visual QA receipts.
-8. **Public-byte identity.** Compare the anonymously downloaded GitHub and Zenodo artifacts with the same manifest and checksums.
+8. **Public-byte identity.** Compare the anonymously downloaded GitHub artifacts with the same manifest and checksums.
 
 **Inter-Turkic (Latn).** Bu yol source-dan public reader-ge qadar durable bağ-nı göster-ir. Bir step-de unknown bar bolsa, audit onu unknown olaraq saqla-r; later step onu sessiz closed qıl-mas.
 

@@ -2,8 +2,6 @@
 
 [Latin PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [Kiril PDF · Cyrillic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [Arab PDF · Arabic PDF](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf) · [Qamtuw matrix-i · Coverage matrix](PROVENANCE_COVERAGE_MATRIX_V2_2.md) · [Baş page · Home](../README.md)
 
-[Version DOI 10.5281/zenodo.22167937](https://doi.org/10.5281/zenodo.22167937) · [Concept DOI 10.5281/zenodo.22104592](https://doi.org/10.5281/zenodo.22104592)
-
 **Inter-Turkic (Latn).** Bu guide bir form, cümle ya formula-nı source-dan reader-ge qadar nasıl izlemek-ni göster-ir. Public provenance reader-de körin-gen seçim-lär-ni, qullanıl-ğan qayda-lar-nı, source locator-lar-nı ve uncertainty-ni qamtı-r. Ol yalnız durable record men prove edil-e-bilir nerseler-ni iddia et-er.
 
 **English.** This guide explains how to trace a form, sentence, or formula from source to reader. Public provenance covers the choices visible in the reader, the rules applied, source locations, and uncertainty. It claims only what durable records can prove.
