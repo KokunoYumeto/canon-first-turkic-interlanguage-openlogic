@@ -1,5 +1,15 @@
 # Inter-Türkik Açıq Mantiq · Inter-Turkic Open Logic
 
+> **About this edition.** This is the Open Logic text in Inter-Turkic, a semi-constructed Turkic language. It is not a
+> natural language, not Turkish and not any other single Turkic language: it was built on purpose as one written
+> register that readers of the Turkic languages can follow. It was made by AI: GPT-5.6 Sol (OpenAI), in Codex, at
+> reasoning effort ultra, in August 2026. No person translated or checked it. In brief: the English text of Open Logic
+> (commit `9620cc73`) fixes the meaning; words were chosen from their usage in six languages of equal weight (Uzbek,
+> Kazakh, Kyrgyz, Azerbaijani, Turkmen and Uyghur), Turkish serving only to test candidate words; a small explicit
+> grammar and a vocabulary list fix the forms; the same text is written in Latin, Cyrillic and Arabic script; formulas
+> are kept exactly; independent AI model review and automated tests checked the text, native speakers did not. Not every
+> choice is yet settled against all six languages; the decision records say which are. Each PDF opens with this notice.
+
 **Inter-Turkic (Latn).** Open Logic Project-niñ OLP-0001–0722 tolıq oquw edition-ı: 722 record, 6,443 semantic unit ve
 bir Inter-Turkic register-niñ üç senkron yazuw-ı.
 
@@ -8,7 +18,7 @@ units) in a constructed Inter-Turkic register, written in three synchronized scr
 
 ## Oquw-nı başla · Read the edition
 
-[**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
+[**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
 
 **Inter-Turkic (Latn).** Oquwşı üç PDF arasında yalnız yazuw-nı seç-er: lexical ve grammatical content aynı-dır. Arab
 edition-da prose right-to-left, formula ve source isolate-ları left-to-right qal-ar.
@@ -18,13 +28,14 @@ right to left while formulas and source excerpts stay left to right.
 
 ## Til qanday qurıl-dı? · How it was made
 
-**Inter-Turkic (Latn).** Register, tercüme ve reader-lar AI men qurıl-dı: OpenAI Codex. Özbek, Qazaq, Qırğız,
+**Inter-Turkic (Latn).** Register, tercüme ve reader-lar AI men qurıl-dı: GPT-5.6 Sol (OpenAI), Codex-da, reasoning effort ultra. Özbek, Qazaq, Qırğız,
 Azerbaycan, Türkmen ve Uyğur — altı teñ service canon-dır. Türkçe yalnız şahid-dir: candidate-ni tekşür-e bil-er, amma
 seçim-ge ağırlıq ber-mes. Tekşür-lär independent AI model review ve deterministic test-lär-dir; release native speaker
 review-ge bağlı emes edi. Formula-lar, derivation-lar, proof tree-lar ve structural matematika haqiqiy typeset edil-gen;
 her yazuw üçün exact 40,123 source formula literal-ı structured provenance inventory-si içinde saqlan-ar.
 
-**English.** The register, the translation and the readers were made by AI (OpenAI Codex) from the English text of
+**English.** The register, the translation and the readers were made by AI, GPT-5.6 Sol (OpenAI) in Codex at reasoning
+effort ultra, from the English text of
 Open Logic at commit [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/commit/9620cc73f9c8e0ad003c514a5d3748f29611c4c0), which alone fixes the meaning. Words were chosen from the usage of six languages
 with equal weight: Uzbek, Kazakh, Kyrgyz, Azerbaijani, Turkmen and Uyghur. Turkish was used only to test candidate
 words, never to decide between them. The text was checked by independent AI model review and by reproducible automated
@@ -37,7 +48,8 @@ each script an inventory keeps the 40,123 source formulas exactly as written.
 record ordinary reader graph-ı içinde; son 80 record dondurılğan source closure içinde, graph dışı-da saqlan-ğan
 material-dır. Bu edition her linguistic seçim-ni canon-closed dep iddia et-mes. Unknown evidence unknown qal-ar.
 
-**English.** Version 2.2.0 (31 August 2026) covers all 722 records. The first 642 follow the ordinary reading order of
+**English.** Version 2.2.0 (31 August 2026) covers all 722 records; version 2.2.1 (3 December 2026) adds the notice
+above as the second page of each PDF and changes nothing else. The first 642 follow the ordinary reading order of
 Open Logic; the last 80 are further source files of the same commit, kept outside that order. Not every word choice has
 been settled against all six languages; the decision records say which choices are settled and which remain open.
 

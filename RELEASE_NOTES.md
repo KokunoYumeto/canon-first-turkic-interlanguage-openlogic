@@ -1,3 +1,25 @@
+# v2.2.1 — About this edition (3 December 2026)
+
+[**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.1/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
+
+**English.** Each reader PDF now has, after its title page, a one-page notice: what the edition is (a semi-constructed
+Turkic language, built on purpose), which model made it and at which setting (GPT-5.6 Sol (OpenAI), in Codex, at
+reasoning effort ultra, August 2026), and a brief sketch of the method. The README opens with the same notice. Nothing
+else in the PDFs changed: the pages of v2.2.0 follow the notice as they were, and the outline (724 entries), the named
+destinations and the internal links point to the same pages as before (checked for all three PDFs). The notice page was
+typeset on its own (LuaLaTeX, Noto Serif, A4 like the readers) and inserted with pikepdf.
+
+| Script | Pages | SHA-256 |
+|---|---|---|
+| Latin | 903 | `2ba6c2b97dbe7d267ccd13f389968f4e854861935f10d5f6aafaa77838886ffd` |
+| Cyrillic | 949 | `4b070038e16ba238b2365a2a4b84e2ccaafa7727d25999ab1d78ce91a6571642` |
+| Arabic | 1,106 | `2f33de72c75a86337a61fdb4793e09e2e4b128232209c32401f15a93639a43c5` |
+
+`SHA256SUMS` and `RELEASE_MANIFEST.json` remain the record of the v2.2.0 release tree. The title pages still show the
+two DOIs of the v2.2.0 deposit, whose records no longer exist; the next full rebuild of the readers removes them.
+
+---
+
 # v2.2.0 — Typeset reader düzetiş-i · Typeset reader correction
 
 [**Latin PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf) · [**Kiril · Cyrillic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf) · [**Arab · Arabic PDF**](https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic/releases/download/v2.2.0/OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-ARAB.pdf)
