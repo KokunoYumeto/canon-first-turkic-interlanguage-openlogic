@@ -45,8 +45,8 @@ VARIANT_ROOT = (
     / "V02-SPARSE-LX.MATHEMATICS"
 )
 EXPECTED_URIS = {
-    "https://doi.org/10.5281/zenodo.22104592",
-    "https://doi.org/10.5281/zenodo.22143428",
+    "",
+    "",
     "https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic",
 }
 PDF_BUILDER_PATH = PROJECT / "05_interlanguage" / "build_reader_pdfs_olp0722.py"

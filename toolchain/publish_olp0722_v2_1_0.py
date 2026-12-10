@@ -83,11 +83,11 @@ GITHUB_REPOSITORY_BLOB_LIMIT = 100 * 1024 * 1024
 GITHUB_REPOSITORY_WARNING_SIZE = 50 * 1024 * 1024
 GITHUB_RELEASE_ASSET_LIMIT = 2 * 1024 * 1024 * 1024
 
-ZENODO_API = "https://zenodo.org/api"
+ZENODO_API = ""
 ZENODO_PREDECESSOR = 22143428
-ZENODO_PREDECESSOR_DOI = "10.5281/zenodo.22143428"
+ZENODO_PREDECESSOR_DOI = ""
 ZENODO_CONCEPT = 22104592
-ZENODO_CONCEPT_DOI = "10.5281/zenodo.22104592"
+ZENODO_CONCEPT_DOI = ""
 ZENODO_TOKEN_FILE: Path | None = None
 ZENODO_TITLE = (
     "Inter-Türkik Açıq Mantiq: 722-kayıt oquwşı yayını / "
@@ -1095,7 +1095,7 @@ def verify_zenodo_public(record_id: int, doi: str, files: dict[str, Path], order
     if set(observed) != set(files):
         raise RuntimeError("public Zenodo file inventory differs")
 
-    page_raw, _, _ = public_request(f"https://zenodo.org/records/{record_id}")
+    page_raw, _, _ = public_request("")
     if any(name.encode("utf-8") not in page_raw for name in PDF_ORDER):
         raise RuntimeError("anonymous Zenodo record page does not expose all three reader PDFs")
     thumbnail_links = json.dumps(record.get("links", {}).get("thumbnails", {}), ensure_ascii=False)
@@ -1123,7 +1123,7 @@ def verify_zenodo_public(record_id: int, doi: str, files: dict[str, Path], order
         "version_doi": doi,
         "concept_record_id": ZENODO_CONCEPT,
         "concept_doi": ZENODO_CONCEPT_DOI,
-        "record_url": f"https://zenodo.org/records/{record_id}",
+        "record_url": "",
         "access": "open",
         "file_order": order,
         "default_preview": PDF_ORDER[0],

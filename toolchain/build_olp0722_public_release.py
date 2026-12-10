@@ -31,7 +31,7 @@ PROFILES = HERE / "canon_first_corpus_olp0722"
 PDF_DIR = PROJECT / "output" / "pdf"
 AUTHORITY = PROJECT.parent / "open_logic" / "olp_tr_9620cc7" / "control" / "CLOSURE_0722.csv"
 REPO_URL = "https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic"
-CONCEPT_DOI = "10.5281/zenodo.22104592"
+CONCEPT_DOI = ""
 PDF_NAMES = [
     "OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-LATN.pdf",
     "OPEN-LOGIC-CANON-FIRST-INTERTURKIC-OLP-0722-CYRL.pdf",

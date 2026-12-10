@@ -40,7 +40,7 @@ OPEN_LOGIC_REPO = PROJECT.parent / "open_logic" / "olp_tr_9620cc7" / "repo"
 OPEN_LOGIC_STYLE = OPEN_LOGIC_REPO / "sty" / "open-logic"
 DOI_RESERVATION = RELEASE_ROOT / "ZENODO_DRAFT_RESERVATION.json"
 SOURCE_COMMIT = "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
-CONCEPT_DOI = "10.5281/zenodo.22104592"
+CONCEPT_DOI = ""
 REPOSITORY_URL = "https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic"
 
 EXECUTABLE_ENVIRONMENTS = {
@@ -177,7 +177,7 @@ def strip_controls(value: str) -> str:
 def version_doi() -> str:
     """Read the sanitized DOI reservation; final PDFs never carry a stale DOI."""
     if not DOI_RESERVATION.is_file():
-        return "10.5281/zenodo.PENDING"
+        return ""
     data = json.loads(DOI_RESERVATION.read_text(encoding="utf-8"))
     doi = str(data.get("doi", ""))
     if not re.fullmatch(r"10\.5281/zenodo\.\d+", doi):

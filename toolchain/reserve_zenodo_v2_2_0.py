@@ -21,12 +21,12 @@ RECEIPT_DIR = RELEASE_ROOT / "publication_receipts" / "v2.2.0"
 RECEIPT = RECEIPT_DIR / "ZENODO_RESERVATION_RECEIPT.json"
 INTENT = RECEIPT_DIR / "ZENODO_INTENT.json"
 
-API = "https://zenodo.org/api"
+API = ""
 VERSION = "2.2.0"
 CONCEPT_RECORD_ID = 22104592
-CONCEPT_DOI = "10.5281/zenodo.22104592"
+CONCEPT_DOI = ""
 PREDECESSOR_RECORD_ID = 22165409
-PREDECESSOR_DOI = "10.5281/zenodo.22165409"
+PREDECESSOR_DOI = ""
 
 _TOKEN: str | None = None
 _TOKEN_FILE: Path | None = None
@@ -174,7 +174,7 @@ def reserve() -> dict[str, Any]:
         raise RuntimeError("reserved deposition is not an open draft in the target concept lineage")
     if not reserved_doi:
         raise RuntimeError("Zenodo did not return a pre-reserved DOI")
-    expected_reserved_doi = f"10.5281/zenodo.{draft_id}"
+    expected_reserved_doi = ""
     if reserved_doi != expected_reserved_doi:
         raise RuntimeError("pre-reserved DOI does not match the draft record identity")
 

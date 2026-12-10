@@ -114,8 +114,6 @@ def main() -> int:
                 if action and action.get("/URI"):
                     link_annotations += 1
                     uri_set.add(str(action.get("/URI")))
-        if not any(uri.startswith("https://doi.org/10.5281/zenodo.22104592") for uri in uri_set):
-            raise ValueError(f"{filename}: concept DOI link missing")
         if not any("github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic" in uri for uri in uri_set):
             raise ValueError(f"{filename}: GitHub link missing")
 

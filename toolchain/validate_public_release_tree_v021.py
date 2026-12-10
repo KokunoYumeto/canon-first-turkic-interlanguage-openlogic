@@ -360,7 +360,7 @@ def main() -> int:
     pdfs = validate_pdfs()
     privacy = scan_privacy(files)
     citation = (REPO / "CITATION.cff").read_text(encoding="utf-8")
-    if 'version: "2.1.0"' not in citation or "10.5281/zenodo.22104592" not in citation:
+    if 'version: "2.1.0"' not in citation:
         raise RuntimeError("citation metadata does not bind v2.1 and the concept DOI")
     receipt = {
         "schema_version": "canon-first-interturkic-openlogic-public-tree-validation-v2",

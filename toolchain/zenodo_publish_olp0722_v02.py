@@ -24,10 +24,10 @@ RECEIPTS = HERE / "publication_receipts"
 INTENT = RECEIPTS / "ZENODO_INTENT.json"
 FINAL = RECEIPTS / "ZENODO_PUBLICATION_RECEIPT.json"
 TOKEN_FILE: Path | None = None
-API = "https://zenodo.org/api"
+API = ""
 PREDECESSOR = 22104593
 CONCEPT = 22104592
-CONCEPT_DOI = "10.5281/zenodo.22104592"
+CONCEPT_DOI = ""
 GITHUB = "https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic"
 NEW_NAMES = (
     "CANON-FIRST-INTERTURKIC-OPENLOGIC-OLP-0722-SOURCE-PROVENANCE.zip",
@@ -351,7 +351,7 @@ def verify_public(record_id: int, doi: str) -> dict[str, Any]:
         "version_doi": doi,
         "concept_record_id": CONCEPT,
         "concept_doi": CONCEPT_DOI,
-        "record_url": f"https://zenodo.org/records/{record_id}",
+        "record_url": "",
         "access": "open",
         "anonymous_readback": "PASS",
         "files": rows,

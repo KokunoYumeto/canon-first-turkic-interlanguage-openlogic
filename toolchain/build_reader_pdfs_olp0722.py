@@ -33,8 +33,8 @@ AUTHORITY_MANIFEST = (
 TMP = PROJECT / "tmp" / "pdfs"
 OUTPUT = PROJECT / "output" / "pdf"
 SOURCE_COMMIT = "9620cc73f9c8e0ad003c514a5d3748f29611c4c0"
-CONCEPT_DOI = "10.5281/zenodo.22104592"
-VERSION_DOI = "10.5281/zenodo.22143428"
+CONCEPT_DOI = ""
+VERSION_DOI = ""
 REPOSITORY_URL = "https://github.com/KokunoYumeto/canon-first-turkic-interlanguage-openlogic"
 
 SCRIPT_CONFIG = {
